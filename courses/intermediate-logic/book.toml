@@ -1,0 +1,55 @@
+schema_version = 1
+id = "intermediate-logic"
+source_id = "il"
+repository = "https://github.com/rzach/intermediate-logic"
+commit = "910f42b283dc756cc3847a920b48a16f8c154cbe"
+drivers = ["il.tex", "il-screen.tex"]
+book_units = [
+  "include/preface.tex",
+  "include/summary-*.tex",
+  "include/tarski-loeb.tex",
+  "il-derivations.tex",
+  "il-metadata.tex",
+  "il-screen.xmpdata",
+  "il-config.sty",
+  "il-envs.sty",
+  "il.bib",
+]
+imports_lock = "imports.lock"
+
+[strings]
+chapter = "प्रकरण"
+appendix = "परिशिष्ट"
+summary = "सारांश"
+biographies = "चरित्रे"
+glossary = "शब्दसूची"
+
+[[credits]]
+name = "Michael Hallett आणि Richard Zach"
+role = "मध्यम स्तरावरील तर्कशास्त्र या मूळ पाठ्यपुस्तकाचे लेखक"
+license = "मजकूर CC BY 4.0"
+source = "https://github.com/rzach/intermediate-logic/tree/910f42b283dc756cc3847a920b48a16f8c154cbe"
+
+[[credits]]
+name = "Open Logic Project चे लेखक आणि योगदानकर्ते"
+role = "पाठ्यपुस्तकात वापरलेल्या मुक्त तर्कशास्त्राच्या एककांचे लेखक व योगदानकर्ते"
+license = "मजकूर CC BY 4.0"
+source = "https://github.com/OpenLogicProject/OpenLogic/tree/1e960beff9ed7835bf3e3f1335e21af3439cd107"
+
+[[credits]]
+name = "Matthew Leadbeater"
+role = "Open Logic Portraits मधील मूळ व्यक्तिचित्रे"
+license = "CC BY-NC 4.0"
+source = "https://github.com/OpenLogicProject/portraits/tree/1a92d54a0bf964d35b5300f45f1830749c462544"
+
+[[credits]]
+name = "स्वतंत्र श्रेय दिलेले छायाचित्रकार आणि संग्रह"
+role = "चरित्रांसोबतची छायाचित्रे"
+license = "प्रत्येक छायाचित्रासोबत दिलेल्या स्वतंत्र अटी"
+source = "https://github.com/OpenLogicProject/photos/tree/81c1990df896568410b452fea68b81cbb6ce46fa"
+
+[[credits]]
+name = "OpenAI Codex"
+role = "पुस्तकविशिष्ट भागांचे मराठी यंत्रानुवाद आणि संपादन GPT-6.1 Sol वापरून केले. मुक्त तर्कशास्त्रातून घेतलेल्या एककांचे पूर्वीचे मराठी यंत्रानुवाद GPT-5.6 Sol आणि GPT-6 Sol वापरून केले होते. या कामांसाठी नोंदलेला तर्कप्रयत्न Ultra आहे."
+license = "मराठी मजकूर CC BY 4.0"
+source = "https://github.com/KokunoYumeto/OpenLogic-mr-Deva-IN"

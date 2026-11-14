@@ -1,0 +1,414 @@
+
+\chapter{अंकगणितीय उपपत्तींमधील निष्पत्ती}
+
+सर्व सामान्य पुनरावर्ती फलने $\Th{Q}$ मध्ये निरूपणीय आहेत हे दाखवताना आणि
+अपूर्णता प्रमेयांच्या सिद्धतांमध्ये, कित्येक विधाने $\Th{Q}$ आणि $\Th{PA}$ मध्ये
+सिद्ध करता येतात असा दावा आपण केला. मात्र त्या दाव्यांच्या सिद्धतांमध्ये
+युक्तिवाद अनौपचारिकपणे मांडले होते. नैसर्गिक निगमनातील प्रत्यक्ष निष्पत्ती
+दिल्या नव्हत्या. त्यांपैकी काही निष्पत्ती या प्रकरणात देत आहोत.
+
+उदाहरणार्थ, \olref[inc][req][bre]{lem:q-proves-add} मध्ये आपण सिद्ध केले की, सर्व $n$ आणि
+$m \in \Nat$ यांसाठी $\Th{Q} \Proves (\num{n} +
+\num{m}) = \num{n+m}$. त्यासाठी आपण $m$ वर विगमन केले.
+
+\begin{proof}[{\olref[inc][req][bre]{lem:q-proves-add} ची सिद्धता}]
+आधार प्रकरणात $m = 0$. मग सर्व $n$ यांसाठी $\Th{Q} \Proves \num{n} + \num{0} = \num{n+0}$ सिद्ध करायचे आहे.
+$\num{0}$ म्हणजे $\Obj 0$ आणि $\num{n+0}$ म्हणजे $\num{n}$, म्हणून $\Th{Q} \Proves (\num{n} + \Obj 0) = \num{n}$
+दाखवायचे आहे. पुढील निष्पत्ती पाहा.
+\begin{prooftree}
+  \AxiomC{$\lforall[x][(x + \Obj 0) = x]$}
+  \RightLabel{\Elim\lforall}
+  \UnaryInfC{$(\num{n} + \Obj 0) = \num{n}$}
+\end{prooftree}
+ही $(\num{n} + \Obj 0) = \num{n}$ ची नैसर्गिक निगमनातील निष्पत्ती आहे. तिच्यात मुक्त न केलेले
+एक गृहीतक आहे आणि ते $\Th{Q}$ चे स्वयंसिद्धक आहे.
+
+विगमन पायरीत असे गृहीत धरू की कोणत्याही $n$ साठी $\Th{Q} \Proves (\num{n} +
+\num{m}) = \num{n+m}$.
+समजा, $\delta_{n,m}$ ही त्याची निष्पत्ती आहे. आता $\Th{Q} \Proves (\num{n} + \num{m+1}) =
+\num{n+m+1}$ हेही दाखवायचे आहे.
+लक्षात घ्या की $\num{m+1} \ident \num{m}'$ आणि $\num{n+m+1} \ident \num{n+m}'$. म्हणून $\Th{Q}$ च्या स्वयंसिद्धकांपासून
+$(\num{n} + \num{m}') = \num{n+m}'$ ची निष्पत्ती शोधायची आहे. विगमन गृहीतकानुसार अस्तित्वात असलेली
+$\delta_{n,m}$ ही निष्पत्ती त्यासाठी वापरता येईल.
+\begin{prooftree}
+  \AxiomC{}
+  \RightLabel{$\delta_{n,m}$}
+  \DeduceC{$(\num{n} + \num{m}) = \num{n+m}$}
+  \AxiomC{$\lforall[x][\lforall[y][(x+y') = (x+y)']]$}
+  \RightLabel{\Elim\lforall}
+  \UnaryInfC{$\lforall[y][(\num{n}+y') = (\num{n}+y)']$}
+  \RightLabel{\Elim\lforall}
+  \UnaryInfC{$(\num{n}+\num{m}') = (\num{n}+\num{m})'$}
+    \RightLabel{\Elim=}
+    \BinaryInfC{$(\num{n}+\num{m}') = \num{n+m}'$}
+\end{prooftree}
+शेवटच्या $\Elim=$ निगमनात उजव्या आधारविधानाच्या $(\num{n} + \num{m})'$ या
+उजव्या बाजूतील $\num{n} +
+\num{m}$ या उपपदाच्या जागी $\num{n+m}$ हे पद घालतो.
+\end{proof}
+
+\olref[inc][req][min]{lem:less-zero} मध्ये आपण दाखवले की $\Th{Q} \Proves
+\lforall[x][\lnot x < \Obj 0]$.
+याची प्रत्यक्ष निष्पत्ती कशी दिसते?
+
+\begin{proof}[{\olref[inc][req][min]{lem:less-zero} ची सिद्धता}]
+असे सार्वत्रिक विधान सिद्ध करण्यासाठी $\Intro\lforall$ वापरतो. त्यासाठी
+$\lnot a < \Obj 0$ ची निष्पत्ती हवी. $!Q_8$ हे स्वयंसिद्धक पाहता, यासाठी
+$\lnot \exists z (z' + a) = \Obj 0$ सिद्ध करावे लागते. नेमके सांगायचे तर, हे दुसरे विधान सिद्ध
+झाले, तर $!Q_8$ वापरून पहिले विधान सिद्ध करता येईल.
+$A \liff B$ हा $(A \lif B) \land (B \lif
+A)$ चा संक्षेप आहे हे आठवा.
+\begin{prooftree}\footnotesize
+  \AxiomC{$\lnot\lexists[z][(z' + a) = \Obj 0]$}
+  \AxiomC{$\lforall[x][\lforall[y][(x < y \liff \lexists[z][(z' + x) = y])]]$}
+  \RightLabel{\Elim\lforall}
+  \UnaryInfC{$\lforall[y][(a < y \liff \lexists[z][(z' + a) = y])]$}
+  \RightLabel{\Elim\lforall}
+  \UnaryInfC{$a < \Obj 0 \liff \lexists[z][(z' + a) = \Obj 0]$}
+  \RightLabel{\Elim\land}
+  \UnaryInfC{$a < \Obj 0 \lif \lexists[z][(z' + a) = \Obj 0]$}
+  \AxiomC{$\Discharge{a < \Obj 0}{1}$}
+  \RightLabel{\Elim\lif}
+  \BinaryInfC{$\lexists[z][(z' + a) = \Obj 0]$}
+  \RightLabel{\Elim\lnot}
+  \insertBetweenHyps{\hskip -3em}
+  \BinaryInfC{$\lfalse$}
+  \DischargeRule{\Intro\lnot}{1}
+  \UnaryInfC{$\lnot a<\Obj 0$}
+\end{prooftree}
+ही $\lnot\lexists[z][(z' +
+a) = \Obj 0]$ आणि $!Q_8$ यांपासून $\lnot a<\Obj 0$ ची निष्पत्ती आहे.
+तिला $\delta_1$ म्हणू.
+
+आता $\Th{Q}$ च्या स्वयंसिद्धकांपासून $\lnot\lexists[z][(z' + a) = \Obj 0]$ कसे सिद्ध करायचे?
+असे निषेधात्मक विधान सिद्ध करण्यासाठी पुढील स्वरूपाची निष्पत्ती हवी.
+\begin{prooftree}
+  \AxiomC{$\Discharge{\lexists[z][(z' + a) = \Obj 0]}{2}$}
+  \DeduceC{$\lfalse$}
+  \DischargeRule{\Intro\lnot}{2}
+  \UnaryInfC{$\lnot\lexists[z][(z' + a) = \Obj 0]$}
+  \end{prooftree}
+अस्तित्वदर्शक विधानापासून विरोधाभास मिळवण्यासाठी, अस्तित्ववाची संख्यापकाने बद्ध केलेल्या
+$z$ या चरासाठी $b$ हा स्थिरांक घेतो आणि \Elim\lexists वापरतो.
+\begin{prooftree}
+  \AxiomC{$\Discharge{\lexists[z][(z' + a) = \Obj 0]}{2}$}
+  \AxiomC{$\Discharge{(b'+a) = \Obj 0}{3}$}
+  \RightLabel{$\delta_2$}
+    \DeduceC{$\lfalse$}
+    \DischargeRule{\Elim\exists}{3}
+    \BinaryInfC{$\lfalse$}
+  \DischargeRule{\Intro\lnot}{2}
+  \UnaryInfC{$\lnot\lexists[z][(z' + a) = \Obj 0]$}
+  \end{prooftree}
+आता $\delta_2$ पूर्ण करायची आहे. म्हणजे $(b'+a) = \Obj 0$ आणि $\Th{Q}$ ची
+स्वयंसिद्धके यांवरून $\lfalse$ सिद्ध करायचे आहे. $Q_2$ नुसार
+$\Obj 0$ कोणत्याही संख्येचा उत्तरवर्ती असू शकत नाही. म्हणून
+$(b' + a)$ एखाद्या संख्येच्या उत्तरवर्तीशी समान आहे असे दाखवणे हा एक मार्ग
+आहे. ही राशी स्वतः एक बेरीज आहे, त्यामुळे बेरजेची स्वयंसिद्धके
+वापरावी लागतील. $\eq[a][\Obj 0]$ असेल, तर $Q_4$ नुसार $\eq[(b'
++ a)][b']$. म्हणजे
+$b' + a$ हा $b$ चा उत्तरवर्ती आहे. दुसरीकडे, एखाद्या $c$
+साठी $\eq[a][c']$ असेल, तर \Elim\eq नुसार $\eq[(b'+a)][(b'+c')]$, आणि $Q_5$ नुसार
+$\eq[(b'+c')][(b'+c)']$. त्यामुळे याही प्रकरणात $b'+a$ हा एका संख्येचा, म्हणजे
+$b'+c$ चा, उत्तरवर्ती आहे. अशा रीतीने कामाची विभागणी या दोन
+प्रकरणांत करता येते. यांपैकी एक प्रकरण लागू होते हे $\Th{Q}$ मध्ये
+सिद्ध होते याचीही खात्री करून घ्यावी लागते, म्हणजे $\Th{Q} \Proves a = 0 \lor \lexists[y][(a = y')]$.
+हे $Q_3$ पासून \Elim\lforall वापरून थेट मिळते. आता दोन्ही प्रकरणे पाहू.
+
+पहिल्या प्रकरणात $\eq[a][\Obj 0]$ आणि $\eq[(b'+a)][\Obj
+  0]$, तसेच $Q_2$ आणि $Q_4$ ही
+स्वयंसिद्धके, यांपासून $\lfalse$ सिद्ध करायचे आहे.
+\begin{prooftree}\footnotesize
+  \AxiomC{$\lforall[x][\lnot \Obj 0 = x']$}
+  \RightLabel{\Elim\lforall}
+  \UnaryInfC{$\lnot \Obj 0 = b'$}
+  \AxiomC{$\lforall[x][(x+\Obj 0) = x]$}
+  \RightLabel{\Elim\lforall}
+  \UnaryInfC{$(b' + \Obj 0) = b'$}
+  \AxiomC{$a = \Obj 0$}
+  \AxiomC{$(b'+a) = \Obj 0$}
+  \RightLabel{\Elim=}
+  \BinaryInfC{$(b' + \Obj 0) = \Obj 0$}
+  \doubleLine
+  \UnaryInfC{$\Obj 0 = (b' + \Obj 0)$}
+      \insertBetweenHyps{\hskip -.5em}
+  \RightLabel{\Elim=}
+  \BinaryInfC{$\Obj 0 = b'$}
+  \RightLabel{\Elim\lnot}
+  \BinaryInfC{$\lfalse$}
+\end{prooftree}
+या निष्पत्तीला $\delta_3$ म्हणू. ($(b' + \Obj 0) = \Obj 0$ पासून $\Obj 0 = (b' + \Obj 0)$ मिळवणारी
+निष्पत्ती दुहेरी अनुमानरेषेने संक्षेपात दाखवली आहे.)
+
+दुसऱ्या प्रकरणात $\lexists[y][a = y']$ आणि $\eq[(b'+a)][\Obj 0]$, तसेच $Q_2$ आणि $Q_5$ ही
+स्वयंसिद्धके, यांपासून $\lfalse$ सिद्ध करायचे आहे. प्रथम $\eq[a][c']$ आणि
+$\eq[(b'+a)][\Obj 0]$ यांपासून $\lfalse$ कसे निष्पन्न करायचे ते पाहू.
+\begin{prooftree}\footnotesize
+  \AxiomC{$\lforall[x][\lnot \Obj 0 = x']$}
+  \RightLabel{\Elim\lforall}
+  \UnaryInfC{$\lnot \Obj 0 = (b'+c)'$}
+  \AxiomC{$a = c'$}
+  \AxiomC{$(b'+a) = \Obj 0$}
+  \RightLabel{\Elim=}
+          \insertBetweenHyps{\hskip -.3em}
+  \BinaryInfC{$\Obj (b'+c') = \Obj 0$}
+  \AxiomC{$\lforall[x][\lforall[y][(x+y') = (x+y)']]$}
+  \RightLabel{\Elim\lforall}
+  \UnaryInfC{$\lforall[y][(b'+y') = (b'+y)']$}
+  \RightLabel{\Elim\lforall}
+  \UnaryInfC{$(b' + c') = (b'+c)'$}
+  \RightLabel{\Elim=}
+        \insertBetweenHyps{\hskip .5em}
+  \BinaryInfC{$\Obj 0 = (b' + c)'$}
+  \RightLabel{\Elim\lnot}
+          \insertBetweenHyps{\hskip -.5em}
+  \BinaryInfC{$\lfalse$}
+\end{prooftree}
+या निष्पत्तीला $\delta_4$ म्हणू. $\Elim\lexists$ वापरून आणि $\eq[a][c']$ हे गृहीतक
+मुक्त करून आवश्यक निष्पत्ती $\delta_5$ मिळते.
+\begin{prooftree}
+  \AxiomC{$\lexists[y][a=y']$}
+  \AxiomC{$\Discharge{a = c'}{6} \quad \eq[(b'+a)][\Obj 0]$}
+  \RightLabel{$\delta_4$}
+  \DeduceC{$\lfalse$}
+  \DischargeRule{\Elim\exists}{6}
+  \BinaryInfC{$\lfalse$}
+\end{prooftree}
+
+
+हे सर्व एकत्र केल्यावर संपूर्ण सिद्धता पुढीलप्रमाणे दिसते.
+\begin{prooftree}\footnotesize
+  \AxiomC{$\Discharge{\lexists[z][(z' + a) = \Obj 0]}{2}$}
+  \AxiomC{$\begin{gathered}
+  \lforall[x][(x = 0 \lor {}]\\
+  \lexists[y][(x = y')])
+  \end{gathered}$}
+  \RightLabel{\Elim\lforall}
+  \UnaryInfC{$\begin{gathered}a = 0 \lor {}\\
+  \lexists[y][(a = y')]
+  \end{gathered}$}
+  \AxiomC{$\begin{gathered}[b]
+      \Discharge{a = \Obj 0}{7} \\
+      \Discharge{(b'+a) = \Obj 0}{3}
+      \end{gathered}$}
+    \RightLabel{$\delta_3$}
+    \DeduceC{$\lfalse$}
+    \AxiomC{$\begin{gathered}[b]
+        \Discharge{\lexists[y][a=y']}{7} \\
+        \Discharge{(b'+a) = \Obj 0}{3}
+        \end{gathered}$\quad}
+    \RightLabel{$\delta_5$}
+    \DeduceC{$\lfalse$}
+    \DischargeRule{\Elim\lor}{7}
+    \insertBetweenHyps{\hskip -.5em}
+    \TrinaryInfC{$\lfalse$}
+    \RightSubproofLabel{$\delta_2$}
+    \DischargeRule{\Elim\exists}{3}
+    \BinaryInfC{$\lfalse$}
+  \DischargeRule{\Intro\lnot}{2}
+  \UnaryInfC{$\lnot\lexists[z][(z' + a) = \Obj 0]$}
+  \RightLabel{$\delta_1$}
+  \DeduceC{$\lnot a<\Obj 0$}
+  \RightLabel{\Intro\lforall}
+  \UnaryInfC{$\lforall[x][\lnot x < \Obj 0]$}
+\end{prooftree}
+\end{proof}
+
+\olref[inc][inp][ros]{thm:rosser} च्या सिद्धतेत $\ORProv(y)$ ची व्याख्या अशी केली होती.
+\[\lexists[x][(\OPrf(x, y) \land \lforall[z][(z < x
+    \lif \lnot \ORefut(z, y))])].\]
+$\OPrf(x,y)$ हे सूत्र $\Th{T}$ च्या ($\Th{Q}$ चा विस्तार असलेल्या, सुसंगत आणि
+निर्णेय स्वयंसिद्धकसंचाने निरूपणयोग्य उपपत्तीच्या) सिद्धता-संबंधाचे
+$\Th{Q}$ मध्ये निरूपण करते. $\ORefut(z, y)$ हे सूत्र
+खंडन-संबंधाचे निरूपण करते. म्हणजे $n$ ही $!A$ च्या
+सिद्धतेची गोडेल संख्या असेल तर $\Th{Q} \Proves
+\OPrf(\num{n}, \gn{!A})$, अन्यथा $\Th{Q} \Proves
+\lnot\OPrf(\num{n}, \gn{!A})$.
+त्याचप्रमाणे, $n$ ही $\lnot !A$ च्या सिद्धतेची गोडेल संख्या
+असेल तर $\Th{Q} \Proves \ORefut(\num{n},
+\gn{!A})$, अन्यथा $\Th{Q} \Proves \lnot\ORefut(\num{n},
+\gn{!A})$. स्थिरबिंदू उपपत्ती वापरून
+$\Th{Q} \Proves !R \liff \lnot \ORProv(\gn{!R})$ असे एक वाक्य $!R$ शोधतो. रोसरच्या प्रमेयानुसार
+$\Th{T} \Proves/ !R$ आणि $\Th{T} \Proves/ \lnot !R$. दोन्ही दावे अप्रत्यक्ष रीतीने सिद्ध केले
+होते. $\Th{T} \Proves !R$ असेल तर $\Th{T}$ विसंगत ठरते, म्हणजे $\Th{T} \Proves \lfalse$.
+$\Th{T} \Proves \lnot !R$ असेल तरी तेच घडते.
+
+\begin{proof}[{\olref[inc][inp][ros]{thm:rosser} ची सिद्धता}]
+प्रथम $<$ विषयी काही गोष्टी सिद्ध करू. \olref[inc][req][min]{lem:less-nsucc} नुसार प्रत्येक
+$n$ साठी $\Th{Q} \Proves
+\lforall[x][(x < \num {n+1} \lif (\eq[x][\Obj 0] \lor \dots \lor
+  \eq[x][\num n]))]$ हे माहीत आहे. म्हणून $n>1$ असेल तर $\Th{Q} \Proves \lforall[x][(x < \num {n} \lif (\eq[x][\Obj 0] \lor
+  \dots \lor \eq[x][\num{n-1}]))]$
+हेही खरे आहे. याचा उपयोग करून $a < \num{n}$ पासून $\eq[a][\Obj 0] \lor \dots \lor \eq[a][\num{n-1}]$ असे निष्पन्न
+करता येते.
+\begin{prooftree}
+  \AxiomC{$a < \num{n}$}
+  \AxiomC{}
+  \DeduceC{$\lforall[x][(x < \num{n} \lif (x = \num{0} \lor
+      \dots \lor x = \num{n-1}))]$}
+  \RightLabel{\Elim\forall}
+  \UnaryInfC{$a < \num{n} \lif (a = \num{0} \lor
+      \dots \lor a = \num{n-1})$}
+  \RightLabel{\Elim\lif}
+  \BinaryInfC{$a = \num{0} \lor \dots \lor a = \num{n-1}$}
+\end{prooftree}
+या निष्पत्तीला $\lambda_1$ म्हणू.
+
+आता $\Th{T} \Proves/ !R$ हे दाखवण्यासाठी, $\delta$ या निष्पत्तीने $\Th{T}
+\Proves !R$ मिळते असे
+गृहीत धरू आणि त्यावरून $\Th{T}$ विसंगत ठरेल हे दाखवू. $n$ ही
+$\delta$ ची गोडेल संख्या असू द्या. $\OPrf$ हे सिद्धता-संबंधाचे
+$\Th{Q}$ मध्ये निरूपण करते. त्यामुळे $\OPrf(\num{n},
+\gn{!R})$ ची $\delta_1$ ही निष्पत्ती
+आहे. शिवाय $\Th{T}$ सुसंगत आहे असे गृहीत धरले असल्याने, $k < n$
+अशी कोणतीही संख्या $!R$ च्या खंडनाची गोडेल संख्या नाही.
+म्हणून प्रत्येक $k < n$ साठी $\Th{Q} \Proves \lnot \ORefut(\num{k}, \gn{!R})$. $\rho_k$ ही त्याची निष्पत्ती
+असू द्या. आता $\ORProv(\gn{!R})$ ची निष्पत्ती मिळते.
+\begin{prooftree}\footnotesize
+  \AxiomC{}
+  \RightLabel{$\delta_1$}
+  \DeduceC{$\OPrf(\num{n}, \gn{!R})$}
+
+  \AxiomC{$\Discharge{a < \num{n}}{1}$}
+  \RightLabel{$\lambda_1$}
+  \DeduceC{$\begin{gathered}[b]
+      a= \num{0} \lor \dots {} \\
+      {} \lor a = \num{n-1}
+      \end{gathered}$}
+  \AxiomC{$\dots$}
+
+  \AxiomC{$\Discharge{a=\num{k}}{2}$}
+  \AxiomC{}
+  \RightLabel{$\rho_k$}
+  \DeduceC{$\lnot \ORefut(\num{k}, \gn{!R})$}
+  \RightLabel{\Elim=}
+  \BinaryInfC{$\lnot \ORefut(a, \gn{!R})$}
+  \AxiomC{$\dots$}
+  \DischargeRule{$\Elim\lor^*$}{2}
+  \doubleLine
+  \insertBetweenHyps{\hskip -1pt}
+  \QuaternaryInfC{$\lnot \ORefut(a, \gn{!R})$}
+  \DischargeRule{\Intro\lif}{1}
+  \UnaryInfC{$a < \num{n} \lif \lnot \ORefut(a, \gn{!R})$}
+  \RightLabel{\Intro\lforall}
+  \UnaryInfC{$\lforall[z][(z < \num{n} \lif \lnot \ORefut(z, \gn{!R}))]$}
+
+    \insertBetweenHyps{\hskip -5pt}
+  \RightLabel{\Intro\land}
+  \BinaryInfC{$\OPrf(\num{n}, \gn{!R}) \land \lforall[z][(z < \num{n} \lif \lnot \ORefut(z, \gn{!R}))]$}
+  \RightLabel{\Intro\lexists}
+  \UnaryInfC{$\lexists[x][(\OPrf(x, \gn{!R}) \land \lforall[z][(z < x \lif \lnot \ORefut(z, \gn{!R}))])]$}
+\end{prooftree}
+(वर $\Elim\lor$ चा वारंवार वापर $\Elim\lor^*$ असा संक्षेपाने दाखवला आहे.)
+$\Th{T} \Proves !R$ असेल तर $\ORProv(\gn{!R})$ ची निष्पत्ती मिळते हे आपण दाखवले.
+$\Th{T} \Proves !R \liff
+\lnot \ORProv(\gn{!R})$ असल्यामुळे $\Th{T} \Proves \ORProv(\gn{!R}) \lif
+\lnot !R$ हेही मिळते. त्यामुळे $\Th{T} \Proves \lnot !R$ मिळेल आणि
+$\Th{T}$ विसंगत ठरेल.
+
+आता $\Th{T} \Proves/ \lnot !R$ दाखवू. पुन्हा, समजा हे निष्पन्न करता येते. मग $\lnot !R$
+ची $\rho$ ही निष्पत्ती आहे, म्हणजे $!R$ चे खंडन आहे. त्या
+निष्पत्तीची गोडेल संख्या $m$ असू द्या. त्यामुळे $\rho_1$ या
+निष्पत्तीने $\Th{Q} \Proves
+\ORefut(\num{m}, \gn{!R})$ मिळते. $\Th{T}$ सुसंगत आहे असे गृहीत धरल्याने
+$\Th{T} \Proves/ !R$. म्हणून प्रत्येक $k$ साठी $k$ ही $!R$ च्या
+निष्पत्तीची गोडेल संख्या असू शकत नाही. त्यामुळे $\pi_k$ या
+निष्पत्तीने $\Th{Q} \Proves \lnot
+\OPrf(\num{k}, \gn{!R})$ मिळते. आता पुढील निष्पत्ती मिळते.
+
+\begin{prooftree}\footnotesize
+  \AxiomC{}
+  \RightLabel{$\lambda_2$}
+  \DeduceC{$\begin{gathered}[b] a = \num{0} \lor \dots \lor\\
+      a = \num{m} \lor \num{m} < a\end{gathered}$}
+  \AxiomC{$\dots$}
+  \AxiomC{$\begin{gathered}\Discharge{\OPrf(a, \gn{!R})}{1}\\
+    \Discharge{a = \num{k}}{2}\end{gathered}$}
+  \RightLabel{$\pi_k'$}
+  \DeduceC{$\lfalse$}
+  \RightLabel{$\lfalse_I$}
+  \UnaryInfC{$\num{m}<a$}
+  \AxiomC{$\dots$}
+  \AxiomC{$\Discharge{\num{m} < a}{2}$}
+  \DischargeRule{$\Elim\lor^*$}{2}
+  \insertBetweenHyps{\hspace{-.1em}}
+  \doubleLine
+  \QuinaryInfC{$\num{m} < a$}
+  \AxiomC{}
+  \RightLabel{$\rho_1$}
+  \DeduceC{$\ORefut(\num{m}, \gn{!R})$}
+  \RightLabel{\Intro\land}
+    \insertBetweenHyps{\hspace{-.1em}}
+  \BinaryInfC{$\num{m}
+    < a \land \ORefut(\num{m}, \gn{!R})$}
+  \RightLabel{\Intro\exists}
+  \UnaryInfC{$\exists z(z
+    < a \land \ORefut(z, \gn{!R}))$}
+  \DischargeRule{\Intro\lif}{1}
+  \UnaryInfC{$\OPrf(a, \gn{!R}) \lif \exists z(z
+    < a \land \ORefut(z, \gn{!R}))$}
+  \RightLabel{\Intro\forall}
+  \UnaryInfC{$\forall x(\OPrf(x, \gn{!R}) \lif \exists z(z
+    < x \land \ORefut(z, \gn{!R})))$}
+  \DeduceC{$\lnot\exists x(\OPrf(x, \gn{!R}) \land \forall z(z
+    < x \lif \lnot \ORefut(z, \gn{!R})))$}
+\end{prooftree}
+येथे $\pi_k'$ ही पुढील निष्पत्ती आहे.
+\begin{prooftree}
+  \AxiomC{}
+  \RightLabel{$\pi_k$}
+  \DeduceC{$\lnot \OPrf(\num{k}, \gn{!R})$}
+  \AxiomC{$a = \num{k}$}
+  \AxiomC{$\OPrf(a, \gn{!R})$}
+  \RightLabel{\Elim=}
+  \BinaryInfC{$\OPrf(\num{k}, \gn{!R})$}
+  \RightLabel{\Elim\lnot}
+  \BinaryInfC{$\lfalse$}
+\end{prooftree}
+आणि $\lambda_2$ ही पुढील निष्पत्ती आहे.
+\begin{prooftree}\footnotesize
+  \AxiomC{}
+  \RightLabel{$\lambda_3$}
+  \DeduceC{$\begin{gathered}[b](a < \num{m} \lor {}\\a = \num{m}) \lor {}\\ \num{m} < a\end{gathered}$}
+
+  \AxiomC{$\Discharge{a < \num{m}}{3}$}
+  \RightLabel{$\lambda_1$}
+  \DeduceC{$\begin{gathered}[b]a = \num{0} \lor \dots \lor {}\\
+  a = \num{m-1}\end{gathered}$}
+  %\RightLabel{\Intro\lor}
+  \doubleLine
+  \UnaryInfC{$\begin{gathered}[b]
+      a = \num{0} \lor \dots \lor \\
+      a = \num{m} \lor \num{m} < a
+    \end{gathered}$}
+
+  \AxiomC{$\Discharge{a = \num{m}}{3}$}
+  %\RightLabel{\Intro\lor}
+  \doubleLine
+  \UnaryInfC{$\begin{gathered}[b]
+      a = \num{0} \lor \dots \lor \\
+      a = \num{m} \lor \num{m} < a
+    \end{gathered}$}
+
+  \AxiomC{$\Discharge{\num{m} < a}{3}$}
+  \doubleLine
+  \RightLabel{$\Intro\lor^*$}
+  \UnaryInfC{$\begin{gathered}[b]
+      a = \num{0} \lor \dots \lor \\
+      a = \num{m} \lor \num{m} < a
+    \end{gathered}$}
+
+  %\insertBetweenHyps{\hskip 5pt}
+  \doubleLine
+  \DischargeRule{$\Elim\lor^2$}{3}
+  \QuaternaryInfC{$a = \num{0} \lor \dots \lor a = \num{m} \lor \num{m} < a$}
+\end{prooftree}
+(\olref[inc][req][min]{lem:trichotomy} नुसार $\lambda_3$ ही निष्पत्ती अस्तित्वात आहे. $\Intro\lor$ चा
+वारंवार वापर $\Intro\lor^*$ असा संक्षेपाने दाखवला आहे. $(a < \num{m} \lor a = \num{m}) \lor \num{m} < a$ पासून
+$a = \num{0} \lor \dots \lor a = \num{m} \lor \num{m} < a$ निष्पन्न करण्यासाठी $\Elim\lor$ चा दोनदा केलेला वापर
+$\Elim\lor^2$ असा दाखवला आहे.)
+\end{proof}
+
+\OLEndChapterHook
+
+

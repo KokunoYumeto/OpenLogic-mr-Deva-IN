@@ -1,0 +1,29 @@
+% मध्यम स्तरावरील तर्कशास्त्र या पाठ्यपुस्तकातील संकेतपद्धती.
+
+\ollatinformulas
+
+\DeclareMathAlphabet{\mathbi}{OT1}{pplx}{b}{it}
+\DeclareDocumentCommand \Struct { m }{\applytofirst{\mathbi}{#1}}
+
+\DeclareDocumentMacro \TMblank {\sqcup}
+\DeclareDocumentMacro \TMstroke {I}
+
+\settexttoken{enumerable}{गणनीय}{गणनीय}[गणनीय][गणनीय]
+\settexttoken{nonenumerable}*{अगणनीय}{अगणनीय}[अगणनीय][अगणनीय]
+\settexttoken{denumerable}{गणनीय अनंत}{गणनीय अनंत}[गणनीय अनंत][गणनीय अनंत]
+\definetoken{a}{enumerable}{}
+\definetoken{A}{enumerable}{}
+\definetoken{a}{nonenumerable}{}
+\definetoken{A}{nonenumerable}{}
+\definetoken{a}{denumerable}{}
+\definetoken{A}{denumerable}{}
+
+% द्विशर्त आणि सत्य स्थिरांक व्याख्येने दिले आहेत.
+\tagtrue{defIff,defTrue}
+\tagfalse{prvIff,prvTrue}
+
+% निवडक प्रवेशन व विलोपन प्रकरणे सरावासाठी राखली आहेत.
+\tagtrue{probAnd,probIf,probAll}
+
+% स्वयंसिद्धकीय आणि टॅब्लो सिद्धता-पद्धती वगळल्या आहेत.
+\tagfalse{prfAX,prfTab}

@@ -39,6 +39,10 @@ commit = "1e960beff9ed7835bf3e3f1335e21af3439cd107"
 repository = "https://github.com/rzach/sets-logic-computation"
 commit = "6178f32f61645f3b62ef621b4c5a88f8e67778ad"
 
+[pins.il]
+repository = "https://github.com/rzach/intermediate-logic"
+commit = "910f42b283dc756cc3847a920b48a16f8c154cbe"
+
 [pins.portraits]
 repository = "https://github.com/OpenLogicProject/portraits"
 commit = "1a92d54a0bf964d35b5300f45f1830749c462544"
