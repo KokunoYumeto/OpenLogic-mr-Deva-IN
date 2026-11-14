@@ -41,10 +41,11 @@ base = base.replace(old_coverage, new_coverage)
 old_scope_line = r"{\LARGE " + new_scope + r"\par}"
 assert base.count(old_scope_line) == 1
 base = base.replace(old_scope_line, r"{\Large " + new_scope + r"\par}", 1)
-assert base.count("A≈B≈C") == 1
-base = base.replace("A≈B≈C", r"$A\approx B\approx C$", 1)
-assert base.count("B≈C") == 1
-base = base.replace("B≈C", r"$B\approx C$", 1)
+if "A≈B≈C" in base:
+    assert base.count("A≈B≈C") == 1
+    base = base.replace("A≈B≈C", r"$A\approx B\approx C$", 1)
+    assert base.count("B≈C") == 1
+    base = base.replace("B≈C", r"$B\approx C$", 1)
 old_mrinf_note = r"""\item अनंत संच प्रकरणातील MRINF-001 ते MRINF-003 या तीन स्रोत-निरीक्षणांची
 नोंद ठेवली आहे. MRINF-001 मधील व्याकरणदोषाचा अभिप्रेत अर्थ थेट दिला आहे;
 MRINF-002 मधील अप्रकट आधारसंचाचे गृहीतक तज्ज्ञ-पुनरावलोकनासाठी राखले आहे;

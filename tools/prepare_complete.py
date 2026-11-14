@@ -2,6 +2,7 @@
 import hashlib
 import json
 import re
+import tomllib
 import runpy
 from contextlib import redirect_stdout
 from io import StringIO
@@ -44,6 +45,9 @@ extra_preamble = [
     r"\usepackage{longtable}",
     r"\usepackage{cleveref}",
     r"\usepackage{xurl}",
+    r"\usepackage{adjustbox}",
+    r"\newenvironment{maxwidth}{\begin{center}\begin{adjustbox}{max width=\textwidth}}"
+    r"{\end{adjustbox}\end{center}}",
     r"\tikzset{initial text=सुरुवात}",
     r"\renewcommand{\tablename}{तक्ता}",
     r"\providecommand{\gitissue}[1]{\href{https://github.com/OpenLogicProject/OpenLogic/issues/#1}{मूळ स्रोताची नोंद #1}}",
@@ -394,7 +398,8 @@ assert sum(map(len, routes)) == len(set().union(*routes)) == 722
 assert set().union(*routes) == set(by_unit)
 receipt = {
     "schema": "openlogic-mr-full-reader-input/1",
-    "frozen_revision": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
+    "frozen_revision": tomllib.loads((ROOT / "olp-edition.toml").read_text(encoding="utf-8"))
+        ["pins"]["olp"]["commit"],
     "source_units_translated": 722,
     "input_units": [
         {"unit_id": row["unit_id"], "source_path": "upstream/" + row["source_path"],
