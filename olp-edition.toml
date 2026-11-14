@@ -5,7 +5,7 @@ babel = "marathi"
 engine = "xelatex"
 repository = "https://github.com/KokunoYumeto/OpenLogic-mr-Deva-IN"
 schema_version = 1
-products = ["olp-complete", "slc-screen-pdf"]
+products = ["olp-complete", "slc-screen-pdf", "il-screen-pdf"]
 engine_reason = "Retain the published pilot engine until a different engine passes the same content and layout gates."
 
 [public]
