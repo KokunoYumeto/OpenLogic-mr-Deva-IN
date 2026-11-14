@@ -1,0 +1,282 @@
+{
+  "correction_model": "GPT-6.1 Sol",
+  "english_source": "https://github.com/OpenLogicProject/OpenLogic",
+  "from": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
+  "preserved_marathi_base": "dc7e4c0979f1d98f65ed8638618eff38f894512e",
+  "scope": "Source revision and AI-produced corrections to the Marathi edition",
+  "to": "1e960beff9ed7835bf3e3f1335e21af3439cd107",
+  "units": [
+    {
+      "disposition": "carry",
+      "path": "content/sets-functions-relations/relations/trees.tex",
+      "prior_attribution": {
+        "date": "2026-11-13",
+        "effort": "ultra",
+        "evidence": "https://github.com/KokunoYumeto/OpenLogic-mr-Deva-IN/blob/f8722cc37b93350e2f1b2e59d1b3fb783744e717/textbooks/slc/locale/mr/content/sets-functions-relations/relations/trees.tex",
+        "method": "patched",
+        "model": "gpt-6.1-sol"
+      },
+      "source_after": "d3a42160b2bb4cefe7569899a434c03e371db9e3c3939acf3308706575a6c4f9",
+      "source_before": "a158f1ce5b84c8c3f681dd6347b22491d1b67a91e110138b9cb6833e3d9dc23c",
+      "translation_after": "68acbdb01aa9620285b75557df7de9ff2e43dd90d1c736ec926a706cea09ec65",
+      "translation_before": "68acbdb01aa9620285b75557df7de9ff2e43dd90d1c736ec926a706cea09ec65",
+      "unit": "OLP-0018"
+    },
+    {
+      "disposition": "carry",
+      "path": "content/sets-functions-relations/functions/inverses.tex",
+      "prior_attribution": {
+        "date": "2026-11-13",
+        "effort": "ultra",
+        "evidence": "https://github.com/KokunoYumeto/OpenLogic-mr-Deva-IN/compare/42049f99c35dfa3c6b606c5a77c5cad1e11ce092...f8722cc37b93350e2f1b2e59d1b3fb783744e717",
+        "method": "patched",
+        "model": "gpt-6.1-sol"
+      },
+      "source_after": "9d406f3004039898ffc8e85e39c8af14f723839c2a77abb44af871d3d7bfa54d",
+      "source_before": "96e36d8cd8dc4ec0e73e9507147ecfe33d7e4f368ecf46de92efb423a7d409c1",
+      "translation_after": "945bde37368f54db1a390bdbe3b0fa294d1634a0c5e8e90f7e5f6d21fe444547",
+      "translation_before": "945bde37368f54db1a390bdbe3b0fa294d1634a0c5e8e90f7e5f6d21fe444547",
+      "unit": "OLP-0024"
+    },
+    {
+      "disposition": "carry",
+      "path": "content/sets-functions-relations/size-of-sets/pairing-alt.tex",
+      "prior_attribution": {
+        "date": "2026-11-13",
+        "effort": "ultra",
+        "evidence": "https://github.com/KokunoYumeto/OpenLogic-mr-Deva-IN/compare/42049f99c35dfa3c6b606c5a77c5cad1e11ce092...f8722cc37b93350e2f1b2e59d1b3fb783744e717",
+        "method": "patched",
+        "model": "gpt-6.1-sol"
+      },
+      "source_after": "53bb95d72d3cc2c10f361b1e32c08c340e21a2529670909dd256ec97ecd2aa92",
+      "source_before": "c26b4e0da9e2e0b0ec839470ddd1d0d5eb1b3d3922d3b6986c9a795f34328797",
+      "translation_after": "4eb2d5d8da642a42843c27b9d00b2a17527781eced88242b8ec6c454de62db03",
+      "translation_before": "4eb2d5d8da642a42843c27b9d00b2a17527781eced88242b8ec6c454de62db03",
+      "unit": "OLP-0032"
+    },
+    {
+      "disposition": "carry",
+      "path": "content/sets-functions-relations/arithmetization/rationals.tex",
+      "prior_attribution": {
+        "date": null,
+        "effort": null,
+        "evidence": "provenance/SOURCE_MANIFEST.jsonl",
+        "method": "inherited",
+        "model": null
+      },
+      "source_after": "6964f33459c41253e08c0b6bb976e142c8724c688f6ba3132ad45f57993344f6",
+      "source_before": "7140495368042fcbc55907e6ee568c5bc8b7066e44a01a50cbf4202acebe71d2",
+      "translation_after": "4ccbff9aa4d27276fc582ad5e66b1ed7d103c6bbc9e4aff96a6266d29f6768be",
+      "translation_before": "4ccbff9aa4d27276fc582ad5e66b1ed7d103c6bbc9e4aff96a6266d29f6768be",
+      "unit": "OLP-0043"
+    },
+    {
+      "disposition": "patch",
+      "path": "content/sets-functions-relations/infinite/card-sb.tex",
+      "prior_attribution": {
+        "date": null,
+        "effort": null,
+        "evidence": "provenance/SOURCE_MANIFEST.jsonl",
+        "method": "inherited",
+        "model": null
+      },
+      "source_after": "a641eb99032aa5f7edb5e49889e03718470853179ab21e936b09bb1787d0773e",
+      "source_before": "88534a3f2be736a704ab31343e45933edb9712fa5b4411eb102c0f4a12d656e9",
+      "translation_after": "f241408fc936082aedf650c2ba8d64175e1f9bcfc718ac7c8696b0321ba59d98",
+      "translation_before": "77223cb07d0a55fc359caebba45fe403c26420399a1f776034557e1a0d78a6ac",
+      "unit": "OLP-0054"
+    },
+    {
+      "disposition": "carry",
+      "path": "content/first-order-logic/axiomatic-deduction/deduction-theorem-quantifiers.tex",
+      "prior_attribution": {
+        "date": null,
+        "effort": null,
+        "evidence": "provenance/SOURCE_MANIFEST.jsonl",
+        "method": "inherited",
+        "model": null
+      },
+      "source_after": "a0b0dbe318bdf6b5cd9ee759c87752a5b8c2280a9331c97a1077b48257016be6",
+      "source_before": "79f2ddf58916652493c2892078b01dd53ae1691a97e28cfed043cbe285d11888",
+      "translation_after": "352743b3b67b72143ad90ac89105dcadf8a190b0d518ec05469ab8ff5262ec2a",
+      "translation_before": "352743b3b67b72143ad90ac89105dcadf8a190b0d518ec05469ab8ff5262ec2a",
+      "unit": "OLP-0120"
+    },
+    {
+      "disposition": "carry",
+      "path": "content/first-order-logic/models-theories/size-of-structures.tex",
+      "prior_attribution": {
+        "date": "2026-11-13",
+        "effort": "ultra",
+        "evidence": "https://github.com/KokunoYumeto/OpenLogic-mr-Deva-IN/blob/f8722cc37b93350e2f1b2e59d1b3fb783744e717/textbooks/slc/locale/mr/content/first-order-logic/models-theories/size-of-structures.tex",
+        "method": "patched",
+        "model": "gpt-6.1-sol"
+      },
+      "source_after": "d0e2f55e56620cf99b1f2f79eb2fb5e43cdb5da9c37febadffef2c51ce648846",
+      "source_before": "8b7238c293db0a3717f1fcf3ad2420e093cd65593237c26faaaf36d7b131e934",
+      "translation_after": "f8ece8660406c4fcd2524e9fcdf903fc6494c926b438466c76cfa6cadbb11f10",
+      "translation_before": "f8ece8660406c4fcd2524e9fcdf903fc6494c926b438466c76cfa6cadbb11f10",
+      "unit": "OLP-0173"
+    },
+    {
+      "disposition": "patch",
+      "path": "content/model-theory/basics/isomorphism.tex",
+      "prior_attribution": {
+        "date": null,
+        "effort": null,
+        "evidence": "provenance/SOURCE_MANIFEST.jsonl",
+        "method": "inherited",
+        "model": null
+      },
+      "source_after": "ff467e98c994243d77b2ffe8d8dfdf81a4c1012ae370f5e82cae21e75a5270ea",
+      "source_before": "bc20c7ae117da49ae395fe60f41be8baa408de9f1e0ccb78bb4356b40626861f",
+      "translation_after": "55e29cbccec3626aabb88195140632cd779ffae9da0ef851991c38d59a967126",
+      "translation_before": "820b86adba1272ca91380596bead9f28bbdf41b53155e7b6b3349f827a7c56f2",
+      "unit": "OLP-0187"
+    },
+    {
+      "disposition": "carry",
+      "path": "content/computability/computability-theory/russells-paradox.tex",
+      "prior_attribution": {
+        "date": null,
+        "effort": null,
+        "evidence": "provenance/SOURCE_MANIFEST.jsonl",
+        "method": "inherited",
+        "model": null
+      },
+      "source_after": "28946ca0c7581b20c1f0492c475540f81bae9dd7942a6ababaf7d57685dcba34",
+      "source_before": "eb1fc81105316b076e39d9a9737473da60dcbec63583615813773d5c0649b98b",
+      "translation_after": "64470261be137554db215dcfb33f74144cc94185300e478d5a897d37c4acdc0d",
+      "translation_before": "64470261be137554db215dcfb33f74144cc94185300e478d5a897d37c4acdc0d",
+      "unit": "OLP-0236"
+    },
+    {
+      "disposition": "carry",
+      "path": "content/normal-modal-logic/filtrations/euclidean-filtrations.tex",
+      "prior_attribution": {
+        "date": null,
+        "effort": null,
+        "evidence": "provenance/SOURCE_MANIFEST.jsonl",
+        "method": "inherited",
+        "model": null
+      },
+      "source_after": "f1daa99cd7f5b423e8cf1e0259b979d89bc329fa7f921e701a5a931cfa81d5ce",
+      "source_before": "904eebe3b14b5f58fcac9db524e0546c9cdd6f1a07b00f1ef097fba80b0664db",
+      "translation_after": "2a8d554089464237f780540cf18e3c041869cbcfe0d8c89ab8f3fe200b0ad880",
+      "translation_before": "2a8d554089464237f780540cf18e3c041869cbcfe0d8c89ab8f3fe200b0ad880",
+      "unit": "OLP-0459"
+    },
+    {
+      "disposition": "carry",
+      "path": "content/intuitionistic-logic/introduction/bhk-interpretation.tex",
+      "prior_attribution": {
+        "date": null,
+        "effort": null,
+        "evidence": "provenance/SOURCE_MANIFEST.jsonl",
+        "method": "inherited",
+        "model": null
+      },
+      "source_after": "6f8701c34618a8d310aa25f298ee2f9df549364ad6d9c75516964e8d82ae2540",
+      "source_before": "4a23702a2d57e916ab50e764e61b76bb4e91d6287655d2db737ac71023176794",
+      "translation_after": "b3305c66b3588c226920b12729a7c243b17f95850f9790b3ba3221254dd3a128",
+      "translation_before": "b3305c66b3588c226920b12729a7c243b17f95850f9790b3ba3221254dd3a128",
+      "unit": "OLP-0495"
+    },
+    {
+      "disposition": "patch",
+      "path": "content/proof-theory/proof-search/tableaux.tex",
+      "prior_attribution": {
+        "date": null,
+        "effort": null,
+        "evidence": "provenance/SOURCE_MANIFEST.jsonl",
+        "method": "inherited",
+        "model": null
+      },
+      "source_after": "609bf2fdfd8b9474f8dd77a9b066028b9ec2889d991889e7b59bd1b43511dfa5",
+      "source_before": "593c823ad413a4db7c58f783d612a3fb14cc8fbaa790c50c26d0f7709b6a8d14",
+      "translation_after": "12759e896c1283028bb61af5c180eaf6cbda5a620c4c8424c63c8d24fa9d4ce2",
+      "translation_before": "1de9530f692ec386b50847d0b98f5fa49d5fec5e7db9044c0f7a593919bac61f",
+      "unit": "OLP-0684"
+    },
+    {
+      "disposition": "carry",
+      "path": "content/proof-theory/propositions-as-types/rules-tN3.tex",
+      "prior_attribution": {
+        "date": null,
+        "effort": null,
+        "evidence": "provenance/SOURCE_MANIFEST.jsonl",
+        "method": "inherited",
+        "model": null
+      },
+      "source_after": "eb80bf3d8a410691a1c86bd6cced090427f8c42c547a74f24ac07a3618fa2379",
+      "source_before": "948804549f0622cc616399743fa6fc6680b1b061763d292d7c5e2106fd583656",
+      "translation_after": "cfc1d0fba817970c4e484799e55cd6cf17036bbbdbc5504a39d482f1ceb7492f",
+      "translation_before": "cfc1d0fba817970c4e484799e55cd6cf17036bbbdbc5504a39d482f1ceb7492f",
+      "unit": "OLP-0693"
+    },
+    {
+      "disposition": "carry",
+      "path": "content/proof-theory/propositions-as-types/types.tex",
+      "prior_attribution": {
+        "date": null,
+        "effort": null,
+        "evidence": "provenance/SOURCE_MANIFEST.jsonl",
+        "method": "inherited",
+        "model": null
+      },
+      "source_after": "961c82ed1c3787d7bbcf0727439fc92c0a97cbe4c2fddec60bafba6b80ec821b",
+      "source_before": "8e3fa53eb78ebc918ee94e0eead7724d931e5a27b75d714bca1db80f04ba9152",
+      "translation_after": "ef3e24df53069e7cee4c0d2d311e4029531c8c3b6dd66fbacd2c5a3911517941",
+      "translation_before": "ef3e24df53069e7cee4c0d2d311e4029531c8c3b6dd66fbacd2c5a3911517941",
+      "unit": "OLP-0697"
+    },
+    {
+      "disposition": "patch",
+      "path": "content/proof-theory/sequent-calculus/interpretation-rules.tex",
+      "prior_attribution": {
+        "date": null,
+        "effort": null,
+        "evidence": "provenance/SOURCE_MANIFEST.jsonl",
+        "method": "inherited",
+        "model": null
+      },
+      "source_after": "06351df029abf713514f6712c8fc445960660379d4bfde1008c68a40610ec033",
+      "source_before": "5563118c0574c226f19802adfbafc206db1df4d36ced8f3c841814a2f42f3d3a",
+      "translation_after": "884785f3c50b4a620d075863d11243e17292fc1f5908d6a77c36ff0706d799ab",
+      "translation_before": "8c591fbdf76a74d8a9e0b0c07153eea9a89c3a0df6a0f56bf182a0ed72fbf3cc",
+      "unit": "OLP-0699"
+    },
+    {
+      "disposition": "carry",
+      "path": "content/proof-theory/sequent-calculus/rules-G1i.tex",
+      "prior_attribution": {
+        "date": null,
+        "effort": null,
+        "evidence": "provenance/SOURCE_MANIFEST.jsonl",
+        "method": "inherited",
+        "model": null
+      },
+      "source_after": "e7238a933e674ec837be17e12c1b52c21bdd2ee86b787425b051ffb5cc31565c",
+      "source_before": "b16548e594dc5a0a414c919e26078d474488c3186487c7cbdce170fb23035b7b",
+      "translation_after": "594468a6dabab874d56639ccf995123898da67dbf86f35e9d320b5de02063e11",
+      "translation_before": "594468a6dabab874d56639ccf995123898da67dbf86f35e9d320b5de02063e11",
+      "unit": "OLP-0705"
+    },
+    {
+      "disposition": "carry",
+      "path": "content/proof-theory/sequent-calculus/rules-G3i.tex",
+      "prior_attribution": {
+        "date": null,
+        "effort": null,
+        "evidence": "provenance/SOURCE_MANIFEST.jsonl",
+        "method": "inherited",
+        "model": null
+      },
+      "source_after": "5f0e90b89f32fc32abbaec69c7107cee02e2ddc297d4c1837b40beb121b9c790",
+      "source_before": "3b754ac3aadeb92362d6eeb398cfa914e2a757e079d5305f3994f938e0ff6933",
+      "translation_after": "746c0eb1d1d696c6656629cdc339e6e3759d32b8e27547104af1ea1ae7a50913",
+      "translation_before": "746c0eb1d1d696c6656629cdc339e6e3759d32b8e27547104af1ea1ae7a50913",
+      "unit": "OLP-0708"
+    }
+  ]
+}
