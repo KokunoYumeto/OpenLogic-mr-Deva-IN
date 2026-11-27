@@ -23,14 +23,15 @@
       "unit": "OLP-0187",
       "path": "content/model-theory/basics/isomorphism.tex",
       "english_sha256": "ff467e98c994243d77b2ffe8d8dfdf81a4c1012ae370f5e82cae21e75a5270ea",
-      "marathi_sha256": "55e29cbccec3626aabb88195140632cd779ffae9da0ef851991c38d59a967126",
+      "marathi_sha256": "bfc87633309a8e7e7d3b48b096be64d87b8d27bf07cd19e9ed8e8415efefd02b",
       "inherited_attribution": {
         "date": null,
         "effort": null,
         "evidence": "provenance/SOURCE_MANIFEST.jsonl",
         "method": "inherited",
         "model": null
-      }
+      },
+      "t15_marathi_sha256": "55e29cbccec3626aabb88195140632cd779ffae9da0ef851991c38d59a967126"
     },
     {
       "unit": "OLP-0684",

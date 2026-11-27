@@ -54,9 +54,16 @@ def occurrence_target_paths(row):
 parser = argparse.ArgumentParser()
 parser.add_argument("--editable-zip", type=Path)
 parser.add_argument("--review-zip", type=Path)
-parser.add_argument("--reader-pdf", type=Path, default=ROOT / "build/core/openlogic-mr-core.pdf")
+parser.add_argument("--reader-pdf", type=Path)
 parser.add_argument("--receipt", type=Path)
 args = parser.parse_args()
+
+reader_pdf = args.reader_pdf
+if reader_pdf is None:
+    default_pdf = ROOT / "build/core/openlogic-mr-core.pdf"
+    reader_pdf = default_pdf if default_pdf.is_file() else None
+elif not reader_pdf.is_file():
+    parser.error(f"--reader-pdf must name an existing file: {reader_pdf}")
 
 editable = Surface(archive=args.editable_zip) if args.editable_zip else Surface(root=ROOT)
 review = Surface(archive=args.review_zip) if args.review_zip else Surface(root=ROOT)
@@ -196,8 +203,8 @@ try:
                 None,
                 "unit not yet paginated",
             }
-    if args.reader_pdf and args.reader_pdf.is_file():
-        assert sha(args.reader_pdf.read_bytes()) == reader_hash
+    if reader_pdf is not None and sha(reader_pdf.read_bytes()) != reader_hash:
+        parser.error(f"reader PDF SHA-256 differs from the review locators: {reader_pdf}")
 
     canonical_available_hashes = {
         occurrence["reader_locator"].get("artifact_sha256")
@@ -237,9 +244,7 @@ try:
             "sha256": reader_hash,
             "available_occurrences_share_one_reader_hash": True,
             "unpaginated_occurrences_have_no_fabricated_reader_hash_or_numeric_page": True,
-            "reader_pdf_bytes_verified_when_supplied": bool(
-                args.reader_pdf and args.reader_pdf.is_file()
-            ),
+            "reader_pdf_bytes_verified_when_supplied": reader_pdf is not None,
         },
         "surfaces": {
             "editable": args.editable_zip.name if args.editable_zip else "working tree",

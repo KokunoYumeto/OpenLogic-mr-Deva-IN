@@ -94,3 +94,5 @@ print(json.dumps({key: report[key] for key in (
     "status", "problems", "pages", "min_page_text_characters",
     "nearly_blank_pages", "outside_page_text", "broken_destinations",
 )}, ensure_ascii=False))
+if problems:
+    raise SystemExit(1)

@@ -33,7 +33,7 @@ def implication_arguments(text, offset):
 
 
 def project_complete_layout(text):
-    """Retain the inherited editorial and source notation in the full reader."""
+    """Render the shared Marathi layout markers in the full reader."""
     result = []
     offset = 0
     while match := MARKERS.search(text, offset):
@@ -44,12 +44,10 @@ def project_complete_layout(text):
         elif match["standalone"] is None:
             if match["layout"] == "olmrimplicationdisplay":
                 (prefix, antecedent, left, right), offset = implication_arguments(text, offset)
-                quantifiers = re.fullmatch(r"\\lforall\[([^\[\]]+)\]\\lforall\[([^\[\]]+)\]", prefix)
-                if quantifiers is None:
-                    raise ValueError(f"Unexpected Marathi implication quantifiers: {prefix}")
-                a, x = quantifiers.groups()
-                result.append(rf"\lforall[{a}][\lforall {x}][({antecedent} \lif" + "\n"
-                              + rf"({left} \lor {right})]]")
+                result.append(
+                    rf"{prefix}\bigl({antecedent} \lif" + "\n"
+                    + rf"({left} \lor {right})\bigr)"
+                )
             else:
                 if text[offset:offset + 2] != "{}":
                     raise ValueError(f"Missing empty argument to {match['layout']}")
@@ -57,6 +55,6 @@ def project_complete_layout(text):
                 if match["layout"] == "olmrdisplaybreak":
                     result.append(" ")
                 else:
-                    result.append("\n    ")
+                    result.append(r"\\ & \qquad" + "\n    ")
     result.append(text[offset:])
     return "".join(result)
