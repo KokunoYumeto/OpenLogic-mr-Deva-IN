@@ -1,4 +1,5 @@
 """Prepare the eight-chapter reader through OLP-0068 without launching TeX."""
+from reader_terms import read_edition_text
 
 import hashlib
 import json
@@ -11,7 +12,7 @@ from marathi_reader_source import read_source
 P = Path(__file__).resolve().parents[1]
 B = P / "build" / "core"
 ns = runpy.run_path(str(P / "tools" / "prepare_core59.py"))
-base = (B / "openlogic-mr-core.tex").read_text(encoding="utf-8")
+base = read_edition_text(B / "openlogic-mr-core.tex", encoding="utf-8")
 
 old_scope = "संच, संबंध, फलने, संचांचे आकारमान, अंकगणितीकरण, अनंत संच आणि विधानीय तर्कशास्त्र"
 new_scope = "संच, संबंध, फलने, संचांचे आकारमान, अंकगणितीकरण, अनंत संच, विधानीय तर्कशास्त्र आणि सिद्धता-पद्धती"
@@ -111,7 +112,6 @@ def replace_tokens(text):
     )
     text = pattern.sub(token_replace, text)
     grammar = {
-        "निष्पत्ती पद्धती": "निष्पत्ती-पद्धती",
         "निष्पत्त्या चा": "निष्पत्त्यांचा",
         "निष्पत्त्या ची": "निष्पत्त्यांची",
         "निष्पत्त्या चे": "निष्पत्त्यांचे",
@@ -168,7 +168,6 @@ def replace_tokens(text):
     for old, new in grammar.items():
         text = text.replace(old, new)
     flexible_grammar = {
-        r"निष्पत्ती\s+पद्धत": "निष्पत्ती-पद्धत",
         r"निष्पन्नता\s+मुळे": "निष्पन्नतेमुळे",
         r"निष्पत्त्या\s+ची": "निष्पत्त्यांची",
         r"निष्पत्त्या\s+वर": "निष्पत्त्यांवर",
@@ -202,7 +201,7 @@ names = [
     "tableaux",
     "axiomatic-deduction",
 ]
-raw = [(directory / f"{name}.tex").read_text(encoding="utf-8") for name in names]
+raw = [read_edition_text(directory / f"{name}.tex", encoding="utf-8") for name in names]
 
 available = set(re.findall(r"\\label\{([^}]+)\}", before))
 available.add("fol:prf::chap")
@@ -294,7 +293,7 @@ assert "!!" not in out
 
 manifest = [
     json.loads(line)
-    for line in (P / "provenance" / "SOURCE_MANIFEST.jsonl").read_text(encoding="utf-8").splitlines()
+    for line in read_edition_text(P / "provenance" / "SOURCE_MANIFEST.jsonl", encoding="utf-8").splitlines()
     if line.strip()
 ]
 inputs = []

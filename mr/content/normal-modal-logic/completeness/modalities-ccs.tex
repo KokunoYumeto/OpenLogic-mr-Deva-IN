@@ -1,7 +1,7 @@
 % Part: normal-modal-logic
 % Chapter: completeness
 % Section: modalities-ccs
-%READERNOTE{SOL6-A165: Canonical accessibility चे iff आणि शून्य गृहीतकांचा boxing lemma. Diamond branch मधील explanatory clause ने R खरे होण्यासाठी sufficient अट दिली होती; अपेक्षित implication साठी R ते condition ही दिशा आवश्यक आहे. औपचारिक पुढील definition प्रमाणे iff स्पष्ट केला. Boxing lemma च्या k=0 प्रकरणात RK नव्हे तर NEC थेट लागू केला; k>=1 साठी मूळ RK proof जपला. Modal equivalence च्या वाक्यात missing शी जोडले. पूर्वीचे k/n आणि system-subscript repairs योग्य.}
+%READERNOTE{SOL6-A165:}
 
 \documentclass[../../../include/open-logic-section]{subfiles}
 
@@ -9,14 +9,14 @@
 
 \olfileid{nml}{com}{mod}
 
-\olsection{मोडल कारक आणि संपूर्ण सुसंगत संच}
+\olsection{मोडलता आणि संपूर्ण सुसंगत संच}
 
 \begin{explain}
-एखाद्या सामान्य मोडल तर्कशास्त्र~$\Sigma$ मधील संपूर्ण
-$\Sigma$-सुसंगत संच~$\Delta$ हे ज्याचे जग आहेत,
+एखाद्या सामान्य मोडल तर्कशास्त्राच्या~$\Sigma$ सापेक्ष संपूर्ण
+$\Sigma$-सुसंगत संच~$\Delta$ हे ज्याची जगे आहेत,
 असे प्रतिमान~$\mModel{M^\Sigma}$ रचताना अशा “जगां”मधील
 प्राप्यता संबंध~$R^\Sigma$ देखील परिभाषित करावा लागेल.
-प्राप्यता संबंध (आणि मूल्यांकन~$V^\Sigma$) यांची व्याख्या
+प्राप्यता संबंध (आणि सत्य-मूल्यांकन~$V^\Sigma$) यांची व्याख्या
 अशी हवी की $\mSat{M^\Sigma}{!A}[\Delta]$ असेल तेव्हा
 आणि तेव्हाच $!A \in \Delta$. हे कसे करावे?
 
@@ -29,7 +29,7 @@ $\Sigma$-सुसंगत संच~$\Delta$ हे ज्याचे जग 
   $\Delta'$ साठी $\mSat{M^\Sigma}{!A}[\Delta']$}.
 $\mSat{M^\Sigma}{!A}[\Delta]$ असेल तेव्हा आणि तेव्हाच
 $!A \in \Delta$ हे सिद्ध करण्यासाठी हे विशेषतः
-मोडल कारकाने सुरू होणाऱ्या !!{formula}s साठी खरे असणे
+मोडल संकारकाने सुरू होणाऱ्या !!{formula}s साठी खरे असणे
 आवश्यक आहे; म्हणजे
 \iftag{prvBox}{$\mSat{M^\Sigma}{\Box!A}[\Delta]$ असेल
   तेव्हा आणि तेव्हाच $\Box !A \in \Delta$}
@@ -158,7 +158,7 @@ $\Box$ काढून टाकला जातो. ही व्याख्�
   उजवीकडून डावीकडे जाणाऱ्या दिशेसाठी आपण प्रतिपरिवर्तन सिद्ध करू:
   $\Box!A \notin \Gamma$ असे समजा.
   $\Gamma$ हा संपूर्ण $\Sigma$-सुसंगत
-  असल्याने तो निगामीदृष्ट्या बंद आहे;
+  असल्याने तो निगमनतः बंद आहे;
   म्हणून $\Gamma \Proves/[\Sigma] \Box !A$.
   \olref{lem:box2} नुसार
   $\Box^{-1}\Gamma \Proves/[\Sigma] !A$.
@@ -202,7 +202,7 @@ $\Box$ काढून टाकला जातो. ही व्याख्�
   आणि $\Gamma$ $\Sigma$-सुसंगत असल्याने
   $\Box\lnot !A \notin \Gamma$.
   $\Gamma$ हा संपूर्ण $\Sigma$-सुसंगत
-  असल्याने तो निगामीदृष्ट्या बंद आहे;
+  असल्याने तो निगमनतः बंद आहे;
   म्हणून $\Gamma \Proves/[\Sigma]
   \Box\lnot !A$. \olref{lem:box2} नुसार
   $\Box^{-1}\Gamma \Proves/[\Sigma] \lnot !A$.
@@ -286,7 +286,7 @@ $\Box$ काढून टाकला जातो. ही व्याख्�
 
 \begin{proof}
 $\Gamma$ हा संपूर्ण $\Sigma$-सुसंगत
-आहे असे समजा. \Dual{} आणि निगामी बंदतेनुसार
+आहे असे समजा. \Dual{} आणि निगमनतः बंद असल्यामुळे
 $\Diamond!A \in \Gamma$ असेल तेव्हा
 आणि तेव्हाच $\lnot\Box\lnot !A \in
 \Gamma$. $\Gamma$ संपूर्ण

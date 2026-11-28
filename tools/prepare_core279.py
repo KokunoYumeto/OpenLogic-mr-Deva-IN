@@ -1,4 +1,5 @@
 """Assemble 27 complete Marathi chapters through OLP-0279 without TeX."""
+from reader_terms import read_edition_text
 
 import hashlib
 import json
@@ -10,8 +11,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 BUILD = ROOT / "build" / "core"
 prior_namespace = runpy.run_path(str(ROOT / "tools" / "prepare_core273.py"))
-base = (BUILD / "openlogic-mr-core.tex").read_text(encoding="utf-8")
-prior = json.loads((BUILD / "INPUTS.json").read_text(encoding="utf-8"))
+base = read_edition_text(BUILD / "openlogic-mr-core.tex", encoding="utf-8")
+prior = json.loads(read_edition_text(BUILD / "INPUTS.json", encoding="utf-8"))
 
 old_scope = "संच व फलने, अनंत संच, विधानीय व प्रथम-क्रम तर्कशास्त्र, प्रतिमान उपपत्ती, संगणनक्षमता, ट्यूरिंग यंत्रे आणि अनिर्णेयता"
 new_scope = "संच व फलने, अनंत संच, विधानीय व प्रथम-क्रम तर्कशास्त्र, प्रतिमान उपपत्ती, संगणनक्षमता, ट्यूरिंग यंत्रे, अनिर्णेयता आणि अपूर्णता"
@@ -68,11 +69,11 @@ lexicon.update({
 })
 replace_tokens.__globals__["plural"].update({"represents": "निरूपण"})
 
-part = selected((ROOT / "mr/content/incompleteness/incompleteness.tex").read_text(encoding="utf-8"))
+part = selected(read_edition_text(ROOT / "mr/content/incompleteness/incompleteness.tex", encoding="utf-8"))
 part_note = re.search(r"\\begin\{editorial\}.*?\\end\{editorial\}", part, re.S)
 assert part_note
 folder = ROOT / "mr/content/incompleteness/introduction"
-driver = selected((folder / "introduction.tex").read_text(encoding="utf-8"))
+driver = selected(read_edition_text(folder / "introduction.tex", encoding="utf-8"))
 imports = re.findall(r"\\olimport\{([^}]+)\}", driver)
 assert imports == ["historical-background", "definitions", "overview", "undecidability"]
 chapter_label = "inc:int::chap"
@@ -80,7 +81,7 @@ available.add(chapter_label)
 files = []
 for name in imports:
     path = folder / (name + ".tex")
-    content = selected(path.read_text(encoding="utf-8"))
+    content = selected(read_edition_text(path, encoding="utf-8"))
     file_id = re.search(r"\\olfileid\{([^}]+)\}\{([^}]+)\}\{([^}]+)\}", content)
     assert file_id and file_id.groups()[:2] == ("inc", "int"), path
     parts = list(file_id.groups())
@@ -142,7 +143,7 @@ out = out.replace(r"\emph{निरूपण} तेव्हाच की", r"\
 out = out.replace("ची निष्पन्न करते", "निष्पन्न करते")
 out = out.replace(r"\olasset{\olpath/assets/", r"\olasset{assets/")
 
-manifest = [json.loads(line) for line in (ROOT / "provenance/SOURCE_MANIFEST.jsonl").read_text(encoding="utf-8").splitlines() if line.strip()]
+manifest = [json.loads(line) for line in read_edition_text(ROOT / "provenance/SOURCE_MANIFEST.jsonl", encoding="utf-8").splitlines() if line.strip()]
 inputs = list(prior["input_units"])
 for row in manifest[273:279]:
     path = ROOT / "mr" / row["source_path"]

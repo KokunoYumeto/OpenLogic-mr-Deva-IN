@@ -1,7 +1,7 @@
 % Part: normal-modal-logic
 % Chapter: tableaux
 % Section: rules-for-K
-%READERNOTE{SOL6-A175: नव्या पूर्वचिन्हाच्या अटीचे प्रतिउदाहरण दाखवणाऱ्या केवळ Box-पर्यायात असत्य Box सूत्रावर लागू होणाऱ्या नियमाचे लेबल असत्य Box असे दुरुस्त केले. उदाहरणातील जाणीवपूर्वक शिथिल केलेली नवेपणाची अट बदललेली नाही.}
+%READERNOTE{SOL6-A175:}
 
 \documentclass[../../../include/open-logic-section]{subfiles}
 
@@ -11,7 +11,7 @@
 
 \olsection{\Ax{K} साठीचे नियम}
 
-नेहमीच्या विधानीय कारकांचे नियम नेहमीच्या विधानीय
+नेहमीच्या विधानीय संयोजकांचे नियम नेहमीच्या विधानीय
 चिन्हांकित !!{tableau}s मधील नियमांसारखेच आहेत;
 फक्त त्यांना पूर्वचिन्हे जोडली जातात. प्रत्येक वेळी,
 $\sFmla{S}{!A}[\sigma]$ या चिन्हांकित !!{formula}
@@ -80,7 +80,7 @@ $\sFmla{S}{!A}[\sigma]$ या चिन्हांकित !!{formula}
     \\[2ex]
     \hline
   \end{array}\]
-  \caption{विधानीय कारकांसाठी पूर्वचिन्हयुक्त
+  \caption{विधानीय संयोजकांसाठी पूर्वचिन्हयुक्त
     !!{tableau} नियम}
   \ollabel{tab:prop-rules}
 \end{table}
@@ -103,14 +103,14 @@ $1$ हे पूर्वचिन्ह वापरतो. (सर्व ग�
 \[
 !B_1, \dots, !B_n \Proves !A
 \]
-असे तेव्हा आणि तेव्हाच म्हणतो जेव्हा पुढील
+असे तेव्हा आणि केवळ तेव्हाच म्हणतो जेव्हा पुढील
 गृहीतकांसाठी बंद टॅब्लो असतो:
 \[
 \sFmla{\True}{!B_1}[1], \dots, \sFmla{\True}{!B_n}[1],
 \sFmla{\False}{!A}[1].
 \]
 
-मोडल कारक\iftag{prvBox}{\iftag{prvDiamond}{~$\Box$
+मोडल संकारक\iftag{prvBox}{\iftag{prvDiamond}{~$\Box$
     आणि}{~$\Box$}}{}\iftag{prvDiamond}{~$\Diamond$}{}
 यांसाठी,~$\sigma$ हे पूर्वचिन्ह असलेल्या !!a{formula}
 ला नियम लावल्यावर निष्कर्षाचे पूर्वचिन्ह
@@ -212,7 +212,7 @@ $\sigma.n$ असते. पण कोणता $n$ चालेल हे
             [\pFmla{\False}{\lnot\formula{A}}{1.1},
               just = {\TRule{\False}{\Diamond}[4]}
               [\pFmla{\True}{\formula{A}}{1.1},
-                  just ={\TRule{\True}{\lnot}[5]}, close]
+                  just ={\TRule{\False}{\lnot}[5]}, close]
             ]
           ]
         ]
@@ -232,7 +232,7 @@ $\sigma.n$ असते. पण कोणता $n$ चालेल हे
 \end{oltableau}}
 
 पण $\Box \formula{A} \Entails/ \Diamond \formula{A}$;
-म्हणून असे झाल्यास आपली प्रमाणपद्धती अप्रमाण असेल.
+म्हणून असे झाल्यास आपली सिद्धता-पद्धती सदोष असेल.
 त्याचप्रमाणे, $\Diamond \formula{A} \Entails/
 \Box \formula{A}$; परंतु
 \iftag{prvBox}{\TRule{\False}{\Box}}{\TRule{\True}{\Diamond}}

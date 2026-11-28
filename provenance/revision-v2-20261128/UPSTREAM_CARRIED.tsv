@@ -1,0 +1,192 @@
+unit	English change	Marathi change
+OLP-0002	Added \olimport[proof-theory]{proof-theory} between set-theory and methods.	"\olimport[set-theory]{set-theory}
+
+\olimport[methods]{methods} → \olimport[set-theory]{set-theory}
+
+\olimport[proof-theory]{proof-theory}
+
+\olimport[methods]{methods}"
+OLP-0042	The newer English inserts to in using ab to stand for (a×b).	Verified Marathi already expresses the intended use of ab for multiplication; retain it, with canonical axiom terminology.
+OLP-0045	Completeness proof changes “S has an upper bound” to “S is non-empty” when obtaining a cut in S.	Received Marathi already says S अरिक्त; verified that it supplies nonemptiness, while boundedness supplies properness.
+OLP-0047	Adds task in “the (tedious) task of checking”.	The received Marathi already supplies तपासणी; verified complete intended sentence and retained it.
+OLP-0048	The equivalence classes of Cauchy sequences under Realequiv constitute an ordered field.	कोशी क्रमिकांचे वरील तुल्यतावर्ग एक क्रमित क्षेत्र बनवतात. → कोशी क्रमिकांचे $\Realequiv$ अंतर्गत तुल्यतावर्ग एक क्रमित क्षेत्र बनवतात.
+OLP-0048	Prove that the equivalence classes of Cauchy sequences under Realequiv constitute an ordered field.	कोशी क्रमिकांचे तुल्यतावर्ग एक क्रमित क्षेत्र बनवतात हे सिद्ध करा. → कोशी क्रमिकांचे $\Realequiv$ अंतर्गत तुल्यतावर्ग एक क्रमित क्षेत्र बनवतात हे सिद्ध करा.
+OLP-0048	Other changed hunks: relations→classes; remove duplicated we; rational zero→real zero in positivity.	All three are already correct in received Marathi; verified and retained. Field theorem/exercise relation symbols explicitly carried in the separate rows.
+OLP-0061	whenever p_n occurs in A, replacing whenever p_n occurs in some formula A.	!!{formula}~$!A$ मध्ये आस्थित असेल → त्याच~$!A$ मध्ये आस्थित असेल
+OLP-0077	\olref[fol][seq][ptn]{prop:incons} → \olref{prop:incons}	\olref[fol][seq][ptn]{prop:incons} → \olref{prop:incons}
+OLP-0685	The current English removes “and not yet included in the main PDF build” from the editorial notice.	Removed the corresponding received Marathi exclusion clause; retained “सिद्धता उपपत्तीवरील साहित्य अपूर्ण आणि प्रायोगिक आहे.”
+OLP-0655	The actual 3aacf4af→2e19d095 file diff only removes duplicated “for” from “inversion for for RightR lor”.	The received Marathi already says RightR lor चे उलटवणे once, and that correct wording is retained. EN-B-138–140 are supplied separate errata, not misreported as this interval diff.
+OLP-0665	The actual interval diff corrects “occuring” to “occurring” and “Thuse” to “Thus” in the fresh-constant regularization paragraph.	Received Marathi already states that a is absent from delta and consequently forall-introduction applies; these correct statements are retained. The separate copied-tree and highest-dirty repairs are not misreported as interval changes.
+OLP-0677	The current English deletes one repeated “are” from “The ones that are are called cuts”.	The Marathi already states the intended complete sentence: अशा वळशांना कट म्हणतात. Its mathematical content is preserved; the current English deletion leaves a grammatical fragment but no change of definition.
+OLP-0675	The 3aacf4af→2e19d095 diff deletes one duplicate implication-elimination permutation pair from the active longtable.	"\AxiomC{$!D \lor !E$}
+\AxiomC{$\Discharge{!D}{x}$}
+\shortDeduce
+\DeduceC{$!B \lif !C$}
+\AxiomC{$\Discharge{!E}{y}$}
+\shortDeduce
+\DeduceC{$!B \lif !C$}
+\DischargeRule{\Elim{\lor}}{x\,y}
+\TrinaryInfC{$!B \lif !C$}
+\AxiomC{$!B$}
+\RightLabel{\Elim{\lif}}
+\BinaryInfC{$!C$}
+\DisplayProof
+$\longrightarrow$\\[6ex]
+\AxiomC{$!D \lor !E$}
+\AxiomC{$\Discharge{!D}{x}$}
+\shortDeduce
+\DeduceC{$!B \lif !C$}
+\AxiomC{$!B$}
+\RightLabel{\Elim{\lif}}
+\BinaryInfC{$!C$}
+\AxiomC{$\Discharge{!E}{y}$}
+\shortDeduce
+\DeduceC{$!B \lif !C$}
+\AxiomC{$!B$}
+\RightLabel{\Elim{\lif}}
+\BinaryInfC{$!C$}
+\DischargeRule{\Elim{\lor}}{x\,y}
+\TrinaryInfC{$!C$}
+\DisplayProof
+\\[10ex]
+\AxiomC{$!D \lor !E$}
+\AxiomC{$\Discharge{!D}{x}$}
+\shortDeduce
+\DeduceC{$!B \lif !C$}
+\AxiomC{$\Discharge{!E}{y}$}
+\shortDeduce
+\DeduceC{$!B \lif !C$}
+\DischargeRule{\Elim{\lor}}{x\,y}
+\TrinaryInfC{$!B \lif !C$}
+\AxiomC{$!B$}
+\RightLabel{\Elim{\lif}}
+\BinaryInfC{$!C$}
+\DisplayProof
+$\longrightarrow$\\[6ex]
+\AxiomC{$!D \lor !E$}
+\AxiomC{$\Discharge{!D}{x}$}
+\shortDeduce
+\DeduceC{$!B \lif !C$}
+\AxiomC{$!B$}
+\RightLabel{\Elim{\lif}}
+\BinaryInfC{$!C$}
+\AxiomC{$\Discharge{!E}{y}$}
+\shortDeduce
+\DeduceC{$!B \lif !C$}
+\AxiomC{$!B$}
+\RightLabel{\Elim{\lif}}
+\BinaryInfC{$!C$}
+\DischargeRule{\Elim{\lor}}{x\,y}
+\TrinaryInfC{$!C$}
+\DisplayProof
+ → \AxiomC{$!D \lor !E$}
+\AxiomC{$\Discharge{!D}{x}$}
+\shortDeduce
+\DeduceC{$!B \lif !C$}
+\AxiomC{$\Discharge{!E}{y}$}
+\shortDeduce
+\DeduceC{$!B \lif !C$}
+\DischargeRule{\Elim{\lor}}{x\,y}
+\TrinaryInfC{$!B \lif !C$}
+\AxiomC{$!B$}
+\RightLabel{\Elim{\lif}}
+\BinaryInfC{$!C$}
+\DisplayProof
+$\longrightarrow$\\[6ex]
+\AxiomC{$!D \lor !E$}
+\AxiomC{$\Discharge{!D}{x}$}
+\shortDeduce
+\DeduceC{$!B \lif !C$}
+\AxiomC{$!B$}
+\RightLabel{\Elim{\lif}}
+\BinaryInfC{$!C$}
+\AxiomC{$\Discharge{!E}{y}$}
+\shortDeduce
+\DeduceC{$!B \lif !C$}
+\AxiomC{$!B$}
+\RightLabel{\Elim{\lif}}
+\BinaryInfC{$!C$}
+\DischargeRule{\Elim{\lor}}{x\,y}
+\TrinaryInfC{$!C$}
+\DisplayProof
+"
+OLP-0683	Actual interval diff adds a period after fairness and corrects three occuring spellings to occurring.	The Marathi already has complete punctuation and correct occurrence wording; all four minor upstream corrections are represented without changing the mathematical algorithm.
+OLP-0679	Actual interval diff removes the duplicated If from If if the algorithm never terminates.	The Marathi already expresses the single conditional अल्गोरिदम कधीच समाप्त झाला नाही, तर correctly; it is retained.
+OLP-0686	"Removed duplicated ""and"" in the domain/range sentence."	The received Marathi already has one conjunction; retained it after reading the actual upstream diff.
+OLP-0697	The injection operand !M became N and tab:tN2ip reference became tab:tN3ip.	Both changes were already present in the received Marathi and have been verified against the complete attached diff.
+OLP-0308	3aacf4af→2e19d095: This theorems is not that far… → This theorem is not that far… (explanatory paragraph).	Already carried: हे प्रमेय … मूळ मांडणीपासून फारसे दूर नाही. Singular Marathi preserved; complete old/new unit diff read.
+OLP-0311	3aacf4af→2e19d095 final Presburger paragraph: true in the language of arithmetic → true in the standard model.	Already carried: प्रमाण अंकगणितीय प्रतिमानात सत्य असलेल्या…; canonical terminology now मानक अंकगणितीय प्रतिमानात. Truth remains evaluated in intended standard structure, not syntax alone.
+OLP-0357	The current exercise has ((λx.g(xx))(λx.g(xx))) inside outer abstraction; both added application parentheses carried exactly.	"$(\lambd[g][(\lambd[x][(g (x x))])
+  (\lambd[x][(g (x x))])])$ → $(\lambd[g][((\lambd[x][(g (x x))])
+  (\lambd[x][(g (x x))]))])$"
+OLP-0357	desginate→designate; demnostrates→demonstrates (English prose typos)	The received Marathi already has correct दर्शवण्यासाठी and या पदावरून दिसते; retained after complete comparison.
+OLP-0375	Attached diff adds prop:mult-exp-ld with Mult′=λab.a(Add b)0 and Exp′=λbe.e(Mult b)1, adds exercise proof, revises question, moves short Exp=λbe.eb into editorial and explicitly warns about exponent0; e f/f^e corrected to e b/b^e.	"\begin{prob}
+पुढील पदाने गुणाकार !!{lambda define}d होतो:
+\[
+  \fn{Mult}' \ident \lambd[ab][a (\fn{Add}\, b) \num{0}].
+\]
+हे का कार्य करते ते स्पष्ट करा.
+\end{prob}
+
+%READERNOTE{SOL6-A128:}
+घातांक फलनाची $\lambd$-पद म्हणून व्याख्या
+आश्चर्यकारकपणे सोपी आहे:
+\[
+  \fn{Exp} \ident \lambd[be][\lambd[fx][e b f x]].
+\]
+पहिला फलसाधक $b$ हा पाया आणि दुसरा~$e$ हा
+घातांक आहे. आपल्या संख्या-संकेतनानुसार $e f$
+हे सहजपणे $f^e$ आहे. मात्र चर्च अंकाचे पूर्ण
+बीटा-सामान्य रूप मिळण्यासाठी दोन बाह्य प्राचल आवश्यक
+आहेत. घातांक शून्य असल्यास आतले पद identity मध्ये
+न्यूनीत होते आणि या दोन प्राचलांनी चर्च अंक एक मिळतो.
+इतर घातांकांसाठी पद वारंवार फलनसंयोजन करून योग्य
+चर्च अंक देते. येथे शून्याच्या शून्य घाताचे मूल्यही एक
+मानले आहे. हे समजणे कठीण वाटल्यास,
+वारंवार गुणाकारानेही घातांक फलन परिभाषित करता येते:
+\[
+  \fn{Exp}' \ident \lambd[be][e (\fn{Mult}\, b) \num{1}].
+\]
+ → \begin{prop}\ollabel{prop:mult-exp-ld}
+गुणाकार आणि घातांक फलने पुढील पदांनी !!{lambda defined} होतात:
+\begin{align*}
+  \fn{Mult}' & \ident \lambd[ab][a (\fn{Add}\, b) \num{0}] \text{ आणि}\\
+  \fn{Exp}'  & \ident \lambd[be][e (\fn{Mult}\, b) \num{1}].
+\end{align*}
+\end{prop}
+
+\begin{proof}
+  सरावासाठी.
+\end{proof}
+
+\begin{prob}
+  \olref{prop:mult-exp-ld} मधील गुणाकार आणि घातांक फलनांच्या
+  व्याख्या योग्य का आहेत ते स्पष्ट करा.
+\end{prob}
+
+\begin{editorial}
+%READERNOTE{SOL6-A128:}
+घातांक फलनाची $\lambd$-पद म्हणून पुढील व्याख्या
+आश्चर्यकारकपणे सोपी आहे:
+\[
+  \fn{Exp} \ident \lambd[be][e b].
+\]
+पहिला फलसाधक $b$ हा पाया आणि दुसरा~$e$ हा घातांक आहे.
+आपल्या संख्या-सांकेतीकरणानुसार $e b$ हे सहजपणे $b^e$ आहे.
+मात्र केवळ बीटा-न्यूनीकरण वापरल्यास घातांक शून्यासाठी
+ही व्याख्या चालत नाही: चर्च अंक एकाऐवजी एकरूपता पद मिळते.
+ही दोन पदे ईटा-सममूल्य आहेत, पण त्यांची बीटा-प्रमाणरूपे
+वेगळी आहेत. वरच्या प्रतिज्ञेतील वारंवार गुणाकाराची व्याख्या
+शून्य घातांकासाठीही चर्च अंक एक देते.
+\end{editorial}
+"
+OLP-0375	Final predecessor/subtraction sentence changed to plural agreement and “not as easy to define”.	Marathi final sentence already expresses both operations as not easy and retains the requirement for pair encoding; encoding head now सांकेतीकरण.
+OLP-0559	EN-B-181: correct recursion footnote target from sfr:infinite:dedekind to sfr:infinite:induction.	\olref[sfr][infinite][dedekind]{sec} → \olref[sfr][infinite][induction]{sec}
+OLP-0572	Current English closes the missing parenthesis in Setabs{y}{(exists x in A)phi(x,y)}.	The Marathi theorem already contains the current balanced image-set expression; retained after exact comparison.
+OLP-0576	Three current-English repairs: relation carrier D^2; union of already tagged components; removal of spurious singleton from the empty-product calculation.	All three meanings were already carried in Marathi as D×D, ordinary union, and union with empty 0; verified and retained.
+OLP-0584	By \olref{finitecardisoequal} becomes By \olref[z][infinity-again]{defnomega}.	(\olref{finitecardisoequal} मधील सांत प्रकरण लक्षात घ्या) → (\olref[z][infinity-again]{defnomega} मधील उत्तरवर्ती संख्येबाबतची संवृतता लक्षात घ्या)
+OLP-0610	Second expanded-proof goal changed from the duplicate forward inclusion to A subseteq A cap(A cup B).	Received Marathi already has the corrected reverse inclusion; verified and retained.
+OLP-0610	Removed the unmatched closing parenthesis after final z in A cup B.	Received Marathi already has the balanced expression; verified and retained.
+OLP-0623	After a couple of years abroad → After a two-year research fellowship	दोन वर्षे परदेशात राहिल्यानंतर → दोन वर्षांची संशोधनवृत्ती पूर्ण केल्यानंतर
+OLP-0623	Death date August1 → August11,1995	Already11ऑगस्ट1995 in received Marathi; retained.
+OLP-0623	Reading list separates Entscheidungsproblem, lambda calculus and Church’s Thesis instead of the misleading parenthetical	Already lists लॅम्डा कलन, चर्च यांचा प्रबंध आणि निर्णय समस्या as distinct subjects; retained both1936 citations.

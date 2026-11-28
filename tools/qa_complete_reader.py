@@ -28,7 +28,7 @@ for unit_id, row in inputs_by_unit.items():
     unit = current[unit_id]
     expected_path = unit["path"]
     assert expected_path == manifest[unit_id]["source_path"] and unit["state"] == "current", unit_id
-    assert row["source_path"] == "upstream/" + expected_path
+    assert row["source_path"] == str(Path(edition["paths"]["source_content"]) / expected_path.removeprefix("content/"))
     assert row["target_path"] == "mr/" + expected_path
     assert hashlib.sha256((ROOT / row["source_path"]).read_bytes()).hexdigest() == row["source_sha256"] == unit["src_sha256"], unit_id
     assert hashlib.sha256((ROOT / row["target_path"]).read_bytes()).hexdigest() == row["target_sha256"] == unit["tr_sha256"], unit_id

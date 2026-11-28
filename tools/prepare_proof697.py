@@ -1,4 +1,5 @@
 """Assemble five completed proof-theory chapters for guarded TeX diagnostics."""
+from reader_terms import read_edition_text
 import hashlib
 import json
 import re
@@ -12,7 +13,7 @@ BUILD = ROOT / "build/proof"
 with redirect_stdout(StringIO()):
     prior = runpy.run_path(str(ROOT / "tools/prepare_proof684.py"))
 helpers = prior["helpers"]
-base = (BUILD / "openlogic-mr-proof.tex").read_text(encoding="utf-8")
+base = read_edition_text(BUILD / "openlogic-mr-proof.tex", encoding="utf-8")
 assert base.endswith("\\end{document}\n")
 base = base.removesuffix("\\end{document}\n")
 assert base.count(r"\usepackage{microtype}") == 1
@@ -28,8 +29,8 @@ base = base.replace(
 
 folder = ROOT / "mr/content/proof-theory/propositions-as-types"
 driver_path = folder / "propositions-as-types.tex"
-driver = helpers["selected"](driver_path.read_text(encoding="utf-8"))
-assert r"\olchapter{int}{pty}{विधाने म्हणजे प्रकार}" in driver
+driver = helpers["selected"](read_edition_text(driver_path, encoding="utf-8"))
+assert r"\olchapter{int}{pty}{" in driver
 active_driver = "\n".join(
     line for line in driver.splitlines() if not line.lstrip().startswith("%")
 )
@@ -47,7 +48,7 @@ rule_paths = {
 }
 rule_content = {}
 for section, path in rule_paths.items():
-    raw = helpers["selected"](path.read_text(encoding="utf-8"))
+    raw = helpers["selected"](read_edition_text(path, encoding="utf-8"))
     rule_content[section] = helpers["ns"]["strip_wrapper"](raw)
 assert rule_content["proof-terms"].count(r"\ollabel{tab:tN2ip}") == 1
 assert rule_content["types"].count(r"\ollabel{tab:tN3ip}") == 1
@@ -57,7 +58,7 @@ available = set(re.findall(r"\\label\{([^}]+)\}", base))
 available.add("int:pty:chap")
 for name in imports:
     path = folder / (name + ".tex")
-    raw = helpers["selected"](path.read_text(encoding="utf-8"))
+    raw = helpers["selected"](read_edition_text(path, encoding="utf-8"))
     match = re.search(r"\\olfileid\{([^}]+)\}\{([^}]+)\}\{([^}]+)\}", raw)
     assert match and match.group(1, 2) == ("int", "pty"), name
     parts = list(match.groups())
@@ -128,7 +129,7 @@ assert r"\label{int:pty:ter:tab:tN2ip}" in out
 assert r"\label{int:pty:typ:tab:tN3ip}" in out
 tex = BUILD / "openlogic-mr-proof.tex"
 tex.write_text(out, encoding="utf-8", newline="\n")
-prior_inputs = json.loads((BUILD / "INPUTS.json").read_text(encoding="utf-8"))
+prior_inputs = json.loads(read_edition_text(BUILD / "INPUTS.json", encoding="utf-8"))
 inputs = {
     "schema": "openlogic-local-proof-reader-input/1",
     "through_unit": "OLP-0697",

@@ -15,8 +15,8 @@
 \end{explain}
 
 \begin{thm}
-\ollabel{thm:strong-generalization} जर $c$ हे $\Gamma$ किंवा~$!A(x)$ मध्ये
-न येणारे अचर असेल आणि $\Gamma \Proves !A(c)$, तर $\Gamma
+\ollabel{thm:strong-generalization} जर $c$ हा $\Gamma$ किंवा~$!A(x)$ मध्ये
+न येणारा स्थिरांक असेल आणि $\Gamma \Proves !A(c)$, तर $\Gamma
 \Proves \lforall[x][!A(x)]$.
 \end{thm}
 
@@ -53,13 +53,14 @@ $\sFmla{\False}{!A(c)}$ घाला.
 हा टॅब्लो अजूनही बंद आहे, कारण पूर्वी गृहीतके म्हणून उपलब्ध असलेली सर्व
 !!{sentence}s नव्या !!{tableau} च्या वरच्या भागात अजूनही उपलब्ध आहेत. घातलेली
 ओळ ही $\TRule{\False}{\lforall}$ च्या योग्य उपयोगाचा परिणाम आहे, कारण
-!!{constant}~$c$ हे $!B_1$, \dots, $!B_n$ किंवा
-$\lforall[x][!A(x)]$ मध्ये येत नाही; म्हणजे ते नव्या !!{tableau} मध्ये घातलेल्या
+!!{constant}~$c$ हा $!B_1$, \dots, $!B_n$ किंवा
+$\lforall[x][!A(x)]$ मध्ये येत नाही; म्हणजे तो नव्या !!{tableau} मध्ये घातलेल्या
 ओळीच्या वर येत नाही.
 \end{proof}
 
 \begin{prop}
 \ollabel{prop:provability-quantifiers}
+येथे $t$ हे बंद पद असले पाहिजे.
 \begin{tagenumerate}{prvEx,prvAll}
 \tagitem{prvEx}{$!A(t) \Proves \lexists[x][!A(x)]$.}{}
 \tagitem{prvAll}{$\lforall[x][!A(x)] \Proves !A(t)$.}{}

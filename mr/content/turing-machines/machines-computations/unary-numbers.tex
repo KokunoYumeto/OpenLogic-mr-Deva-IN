@@ -55,7 +55,7 @@ $\TMblank$ असलेल्या घरात एक रेघ लिहा �
   \node[state]         (C) [right of=B] {$q_2$};
 
   \path (A) edge node {\TMtrans{\TMblank}{\TMstroke}{\TMstay}} (B)
-           edge [loop above] node {\TMtrans{\TMstroke}{\TMstroke}{\TMright}} (A)
+           edge [loop above] node {\TMtrans{\TMstroke}{\TMstroke}{\TMright}} (B)
         (B) edge [loop above] node {\TMtrans{\TMstroke}{\TMstroke}{\TMright}} (B)
             edge node {\TMtrans{\TMblank}{\TMblank}{\TMleft}} (C)
         (C) edge [loop above] node {\TMtrans{\TMstroke}{\TMblank}{\TMstay}} (C);
@@ -146,7 +146,7 @@ $\TMstroke$ खंडाचा शेवट~$\TMendtape$ चिन्हान�
 येतील. त्यासाठी एक अतिरिक्त सूचना
 $\delta(q_0,
 \TMblank) = \tuple{q_6,\TMblank,\TMstay}$, म्हणजे~$q_0$ पासून
-~$q_6$ कडे~$\TMtrans{\TMblank}{\TMblank}{\TMstay}$ हे लेबल असलेला
+~$q_6$ कडे~$\TMtrans{\TMblank}{\TMblank}{\TMstay}$ ही खूण असलेला
 बाण, एवढीच हवी. (येथे एक सूक्ष्म अडचण आहे: परिणामी यंत्र
 आदान~$x=0$ साठी चालत नाही. ही अडचण सरावासाठी ठेवू.)
 \begin{figure}
@@ -231,7 +231,7 @@ $\min(3,5)=3$, $\min(20,16)=16$, $\min(4,4)=4$, इत्यादी.
 
 \begin{defn}
 ट्यूरिंग यंत्र~$M$ हे $f\colon \Nat^k
-  \pto \Nat$ हे आंशिक फलन तेव्हा आणि केवळ तेव्हाच संगणित
+  \pto \Nat$ आंशिक फलन तेव्हा आणि केवळ तेव्हाच संगणित
 करते, जेव्हा
   \begin{enumerate}
     \item $f(n_1, \dots, n_k) = m$ असेल तर $M$ हे

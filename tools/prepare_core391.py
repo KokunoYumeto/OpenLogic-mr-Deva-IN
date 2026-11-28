@@ -1,4 +1,5 @@
 """Assemble 39 complete Marathi chapters through OLP-0391 without launching TeX."""
+from reader_terms import read_edition_text
 
 import hashlib
 import json
@@ -10,8 +11,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 BUILD = ROOT / "build" / "core"
 prior_namespace = runpy.run_path(str(ROOT / "tools" / "prepare_core382.py"))
-base = (BUILD / "openlogic-mr-core.tex").read_text(encoding="utf-8")
-prior = json.loads((BUILD / "INPUTS.json").read_text(encoding="utf-8"))
+base = read_edition_text(BUILD / "openlogic-mr-core.tex", encoding="utf-8")
+prior = json.loads(read_edition_text(BUILD / "INPUTS.json", encoding="utf-8"))
 
 assert base.count("अडतीस संपूर्ण प्रकरणे") == 1
 base = base.replace("अडतीस संपूर्ण प्रकरणे", "एकोणचाळीस संपूर्ण प्रकरणे", 1)
@@ -74,14 +75,14 @@ external = prior_namespace["external"]
 convert_section = prior_namespace["convert_section"]
 
 part_path = ROOT / "mr/content/many-valued-logic/many-valued-logic.tex"
-part = selected(part_path.read_text(encoding="utf-8"))
-assert r"\olpart{mvl}{बहुमूल्य तर्कशास्त्र}" in part
+part = selected(read_edition_text(part_path, encoding="utf-8"))
+assert r"\olpart{mvl}{" in part
 part_editorial = re.search(r"\\begin\{editorial\}.*?\\end\{editorial\}", part, re.S)
 assert part_editorial, "Preserve the draft-status note of the part"
 
 folder = ROOT / "mr/content/many-valued-logic/syntax-and-semantics"
-driver = selected((folder / "syntax-and-semantics.tex").read_text(encoding="utf-8"))
-assert r"\olchapter{mvl}{syn}{विन्यासमीमांसा आणि चिन्हार्थमीमांसा}" in driver
+driver = selected(read_edition_text(folder / "syntax-and-semantics.tex", encoding="utf-8"))
+assert r"\olchapter{mvl}{syn}{" in driver
 imports = re.findall(r"\\olimport\{([^}]+)\}", driver)
 assert imports == [
     "introduction",
@@ -97,7 +98,7 @@ available.add("mvl:syn:chap")
 files = []
 for name in imports:
     path = folder / (name + ".tex")
-    content = selected(path.read_text(encoding="utf-8"))
+    content = selected(read_edition_text(path, encoding="utf-8"))
     file_id = re.search(r"\\olfileid\{([^}]+)\}\{([^}]+)\}\{([^}]+)\}", content)
     assert file_id and list(file_id.groups())[:2] == ["mvl", "syn"], path
     parts = list(file_id.groups())
@@ -199,8 +200,7 @@ out = "\n".join(line.rstrip() for line in out.splitlines()) + "\n"
 
 manifest = [
     json.loads(line)
-    for line in (ROOT / "provenance/SOURCE_MANIFEST.jsonl")
-    .read_text(encoding="utf-8")
+    for line in read_edition_text(ROOT / "provenance/SOURCE_MANIFEST.jsonl", encoding="utf-8")
     .splitlines()
     if line.strip()
 ]

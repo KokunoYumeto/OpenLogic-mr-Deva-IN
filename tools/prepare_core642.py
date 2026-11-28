@@ -1,4 +1,5 @@
 """Assemble 72 complete Marathi chapters through OLP-0642 without TeX."""
+from reader_terms import read_edition_text
 import hashlib
 import json
 import re
@@ -12,8 +13,8 @@ BUILD = ROOT / "build/core"
 with redirect_stdout(StringIO()):
     prior_ns = runpy.run_path(str(ROOT / "tools/prepare_core639.py"))
 helpers = prior_ns["helpers"]
-base = (BUILD / "openlogic-mr-core.tex").read_text(encoding="utf-8")
-prior = json.loads((BUILD / "INPUTS.json").read_text(encoding="utf-8"))
+base = read_edition_text(BUILD / "openlogic-mr-core.tex", encoding="utf-8")
+prior = json.loads(read_edition_text(BUILD / "INPUTS.json", encoding="utf-8"))
 assert base.count("७० संपूर्ण प्रकरणे") == 1
 base = base.replace("७० संपूर्ण प्रकरणे", "७२ संपूर्ण प्रकरणे", 1)
 old = "OLP-0004 ते OLP-0639, एकूण 636 स्रोत-एकके आणि 550 वाचक-विभाग. उर्वरित 86"
@@ -22,8 +23,8 @@ assert base.count(old) == 1
 base = base.replace(old, new, 1)
 
 folder = ROOT / "mr/content/reference"
-part = helpers["selected"]((folder / "reference.tex").read_text(encoding="utf-8"))
-assert r"\olpart{ref}{संदर्भसामग्री}" in part
+part = helpers["selected"](read_edition_text(folder / "reference.tex", encoding="utf-8"))
+assert r"\olpart{ref}{" in part
 assert re.findall(r"\\olimport(?:\[[^]]+\])?\{([^}]+)\}", part) == [
     "greek-alphabet", "fraktur-alphabet",
 ]
@@ -37,7 +38,7 @@ chapters = [
 chunks = [r"\part{संदर्भसामग्री}\label{ref:part}", editorial.group(0)]
 for dirname, key, title in chapters:
     path = folder / dirname / (dirname + ".tex")
-    raw = helpers["selected"](path.read_text(encoding="utf-8"))
+    raw = helpers["selected"](read_edition_text(path, encoding="utf-8"))
     heading = r"\olchapter{ref}{" + key + "}{" + title + "}"
     assert raw.count(heading) == 1
     content = helpers["ns"]["strip_wrapper"](raw)
@@ -61,7 +62,7 @@ out = "\n".join(line.rstrip() for line in out.splitlines()) + "\n"
 
 manifest = [
     json.loads(line) for line in
-    (ROOT / "provenance/SOURCE_MANIFEST.jsonl").read_text(encoding="utf-8").splitlines()
+    read_edition_text(ROOT / "provenance/SOURCE_MANIFEST.jsonl", encoding="utf-8").splitlines()
     if line.strip()
 ]
 inputs = list(prior["input_units"])

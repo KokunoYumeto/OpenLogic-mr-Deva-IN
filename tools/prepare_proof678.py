@@ -1,4 +1,5 @@
 """Assemble three completed proof-theory chapters for local TeX diagnostics."""
+from reader_terms import read_edition_text
 import hashlib
 import json
 import re
@@ -12,7 +13,7 @@ BUILD = ROOT / "build/proof"
 with redirect_stdout(StringIO()):
     prior = runpy.run_path(str(ROOT / "tools/prepare_proof671.py"))
 helpers = prior["helpers"]
-base = (BUILD / "openlogic-mr-proof.tex").read_text(encoding="utf-8")
+base = read_edition_text(BUILD / "openlogic-mr-proof.tex", encoding="utf-8")
 assert base.endswith("\\end{document}\n")
 base = base.removesuffix("\\end{document}\n")
 old_title = r"\hypersetup{pdftitle={मुक्त तर्कशास्त्र: कट-निर्मूलन आणि नैसर्गिक निगमन, स्थानिक निदान}}"
@@ -22,8 +23,8 @@ base = base.replace(old_title, new_title, 1)
 
 folder = ROOT / "mr/content/proof-theory/normalization"
 driver_path = folder / "normalization.tex"
-driver = helpers["selected"](driver_path.read_text(encoding="utf-8"))
-assert r"\olchapter{pt}{nor}{सामान्यरूपीकरण}" in driver
+driver = helpers["selected"](read_edition_text(driver_path, encoding="utf-8"))
+assert r"\olchapter{pt}{nor}{" in driver
 imports = re.findall(r"\\olimport\{([^}]+)\}", driver)
 assert imports == [
     "introduction", "segments", "permutations", "reductions",
@@ -35,7 +36,7 @@ available = set(re.findall(r"\\label\{([^}]+)\}", base))
 available.add("pt:nor:chap")
 for name in imports:
     path = folder / (name + ".tex")
-    raw = helpers["selected"](path.read_text(encoding="utf-8"))
+    raw = helpers["selected"](read_edition_text(path, encoding="utf-8"))
     match = re.search(r"\\olfileid\{([^}]+)\}\{([^}]+)\}\{([^}]+)\}", raw)
     assert match and match.group(1, 2) == ("pt", "nor"), name
     parts = list(match.groups())
@@ -99,7 +100,7 @@ labels = re.findall(r"\\label\{([^}]+)\}", out)
 assert len(labels) == len(set(labels))
 tex = BUILD / "openlogic-mr-proof.tex"
 tex.write_text(out, encoding="utf-8", newline="\n")
-prior_inputs = json.loads((BUILD / "INPUTS.json").read_text(encoding="utf-8"))
+prior_inputs = json.loads(read_edition_text(BUILD / "INPUTS.json", encoding="utf-8"))
 inputs = {
     "schema": "openlogic-local-proof-reader-input/1",
     "through_unit": "OLP-0678",

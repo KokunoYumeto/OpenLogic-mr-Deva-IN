@@ -46,7 +46,7 @@ $\Gamma^*$ हा भाषा~$\Lang L$ मधील \printtoken{oblique plural
 \item !!a{constant}~$c$ चा निर्वचनार्थ स्वतः~$c$ आहे:
   $\Assign{c}{M(\Gamma^*)} = c$.
 \item !!{function}~$f$ ला असे फलन नेमले जाते की बंद पदे $t_1$, \dots,
-  $t_n$ ही वितर्के दिली असता त्याचे मूल्य बंद पद $f(t_1, \dots, t_n)$
+  $t_n$ हे फलसाधक दिले असता त्याचे मूल्य बंद पद $f(t_1, \dots, t_n)$
   असते:
 \[
 \Assign{f}{M(\Gamma^*)}(t_1, \dots, t_n) = f(t_1,\dots, t_n)
@@ -78,7 +78,7 @@ $\Gamma^*$ हा \printtoken{oblique plural}{formula}चा संपूर्�
 
 \begin{lem}
 \ollabel{lem:val-in-termmodel} \olref{defn:termmodel} मधील
-$\Struct M(\Gamma^*)$ हे पद-प्रतिमान असू द्या; मग
+$\Struct M(\Gamma^*)$ हे पद-प्रतिमान असू द्या आणि $t$ हे बंद पद असू द्या; मग
 $\Value{t}{M(\Gamma^*)} = t$.
 \end{lem}
 \begin{proof}
@@ -100,17 +100,17 @@ $\Value{t}{M(\Gamma^*)} = t$.
 
 \iftag{FOL}{%
 \begin{explain}
-  \iftag{prvEx}{एखादी !!^a{structure}~$\Struct{M}$ अस्तित्ववाची संख्यकीकृत
+  \iftag{prvEx}{एखादी !!^a{structure}~$\Struct{M}$ अस्तित्ववाची संख्यापित
     !!{sentence}~$\lexists[x][!A(x)]$ सत्य करू शकते, पण ती सत्य करते
     असा कोणताही दृष्टांत~$!A(t)$ नसेल.}{}
-  \iftag{prvAll}{एखादी !!^a{structure}~$\Struct{M}$ सर्ववाची संख्यकीकृत
+  \iftag{prvAll}{एखादी !!^a{structure}~$\Struct{M}$ वैश्विक संख्यापित
     !!{sentence}~$\lforall[x][!A(x)]$ चे सर्व दृष्टांत~$!A(t)$ सत्य करू
     शकते, पण~$\lforall[x][!A(x)]$ सत्य करणार नाही.}{} याचे कारण सामान्यतः
   प्रांत~$\Domain{M}$ मधील प्रत्येक !!{element} हे एखाद्या बंद पदाचे
   मूल्य नसते ($\Struct{M}$ बंद पदांनी आच्छादित नसेल). म्हणूनच
   पूर्ति-संबंधाची व्याख्या चर-मूल्यांकनांच्या साहाय्याने केली जाते. पण आपल्या
   पद-प्रतिमान~$\Struct{M(\Gamma^*)}$ साठी त्याची आवश्यकता नसती---कारण
-  ते बंद पदांनी आच्छादित आहे. पुढील निष्पत्तीचा आशय हाच आहे.
+  ते बंद पदांनी आच्छादित आहे. पुढील निष्कर्षाचा आशय हाच आहे.
 \end{explain}
 
 \begin{prop}
@@ -169,26 +169,26 @@ $\iftag{FOL}{\Sat{M(\Gamma^*)}}{\pSat{v(\Gamma^*)}}{!A}$ तेव्हा आ�
 \end{lem}
 
 \begin{proof}
-दोन्ही दिशा एकाच वेळी, $!A$ वरील विगमनाने सिद्ध करू.
+दोन्ही दिशा एकाच वेळी, $!A$ मधील तार्किक संकारकांच्या संख्येवरील विगमनाने सिद्ध करू.
 \begin{enumerate}
 \tagitem{prvFalse}{\indcase{!A}{\lfalse}
   {$\iftag{FOL}{\Sat/{M(\Gamma^*)}{\lfalse}}{\pSat/{v(\Gamma^*)}{\lfalse}}$
-    हे पूर्तिच्या व्याख्येनुसार मिळते. दुसरीकडे, $\Gamma^*$ सुसंगत
+    हे पूर्तीच्या व्याख्येनुसार मिळते. दुसरीकडे, $\Gamma^*$ सुसंगत
     असल्यामुळे $\lfalse \notin \Gamma^*$.}}{}
 
 \tagitem{prvTrue}{\indcase{!A}{\ltrue}
   {$\iftag{FOL}{\Sat{M(\Gamma^*)}}{\pSat{v(\Gamma^*)}}{\ltrue}$
-    हे पूर्तिच्या व्याख्येनुसार मिळते. दुसरीकडे, $\Gamma^*$ सुसंगत व
+    हे पूर्तीच्या व्याख्येनुसार मिळते. दुसरीकडे, $\Gamma^*$ सुसंगत व
     !!{complete} असल्यामुळे आणि $\Gamma^* \Proves \ltrue$ असल्यामुळे
     $\ltrue \in \Gamma^*$.}}{}
 
 \tagitem{FOL}{\indcase{!A}{R(t_1, \dots, t_n)}
   {$\Sat{M(\Gamma^*)}{\Atom{R}{t_1, \dots, t_n}}$ तेव्हा आणि केवळ तेव्हाच,
     जेव्हा $\tuple{t_1, \dots, t_n} \in \Assign{R}{M(\Gamma^*)}$
-    (पूर्तिच्या व्याख्येनुसार); आणि हे तेव्हा आणि केवळ तेव्हाच, जेव्हा
+    (पूर्तीच्या व्याख्येनुसार); आणि हे तेव्हा आणि केवळ तेव्हाच, जेव्हा
     $R(t_1, \dots, t_n) \in \Gamma^*$ ($\Struct M(\Gamma^*)$ च्या
     रचनेनुसार).}}{\indcase{!A}{p}{$\pSat{v(\Gamma^*)}{p}$ तेव्हा आणि
-    केवळ तेव्हाच, जेव्हा $\pAssign v(\Gamma^*)(p) = \True$ (पूर्तिच्या
+    केवळ तेव्हाच, जेव्हा $\pAssign v(\Gamma^*)(p) = \True$ (पूर्तीच्या
     व्याख्येनुसार); आणि हे तेव्हा आणि केवळ तेव्हाच, जेव्हा
     $p \in \Gamma^*$ ($\pAssign v(\Gamma^*)$ च्या रचनेनुसार).}}
 
@@ -197,7 +197,7 @@ $\iftag{FOL}{\Sat{M(\Gamma^*)}}{\pSat{v(\Gamma^*)}}{!A}$ तेव्हा आ�
     {$\iftag{FOL}{\Sat{M(\Gamma^*)}}{\pSat{v(\Gamma^*)}}{\indfrm}$ तेव्हा
     आणि केवळ तेव्हाच, जेव्हा
     $\iftag{FOL}{\Sat/{M(\Gamma^*)}{!B}}{\pSat/{v(\Gamma^*)}{!B}}$
-    (पूर्तिच्या व्याख्येनुसार). विगमन-गृहीतकानुसार,
+    (पूर्तीच्या व्याख्येनुसार). विगमन-गृहीतकानुसार,
     $\iftag{FOL}{\Sat/{M(\Gamma^*)}{!B}}{\pSat/{v(\Gamma^*)}{!B}}$ तेव्हा
     आणि केवळ तेव्हाच, जेव्हा $!B \notin \Gamma^*$. $\Gamma^*$ सुसंगत
     आणि !!{complete} असल्यामुळे $!B \notin \Gamma^*$ तेव्हा आणि केवळ
@@ -211,7 +211,7 @@ $\iftag{FOL}{\Sat{M(\Gamma^*)}}{\pSat{v(\Gamma^*)}}{!A}$ तेव्हा आ�
     तेव्हा आणि केवळ तेव्हाच, जेव्हा
     $\iftag{FOL}{\Sat{M(\Gamma^*)}}{\pSat{v(\Gamma^*)}}{!B}$ आणि
     $\iftag{FOL}{\Sat{M(\Gamma^*)}}{\pSat{v(\Gamma^*)}}{!C}$ हे दोन्ही
-    लागू होतात (पूर्तिच्या व्याख्येनुसार); आणि हे तेव्हा आणि केवळ तेव्हाच,
+    लागू होतात (पूर्तीच्या व्याख्येनुसार); आणि हे तेव्हा आणि केवळ तेव्हाच,
     जेव्हा $!B \in \Gamma^*$ आणि $!C \in \Gamma^*$ हे दोन्ही लागू
     होतात (विगमन-गृहीतकानुसार). तसेच
     \olref[ccs]{prop:ccs}\olref[ccs]{prop:ccs-and} नुसार, हे तेव्हा आणि
@@ -225,7 +225,7 @@ $\iftag{FOL}{\Sat{M(\Gamma^*)}}{\pSat{v(\Gamma^*)}}{!A}$ तेव्हा आ�
     तेव्हा आणि केवळ तेव्हाच, जेव्हा
     $\iftag{FOL}{\Sat{M(\Gamma^*)}}{\pSat{v(\Gamma^*)}}{!B}$ किंवा
     $\iftag{FOL}{\Sat{M(\Gamma^*)}}{\pSat{v(\Gamma^*)}}{!C}$
-    (पूर्तिच्या व्याख्येनुसार); आणि हे तेव्हा आणि केवळ तेव्हाच, जेव्हा
+    (पूर्तीच्या व्याख्येनुसार); आणि हे तेव्हा आणि केवळ तेव्हाच, जेव्हा
     $!B \in \Gamma^*$ किंवा $!C \in \Gamma^*$ (विगमन-गृहीतकानुसार).
     \olref[ccs]{prop:ccs}\olref[ccs]{prop:ccs-or} नुसार, हे तेव्हा आणि
     केवळ तेव्हाच लागू होते, जेव्हा $(!B \lor !C) \in \Gamma^*$.}}}{}
@@ -237,7 +237,7 @@ $\iftag{FOL}{\Sat{M(\Gamma^*)}}{\pSat{v(\Gamma^*)}}{!A}$ तेव्हा आ�
     {$\iftag{FOL}{\Sat{M(\Gamma^*)}}{\pSat{v(\Gamma^*)}}{\indfrm}$
     तेव्हा आणि केवळ तेव्हाच, जेव्हा
     $\iftag{FOL}{\Sat/{M(\Gamma^*)}}{\pSat/{v(\Gamma^*)}}{!B}$ किंवा $\iftag{FOL}{\Sat{M (\Gamma^*)}}{\pSat{v(\Gamma^*)}}{!C}$
-    (पूर्तिच्या व्याख्येनुसार); आणि हे तेव्हा आणि केवळ तेव्हाच, जेव्हा
+    (पूर्तीच्या व्याख्येनुसार); आणि हे तेव्हा आणि केवळ तेव्हाच, जेव्हा
     $!B \notin \Gamma^*$ किंवा $!C \in \Gamma^*$ (विगमन-गृहीतकानुसार).
     \olref[ccs]{prop:ccs}\olref[ccs]{prop:ccs-if} नुसार, हे तेव्हा आणि
     केवळ तेव्हाच लागू होते, जेव्हा $(!B \lif !C) \in \Gamma^*$.}}}{}
@@ -253,7 +253,7 @@ $\iftag{FOL}{\Sat{M(\Gamma^*)}}{\pSat{v(\Gamma^*)}}{!A}$ तेव्हा आ�
       बंद पदे~$t$ यांच्यासाठी $!B(t) \in \Gamma^*$; आणि
       \olref[hen]{prop:saturated-instances} नुसार हे पुन्हा तेव्हा आणि
       केवळ तेव्हाच लागू होते, जेव्हा $\lforall[x][!B(x)] \in \Gamma^*$.}}}{}
-%READERNOTE{OLCOM-002: गोठवलेल्या इंग्रजी स्रोताच्या सर्ववाची विगमन-प्रसंगातील अंतिम सूत्रात B ऐवजी A आले आहे. मराठीत प्रसंगाशी जुळणारे B पुनर्स्थापित केले असून गोठवलेले इंग्रजी बाइट्स बदललेले नाहीत.}
+%READERNOTE{OLCOM-002:}
 
 \tagitem{prvEx}{%
   \iftag{probEx}{%
@@ -266,7 +266,7 @@ $\iftag{FOL}{\Sat{M(\Gamma^*)}}{\pSat{v(\Gamma^*)}}{!A}$ तेव्हा आ�
       \olref[hen]{prop:saturated-instances} नुसार हे पुन्हा तेव्हा आणि
       केवळ तेव्हाच लागू होते, जेव्हा $\lexists[x][!B(x)] \in \Gamma^*$.}}}{}
 }{}
-%READERNOTE{OLCOM-003: गोठवलेल्या इंग्रजी स्रोताच्या सत्यता पूर्वप्रमेयातील संख्यकीकृत प्रसंगांत चार वेळा पदे म्हटले आहे; संदर्भित निष्पत्ती आणि संतृप्त-दृष्टांत गुणधर्म बंद पदांसाठी आहेत. मराठीत बंद पदे असे स्पष्ट केले असून गोठवलेले इंग्रजी बाइट्स बदललेले नाहीत.}
+%READERNOTE{OLCOM-003:}
 \end{enumerate}
 \end{proof}
 

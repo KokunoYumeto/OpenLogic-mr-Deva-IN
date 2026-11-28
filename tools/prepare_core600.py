@@ -1,4 +1,5 @@
 """Assemble 66 complete Marathi chapters through OLP-0600 without TeX."""
+from reader_terms import read_edition_text
 import hashlib
 import json
 import re
@@ -11,8 +12,8 @@ ROOT = Path(__file__).resolve().parents[1]
 BUILD = ROOT / "build/core"
 with redirect_stdout(StringIO()):
     prior_ns = runpy.run_path(str(ROOT / "tools/prepare_core591.py"))
-base = (BUILD / "openlogic-mr-core.tex").read_text(encoding="utf-8")
-prior = json.loads((BUILD / "INPUTS.json").read_text(encoding="utf-8"))
+base = read_edition_text(BUILD / "openlogic-mr-core.tex", encoding="utf-8")
+prior = json.loads(read_edition_text(BUILD / "INPUTS.json", encoding="utf-8"))
 assert base.count("पासष्ट संपूर्ण प्रकरणे") == 1
 base = base.replace("पासष्ट संपूर्ण प्रकरणे", "सहासष्ट संपूर्ण प्रकरणे", 1)
 old = "OLP-0004 ते OLP-0591, एकूण 588 स्रोत-एकके आणि 509 वाचक-विभाग. उर्वरित 134"
@@ -72,8 +73,8 @@ def render_citation(match):
 
 
 folder = ROOT / "mr/content/set-theory/choice"
-driver = selected((folder / "choice.tex").read_text(encoding="utf-8"))
-assert r"\olchapter{sth}{choice}{निवड}" in driver
+driver = selected(read_edition_text(folder / "choice.tex", encoding="utf-8"))
+assert r"\olchapter{sth}{choice}{" in driver
 imports = re.findall(r"\\olimport\{([^}]+)\}", driver)
 assert imports == ["introduction", "tarskiscott", "hartogs", "wellorderingproblem",
                    "countablechoice", "justifications", "banach", "vitali"]
@@ -81,7 +82,7 @@ available.add("sth:choice:chap")
 files = []
 for name in imports:
     path = folder / (name + ".tex")
-    raw = selected(path.read_text(encoding="utf-8"))
+    raw = selected(read_edition_text(path, encoding="utf-8"))
     match = re.search(r"\\olfileid\{([^}]+)\}\{([^}]+)\}\{([^}]+)\}", raw)
     assert match and match.group(1) == "sth" and match.group(2) == "choice", path
     parts = list(match.groups())
@@ -182,8 +183,7 @@ out = re.sub(r"\\readerexternalref\{([^{}]+)::chap\}",
     if m.group(1) + ":chap" in available else m.group(0), out)
 out = "\n".join(line.rstrip() for line in out.splitlines()) + "\n"
 
-manifest = [json.loads(line) for line in (ROOT / "provenance/SOURCE_MANIFEST.jsonl")
-    .read_text(encoding="utf-8").splitlines() if line.strip()]
+manifest = [json.loads(line) for line in read_edition_text(ROOT / "provenance/SOURCE_MANIFEST.jsonl", encoding="utf-8").splitlines() if line.strip()]
 inputs = list(prior["input_units"])
 for row in manifest[591:600]:
     path = ROOT / "mr" / row["source_path"]

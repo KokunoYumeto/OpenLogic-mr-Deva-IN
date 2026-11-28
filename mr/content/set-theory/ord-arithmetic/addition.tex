@@ -5,7 +5,7 @@
 \olfileid{sth}{ord-arithmetic}{add}
 \olsection{क्रमसूचक बेरीज}
 
-समजा आपल्याला $\alpha$ आणि $\beta$ यांची बेरीज करायची आहे. $\alpha$ च्या एका {प्रतीनंतर} लगेच $\beta$ ची एक प्रत ठेवता येईल. (येथे \emph{प्रती} घ्याव्या लागतात; कारण \olref[ordinals][basic]{ordinalsaresubsets} वरून $\alpha \subseteq \beta$ किंवा $\beta \subseteq \alpha$ यांपैकी एक खरे असते.) याचा सहज अर्थ असा की आधी $\alpha$-लांबीचा पायऱ्यांचा अनुक्रम पार करायचा आणि \emph{त्यानंतर} $\beta$-लांबीचा अनुक्रम पार करायचा. मिळालेला अनुक्रम सुक्रमित असेल; म्हणून \olref[ordinals][ordtype]{thmOrdinalRepresentation} नुसार तो एका (अद्वितीय) क्रमसूचक संख्येशी समरूप असेल. त्या क्रमसूचक संख्येला $\alpha$ आणि $\beta$ यांची \emph{बेरीज} मानता येईल.
+समजा आपल्याला $\alpha$ आणि $\beta$ यांची बेरीज करायची आहे. $\alpha$ च्या एका {प्रतीनंतर} लगेच $\beta$ ची एक प्रत ठेवता येईल. (येथे \emph{प्रती} घ्याव्या लागतात; कारण \olref[ordinals][basic]{ordinalsaresubsets} वरून $\alpha \subseteq \beta$ किंवा $\beta \subseteq \alpha$ यांपैकी एक खरे असते.) याचा सहज अर्थ असा की आधी $\alpha$-लांबीची पायऱ्यांची क्रमिका पार करायची आणि \emph{त्यानंतर} $\beta$-लांबीची क्रमिका पार करायची. मिळालेली क्रमिका सुक्रमित असेल; म्हणून \olref[ordinals][ordtype]{thmOrdinalRepresentation} नुसार ती एका (अद्वितीय) क्रमसूचक संख्येशी समरूपी असेल. त्या क्रमसूचक संख्येला $\alpha$ आणि $\beta$ यांची \emph{बेरीज} मानता येईल.
 
 क्रमसूचक बेरीजेमागील सहज कल्पना ही आहे. तिची काटेकोर व्याख्या करण्यासाठी संचांच्या \emph{प्रती} घेण्याच्या कल्पनेपासून सुरुवात करू. कोणती वस्तू कुठून आली हे ओळखण्यासाठी $0$ आणि $1$ या मनमानी खूणा वापरायच्या:
 
@@ -41,11 +41,11 @@ $A$ आणि $B$ यांची \emph{विभक्त बेरीज} म�
 \end{lem}
 
 \begin{proof}
-$\alpha \disjointsum \beta$ वर $\rlexless$ हा संबंध संयोजित आहे, हे स्पष्ट आहे. तो सुस्थापित आहे हे दाखवण्यासाठी रिकामा नसलेला $X \subseteq \alpha
+$\alpha \disjointsum \beta$ वर $\rlexless$ हा संबंध संयोजित आहे, हे स्पष्ट आहे. तो सुस्थापित आहे हे दाखवण्यासाठी रिक्तेतर $X \subseteq \alpha
 \disjointsum \beta$ निश्चित करा. $X$ मधील ज्या घटकांचा दुसरा निर्देशांक शक्य तितका लहान आहे त्यांचा उपसंच $Y$ असू द्या; म्हणजे $Y = \Setabs{\tuple{\gamma, i} \in X}{(\forall \tuple{\delta, j} \in X)i \leq j}$. आता $Y$ मधील सर्वांत लहान पहिला निर्देशांक असलेला घटक निवडा.
 \end{proof}
 \noindent
-अशा रीतीने क्रमसूचक बेरीजची एक नीट आणि स्पष्ट व्याख्या मिळाली. आता एक अपेक्षित निष्कर्ष पाहू (\olref[z][infinity-again]{defnomega} नुसार $1 = \{0\}$ हे आठवा):
+अशा रीतीने क्रमसूचक बेरजेची एक नीट आणि स्पष्ट व्याख्या मिळाली. आता एक अपेक्षित निष्कर्ष पाहू (\olref[z][infinity-again]{defnomega} नुसार $1 = \{0\}$ हे आठवा):
 \begin{prop}
 कोणत्याही क्रमसूचक संख्या $\alpha$ साठी $\alpha \ordplus  1 = \ordsucc{\alpha}$.
 \end{prop}
@@ -92,7 +92,7 @@ $\ordsucc{\alpha} = \alpha \cup
 
 पण आता एक लक्षवेधी बाब आहे. क्रमसूचक बेरीज परिभाषित करण्यासाठी आपण \emph{त्याऐवजी} अनंतपार पुनरावर्तनाचे प्रमेय थेट वापरू शकलो असतो आणि \olref{ordadditionrecursion} मध्ये दिलेलीच पुनरावर्तन समीकरणे मांडू शकलो असतो (फक्त “$\beta \ordplus 1$” ऐवजी “$\ordsucc{\beta}$” वापरून).
 
-म्हणून क्रमसूचक संख्यांवरील क्रिया परिभाषित करण्याचे दोन मार्ग आहेत. सुक्रमित संच स्पष्टपणे रचून त्याचा क्रमप्रकार घेता येतो; ही \emph{संश्लेषणात्मक} पद्धत. किंवा केवळ पुनरावर्तन समीकरणे देऊन \emph{पुनरावर्ती} पद्धतीने व्याख्या करता येते. योग्य रीतीने केल्यास दोन्हींचा निष्कर्ष मात्र एकच असतो. कारण \olref[ordinals][ordtype]{thmOrdinalRepresentation} नुसार या पुनरावर्तन समीकरणांनी \emph{अद्वितीय} क्रमसूचक संख्या ठरतात.
+म्हणून क्रमसूचक संख्यांवरील क्रिया परिभाषित करण्याचे दोन मार्ग आहेत. सुक्रमित संच स्पष्टपणे रचून त्याचा क्रमप्रकार घेता येतो; ही \emph{संश्लेषणात्मक} पद्धत. किंवा केवळ पुनरावर्तन समीकरणे देऊन \emph{पुनरावर्ती} पद्धतीने व्याख्या करता येते. योग्य रीतीने केल्यास दोन्हींचा निष्कर्ष मात्र एकच असतो. कारण साध्या अनंतपार विगमनाने या पुनरावर्तन समीकरणांनी \emph{अद्वितीय} क्रमसूचक संख्या ठरतात, हे दिसते.
 
 अनेक बाबतींत क्रमसूचक अंकगणित नैसर्गिक संख्यांच्या बेरीजेसारखेच वागते. उदाहरणार्थ, पुढील निष्कर्ष सिद्ध करता येतो:
 
@@ -111,11 +111,11 @@ $\alpha, \beta, \gamma$ या क्रमसूचक संख्या अ�
 \end{lem}
 
 \begin{proof}
-इतर विधाने सरावासाठी ठेवून \olref{ordaddition3} सिद्ध करू. \olref{ordadditionrecursion} वापरून $\gamma$ वर साध्या अनंतपार विगमनाने पुरावा देऊ. $\gamma = 0$ असेल, तर:
+इतर विधाने सरावासाठी ठेवून \olref{ordaddition3} सिद्ध करू. \olref{ordadditionrecursion} वापरून $\gamma$ वर साध्या अनंतपार विगमनाने सिद्धता देऊ. $\gamma = 0$ असेल, तर:
 \[
 (\alpha \ordplus  \beta) \ordplus  0 = \alpha \ordplus  \beta  = \alpha \ordplus  (\beta \ordplus  0)
 \]
-$\gamma = \delta\ordplus 1$ असेल, तर विगमनगृहीतक म्हणून $(\alpha
+$\gamma = \delta\ordplus 1$ असेल, तर विगमन गृहीतक म्हणून $(\alpha
 \ordplus  \beta) \ordplus  \delta = \alpha \ordplus  (\beta \ordplus
 \delta)$ मानू. आता \olref{ordadditionrecursion} तीनदा वापरल्यास:
 \begin{align*}
@@ -125,7 +125,7 @@ $\gamma = \delta\ordplus 1$ असेल, तर विगमनगृहीत�
   & = \alpha \ordplus  (\beta \ordplus  (\delta\ordplus 1))
 \end{align*}
 $\gamma$ ही सीमा क्रमसूचक संख्या असेल, तर प्रत्येक $\delta \in \gamma$ साठी $(\alpha \ordplus  \beta) \ordplus  \delta =
-\alpha \ordplus  (\beta \ordplus  \delta)$ असे विगमनगृहीतक मानू. मग:
+\alpha \ordplus  (\beta \ordplus  \delta)$ असे विगमन गृहीतक मानू. मग:
 \begin{align*}
   (\alpha \ordplus  \beta) \ordplus  \gamma & = \supstrict_{\delta < \gamma}((\alpha \ordplus  \beta) \ordplus  \delta) \\
   &= \supstrict_{\delta < \gamma}(\alpha \ordplus  (\beta \ordplus  \delta))\\

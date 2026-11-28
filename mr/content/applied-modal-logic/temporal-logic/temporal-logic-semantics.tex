@@ -8,7 +8,7 @@
 
 \olfileid{aml}{tl}{sem}
 
-\olsection{कालिक तर्कशास्त्राचे अर्थनिर्धारण}
+\olsection{कालिक तर्कशास्त्राची चिन्हार्थमीमांसा}
 
 \begin{defn}
 कालिक तर्कशास्त्राच्या मूलभूत भाषेत पुढील गोष्टी असतात:
@@ -18,8 +18,8 @@
   \item !!{propositional variable}s चा !!{denumerable}s संच: $\Obj
     p_0$, $\Obj p_1$, $\Obj p_2$, \dots
   \item विधानीय संयोजके: \startycommalist
-  \iftag{prvNot}{\ycomma $\lnot$ (नकार)}{}%
-  \iftag{prvAnd}{\ycomma $\land$ (संयोग)}{}%
+  \iftag{prvNot}{\ycomma $\lnot$ (नकरण)}{}%
+  \iftag{prvAnd}{\ycomma $\land$ (संधियोग)}{}%
   \iftag{prvOr}{\ycomma $\lor$ (विकल्पयोग)}{}%
   \iftag{prvIf}{\ycomma $\lif$ (!!{conditional})}{}%
   \iftag{prvIff}{\ycomma $\liff$ (!!{biconditional})}{}.
@@ -34,11 +34,11 @@
 कालिक भाषेतील \emph{!!^{formula}s} ची पुढीलप्रमाणे
   आगमनाने व्याख्या करतो:
 \begin{enumerate}
-\tagitem{prvFalse}{$\lfalse$ हे अण्विक !!{formula} आहे.}{}
+\tagitem{prvFalse}{$\lfalse$ हे आण्विक !!{formula} आहे.}{}
 
-\tagitem{prvTrue}{$\ltrue$ हे अण्विक !!{formula} आहे.}{}
+\tagitem{prvTrue}{$\ltrue$ हे आण्विक !!{formula} आहे.}{}
 
-\item प्रत्येक विधानीय चल~$\Obj p_i$ हे (अण्विक) !!{formula} आहे.
+\item प्रत्येक विधानीय चर~$\Obj p_i$ ला (आण्विक) !!{formula} मानतो.
 
 \tagitem{prvNot}{$!A$ हे !!a{formula} असेल, तर $\lnot !A$
   हेही !!a{formula} आहे.}{}
@@ -63,7 +63,7 @@
 \end{defn}
 
 इतर आशयात्मक तर्कशास्त्रांप्रमाणे कालिक तर्कशास्त्रांचे
-अर्थनिर्धारणही संबंधी प्रतिमानांच्या आधारे केले जाते.
+चिन्हार्थमीमांसाही संबंधी प्रतिमानांच्या आधारे केली जाते.
 
 \begin{defn}
   कालिक भाषेसाठीचे \emph{प्रतिमान} हे
@@ -76,7 +76,7 @@
     variable}~$p$ ला कालबिंदूंचा संच $V(p)$ देणारे फलन आहे.
   \end{enumerate}
   $t \prec t'$ असेल, तर $t$ हा~$t'$ च्या \emph{आधी येतो}
-  असे म्हणतो. $t \in V(p)$ असेल, तर $p$ हे~$t$ येथे
+  असे म्हणतो. $t \in V(p)$ असेल, तर $p$ हा~$t$ येथे
   \emph{सत्य आहे} असे म्हणतो.
 \end{defn}
 
@@ -88,7 +88,7 @@
 
 सामान्य मोडल तर्कशास्त्राप्रमाणे, प्रत्येक कालिक
 प्रतिमानात कोणती !!{formula}s कोणत्या बिंदूंवर
-सत्य ठरतात हे निश्चित होते. संबंधी अर्थनिर्धारणाच्या
+सत्य ठरतात हे निश्चित होते. संबंधाधारित चिन्हार्थमीमांसेच्या
 मूलभूत कल्पनेसाठी आपण तीच संज्ञा वापरतो:
 ``प्रतिमान~$\mModel{M}$ मध्ये !!{formula}~$!A$
 बिंदू~$t$ येथे सत्य ठरते.'' या संबंधाची आगमनाने
@@ -102,34 +102,34 @@
   \begin{enumerate}
   \tagitem{prvFalse}{\indcase{!A}{\lfalse}{$\mSat{M}{\lfalse}[t]$ कधीही नाही}.}{}
   \tagitem{prvTrue}{\indcase{!A}{\ltrue}{$\mSat{M}{\ltrue}[t]$ नेहमी असते}.}{}
-  \item $\mSat{M}{p}[t]$ जर आणि फक्त जर $t \in V(p)$
-  \tagitem{prvNot}{\indcase{!A}{\lnot !B}{$\mSat{M}{\indfrm}[t]$ जर आणि फक्त जर
+  \item $\mSat{M}{p}[t]$ तेव्हा आणि केवळ तेव्हाच $t \in V(p)$
+  \tagitem{prvNot}{\indcase{!A}{\lnot !B}{$\mSat{M}{\indfrm}[t]$ तेव्हा आणि केवळ तेव्हाच
     $\mSat/{M}{!B}[t]$}.}{}
-  \tagitem{prvAnd}{\indcase{!A}{(!B \land !C)}{$\mSat{M}{\indfrm}[t]$ जर आणि फक्त जर
+  \tagitem{prvAnd}{\indcase{!A}{(!B \land !C)}{$\mSat{M}{\indfrm}[t]$ तेव्हा आणि केवळ तेव्हाच
     $\mSat{M}{!B}[t]$ आणि $\mSat{M}{!C}[t]$}.}{}
-  \tagitem{prvOr}{\indcase{!A}{(!B \lor !C)}{$\mSat{M}{\indfrm}[t]$ जर आणि फक्त जर
+  \tagitem{prvOr}{\indcase{!A}{(!B \lor !C)}{$\mSat{M}{\indfrm}[t]$ तेव्हा आणि केवळ तेव्हाच
     $\mSat{M}{!B}[t]$ किंवा $\mSat{M}{!C}[t]$} (किंवा दोन्ही).}{}
-  \tagitem{prvIf}{\indcase{!A}{(!B \lif !C)}{$\mSat{M}{\indfrm}[t]$ जर आणि फक्त जर
+  \tagitem{prvIf}{\indcase{!A}{(!B \lif !C)}{$\mSat{M}{\indfrm}[t]$ तेव्हा आणि केवळ तेव्हाच
     $\mSat/{M}{!B}[t]$ किंवा $\mSat{M}{!C}[t]$}.}{}
-  \tagitem{prvIff}{\indcase{!A}{(!B \liff !C)}{$\mSat{M}{\indfrm}[t]$ जर आणि फक्त जर
-    एकतर $\mSat{M}{!B}[t]$ आणि $\mSat{M}{!C}[t]$ दोन्ही, किंवा
-    $\mSat{M}{!B}[t]$ आणि $\mSat{M}{!C}[t]$ दोन्ही नाहीत}.}{}
+  \tagitem{prvIff}{\indcase{!A}{(!B \liff !C)}{$\mSat{M}{\indfrm}[t]$ तेव्हा आणि केवळ तेव्हाच
+    एकतर $\mSat{M}{!B}[t]$ आणि $\mSat{M}{!C}[t]$ ही दोन्ही विधाने सत्य असतात, किंवा
+    $\mSat{M}{!B}[t]$ आणि $\mSat{M}{!C}[t]$ ही दोन्ही विधाने असत्य असतात}.}{}
   \item\ollabel{defn:sub:mmodels-p}
-    \indcase{!A}{\Ptemp  !B}{$\mSat{M}{\indfrm}[t]$ जर आणि फक्त जर
+    \indcase{!A}{\Ptemp  !B}{$\mSat{M}{\indfrm}[t]$ तेव्हा आणि केवळ तेव्हाच
     असा एखादा $t' \in T$ असेल की $t' \prec t$ आणि $\mSat{M}{!B}[t']$}
 \item\ollabel{defn:sub:mmodels-h}
-    \indcase{!A}{\Htemp  !B}{$\mSat{M}{\indfrm}[t]$ जर आणि फक्त जर
+    \indcase{!A}{\Htemp  !B}{$\mSat{M}{\indfrm}[t]$ तेव्हा आणि केवळ तेव्हाच
     $t' \prec t$ असलेल्या प्रत्येक $t' \in T$ साठी $\mSat{M}{!B}[t']$}
    \item\ollabel{defn:sub:mmodels-f}
-    \indcase{!A}{\Ftemp  !B}{$\mSat{M}{\indfrm}[t]$ जर आणि फक्त जर
+    \indcase{!A}{\Ftemp  !B}{$\mSat{M}{\indfrm}[t]$ तेव्हा आणि केवळ तेव्हाच
     असा एखादा $t' \in T$ असेल की $t \prec t'$ आणि $\mSat{M}{!B}[t']$}
 \item\ollabel{defn:sub:mmodels-g}
-    \indcase{!A}{\Gtemp  !B}{$\mSat{M}{\indfrm}[t]$ जर आणि फक्त जर
+    \indcase{!A}{\Gtemp  !B}{$\mSat{M}{\indfrm}[t]$ तेव्हा आणि केवळ तेव्हाच
     $t \prec t'$ असलेल्या प्रत्येक $t' \in T$ साठी $\mSat{M}{!B}[t']$}
   \end{enumerate}
 \end{defn}
 
-अर्थनिर्धारणावरून $\Ptemp$ आणि~$\Htemp$ हे
+चिन्हार्थमीमांसेवरून $\Ptemp$ आणि~$\Htemp$ हे
 परस्पर द्वैती संकारक आहेत, तसेच $\Ftemp$ आणि
 $\Gtemp$ हेही. म्हणून $\Htemp  !A$ ची व्याख्या
 $\lnot \Ptemp \lnot !A$ अशी करता येईल; $\Gtemp$

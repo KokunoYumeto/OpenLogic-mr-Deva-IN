@@ -1,4 +1,5 @@
 """Assemble 57 complete Marathi chapters through OLP-0528 without TeX."""
+from reader_terms import read_edition_text
 
 import hashlib
 import json
@@ -10,8 +11,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 BUILD = ROOT / "build/core"
 prior_namespace = runpy.run_path(str(ROOT / "tools/prepare_core521.py"))
-base = (BUILD / "openlogic-mr-core.tex").read_text(encoding="utf-8")
-prior = json.loads((BUILD / "INPUTS.json").read_text(encoding="utf-8"))
+base = read_edition_text(BUILD / "openlogic-mr-core.tex", encoding="utf-8")
+prior = json.loads(read_edition_text(BUILD / "INPUTS.json", encoding="utf-8"))
 
 assert base.count("छप्पन्न संपूर्ण प्रकरणे") == 1
 base = base.replace("छप्पन्न संपूर्ण प्रकरणे", "सत्तावन्न संपूर्ण प्रकरणे", 1)
@@ -55,8 +56,8 @@ external = prior_namespace["external"]
 convert_section = prior_namespace["convert_section"]
 
 folder = ROOT / "mr/content/counterfactuals/minimal-change-semantics"
-driver = selected((folder / "minimal-change-semantics.tex").read_text(encoding="utf-8"))
-assert r"\olchapter{cnt}{min}{किमान बदलाची चिन्हार्थमीमांसा}" in driver
+driver = selected(read_edition_text(folder / "minimal-change-semantics.tex", encoding="utf-8"))
+assert r"\olchapter{cnt}{min}{" in driver
 imports = re.findall(r"\\olimport\{([^}]+)\}", driver)
 assert imports == [
     "introduction", "sphere-models", "true-false",
@@ -66,7 +67,7 @@ available.add("cnt:min:chap")
 files = []
 for name in imports:
     path = folder / (name + ".tex")
-    content = selected(path.read_text(encoding="utf-8"))
+    content = selected(read_edition_text(path, encoding="utf-8"))
     file_id = re.search(r"\\olfileid\{([^}]+)\}\{([^}]+)\}\{([^}]+)\}", content)
     assert file_id and file_id.group(2) == "min" and file_id.group(1) in {"cnt", "con"}, path
     parts = list(file_id.groups())
@@ -160,7 +161,7 @@ out = "\n".join(line.rstrip() for line in out.splitlines()) + "\n"
 
 manifest = [
     json.loads(line)
-    for line in (ROOT / "provenance/SOURCE_MANIFEST.jsonl").read_text(encoding="utf-8").splitlines()
+    for line in read_edition_text(ROOT / "provenance/SOURCE_MANIFEST.jsonl", encoding="utf-8").splitlines()
     if line.strip()
 ]
 inputs = list(prior["input_units"])

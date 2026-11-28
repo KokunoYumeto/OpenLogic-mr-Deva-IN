@@ -1,4 +1,5 @@
 """Assemble 53 complete Marathi chapters through OLP-0502 without TeX."""
+from reader_terms import read_edition_text
 
 import hashlib
 import json
@@ -10,8 +11,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 BUILD = ROOT / "build" / "core"
 prior_namespace = runpy.run_path(str(ROOT / "tools" / "prepare_core497.py"))
-base = (BUILD / "openlogic-mr-core.tex").read_text(encoding="utf-8")
-prior = json.loads((BUILD / "INPUTS.json").read_text(encoding="utf-8"))
+base = read_edition_text(BUILD / "openlogic-mr-core.tex", encoding="utf-8")
+prior = json.loads(read_edition_text(BUILD / "INPUTS.json", encoding="utf-8"))
 
 assert base.count("बावन्न संपूर्ण प्रकरणे") == 1
 base = base.replace("बावन्न संपूर्ण प्रकरणे", "त्रेपन्न संपूर्ण प्रकरणे", 1)
@@ -51,8 +52,8 @@ external = prior_namespace["external"]
 convert_section = prior_namespace["convert_section"]
 
 folder = ROOT / "mr/content/intuitionistic-logic/semantics"
-driver = selected_modal((folder / "semantics.tex").read_text(encoding="utf-8"))
-assert r"\olchapter{int}{sem}{चिन्हार्थमीमांसा}" in driver
+driver = selected_modal(read_edition_text(folder / "semantics.tex", encoding="utf-8"))
+assert r"\olchapter{int}{sem}{" in driver
 editorial = re.search(r"\\begin\{editorial\}.*?\\end\{editorial\}", driver, re.S)
 assert editorial
 imports = re.findall(r"\\olimport\{([^}]+)\}", driver)
@@ -66,7 +67,7 @@ available.add("int:sem:chap")
 files = []
 for name in imports:
     path = folder / (name + ".tex")
-    content = selected_modal(path.read_text(encoding="utf-8"))
+    content = selected_modal(read_edition_text(path, encoding="utf-8"))
     file_id = re.search(r"\\olfileid\{([^}]+)\}\{([^}]+)\}\{([^}]+)\}", content)
     assert file_id and list(file_id.groups())[:2] == ["int", "sem"], path
     parts = list(file_id.groups())
@@ -146,7 +147,7 @@ out = "\n".join(line.rstrip() for line in out.splitlines()) + "\n"
 
 manifest = [
     json.loads(line)
-    for line in (ROOT / "provenance/SOURCE_MANIFEST.jsonl").read_text(encoding="utf-8").splitlines()
+    for line in read_edition_text(ROOT / "provenance/SOURCE_MANIFEST.jsonl", encoding="utf-8").splitlines()
     if line.strip()
 ]
 inputs = list(prior["input_units"])

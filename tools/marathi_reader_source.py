@@ -3,6 +3,7 @@
 import re
 from functools import lru_cache
 from pathlib import Path
+from reader_terms import read_edition_text
 
 from complete_reader_layout import project_complete_reader_layout
 from complete_reader_context_layout import project_complete_context_layout
@@ -61,4 +62,4 @@ def project_locale(text):
 
 def read_source(path):
     """Read projected text while leaving the source bytes available for receipts."""
-    return project_locale(path.read_text(encoding="utf-8"))
+    return project_locale(read_edition_text(path, encoding="utf-8"))

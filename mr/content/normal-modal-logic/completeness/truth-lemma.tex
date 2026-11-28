@@ -1,7 +1,7 @@
 % Part: normal-modal-logic
 % Chapter: completeness
 % Section: truth-lemma
-%READERNOTE{SOL6-A167: Truth lemma मधील accessibility bridge आणि विगमन गृहीतक. Diamond च्या forward case मध्ये Box-inverse containment वरून Diamond-image containment मिळवण्यासाठी box-iff-diamond lemma आवश्यक आहे; जुन्या prop-diamond reference ने ती containment थेट मिळत नाही. योग्य lemma दाखवला. Reverse case मध्ये B चे membership आणि Diamond satisfaction यांच्या मध्ये induction hypothesis चे B satisfaction पाऊल जोडले. Theorem मध्ये consistent normal Sigma व Delta in W scope स्पष्ट केला; सर्व Boolean व Box cases आणि prior probAnd repair जपले.}
+%READERNOTE{SOL6-A167:}
 
 \documentclass[../../../include/open-logic-section]{subfiles}
 
@@ -11,19 +11,18 @@
 
 \olsection{सत्यता पूर्वप्रमेय}
 
-कॅनॉनिकल प्रतिमान~$\mModel{M^\Sigma}$ ची व्याख्या
-अशी केली आहे की $\mSat{M^\Sigma}{!A}[\Delta]$
+कॅनॉनिकल प्रतिमान~$\mModel{M^\Sigma}$ असे परिभाषित केले आहे की $\mSat{M^\Sigma}{!A}[\Delta]$
 असेल तेव्हा आणि तेव्हाच $!A \in \Delta$.
 !!{propositional
 variable}s साठी
 $V^\Sigma$ ची व्याख्याच हे थेट दाखवते.
 मात्र ही समतुल्यता सर्व !!{formula}s साठी
-खरी आहे याची पडताळणी करावी लागेल.
+लागू होते याची पडताळणी करणे आवश्यक आहे.
 हे आपण विगमनाने करू. विगमन-पायरीत
-विधानीय कारक असलेल्या !!{formula}s साठी
+विधानीय संकारक असलेल्या !!{formula}s साठी
 समतुल्यता सिद्ध करावी लागते (येथे
 \olref[ccs]{prop:ccs-properties} वापरतो),
-तसेच मोडल कारक असलेल्या सूत्रांसाठीही
+तसेच मोडल संकारक असलेल्या सूत्रांसाठीही
 (येथे \olref[mod]{sec} मधील निष्कर्ष वापरतो).
 
 \begin{prop}[सत्यता पूर्वप्रमेय]

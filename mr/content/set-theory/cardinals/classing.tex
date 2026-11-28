@@ -29,7 +29,7 @@ $n \in \omega$ असेल, तर $n$ हा संचांक आहे.
 \begin{thm}\ollabel{generalinfinitycharacter}कोणत्याही संच $A$ साठी पुढील विधाने समतुल्य आहेत:
 \begin{enumerate}
   \item\ollabel{card:notinomega} $\card{A} \notin \omega$; म्हणजे
-  $A$ सांत नाही;
+  $A$ कोणत्याही नैसर्गिक संख्येशी तुल्यबल नाही;
   \item\ollabel{card:omegaplus} $\omega \leq \card{A}$;
   \item\ollabel{card:infinite} $A$ डेडेकिंड-अनंत आहे.
 \end{enumerate}
@@ -65,7 +65,7 @@ $\omega$ हा संचांक आहे: कारण $\omega$ डेडे
 
 \begin{proof}
 $\alpha$ ही अनंत उत्तरवर्ती क्रमसूचक संख्या असू द्या; म्हणजे काही $\beta$ साठी $\alpha = \beta
-\ordplus 1$. पूर्ववर्ती सांत असती तर दिलेली उत्तरवर्ती सुद्धा सांत असती; म्हणून $\beta$ अनंत आहे (\olref{finitecardisoequal} मधील सांत प्रकरण लक्षात घ्या). त्यामुळे \olref[ord-arithmetic][using-addition]{ordinfinitycharacter} नुसार $\cardeq{\beta}{\beta \ordplus 1}$. आता
+\ordplus 1$. पूर्ववर्ती सांत असती तर दिलेली उत्तरवर्ती सुद्धा सांत असती; म्हणून $\beta$ अनंत आहे (\olref[z][infinity-again]{defnomega} मधील उत्तरवर्ती संख्येबाबतची संवृतता लक्षात घ्या). त्यामुळे \olref[ord-arithmetic][using-addition]{ordinfinitycharacter} नुसार $\cardeq{\beta}{\beta \ordplus 1}$. आता
 \olref[cardinals][cardsasords]{lem:CardinalsBehaveRight} नुसार
 $\card{\beta} = \card{\beta\ordplus 1} = \card{\alpha}$; म्हणून
 $\alpha \neq \card{\alpha}$.
@@ -131,12 +131,12 @@ $\cardfont{a} < \card{\Pow{\cardfont{a}}}$ मिळते.
 \end{thm}
 
 \begin{proof}
-विसंगतीने सिद्ध करण्यासाठी $C = \Setabs{\cardfont{a}}{\cardfont{a} \text{
+व्याघात मिळवण्यासाठी $C = \Setabs{\cardfont{a}}{\cardfont{a} \text{
 संचांक आहे}}$ असे समजा. आता \olref{unioncardinalscardinal} नुसार $\bigcup C$ हा संचांक आहे; म्हणून \olref{lem:NoLargestCardinal} नुसार $\cardfont{b} > \bigcup C$ असा संचांक आहे. व्याख्येनुसार
 $\cardfont{b} \in C$; म्हणून $\cardfont{b} \subseteq \bigcup{C}$ आणि त्यामुळे
-$\cardfont{b} \leq \bigcup C$; ही विसंगती आहे.
+$\cardfont{b} \leq \bigcup C$; हा व्याघात आहे.
 \end{proof}
 
-याची रसेलचा विरोधाभास आणि बुराली-फॉर्ती निष्कर्ष या दोन्हींशी तुलना करा.
+याची रसेलची विरोधापत्ती आणि बुराली-फॉर्ती निष्कर्ष या दोन्हींशी तुलना करा.
 
 \end{document}

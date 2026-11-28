@@ -11,7 +11,7 @@
 \olsection{अभिजात तर्कशास्त्र~$\LogCL$ ची उपतर्कशास्त्रे म्हणून बहुमूल्य तर्कशास्त्रे}
 
 नेहमीची बहुमूल्य तर्कशास्त्रे अशा मॅट्रिक्सांनी परिभाषित होतात की
-$\{\True, \False\}$ मधील आदानांवर त्यांच्या सत्यता-फलनांची मूल्ये
+$\{\True, \False\}$ मधील फलसाधकांवर त्यांच्या सत्यता-फलनांची मूल्ये
 अभिजात सत्यता-फलनांशी जुळतात. नेमके म्हणजे, या तर्कशास्त्रांत
 $x \in \{\True, \False\}$ असल्यास $\tf{\lnot}[\Log L](x) =
 \tf{\lnot}[\LogCL](x)$; आणि $\star$ हे $\land$, $\lor$,
@@ -19,7 +19,7 @@ $\lif$ यांपैकी कोणतेही असेल व $x, y \in \{
 असतील, तर $\tf{\star}[\Log L](x,y) =
 \tf{\star}[\LogCL](x,y)$. दुसऱ्या शब्दांत,
 $\lnot$, $\land$, $\lor$, $\lif$ यांची सत्यता-फलने
-$\{\True,\False\}$ वर मर्यादित केली असता ती नेमकी
+$\{\True,\False\}$ वर त्यांचे मर्यादन केले असता ती नेमकी
 अभिजात सत्यता-फलनेच असतात.
 
 \begin{prop}\ollabel{prop:mvl-cl}
@@ -36,9 +36,9 @@ $\{\True,\False\}$ वर मर्यादित केली असता त
     जेव्हा $x, y \in \{\True, \False\}$.
   \end{enumerate}
   मग $V$ मध्ये जाणाऱ्या कोणत्याही सत्य-मूल्यांकन~$\pAssign v$
-  साठी, प्रत्येक विधानीय चलाबाबत $\pAssign
+  साठी, प्रत्येक विधानीय चरासाठी $\pAssign
   v(p) \in \{\True,\False\}$ असल्यास,
-  या चार संयोजकांनी आणि विधानीय चलांनीच बनलेल्या प्रत्येक
+  या चार संयोजकांनी आणि विधानीय चरांनीच बनलेल्या प्रत्येक
   सूत्रासाठी $\pValue v[\Log L](!A) = \pValue
   v[\LogCL](!A)$.
 \end{prop}
@@ -49,7 +49,7 @@ $\{\True,\False\}$ वर मर्यादित केली असता त
   \item $!A \ident p$ हे आण्विक असेल, तर
   $\pValue v[\Log L](!A) = \pAssign v(p) = \pValue
   v[\LogCL](!A)$.
-  \item $!A \ident \lnot B$ असेल, तर
+  \item $!A \ident \lnot !B$ असेल, तर
   \begin{align*}
     \pValue v[\Log L](!A) & = \tf{\lnot}[\Log L](\pValue v[\Log L](!B)) & &\text{\olref[val]{defn:pValue} नुसार}\\
     & = \tf{\lnot}[\Log L](\pValue v[\LogCL](!B)) && \text{विगमन-गृहीतकानुसार}\\
@@ -84,7 +84,7 @@ $!A \ident (!B \lor !C)$ आणि $!A \ident (!B \lif !C)$
 \end{cor}
 
 \begin{proof}
-  व्यत्यय-विधान सिद्ध करू. $\Gamma \Entails/[\LogCL] !B$
+  प्रतिपरिवर्तनाने सिद्ध करू. $\Gamma \Entails/[\LogCL] !B$
   असे समजा. मग असे !!{valuation}~$\pAssign v\colon \PVar \to
   \{\True, \False\}$ अस्तित्वात असते की सर्व
   $!A \in \Gamma$ साठी $\pValue v[\LogCL](!A) = \True$

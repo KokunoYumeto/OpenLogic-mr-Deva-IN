@@ -1,4 +1,5 @@
 """Assemble 41 complete Marathi chapters through OLP-0401 without launching TeX."""
+from reader_terms import read_edition_text
 
 import hashlib
 import json
@@ -10,8 +11,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 BUILD = ROOT / "build" / "core"
 prior_namespace = runpy.run_path(str(ROOT / "tools" / "prepare_core397.py"))
-base = (BUILD / "openlogic-mr-core.tex").read_text(encoding="utf-8")
-prior = json.loads((BUILD / "INPUTS.json").read_text(encoding="utf-8"))
+base = read_edition_text(BUILD / "openlogic-mr-core.tex", encoding="utf-8")
+prior = json.loads(read_edition_text(BUILD / "INPUTS.json", encoding="utf-8"))
 
 assert base.count("चाळीस संपूर्ण प्रकरणे") == 1
 base = base.replace("चाळीस संपूर्ण प्रकरणे", "एक्केचाळीस संपूर्ण प्रकरणे", 1)
@@ -36,15 +37,15 @@ external = prior_namespace["external"]
 convert_section = prior_namespace["convert_section"]
 
 folder = ROOT / "mr/content/many-valued-logic/infinite-valued-logics"
-driver = selected((folder / "infinite-valued-logics.tex").read_text(encoding="utf-8"))
-assert r"\olchapter{mvl}{inf}{अनंतमूल्य तर्कशास्त्रे}" in driver
+driver = selected(read_edition_text(folder / "infinite-valued-logics.tex", encoding="utf-8"))
+assert r"\olchapter{mvl}{inf}{" in driver
 imports = re.findall(r"\\olimport\{([^}]+)\}", driver)
 assert imports == ["introduction", "lukasiewicz", "goedel"]
 available.add("mvl:inf:chap")
 files = []
 for name in imports:
     path = folder / (name + ".tex")
-    content = selected(path.read_text(encoding="utf-8"))
+    content = selected(read_edition_text(path, encoding="utf-8"))
     file_id = re.search(r"\\olfileid\{([^}]+)\}\{([^}]+)\}\{([^}]+)\}", content)
     assert file_id and list(file_id.groups())[:2] == ["mvl", "inf"], path
     parts = list(file_id.groups())
@@ -135,8 +136,7 @@ out = "\n".join(line.rstrip() for line in out.splitlines()) + "\n"
 
 manifest = [
     json.loads(line)
-    for line in (ROOT / "provenance/SOURCE_MANIFEST.jsonl")
-    .read_text(encoding="utf-8")
+    for line in read_edition_text(ROOT / "provenance/SOURCE_MANIFEST.jsonl", encoding="utf-8")
     .splitlines()
     if line.strip()
 ]

@@ -1,4 +1,5 @@
 """Assemble 67 complete Marathi chapters through OLP-0612 without TeX."""
+from reader_terms import read_edition_text
 import hashlib
 import json
 import re
@@ -12,8 +13,8 @@ ROOT = Path(__file__).resolve().parents[1]
 BUILD = ROOT / "build/core"
 with redirect_stdout(StringIO()):
     ns = runpy.run_path(str(ROOT / "tools/prepare_core600.py"))
-base = (BUILD / "openlogic-mr-core.tex").read_text(encoding="utf-8")
-prior = json.loads((BUILD / "INPUTS.json").read_text(encoding="utf-8"))
+base = read_edition_text(BUILD / "openlogic-mr-core.tex", encoding="utf-8")
+prior = json.loads(read_edition_text(BUILD / "INPUTS.json", encoding="utf-8"))
 assert base.count("सहासष्ट संपूर्ण प्रकरणे") == 1
 base = base.replace("सहासष्ट संपूर्ण प्रकरणे", "सदुसष्ट संपूर्ण प्रकरणे", 1)
 old = "OLP-0004 ते OLP-0600, एकूण 597 स्रोत-एकके आणि 517 वाचक-विभाग. उर्वरित 125"
@@ -36,17 +37,17 @@ ns["bibliographic_names"].update({
     "Cheng2004": ("चेंग", "2004"),
 })
 folder = ROOT / "mr/content/methods/proofs"
-part_driver = selected((ROOT / "mr/content/methods/methods.tex").read_text(encoding="utf-8"))
+part_driver = selected(read_edition_text(ROOT / "mr/content/methods/methods.tex", encoding="utf-8"))
 editorial = re.search(r"\\begin\{editorial\}.*?\\end\{editorial\}", part_driver, re.S)
 assert editorial
-driver = selected((folder / "proofs.tex").read_text(encoding="utf-8"))
+driver = selected(read_edition_text(folder / "proofs.tex", encoding="utf-8"))
 imports = re.findall(r"\\olimport\{([^}]+)\}", driver)
 assert imports == ["introduction", "starting-proofs", "using-definitions", "inference-patterns",
                    "example-1", "example-2", "proof-by-contradiction", "reading-proofs", "cant-do-it", "resources"]
 available.update({"mth:part", "mth:prf:chap"})
 files = []
 for name in imports:
-    raw = selected((folder / (name + ".tex")).read_text(encoding="utf-8"))
+    raw = selected(read_edition_text(folder / (name + ".tex"), encoding="utf-8"))
     match = re.search(r"\\olfileid\{([^}]+)\}\{([^}]+)\}\{([^}]+)\}", raw)
     assert match and match.group(1) == "mth" and match.group(2) == "prf", name
     parts = list(match.groups())
@@ -98,8 +99,7 @@ editorial_notes = (
     "वापरला आहे. शोषणाच्या विस्तृत सिद्धतेत पहिला समावेशन-निष्कर्ष दोनदा दिला होता; "
     "दुसरा निष्कर्ष उलट समावेशनाने बदलला आहे. दोन उदाहरणांतील न जुळणारे कंस दुरुस्त केले आहेत.\n"
 )
-manifest = [json.loads(line) for line in (ROOT / "provenance/SOURCE_MANIFEST.jsonl")
-            .read_text(encoding="utf-8").splitlines() if line.strip()]
+manifest = [json.loads(line) for line in read_edition_text(ROOT / "provenance/SOURCE_MANIFEST.jsonl", encoding="utf-8").splitlines() if line.strip()]
 inputs = list(prior["input_units"])
 for row in manifest[600:612]:
     path = ROOT / "mr" / row["source_path"]

@@ -1,0 +1,139 @@
+unit	what was missing	English	restored text
+OLP-0024	Restore current English nonempty-domain formula in the proposition, replacing a bare Latin set name.	If f:A→B is injective and $A \neq \emptyset$, then there is a left inverse.	$A \neq \emptyset$ असेल आणि $f\colon A \to B$ हे !!{injective} असेल,
+OLP-0024	Restore the same current English nonempty-domain formula at the start of the proof.	Suppose that f:A→B is injective and $A \neq \emptyset$.	$A \neq \emptyset$ आणि $f\colon A \to B$ हे !!{injective} आहे असे समजा.
+OLP-0124	Supply the assignment-wise QR induction argument and retain the original closed-sentence proof explicitly as its special case; no original reasoning or reference is omitted.	The QR proof assumes without justification that Gamma,C,B(c),forall x B(x) are all sentences.	"\iftag{FOL}{संख्यापक नियमासाठी प्रथम मुक्त चरे असू शकणाऱ्या सूत्रांचे सर्वसाधारण प्रकरण पाहू.
+शेवटच्या पायरीचे रूप $!C \lif \lforall[x][!B(x)]$ आणि तिचा आधार $!C \lif !B(c)$ असू द्या.
+नियमाच्या अटीनुसार $c$ हे $\Gamma$, $!C$ आणि $!B(x)$ मध्ये येत नाही.
+$\Gamma$ आणि $!C$ यांची पूर्ति करणारी संरचना~$\Struct{M}$ आणि चर-विन्यास~$s$ निश्चित करा.
+कोणताही $d \in \Domain{M}$ घ्या आणि $\Struct{M'}$ ही केवळ $\Assign{c}{M'} = d$
+या बाबतीत $\Struct{M}$ हून वेगळी असू द्या. \olref[syn][ext]{prop:extensionality} नुसार
+$\Struct{M'}$ आणि $s$ हीदेखील $\Gamma$ व $!C$ यांची पूर्ति करतात.
+म्हणून अधिक प्रबळ विगमन गृहीतकाने $\Sat{M'}{!B(c)}[s]$.
+$s'(x)=d$ असलेला $\varAssign{s'}{s}{x}$ घ्या. पदप्रतिस्थापनाच्या
+\olref[syn][ext]{prop:ext-formulas} नुसार $\Sat{M'}{!B(x)}[s']$.
+$c$ हे $!B(x)$ मध्ये नसल्यामुळे \olref[syn][ext]{prop:extensionality} नुसार
+$\Sat{M}{!B(x)}[s']$. $d$ स्वेच्छ असल्यामुळे $\Sat{M}{\lforall[x][!B(x)]}[s]$.
+यावरून संख्यापक नियम अधिक प्रबळ विगमन दावाही जतन करतो.
+
+याच युक्तिवादाचे सर्व संबंधित सूत्रे वाक्ये असलेले विशेष प्रकरण पुढीलप्रमाणे मांडता येते.
+आता शेवटची पायरी \QR ने समर्थित आहे असे समजा."
+OLP-0136	The source direct proof omits the equality quotient case, although its theorem includes languages with identity; add the finite-satisfiability version without appealing to derivability or completeness.	Construct the term model as in defn:termmodel; the proof of the Truth Lemma goes through (identity case omitted).	"%READERNOTE{OLCOM-006:}
+\iftag{FOL}{जर मूळ संचात एकरूपतेचे चिन्ह असेल, तर बंद पदांच्या जागी त्यांचे सममूल्यता-वर्ग घ्यावे लागतात,
+जसे \olref[ide]{defn:term-model-factor} मध्ये केले आहे. बंद पदांसाठी
+$t \approx u$ तेव्हा आणि केवळ तेव्हाच, जेव्हा $\eq[t][u] \in \Gamma^*$,
+अशी व्याख्या करा. संपूर्णता आणि सांत पूर्ततायोग्यता यांवरून हा संबंध परावर्ती,
+सममित आणि संक्रमक असतो; फलनचिन्हे व विधेयचिन्हेही या संबंधाशी सुसंगत असतात.
+कारण यांपैकी कोणताही गुणधर्म मोडल्यास संबंधित मोजकी एकरूपता-वाक्ये आणि आवश्यक
+नकरण मिळून अपूर्ततायोग्य सांत उपसंच तयार होईल. म्हणून सममूल्यता-वर्गांचे
+प्रतिमान सुपरिभाषित आहे. त्यात \olref[ide]{lem:truth} ची सिद्धता पुन्हा लागू होते:
+विधानीय आणि संख्यापक टप्प्यांसाठी वर दिलेल्या सांत पूर्ततायोग्यतेच्या आवृत्त्या
+वापरा, आणि आण्विक एकरूपता-टप्प्यासाठी सममूल्यता-वर्गांची व्याख्या वापरा.
+अशा प्रकारे एकरूपता असतानाही मूळ संचाची पूर्ति करणारे प्रतिमान मिळते.}{}
+\end{proof}"
+OLP-0157	Restore the omitted source editorial TODO comment, inert in the reader PDF.	% add examples!	"
+% add examples!
+
+\end{document}"
+OLP-0710	Restore the complete omitted English caption claim as an explicitly attributed source note; preserve the actual source names and identify the unresolved definition gap.	mG1m is mG1i without axioms bottom, Gamma Sequent Delta.	"\end{table}
+\footnotetext{मूळ इंग्रजी मथळ्यात “\Log{mG1m} म्हणजे
+\Log{mG1i} मधील $\lfalse, \Gamma \Sequent \Delta$ ही स्वयंसिद्धके
+वगळून मिळणारी पद्धत” अशी अतिरिक्त नोंद आहे. मात्र या दोन पद्धतींची
+व्याख्या दिलेली नाही; येथे दिलेला तक्ता \Log{mG3i} चा आहे. त्यामुळे
+या नोंदीवरून एखाद्या लघुतम पद्धतीची व्याख्या गृहीत धरलेली नाही.}
+"
+OLP-0702	ENNEW-PT-WEAKENING-DISPLAY: emit and clear the complete standalone proof tree. Local bussproofs Axiom/UnaryInf store boxes; DisplayProof prints them and resets the stack. Without it the worked example is absent and the following tree inherits an extra stack item.	The standalone two-weakening derivation immediately following “as follows”.	"\UnaryInf$!D, !C \fCenter !E, !C$
+\DisplayProof
+\]"
+OLP-0713	Restore the source reference in the direction it actually proves, preserving its bibliographic/cross-reference content.	If R was LeftR land or RightR lor, apply prop:lor-G3-adm (wrongly cited in the G1-to-G3 direction).	"आवृत्त्या \Log{G1c} मध्ये पुढीलप्रमाणे व्युत्पाद्य आहेत
+  (\olref[adm]{prop:lor-G3-adm} हाही पहा):"
+OLP-0655	Carry the supplied EN-B-139 correction: the existential reduction case was entirely absent from the displayed proof.	A ≡ exists x B(x). Dual to the previous case: invert pi_2, mark existential occurrences in pi_1 and replace marked RightR exists steps by lower-rank B(t) cuts.	"अनुज्ञेयता वापरली आहे.
+
+  \item $!A \ident \lexists[x][!B(x)]$. हा मागील प्रसंगाचा
+  द्वैती प्रसंग आहे. \olref{lem:inv-G3c-cut} हे $\pi_2$ ला
+  लावा. $\pi_1$ मधील $\lexists[x][!B(x)]$ च्या, कट-सूत्राच्या
+  आस्थितीपर्यंत पोहोचणाऱ्या आस्थितींना खुणा करा. आधारविधानात
+  खुणेचे $!B(t)$ असलेली \RightR{\lexists} अनुमाने $!B(t)$
+  वरील कटांनी बदला. मागील प्रसंगाप्रमाणे ताज्या स्थिरांकांची
+  अट, सुरक्षित आदेशन आणि दोन्ही शाखांतील संदर्भ यांची काळजी
+  घ्या; शेवटी आवश्यक आकुंचन करा. नव्या कटांची कोटी कमी असते.
+\end{enumerate}"
+OLP-0221	Restore the original valid inclusive-index helper after rejecting the class-c false-positive off-by-one repair.	g_f(s,k)=f((s)_0) concat ... concat f((s)_k)	"$g_f(s, k) = f((s)_0) \concat
+  \dots \concat f((s)_k)$"
+OLP-0221	Restore the original inclusive-index base. Out-of-range element is defined as 0 and ISubtrees(0) is empty, so the specialized call remains correct.	g(s,0)=f((s)_0)	g(s, 0) & = f((s)_0)
+OLP-0221	Restore the original inclusive-index successor step, which matches the definition of g_f.	g(s,k+1)=g(s,k) concat f((s)_(k+1))	g(s, k+1) & = g(s, k) \concat f((s)_{k+1})
+OLP-0226	Restore the source conditional branch. The supplied class-c verdict correctly treats it as vacuous, not false; the existing explanation makes that scope clear.	h(e,x)=0 ... also when e is not the index of a partial recursive function at all	$\cfind{e}(x) \fundefined$ असेल तेव्हा $h(e, x) = 0$; तसेच~$e$ हा कोणत्याही आंशिक पुनरावर्ती फलनाचा निर्देशांक नसेल, तरी $h(e,x)=0$, हे लक्षात घ्या. मात्र प्रमाण रूपातील सूत्राने प्रत्येक~$e$ साठी आंशिक पुनरावर्ती फलन मिळते; म्हणून ही अतिरिक्त अट येथे उद्भवत नाही.
+OLP-0226	Restore the complete disjunction from the source; its impossible disjunct does not make the equivalence false.	d(y) is defined iff cfind_y(y) is undefined or y is not the index of a partial recursive function	  \fundefined$ किंवा $y$ हा कोणत्याही आंशिक पुनरावर्ती फलनाचा निर्देशांक नाही. प्रत्येक $y$ निर्देशांक असल्यामुळे दुसरी अट येथे उद्भवत नाही.
+OLP-0226	Restore both branches of the original reductio while identifying the already excluded branch.	If h(e_d,e_d)=0 then either e_d is not an index, or it is and cfind_(e_d)(e_d) is undefined.	"\item $h(e_d, e_d) = 0$ असेल, तर एकतर $e_d$ हा कोणत्याही आंशिक पुनरावर्ती फलनाचा निर्देशांक नाही, किंवा तो निर्देशांक आहे आणि
+  $\cfind{e_d}(e_d) \fundefined$. पहिला पर्याय येथे उद्भवत नाही. पण पुन्हा"
+OLP-0254	Restore the source location; SOL6-A037 removed it for lack of verification, but Copeland and Sommaruga, The Stored-Program Universal Computer, section 2 at note 55, explicitly confirms the Z3 was built there. See HISTORY_SOURCES.json HIST-003.	by the German Konrad Zuse in his parent's living room	झुसे यांनी बर्लिनमधील आपल्या आईवडिलांच्या घराच्या दिवाणखान्यात)
+OLP-0254	Restore the English first-British-general-purpose comparison while retaining the substantiated experimental character. Experimental/test-bed use does not imply lack of general programmability.	the first British general purpose computer---the Manchester Small-Scale Experimental Machine---was built in Manchester (1948)	"ब्रिटनमधील पहिला सर्वसाधारण वापराचा प्रायोगिक
+संगणक---Manchester Small-Scale Experimental Machine---मँचेस्टर येथे बारा"
+OLP-0647	OLINC328 retracted after inspecting actual lexists macro: optional-argument closure adds no printed delimiter; explicit parentheses correctly include every conjunct. Restore source row-break grouping.	"\begin{multline*}
+  \lexists[z_0\dots][\lexists[z_{k-1}][(!A_{g_0}(x_0,\dots,x_{l-1},z_0) \land
+  \dots \land !A_{g_{k-1}}(x_0,\dots,x_{l-1},z_{k-1}) \land]]\\
+  !A_f(z_0,\dots,z_{k-1},y)).
+\end{multline*}"	"\begin{multline*}
+  \lexists[z_0\dots][\lexists[z_{k-1}][(!A_{g_0}(x_0,\dots,x_{l-1},z_0) \land
+  \dots \land !A_{g_{k-1}}(x_0,\dots,x_{l-1},z_{k-1}) \land]]\\
+  !A_f(z_0,\dots,z_{k-1},y)).
+\end{multline*}"
+OLP-0300	OLINC042: restore valid source shorthand. Actual bexists macro emits its second argument immediately followed by remaining tokens, with no closing scope delimiter; full A(x) remains in printed body.	$\lnot \bexists{x<t}!A(x)$	$\lnot \bexists{x<t}!A(x)$
+OLP-0300	OLINC043: restore mathematically equivalent source existential notation; lexists without optional arguments prints ∃ followed by x and A(x). No source error justifies protected notation normalization.	$\lexists{x}!A(x)$ is true in N	$\lexists{x}!A(x)$ हे $\Struct{N}$ मध्ये
+OLP-0350	इंग्रजीतील वैध पर्याप्त बंदत्व-अटी पुनर्स्थापित केल्या; प्राप्त दुरुस्तीचा स्वतंत्र total-PR/search/forcing मार्ग पूर्ण मराठीत स्पष्ट केला.	By Kleene’s normal form theorem ... suitable compositions and unbounded search; initial functions ... closed under composition, primitive recursion, and unbounded search.	"प्रत्येक आंशिक संगणनक्षम फलन~$f$ हे एखाद्या लॅम्डा पदाने~$F$
+!!{lambda defined} असते, हे दाखवायचे आहे. क्लिनीच्या प्रमाण रूप
+प्रमेयानुसार, प्रत्येक आदिम पुनरावर्ती फलन लॅम्डा पदाने
+!!{lambda defined} असते आणि !!{lambda definable} फलनांचा वर्ग
+योग्य संयोजने व अपरिबद्ध शोध यांच्या अंतर्गत बंद असतो, हे
+दाखवणे पुरेसे आहे. यासाठी आरंभीची फलने !!{lambda definable}
+असतात आणि !!{lambda definable} आंशिक फलनांचा वर्ग संयोजन,
+आदिम पुनरावर्तन व अपरिबद्ध शोध यांच्या अंतर्गत बंद असतो,
+हे दाखवले तरी पुरेसे होईल.
+
+या अटींच्या सिद्धतेत परस्परावलंबन टाळण्यासाठी पुढील मार्ग
+घेऊ. सर्वत्र परिभाषित आदिम पुनरावर्ती फलनांना दर्शवणारी बंद
+पदे बांधू; त्यासाठी आरंभीची फलने, सर्वत्र परिभाषित फलनांचे
+संयोजन आणि आदिम पुनरावर्तन यांच्या पुढील रचना वापरू.
+नंतर सर्वत्र परिभाषित आदिम पुनरावर्ती फलनाचे मूल्य शून्य
+होणारा पहिला आदान शोधणारे अपरिबद्ध लघुतमीकरण करू आणि
+त्यावरून अपेक्षित प्रदान काढू. शोध अपरिभाषित असताना
+प्रदान काढणाऱ्या पदाने तो टाळू नये, यासाठी अंतिम उपयोजनात
+आधी शोध पूर्ण होणे आवश्यक करू. ही रचना लघुतमीकरणाच्या
+विभागात देऊन प्रमेयाची सिद्धता पूर्ण करू. त्यानंतर सर्व
+आंशिक फलनांसाठी बंदत्वाचे निष्कर्ष मिळतील; सरळ पदसंयोजन
+किंवा पुनरावर्तन प्रत्येक अपरिभाषित मूल्य जपते, असे आधीच
+गृहीत धरणार नाही."
+OLP-0379	Restore the valid original factorial self-substitution display after inspecting the actual lambd macro. Macro argument closure does not print a closing delimiter or end lambda scope; the line break and reused bound n are valid. Remove the unnecessary B helper and its mixed-English explanation.	"\begin{align*}
+  \fn{Fac} & \ident \lambd[n][\fn{IsZero}\, n\, \num{1}] \\
+    & \qquad (\fn{Mult}\, n
+  ((\lambd[n][\fn{IsZero} \, n \, \num 1\, (\fn{Mult}\, n\, (\fn{Fac}
+    (\fn{Pred}\, n)))]) (\fn{Pred}\, n)))
+\end{align*}"	"\begin{align*}
+  \fn{Fac} & \ident \lambd[n][\fn{IsZero}\, n\, \num{1}] \\
+    & \qquad (\fn{Mult}\, n
+  ((\lambd[n][\fn{IsZero} \, n \, \num 1\, (\fn{Mult}\, n\, (\fn{Fac}
+    (\fn{Pred}\, n)))]) (\fn{Pred}\, n)))
+\end{align*}
+तरीही उजव्या बाजूस $\fn{Fac}$ हे पद उरते."
+OLP-0588	OLI-0588-PRODUCT-PROOF-OMISSION: add the omitted product sandwich while preserving the existing sum proof.	The displayed proof proves only the sum equality, although the theorem also asserts the product equality.	"\cardfont{a} \cardtimes \cardfont{a}$ मिळते. गुणाकारासाठीही
+$\cardfont{a} \leq \cardfont{a} \cardtimes \cardfont{b} \leq
+\cardfont{a} \cardtimes \cardfont{a} = \cardfont{a}$.
+पहिली असमता मिळवण्यासाठी रिक्त नसलेल्या दुसऱ्या घटकातील एक घटक निश्चित करा;
+दुसरी असमता त्या घटकाचा पहिल्या संचांकात समावेश असल्यामुळे मिळते.
+\end{proof}"
+OLP-0589	OLI-0589-FINITE-BASE-PROOF-CASE: justify the product reduction when a is finite without strengthening the proposition hypotheses.	The last equality cites a theorem requiring both factors infinite, although a may be finite.	"\text{, \olref[simp]{cardplustimesmax} नुसार}
+\end{align*}
+शेवटच्या समतेसाठी, पहिला संचांक सांत असतानाही
+$\cardfont{b} \leq \cardfont{a} \cardtimes \cardfont{b} \leq
+\cardfont{b} \cardtimes \cardfont{b} = \cardfont{b}$ हे लागू होते.
+पहिली असमता शून्येतर पहिल्या संचांकातील एक घटक निश्चित केल्याने मिळते;
+दुसरी समावेशाने मिळते. त्यामुळे उद्धृत प्रमेय फक्त अनंत संचांकांच्या जोडीला लावले आहे.
+\end{proof}"
+OLP-0639	Restore source circle/precision illustration in the corrected input-based continuity argument, preserving the observation that the circle may cross the square boundary.	This is, in effect, to draw a circle with centre p and radius epsilon ... The circle might spill off the edge ... but that doesn’t matter.	"$x_0$ आणि $\epsilon>0$ निश्चित करा. भूमितीय भाषेत,
+$p=h(x_0)$ हे केंद्र आणि $\epsilon$ ही त्रिज्या असलेले
+वर्तुळ काढल्यास त्याच्या आत $x_0$ च्या पुरेशा जवळच्या
+सर्व आदानांच्या प्रतिमा असायला हव्यात. वर्तुळाचा काही भाग
+चौरसाबाहेर गेला तरी अडचण नाही. त्या वर्तुळात एखादे
+जाळी-घर सापडणे एवढेच पुरेसे नाही; आदानांचा शेजार
+आधी निश्चित केलेल्या $x_0$ भोवती असणे आवश्यक आहे.
+ही अट पुढील समसमान त्रुटीच्या अंदाजाने सिद्ध करू.
+$D_n<\epsilon/3$ होईल असा $n$ घ्या."

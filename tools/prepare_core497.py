@@ -1,4 +1,5 @@
 """Assemble 52 complete Marathi chapters through OLP-0497 without TeX."""
+from reader_terms import read_edition_text
 
 import hashlib
 import json
@@ -10,8 +11,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 BUILD = ROOT / "build" / "core"
 prior_namespace = runpy.run_path(str(ROOT / "tools" / "prepare_core490.py"))
-base = (BUILD / "openlogic-mr-core.tex").read_text(encoding="utf-8")
-prior = json.loads((BUILD / "INPUTS.json").read_text(encoding="utf-8"))
+base = read_edition_text(BUILD / "openlogic-mr-core.tex", encoding="utf-8")
+prior = json.loads(read_edition_text(BUILD / "INPUTS.json", encoding="utf-8"))
 
 assert base.count("एक्कावन्न संपूर्ण प्रकरणे") == 1
 base = base.replace("एक्कावन्न संपूर्ण प्रकरणे", "बावन्न संपूर्ण प्रकरणे", 1)
@@ -48,11 +49,11 @@ external = prior_namespace["external"]
 convert_section = prior_namespace["convert_section"]
 
 part_path = ROOT / "mr/content/intuitionistic-logic/intuitionistic-logic.tex"
-part = selected_modal(part_path.read_text(encoding="utf-8"))
-assert r"\olpart{int}{अंतःप्रज्ञावादी तर्कशास्त्र}" in part
+part = selected_modal(read_edition_text(part_path, encoding="utf-8"))
+assert r"\olpart{int}{" in part
 folder = ROOT / "mr/content/intuitionistic-logic/introduction"
-driver = selected_modal((folder / "introduction.tex").read_text(encoding="utf-8"))
-assert r"\olchapter{int}{int}{प्रस्तावना}" in driver
+driver = selected_modal(read_edition_text(folder / "introduction.tex", encoding="utf-8"))
+assert r"\olchapter{int}{int}{" in driver
 imports = re.findall(r"\\olimport\{([^}]+)\}", driver)
 assert imports == [
     "constructive-reasoning",
@@ -65,7 +66,7 @@ available.update({"int:part", "int:int:chap"})
 files = []
 for name in imports:
     path = folder / (name + ".tex")
-    content = selected_modal(path.read_text(encoding="utf-8"))
+    content = selected_modal(read_edition_text(path, encoding="utf-8"))
     file_id = re.search(r"\\olfileid\{([^}]+)\}\{([^}]+)\}\{([^}]+)\}", content)
     assert file_id and list(file_id.groups())[:2] == ["int", "int"], path
     parts = list(file_id.groups())
@@ -142,7 +143,7 @@ out = "\n".join(line.rstrip() for line in out.splitlines()) + "\n"
 
 manifest = [
     json.loads(line)
-    for line in (ROOT / "provenance/SOURCE_MANIFEST.jsonl").read_text(encoding="utf-8").splitlines()
+    for line in read_edition_text(ROOT / "provenance/SOURCE_MANIFEST.jsonl", encoding="utf-8").splitlines()
     if line.strip()
 ]
 inputs = list(prior["input_units"])

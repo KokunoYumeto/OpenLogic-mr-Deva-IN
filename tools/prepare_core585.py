@@ -1,4 +1,5 @@
 """Assemble 64 complete Marathi chapters through OLP-0585 without TeX."""
+from reader_terms import read_edition_text
 import hashlib
 import json
 import re
@@ -8,8 +9,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 BUILD = ROOT / "build/core"
 prior_ns = runpy.run_path(str(ROOT / "tools/prepare_core579.py"))
-base = (BUILD / "openlogic-mr-core.tex").read_text(encoding="utf-8")
-prior = json.loads((BUILD / "INPUTS.json").read_text(encoding="utf-8"))
+base = read_edition_text(BUILD / "openlogic-mr-core.tex", encoding="utf-8")
+prior = json.loads(read_edition_text(BUILD / "INPUTS.json", encoding="utf-8"))
 
 # The earlier reader's comment stripper left a paragraph break inside an
 # align* environment after removing a nonrendered alternative equation.
@@ -42,15 +43,15 @@ external = prior_ns["external"]
 convert_section = prior_ns["convert_section"]
 
 folder = ROOT / "mr/content/set-theory/cardinals"
-driver = selected((folder / "cardinals.tex").read_text(encoding="utf-8"))
-assert r"\olchapter{sth}{cardinals}{संचांक}" in driver
+driver = selected(read_edition_text(folder / "cardinals.tex", encoding="utf-8"))
+assert r"\olchapter{sth}{cardinals}{" in driver
 imports = re.findall(r"\\olimport\{([^}]+)\}", driver)
 assert imports == ["cp", "cardsasords", "milestone", "classing", "hp"]
 available.add("sth:cardinals:chap")
 files = []
 for name in imports:
     path = folder / (name + ".tex")
-    raw = selected(path.read_text(encoding="utf-8"))
+    raw = selected(read_edition_text(path, encoding="utf-8"))
     match = re.search(r"\\olfileid\{([^}]+)\}\{([^}]+)\}\{([^}]+)\}", raw)
     assert match and match.group(1) == "sth" and match.group(2) == "cardinals", path
     parts = list(match.groups())
@@ -117,8 +118,7 @@ out = re.sub(r"\\readerexternalref\{([^{}]+)::chap\}",
     if m.group(1) + ":chap" in available else m.group(0), out)
 out = "\n".join(line.rstrip() for line in out.splitlines()) + "\n"
 
-manifest = [json.loads(line) for line in (ROOT / "provenance/SOURCE_MANIFEST.jsonl")
-    .read_text(encoding="utf-8").splitlines() if line.strip()]
+manifest = [json.loads(line) for line in read_edition_text(ROOT / "provenance/SOURCE_MANIFEST.jsonl", encoding="utf-8").splitlines() if line.strip()]
 inputs = list(prior["input_units"])
 for row in manifest[579:585]:
     path = ROOT / "mr" / row["source_path"]

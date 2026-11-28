@@ -1,10 +1,12 @@
 """Prepare the completed six-chapter reader through OLP-0054 without launching TeX."""
+from reader_terms import read_edition_text
 import hashlib,json,re,subprocess,sys
 from pathlib import Path
 from marathi_reader_source import read_source
+from reader_labels import complete_label_keys
 P=Path(__file__).resolve().parents[1];B=P/'build/core';B.mkdir(parents=True,exist_ok=True)
 subprocess.run([sys.executable,str(P/'tools/prepare_foundations.py')],check=True,capture_output=True)
-base=(P/'build/foundations/openlogic-mr-foundations.tex').read_text(encoding='utf-8')
+base=read_edition_text(P/'build/foundations/openlogic-mr-foundations.tex', encoding='utf-8')
 base=base.replace('संच आणि संबंध','संच, संबंध, फलने, संचांचे आकारमान, अंकगणितीकरण आणि अनंत संच').replace('दोन संपूर्ण प्रकरणे','सहा संपूर्ण प्रकरणे').replace('OLP-0019, एकूण 16 विभाग. उर्वरित 706','OLP-0054, एकूण 51 स्रोत-एकके आणि 45 वाचक-विभाग. उर्वरित 671')
 extra=r'''\newcommand{\dom}[1]{\mathrm{dom}(#1)}
 \newtheorem{cor}[defn]{निष्कर्ष}
@@ -62,6 +64,7 @@ available.update(chapter_label for _,chapter_label,_,_,_ in groups)
 for t in raw:
     m=re.search(r'\\olfileid\{([^}]+)\}\{([^}]+)\}\{([^}]+)\}',t);prefix=':'.join(m.groups());available.add(prefix+':sec')
     available.update(prefix+':'+k for k in re.findall(r'\\ollabel\{([^}]+)\}',t))
+complete_available=complete_label_keys(P)
 absent={'sth:choice::chap','sfr:cardinals:card-sb:sec','sfr:card-arithmetic:card-opps:sec','sth:::part','sth:ord-arithmetic::chap'};decisions=[]
 def conditionals(t):
     while '\\oliflabeldef' in t:
@@ -69,8 +72,8 @@ def conditionals(t):
         for _ in range(3):
             while t[j].isspace():j+=1
             v,j=balanced(t,j);args.append(v)
-        key=args[0];assert key in available|absent,key
-        selected=1 if key in available else 2;decisions.append({'label':key,'branch':'true' if selected==1 else 'false'})
+        key=args[0];assert key in complete_available|absent,key
+        selected=1 if key in complete_available else 2;decisions.append({'label':key,'branch':'true' if selected==1 else 'false','scope':'complete 722-unit edition'})
         t=t[:a]+args[selected]+t[j:]
     return t
 def reader_note(value):
@@ -121,7 +124,7 @@ for chapter,chapter_label,directory,names,preface in groups:
             options=re.findall(r'\[([^]]*)\]',m[1]);parts=prefix.copy()
             if options:parts[3-len(options):]=options
             key=':'.join(parts)+':'+m[2]
-            return '\\ref{'+key+'}' if key in available else 'पर्यायी विभाग'
+            return '\\ref{'+key+'}' if key in available else '\\readerexternalref{'+key+'}'
         t=re.sub(r'\\olref((?:\[[^]]*\])*)\{([^}]+)\}',ref,t)
         t=re.sub(r'\\cref\{([^}]+)\}',r'\\ref{\1}',t)
         for key,word in plural_words.items():t=re.sub(r'!!\^?a?\{'+key+r'\}s',word,t)
@@ -184,7 +187,7 @@ out=before+'\n'.join(chunks)+'\n'+notes
 out='\n'.join(line.rstrip() for line in out.splitlines())+'\n'
 assert 'एकूण 51 स्रोत-एकके आणि 45 वाचक-विभाग' in out and out.count(r'\section{')==45
 (B/'openlogic-mr-core.tex').write_text(out,encoding='utf-8',newline='\n')
-manifest=[json.loads(x) for x in (P/'provenance/SOURCE_MANIFEST.jsonl').read_text(encoding='utf-8').splitlines()]
+manifest=[json.loads(x) for x in read_edition_text(P/'provenance/SOURCE_MANIFEST.jsonl', encoding='utf-8').splitlines()]
 inputs=[]
 for r in manifest[3:54]:
     p=P/'mr'/r['source_path'];inputs.append({'unit_id':r['unit_id'],'path':p.relative_to(P).as_posix(),'sha256':hashlib.sha256(p.read_bytes()).hexdigest()})

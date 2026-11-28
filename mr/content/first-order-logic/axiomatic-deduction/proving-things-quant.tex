@@ -15,6 +15,7 @@ $(\lforall[x][!A(x)] \land
 \lforall[y][!B(y)]) \lif \lforall[x][(!A(x) \land !B(x))]$ ची
 !!a{derivation} देऊ.
 
+येथील दोन्ही संख्यापित सूत्रांमध्ये न येणारा स्थिरांक $a$ निवडा.
 प्रथम, लक्षात घ्या की
 \begin{align*}
   (\lforall[x][!A(x)] \land \lforall[y][!B(y)]) & \lif \lforall[x][!A(x)]\\
@@ -27,9 +28,9 @@ $(\lforall[x][!A(x)] \land
     \lforall[y][!B(y)] & \lif !B(a)\\
     \intertext{ही अनुक्रमे \olref[prp]{ax:land2} आणि \olref[qua]{ax:q1} यांची उदाहरणे असल्यामुळे,}
     (\lforall[x][!A(x)] \land \lforall[y][!B(y)]) & \lif !B(a)\\
-    \intertext{हे \olref[pro]{prop:chain} मुळे सिद्धतायोग्य आहे. \olref[prp]{ax:land3} चे योग्य उदाहरण आणि~\MP चे दोन उपयोग करून आपल्याला दिसते की}
+    \intertext{हे \olref[pro]{prop:chain} मुळे निष्पन्न आहे. \olref[prp]{ax:land3} चे योग्य उदाहरण आणि~\MP चे दोन उपयोग करून आपल्याला दिसते की}
     (\lforall[x][!A(x)] \land \lforall[y][!B(y)]) & \lif (!A(a) \land !B(a))\\
-    \intertext{हे सिद्धतायोग्य आहे. आता \QR{} लावून पुढील सूत्र मिळते:}
+    \intertext{हे निष्पन्न आहे. आता \QR{} लावून पुढील सूत्र मिळते:}
 (\lforall[x][!A(x)] \land \lforall[y][!B(y)]) & \lif \lforall[x][(!A(x) \land !B(x))].
 \end{align*}
 \end{ex}

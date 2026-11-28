@@ -1,0 +1,259 @@
+errata id	unit	what the Marathi said	what it says now
+EN-B-199	OLP-0008	$A$ हा संचांचा संच असेल, तर $\bigcap A$ म्हणजे $A$ मधील सर्व घटकांत	$A$ हा संचांचा अरिक्त संच असेल, तर $\bigcap A$ म्हणजे $A$ मधील सर्व घटकांत; the indexed-intersection wording also states that its index set must be nonempty.
+EN-B-196	OLP-0012	$L$ आणि $I$ यांचा संयोग $K=L\cup I$; $H=G \cup I$	$L$ आणि $\Id{\Nat}$ यांचा संयोग $K=L\cup \Id{\Nat}$; $H=G \cup \Id{\Nat}$
+EN-B-197	OLP-0014	"तरीही, काही $R \subseteq A^2$ संबंध परावर्तीही नसतात आणि
+अपरावर्तीही नसतात; तसेच काही प्रतिसममित संबंध असममित नसतात."	"तथापि, या संचात किमान दोन घटक असतील, तर काही $R \subseteq A^2$ संबंध
+परावर्तीही नसतात आणि अपरावर्तीही नसतात; तसेच काही प्रतिसममित संबंध असममित नसतात."
+EN-B-194	OLP-0015	$a$, $b$ आणि $n \in \PosInt$ साठी	$a$, $b \in \Nat$ आणि $n \in \PosInt$ साठी
+EN-B-195	OLP-0016	$A^*$ वरील विस्तार संबंध अंशतः क्रम आहे, पण रेषीय क्रम नाही;	$A^*$ वरील विस्तार संबंध अंशतः क्रम आहे, पण तो सर्वसाधारणपणे रेषीय क्रम नसतो;
+EN-B-198	OLP-0018	नुसार बंद असलेला प्रत्येक $A \subseteq \Nat^*$ हा $\Nat^*$ चा	नुसार बंद असलेला प्रत्येक अरिक्त $A \subseteq \Nat^*$ हा $\Nat^*$ चा
+EN-B-188	OLP-0021	"वर्गमुळे असतात: $\sqrt{n}$ आणि~$-\sqrt{n}$. फक्त धन वर्गमूळ देऊन
+आपण तिचे फलन करू शकतो: फक्त ऋणेतर (प्रधान) वर्गमूळ परत द्यायचे,"	"वर्गमुळे असतात: $\sqrt{n}$ आणि~$-\sqrt{n}$. फक्त ऋणेतर (प्रधान) वर्गमूळ
+देऊन आपण तिचे फलन करू शकतो:"
+EN-B-187	OLP-0021	नैसर्गिक संख्या x दिली, की $g$ हा~$x$ च्या	नैसर्गिक संख्या~$x$ दिली, की $g$ हे फलन~$x$ च्या
+EN-B-189	OLP-0023	ने परिभाषित होणारा A आणि B यांच्यातील, $A \times B$ मध्ये	ने परिभाषित होणारा $A$ आणि $B$ यांच्यातील, $A \times B$ मध्ये; relation remains between the two sets, not on their Cartesian product.
+EN-B-190	OLP-0023	"घेतल्यास या संकल्पना अनुरूप आहेत. मात्र फलनाचे C पर्यंतचे मर्यादन
+केवळ आदान निर्देशांक C मध्ये ठेवते; संबंधाचे C वरील मर्यादन
+दोन्ही निर्देशांक C मध्ये ठेवते. त्यामुळे त्या अगदी एकच क्रिया नाहीत."	"घेतल्यास फलनाचे संचावरील उपयोजन या व्याख्यांशी तंतोतंत जुळते.
+मात्र फलनाचे $C$ पर्यंतचे मर्यादन फक्त पहिला निर्देशांक $C$ मध्ये ठेवते;
+संबंधाचे $C$ वरील मर्यादन दोन्ही निर्देशांक $C$ मध्ये ठेवते.
+म्हणून सर्वसाधारणपणे फलनाचे हे मर्यादन $R_f \cap C^2$ नसते."
+EN-B-191	OLP-0024	"असते. म्हणून \olref{prop:bijection-inverse} नुसार त्याला एकमेव
+व्युत्क्रम असतो."	"असते. म्हणून \olref{prop:bijection-inverse} नुसार त्याला व्युत्क्रम असतो,
+आणि \olref{prop:inverse-unique} नुसार तो एकमेव असतो."
+EN-B-209	OLP-0031	Received exercise already separates a surjective pairing map from its inverse defined only on its range.	Already correct: retain both the bijective special case and general proof that A×B is countable. This is stronger explanatory detail implementing MRSIZ-002; no false total inverse is asserted.
+EN-B-210	OLP-0031	$k$ वी त्रिकोणी संख्या म्हणजे $\le k$ ही अट पूर्ण करणाऱ्या नैसर्गिक संख्यांची बेरीज.	Already correct: retain ≤k and k(k+1)/2; do not restore the English <k error.
+EN-B-207	OLP-0033	The editorial points to enm-alt.	The editorial points to nen-alt; Marathi already has the final full stop.
+EN-B-208	OLP-0033	Unqualified countable A.	Explicitly nonempty countable A; the empty-set exception is removed.
+EN-B-212	OLP-0034	Already uses s, s(n) consistently.	Retained verified correction; no undefined k remains.
+EN-B-213	OLP-0034	Already appends 111… to the finite zero prefix.	Retained valid infinite output and non-surjectivity explanation; typeset explanatory n in math mode.
+EN-B-202	OLP-0035	Both branches already say f(x)=y.	Verified both instances and retained the corrected function in scope.
+EN-B-200	OLP-0036	No choice qualification on the nonenumerability equivalence.	Explicitly states use of the Axiom of Choice for that equivalence.
+EN-B-201	OLP-0036	Domain was already A, but the second case repeated the contrapositive.	Uses x∉g(x) to infer x∈Abar; keeps the universal quantifier over A.
+EN-B-203	OLP-0039	Four array entries absent.	Filled 3,4,5 in N_0 and 5 in N_3.
+EN-B-204	OLP-0039	Braces balanced in Marathi but obsolete sfr/card-opps label; final caution outside footnote.	Correct sth/opps label and reference; whole footnote inside the conditional.
+EN-B-205	OLP-0039	Already uses nth string, mth digit.	Verified and retained corrected index order.
+EN-B-206	OLP-0039	Already flips 1→0 and 0→1.	Verified and retained both complementary bit flips.
+EN-B-211	OLP-0040	Already uses s and s(n).	Verified and retained the bound output name; the stray English plural after 1 does not occur in Marathi.
+EN-B-186	OLP-0047	The three alternatives used ≤,=,≥.	Uses <,=,> as required for trichotomy.
+EN-B-066	OLP-0098	टॅब्लोशी सिद्धता-पद्धती म्हणून संबंधित	Already correct; retained tableaux subject and exact prfTab tag.
+EN-B-062	OLP-0103	T(A∨B,¬B), F A	T(A∨B), T¬B, F A: each signed formula contains exactly one sentence.
+EN-B-058	OLP-0105	\{!D_1,\dots,!D_m\}\subseteq\Gamma	Already correct finite-set form; retained, equivalent to individual membership prescribed by EN-B-058.
+EN-B-059	OLP-0106	Already C_m, T¬A premise and n+2 in received Marathi.	Verified C-family index for EN-B-059; for EN-B-060 verified rule premise, inserted-line count and grammatical final can-apply clause. All retained.
+EN-B-060	OLP-0106	Already C_m, T¬A premise and n+2 in received Marathi.	Verified C-family index for EN-B-059; for EN-B-060 verified rule premise, inserted-line count and grammatical final can-apply clause. All retained.
+EN-B-061	OLP-0107	All eight nodes already use the corrected two-argument sFmla syntax.	Retained and verified all eight corrections against the supplied patch and each rule application.
+EN-B-064	OLP-0109	Both universal cases already use A consistently in all five corrected positions.	Retained all five existing repairs and checked the instance/structure arguments.
+EN-B-065	OLP-0109	Three prose locations unconditionally referred to structures, including the propositional branch.	Added the structure/valuation alternatives in the two opening references and branch-closure sentence.
+EN-B-032	OLP-0118	Compactness proof allowed only modus ponens; one B_i lacked its formula-metavariable marker.	Now allows any inference rule and writes !B_i, exactly as the supplied correction branch.
+EN-B-030	OLP-0119	The outer consequent grouping already closes correctly.	Retained and checked the balanced composition formula.
+EN-B-033	OLP-0122	Already has ax:land2 for the second projection and correct Marathi modus ponens.	Retained both repairs after matching the two conjunction axioms.
+EN-B-034	OLP-0122	Already cites ax:lnot2 for both negation-to-falsity conditional instances.	Retained and verified by substituting falsity for the consequent metavariable.
+EN-B-040	OLP-0124	Two of three missing !B markers already corrected; freshness clause still had B(x).	All three positions now use !B consistently, as the supplied patch requires.
+EN-B-046	OLP-0140	All three occurrences already correctly delimit the universal premise and existential conclusion.	Retained correct mathematics: ∀x(A→B), ∃xA ⊨ ∃xB; no bracket change needed.
+EN-B-047	OLP-0143	\printtoken{oblique plural}{predicate}ना एकाहून अधिक स्थाने असू शकतील	Retained: multiple places belong to predicates; constants still name one object.
+EN-B-048	OLP-0143	$0$, $1$ किंवा~$2$	Retained the correct domain elements 0, 1, 2; no formula change needed.
+EN-B-049	OLP-0146	$\lforall[\Obj v_0][\Atom{\Obj P}{\Obj v_0}]$	Correct Atom argument and universal scope retained.
+EN-B-054	OLP-0156	The proof already states the induction hypothesis in terms of the last index m<n, keeps Frm[L] twice, and uses ident.	All three corrections retained; final-index comparison is valid for both proper initial subsequences.
+EN-B-055	OLP-0156	m_1,...,m_k and f(t_{m_1},...,t_{m_k}) already present.	Correct k-argument clause retained.
+EN-B-053	OLP-0164	"आता~$!A$ पेक्षा कमी जटिल असलेल्या सर्व !!{formula}s~$!B$ साठी
+$\Sat{M}{!B}[s_1]$ तेव्हा आणि केवळ तेव्हाच, जेव्हा
+$\Sat{M}{!B}[s_2]$, असे समजू."	Induction hypothesis now ranges over every assignment pair agreeing on B free variables. The t_1 tuple correction was already present and retained.
+EN-B-052	OLP-0170	"ही उपपत्ती अभिप्रेत !!{structure}s पूर्णपणे पकडते: प्रत्येक काटेकोर
+रेषीय क्रम या स्वयंसिद्धक-प्रणालीचे प्रतिमान असतो; आणि उलट, $R$ हा
+संच~$X$ वरील रेषीय क्रम असेल, तर $\Domain M = X$ आणि
+$\Assign{<}{M} = R$ असलेली रचना~$\Struct M$ या उपपत्तीचे प्रतिमान असते."	"ही उपपत्ती अभिप्रेत \printtoken{oblique plural}{structure}चे नेमके वर्णन करते: $R$ हा
+अरिक्त संच~$X$ वरील काटेकोर रेषीय क्रम असेल, तर $\Domain M = X$ आणि
+$\Assign{<}{M} = R$ असलेली रचना~$\Struct M$ या उपपत्तीचे प्रतिमान असते.
+उलट, $\Struct M$ हे या उपपत्तीचे प्रतिमान असेल, तर $\Assign{<}{M}$ हा
+$\Domain M$ वरील काटेकोर रेषीय क्रम असतो."
+EN-B-050	OLP-0171	"$n$ ही अविभाज्य संख्या आहे (म्हणजे $1$ आणि~$n$ यांखेरीज कोणत्याही
+  संख्येने~$n$ ला निःशेष भाग जात नाही)."	"$n$ ही अविभाज्य संख्या आहे (म्हणजे $n > 1$ आणि $1$ व~$n$ यांखेरीज
+  कोणत्याही संख्येने~$n$ ला निःशेष भाग जात नाही)."
+EN-B-051	OLP-0172	Functionhood display ended y = y')]])); separation ended !A(x))]]].	Added one closing parenthesis to each specified formula; all quantifiers, variables and connectives unchanged.
+EN-B-056	OLP-0110	ओळ 3: T A(s1)	आधीच योग्य; T A(s1) कायम.
+EN-B-057	OLP-0110	A(s2) म्हणजे s1=s2	आधीच योग्य; s1=s2 कायम.
+EN-B-063	OLP-0111	S A(t2)	T A(t2); rule sign corrected. The lower-case Since issue has no Marathi analogue.
+EN-B-028	OLP-0115	Two item commands outside a list	Both rules are enclosed in enumerate.
+EN-B-029	OLP-0120	Outer closing parenthesis already present	आधीच योग्य; balanced consequent retained.
+EN-B-035	OLP-0123	सत्य स्थिरांकाचे स्वयंसिद्धक आणि विध्यात्मक अनुमान	आधीच योग्य; direct axiom-plus-MP justification retained.
+EN-B-036	OLP-0123	No explicit closed-term condition in the proposition	Added कोणत्याही बंद पद t साठी before both claims.
+EN-B-037	OLP-0643	Conjunction elimination already concludes A	आधीच योग्य; A retained.
+EN-B-038	OLP-0643	Initial free-for expression already A[y/c]	आधीच योग्य; A[y/c] retained.
+EN-B-039	OLP-0643	Negation proof already starts Gamma0+A and concludes not-A	आधीच योग्य; all four repaired proof lines retained.
+EN-B-031	OLP-0125	First proposition allowed any term; second had no term restriction	Both propositions now explicitly require closed terms, matching the identity axiom schemas used in their proof.
+EN-OTHER-001	OLP-0133	One comma already present in the received function display	आधीच योग्य; single comma retained.
+EN-B-043	OLP-0176	Layout helper olmrimplicationdisplay; its inherited reader projection emits malformed nesting	Explicit forall[a][forall[x][(MarriedTo(a,x) implies (DrinksWine(a) or not EatsWurst(x)))]] with balanced brackets and parentheses.
+EN-B-044	OLP-0177	Axiom 2 used undeclared s(x),s(y)	Axiom 2 now uses the declared successors x-prime,y-prime.
+EN-B-045	OLP-0177	Obj{R}{t1,...,tk} omitted proper predicate-application punctuation	Atom{R}{t1,...,tk} supplies the intended atomic formula.
+EN-B-041	OLP-0178	१९३० च्या दशकात	१९४० मध्ये
+EN-B-042	OLP-0178	Argument type already tau	आधीच योग्य; tau retained.
+EN-B-138	OLP-0655	Received Marathi already has Delta-prime and a separate bottom-axiom deletion argument.	Retained and made the rank-zero scope explicitly include bottom; independently checked deletion of the distinguished right bottom occurrence.
+EN-B-139	OLP-0655	The existential principal-cut case was absent, with only a commented exercise.	Added the supplied dual existential reduction case to the proof, including the same safe substitution and shared-context conditions as the universal case.
+EN-B-140	OLP-0655	Received Marathi already extends weakening/contraction to proofs with lower-rank cuts without increasing maximum rank.	Retained and checked the final-CutCS induction case; extended inversion is invoked only after it has been proved, avoiding circularity.
+EN-B-097	OLP-0185	The relational-substructure remark allowed arbitrary N, including the empty set.	Added the necessary nonempty qualifier.
+EN-B-091	OLP-0189	The finite-language proposition said purely relational while allowing constants, and its induction mentioned only n.	Dropped purely relational there and specified formulas over a fixed finite free-variable set.
+EN-B-092	OLP-0189	The received definition already distinguishes tuple length k from rank n.	Retained x_k and typeset k in math mode.
+EN-B-093	OLP-0189	T^a_n was asserted syntactically finite.	Specified finiteness up to logical equivalence and a conjunction of finite representatives.
+EN-B-094	OLP-0189	The partial-map function clause did not require the function value in its domain.	Added the missing function-value domain hypothesis.
+EN-B-095	OLP-0189	Even stages selected b_r and skipped b0.	Changed the selected element to b_(r-1).
+EN-B-096	OLP-0189	The formula-induction proof allowed an arbitrary finite partial isomorphism.	Required p in the back-and-forth family I and referenced its definition.
+EN-B-111	OLP-0192	The structure on strings applied addition and multiplication to n,m.	Changed both inputs to a^n,a^m.
+EN-B-112	OLP-0192	The non-numeral-element claim was about any nonstandard structure.	Restricted it to nonstandard models of Q in both occurrences.
+EN-B-113	OLP-0192	The existential proof predicate already includes x.	Retained the correct two-argument predicate.
+EN-B-126	OLP-0193	The Marathi already says the element is outside the range of s.	Retained the correct range wording.
+EN-B-123	OLP-0194	The paragraph asserted the false converse for arbitrary structures.	Now gives the valid contrapositive, and the converse only for nonstandard Q models.
+EN-B-124	OLP-0194	A downward Lowenheim–Skolem step was already present.	Retained it and explicitly stated that the language is countable.
+EN-B-125	OLP-0194	c was interpreted in M^c but the same sentence still evaluated numerals in M.	Both evaluations now use M^c before passing to the reduct.
+EN-B-121	OLP-0195	The received case split already uses y=a.	Retained the correct sole nonstandard element of K.
+EN-B-122	OLP-0195	The received third L calculation already ends in (b+a)-successor.	Retained the correct fixed pair.
+EN-B-114	OLP-0196	The block proof used nonzero y but omitted that both neighbours remain nonstandard.	Now uses nonstandard y and states both neighbours are nonstandard.
+EN-B-115	OLP-0196	The quotient order equated [x]<[y] with x<y without requiring distinct blocks.	Added [x] != [y] and made the iff explicit.
+EN-B-116	OLP-0196	No-largest-block proposition had no nonstandardness hypothesis.	Added that M is nonstandard.
+EN-B-117	OLP-0196	The equations already use nsplus.	Retained the correct operation; the following exercise still asks for the omitted density details.
+EN-B-118	OLP-0196	The rational block-order conclusion already says the model is enumerable.	Retained the necessary countability hypothesis.
+EN-B-119	OLP-0196	The trichotomy formula had an extra closing parenthesis.	Removed exactly the surplus parenthesis.
+EN-B-120	OLP-0196	The discrete-order proposition already excludes zero from the predecessor claim.	Retained the correct nonzero restriction.
+EN-B-109	OLP-0197	Any countable structure was asserted to be transportable onto Nat.	Restricted the claim to countably infinite structures.
+EN-B-110	OLP-0197	Both n−1 and the correctly bound x were already present.	Retained both mathematically necessary received repairs.
+EN-B-101	OLP-0200	The undefined delta was already corrected, but one existential macro still used braces.	Retained H and corrected the remaining existential macro to square-bracket syntax.
+EN-B-099	OLP-0201	The relation was already transported from M-prime-1.	Retained the correct interpretation in the predicate clause.
+EN-B-100	OLP-0201	Both enumerations still used the unexpanded languages.	Enumerated both expanded languages, including the fresh constants, so the maximality argument covers the stated languages.
+EN-B-098	OLP-0202	The theorem still referred to a set of formulas.	Changed it to a set of sentences, matching both definitions and the proof.
+EN-B-102	OLP-0205	Finite reduct dependence was stated without sentence membership.	Added E in L of the finite sublanguage.
+EN-B-103	OLP-0205	F was still placed in the original language and R was evaluated in M before its expansion.	Placed F in the reduced language and defined the selected domain by tuple membership in X.
+EN-B-107	OLP-0206	D1 was already called an abstract-logic sentence.	Retained that correct classification and the first-order status of D2.
+EN-B-108	OLP-0206	The property ranged over arbitrary satisfiable sets without a vocabulary-size restriction.	Restricted the sets to sentences of an enumerable language.
+EN-B-104	OLP-0207	The conjunction of all true bounded-rank sentences was called finite.	Choose one representative of each logical-equivalence class, giving a finite conjunction.
+EN-B-105	OLP-0207	Normality was already an explicit hypothesis.	Retained the normal abstract logic hypothesis.
+EN-B-106	OLP-0207	J still had three arguments, conflating the model-pair index with the rank.	Introduced J(m,n,a,b) and used J(n-star,n-star-k,a,b) for the fixed nonstandard pair.
+EN-B-024	OLP-0211	The recursive dependency already runs from h(x) to h(x+1).	Retained the correct direction and the received base-to-all-values explanation.
+EN-B-020	OLP-0212	The h-input bound was correct, but the projection-family prose still used Proj(k,i).	Retained h with n inputs and corrected the remaining family label to Proj(n,i).
+EN-B-022	OLP-0217	The relation is already named लघुतर अथवा समान.	Retained the non-strict name and the unchanged <= and IsZero formula.
+EN-B-019	OLP-0218	The third case already reads m_R(vec x,y+1)=y+1 and the introduction has the natural Note that wording.	Retained the correct tuple and introductory sentence.
+EN-B-023	OLP-0219	The remainder direction and positive-divisor qualification are already correct; the text asserts existence of a bounded witness.	Retained all three scope safeguards and the unchanged bounded divisibility formula.
+EN-B-025	OLP-0220	The two quantifier scopes were separated, but the candidate prime-divisibility condition was missing.	Added forall i<len(v), p_i divides v; retained the independent prefix and suffix conditions. The false candidate v=3 for concat(2,2) is now excluded.
+EN-B-026	OLP-0221	The received prose already says at most n levels and allows repetitions.	Retained the correct cumulative invariant and its successor-step description.
+EN-B-021	OLP-0223	The Marathi repeated the false claim that repetitions cannot computably be avoided.	It now states undecidability of determining which notations denote the same function, preserving the constant-zero example.
+EN-B-017	OLP-0232	The explanation already uses e twice and the correct conditional introduction.	Retained both e corrections and the Marathi conditional; the main s-m-n equation remains exact.
+EN-B-018	OLP-0233	The final function g is already called one-place partial recursive.	Retained the partial qualifier without adding an unsupported totality assumption.
+EN-B-012	OLP-0234	The opening already uses सार्वत्रिक for the partial universal evaluator.	Retained the correct contrast with the impossible total universal computable evaluator.
+EN-B-010	OLP-0239	The converse already uses phi_e((z)_0), and the inputs-for-which sentence is correct.	Retained the repaired decoded input and natural Marathi sentence.
+EN-B-013	OLP-0240	The domain predicate already requires z=tuple((z)_0,(z)_1).	Retained exact re-encoding instead of the inadequate length-two test.
+EN-B-006	OLP-0242	The received Marathi consistently uses d for A and e for its complement.	Retained the correct formal and informal index assignments.
+EN-B-015	OLP-0243	The received pair order is (e,x); neither English prose typo is reproduced in Marathi.	Retained the coherent pair order and the correct prose.
+EN-B-014	OLP-0244	The witness g was only called partial; f was already correctly typed Nat to Nat and the source prose typo was absent.	Specified partial computable g; retained the correct total reduction type and prose.
+EN-B-007	OLP-0245	The proof direction was already repaired, but the exercise still asked K-to-K0.	Made the proof mechanism and conclusion explicit and changed the exercise to K0-to-K, as required.
+EN-B-008	OLP-0245	The paragraph incorrectly attributed the many-one result to Friedberg and Muchnik in the 1950s.	Attributed the many-one result to Post in 1944 and distinguished the later Turing-reducibility result.
+EN-B-011	OLP-0246	The received reduction already has the exact pair-code guard and nowhere-defined fallback.	Retained the full guarded reduction and its explanation.
+EN-B-016	OLP-0248	The specialization equation used ordinary equality.	Changed its equality sign to partial equality simeq.
+EN-B-005	OLP-0250	Partial f and the undefined-index case were already present.	Retained the complete case split; clarified that a returned program may fail to give the correct answer, including divergence.
+EN-B-009	OLP-0251	The self-reference equation used ordinary equality.	Changed the sign to partial equality simeq.
+EN-B-216	OLP-0254	बर्लिनमध्ये; parental-living-room detail omitted	आईवडिलांच्या घराच्या दिवाणखान्यात restored with plural parents; no English apostrophe analogue in Marathi.
+EN-B-217	OLP-0254	टॉमी फ्लावर्स आणि डॉलिस हिलमधील त्यांच्या सहकाऱ्यांनी ...; earlier machines read tapes or required rewiring	Already carried correct authorship and non-universal rewiring account; retained after source review.
+EN-B-218	OLP-0254	शीर्ष आदानाच्या पहिल्या घरावर ...	Already follows input-square-1 convention; retained.
+EN-B-219	OLP-0255	q_0 already correct; table prose had नवी अवस्था, नवे चिन्ह	Retained q_0; corrected table prose to नवे चिन्ह, नवी अवस्था, matching all displayed cells.
+EN-B-215	OLP-0257	Nonempty-only \tuple{\TMendtape \frown I, 1, q_0}; blank-input caveat; right-of-marker gloss	\tuple{\TMendtape \frown I \frown \TMblank, 1, q_0} for all inputs, with explanation; correct directional gloss retained.
+EN-B-220	OLP-0258	\olref[tur][mac][rep]{ex:doubler} already used	Retained original six-state doubler reference; it combines with states q_6 onward of the mover.
+EN-B-214	OLP-0261	First branch already says delta(q,sigma) परिभाषित असेल तर	Retained definedness guard; first and third branches are disjoint and exhaust Q transitions.
+EN-B-221	OLP-0270	Frame components already used formula token with a free-variable caveat	Now fully rendered सूत्रांच्या ...; directly states free-character formulas are not sentences.
+EN-B-222	OLP-0270	Positive branch already !A(x', y); zero branch !A(0,y)	Retained corrected !A(x', y), with original zero/right/stay branches; grammar after y steps already correct.
+EN-B-222	OLP-0271	Already A(x′,y) and A(l′,n), with zero branch A(0,y).	Correct exclusions retained after explicit substitution check against representation clause.
+EN-B-226	OLP-0271	Already every reached n-step configuration, including halting; n≥0 induction step.	Same corrected scope retained; the induction base covers empty input separately.
+EN-B-225	OLP-0272	Already ends at first input square immediately right of end-marker.	Correct square1 handoff to D retained; no formula change.
+EN-B-222	OLP-0273	Already A(x′,y)∧B(y′) in positive left branch.	Correct written-square exclusion and fresh-time condition retained in all transition cases.
+EN-B-223	OLP-0273	Already n=max(k+1,len(w)+1), stated consistently in prose.	Equivalent exact safety cap retained; both potential final-head and initial-tail failures checked.
+EN-B-224	OLP-0273	Already q0, M-double-prime, !T′∧!E throughout proof/exercise/assumption, and B(n) only for positive n.	All listed local symbol and freshness-scope corrections retained after full source-diff comparison.
+EN-B-074	OLP-0276	1902 communication to Frege was already distinguished from discovery, but1901 discovery date was absent.	Explicitly states discovery in1901 and communication in1902.
+EN-B-075	OLP-0279	Already indexed A_n(n) at both defective source locations.	Exact indexed diagonal computation and membership test retained.
+EN-B-076	OLP-0279	Already only consistent extensions are undecidable and named Q/PA/TA have standard-model truth.	Correct consistency qualification and scope retained.
+EN-B-072	OLP-0282	Primitive truth and biconditional had no assigned symbol code.	Added prvTrue code<0,11> and prvIff code<0,12> under the exact required conditional tags.
+EN-B-073	OLP-0283	Case3 quantified n and z but left j free.	Now n,j,z are explicitly existentially quantified, with the same constructor formula.
+EN-B-070	OLP-0284	Already z≤B(x), B(x)=p_(k−1)^[k(x+1)] with k=len(x), and len(z)=n.	Correct explicit primitive-recursive bound and exact arity guard retained.
+EN-B-071	OLP-0284	Already Frm(x) conjoined with absence of free variable occurrences.	Correct domain guard retained, excluding vacuous empty/nonformula codes.
+EN-B-077	OLP-0647	Consistency qualification already carried, but equality note omitted axiom5 and universal conclusion followed only first case.	Added axiom5 to equality-chain explanation, moved universal conclusion after second case, retained explicit consistency/numeral-separation conditions.
+EN-B-079	OLP-0304	Received alias placed on theorem but original label still on definition.	Moved original thm:oconsis-q onto theorem while retaining alias thm:oconsis-q-undec, so both original and repaired references point correctly.
+EN-B-078	OLP-0311	Received Marathi already says no consistent, decidable extension of ZFC.	Retained exact consistency qualifier; no mathematical change required.
+EN-B-148	OLP-0324	"\lforall[\Obj{v_0}][(\Obj{V^1_0}(\Obj v_0) \lor \lnot
+  \Obj{V^1_0}(v_0))]"	"\lforall[\Obj{v_0}][(\Obj{V^1_0}(\Obj{v_0}) \lor \lnot
+  \Obj{V^1_0}(\Obj{v_0}))]"
+EN-B-149	OLP-0326	प्राप्त मराठीत \Subst{s}{m}{x}(y), \Subst{s}{M}{X}(y), \Subst{s}{f}{u}(y) आधीच योग्य.	तीन्ही assignment values स्वतंत्रपणे उजव्या cases शी तपासून कायम; known erratum already carried.
+EN-B-147	OLP-0329	प्राप्त Count सिद्धतेत शेवटच्या सांत घटकावर फलन स्वतःकडे पाठवते अशी कंसातील अट आधीच होती.	ती अट, आधीचे f(m_k)=m_k उदाहरण आणि पूर्ण forward proof स्वतंत्रपणे तपासून जपले.
+EN-B-142	OLP-0331	प्राप्त मराठीत प्रगणनीय भाषेसाठी ही अट आधीच स्पष्ट होती.	अट तपासून कायम; निश्चित संज्ञेनुसार गणनीय भाषेसाठी केले. uncountable भाषा दावा नाही.
+EN-B-143	OLP-0332	प्राप्त \lforall[w][u(w\prime)=u(w)\prime] recurrence दोन्ही w आस्थितींमध्ये आधीच योग्य.	मूळ मुक्त बेरीज-आदान x पकडले जात नाही; प्रत्येक w वरील successor recurrence तपासून योग्य सूत्र कायम.
+EN-B-141	OLP-0334	प्राप्त first $!A^{\ge k}\in\Gamma$, second $!A^{\ge n}\in\Gamma_0$.	दोन्ही membership Γ0; no-size finite subset has singleton model, otherwise take maximum k in Γ0.
+EN-B-144	OLP-0340	प्राप्त Cont proof आधीच s(X) चे उपसंच म्हणतो; ruled out by चे योग्य मराठी अर्थ आहे.	त्याच आधारसंचाचा निर्देश तपासून कायम. Shared commit diff मधील Pow/domain repairs स्वतंत्र EN-B-146/145 rowsमध्ये स्पष्ट.
+EN-B-145	OLP-0340	प्राप्त formula: \Sat{M}{\lexists[Y][(\lforall[x][Y(x)]\land\fn{Cont}(Y))]}.	आधीच योग्य whole-domain Cont formula जपले. Official exists Cont(Y)+injection(M→Y) repairशी गणितीय equivalence स्वतंत्रपणे तपासली; दोन्ही |M|=continuum दर्शवतात.
+EN-B-146	OLP-0340	प्राप्त Pow शेवट: \lforall[Z][(\fn{Codes}(x,R,Z)\lif Z\subseteq X)])].	बाह्य (Y(x)→...) चे missing closing parenthesis आधीच योग्य; nested Z व x matricesची closing order तपासून कायम.
+EN-B-084	OLP-0391	Received Marathi already restricts all input variables and formulas to the four shared connectives.	Those restrictions retained and checked; canonical variable wording applied.
+EN-B-085	OLP-0391	Received proof already uses pSat and pSat/ for the countervaluation.	Correct satisfaction notation retained; the valuation satisfies Gamma and fails B.
+EN-B-086	OLP-0397	Received conjunction proof already uses C in the second conjunct.	Correct B,C induction instances retained.
+EN-B-087	OLP-0397	Received R-Mingle conditional table already differs from Łukasiewicz and includes explicit falsity constant.	Correct nine-entry RM3 table independently confirmed against Kooi and Tamminga (2012), FirstView p.10, section4.
+EN-B-088	OLP-0397	Received atomic induction base restricts equality to the antecedent cases T or F.	Restricted base retained; U need not equal its classical replacement.
+EN-B-083	OLP-0652	Exercise refers to olref[fol][seq][ptn]{prop:incons}.	Exercise uses local olref{prop:incons}.
+EN-B-137	OLP-0416	All three source defects were already repaired: tag, satisfaction citation and biconditional connective.	Retained all three correct received repairs after checking every induction line.
+EN-B-136	OLP-0418	The components W-prime,R-prime,V-prime already form a tuple.	Retained the correct ordered-triple notation after checking the counterexample.
+EN-B-128	OLP-0421	Both the empty singleton relation and loop-free two-cycle were already explicit.	Retained those exact countermodel restrictions after checking all modal cases.
+EN-B-127	OLP-0423	The world [w] and outside-math closing parenthesis were already present.	Retained both corrected expressions.
+EN-B-129	OLP-0426	The forward reflexivity proof already includes [s].	Retained the explicit evaluation under the chosen assignment.
+EN-B-130	OLP-0426	The true base case already uses ltrue.	Retained that matching true-to-true clause.
+EN-B-131	OLP-0426	The first-order structure was still written with mModel.	Replaced it with Struct, preserving the structure name and all quantified conditions.
+EN-B-132	OLP-0471	"मूळ मसुद्यात~$\Log{LK}$ पासून मिळणारे आणि~\Cut
+नियमाशिवाय संपूर्ण असणारे कलन ज्ञात नसल्याचे म्हटले आहे.
+हे सध्याच्या सर्व क्रमवर्ती कलनांविषयीचे विधान समजू नये."	"या प्रकरणात पुढे~$\Log{LK}$ पासून मिळवलेले विशिष्ट कलन~\Cut
+नियमाशिवाय संपूर्ण नाही. कट-मुक्त संपूर्ण क्रमवर्ती कलनांसाठी
+अतिरिक्त नियम किंवा साधने आवश्यक असतात."
+EN-B-135	OLP-0473	पहिली negation-left पायरी दुरुस्त; दुसरी अजून RightR.	"\RightLabel{\LeftR{\lnot}}
+    \UnaryInf$\lnot\Diamond\lnot !A \fCenter \Box !A$"
+EN-B-133	OLP-0474	सहाही ओळींमध्ये primitive निवडीनुसार Box/Diamond आधीच बरोबर.	प्राप्त दुरुस्ती जपली; Box-only, Diamond-only आणि दोन्ही या तिन्ही निवडी तपासल्या.
+EN-B-134	OLP-0474	Diamond-only उदाहरणातील डाव्या अदलाबदलीला LeftR{Exchange} आधीच आहे.	अचूक LeftR{Exchange} जपले; स्वतंत्र नंतरच्या Cut-निष्कर्षातील क्रमदोषही दुरुस्त केला.
+EN-B-002	OLP-0483	याक्को हिंटिक्का	योग्य वर्तनी याक्को हिंटिक्का जपली; इंग्रजी Jaakoo पुन्हा उतरवले नाही.
+EN-B-001	OLP-0488	दोन्ही कलमांत a in G आधीच होते.	योग्य G कायम; इंग्रजीतील अपरिभाषित A स्वीकारले नाही.
+EN-B-003	OLP-0489	द्विसशर्त आधीच सूचीमध्ये होते; denumerable token मात्र अनेकवचनी suffix सह होता.	prvIff नोंद जपली; denumerable एकवचनी विशेषण केले. knowlege या इंग्रजी मुद्रणदोषाचा मराठीत दोष नव्हता.
+EN-B-004	OLP-0490	दोन-जगी p restriction व एक-जगी Moore restriction यांचा योग्य भेद आधीच होता.	दोन्ही वेगळे प्रतिमाने असून Moore घोषणा स्वतःला असत्य करते हे योग्य स्पष्टीकरण जपले.
+EN-B-080	OLP-0496	A1 land A2 ची रचना असे दोन्ही ठिकाणी आधीच योग्य होते.	दोन्ही योग्य रूपे जपली; conjunction elimination मधील वेगवेगळे दोन घटक तपासले.
+EN-B-081	OLP-0649	The received proposition already has mSat{M}{!A}[w].	Retained the correct satisfaction relation and checked all defining clauses against it.
+EN-B-082	OLP-0510	उपसूत्रांवरील योग्य गाळणी, S-पुरती truth lemma व बदलेला योग्य सराव आधीच होते.	पूर्ण दुरुस्ती जपली; theorem ला आवश्यक finite bound व निर्णयविधीचा क्रम तपासला.
+EN-B-027	OLP-0519	वास्तविक अभिव्यंजन असे योग्य भाषांतर आधीच होते.	सद्य योग्य अभिव्यंजन संज्ञा जपली; condition असा चुकीचा स्वतंत्र अर्थ घेतलेला नाही.
+EN-B-184	OLP-0533	स्वतःचे सदस्य नसलेले संच असे योग्य वर्णन आधीच होते.	एकनकाराचे अचूक वर्णन जपले.
+EN-B-185	OLP-0533	दुष्टचक्र तत्त्व स्वीकारले असे योग्य होते.	स्वीकारण्याची दिशा जपली.
+EN-B-175	OLP-0551	सहप्रांत असा योग्य शब्द आधीच होता.	B_b2 हा f चा सहप्रांत; आच्छादनामुळे व्याप्तीही. योग्य अर्थ जपला.
+EN-B-181	OLP-0559	तळटीप sfr:infinite:dedekind या चुकीच्या विभागाकडे होती.	तळटीप sfr:infinite:induction कडे दुरुस्त केली; प्रत्यक्ष लक्ष्याच्या lines 67–80 मध्ये recursive arithmetic definitions आहेत.
+EN-B-183	OLP-0560	पहिल्या xi case मध्ये रिकामा प्रांत आधीच समाविष्ट होता.	xi(emptyset)=A देणारी योग्य अट जपली.
+EN-B-180	OLP-0562	beta च्या comprehension मध्ये uppercase B आधीच योग्य होते.	B कायम ठेवले; D∩B=∅ आणि final B⊆V_beta यांच्याशी जुळते.
+EN-B-182	OLP-0564	x∉V_alpha हा निष्कर्ष rank(x)=alpha असण्याच्या अटीखाली आधीच मर्यादित केला होता.	त्याच सममूल्य repair ने strict rank(x)<alpha मिळतो; योग्य अट जपली.
+EN-B-178	OLP-0572	The reflecting-set argument already reads दुर्बल प्रतिबिंबनानुसार.	Retained correct Weak Reflection invocation; no additional mathematical change.
+EN-B-179	OLP-0572	The mu condition is already balanced and the union already uses S_m.	Retained both repairs; the index is bound by m and no unmatched parenthesis remains.
+EN-B-176	OLP-0573	The transitivity conjunct already has superscript M.	Correct outer-relativization superscript retained.
+EN-B-177	OLP-0573	The received proof and exercise already require transitive, subset-inclusive (potent) sets and use psi-star.	Retained and checked the complete potent-set repair, including absoluteness within the minimal potent transitive model.
+EN-B-171	OLP-0576	Uniqueness of recursive-operation values was attributed to thmOrdinalRepresentation.	The paragraph now attributes that uniqueness to simple transfinite induction.
+EN-B-174	OLP-0578	The limit recurrence already uses bigcup over earlier products.	Retained the non-strict supremum (union), including the zero-left-factor case.
+EN-B-172	OLP-0579	Both order-type occurrences already read finfun(beta,alpha).	Retained the correct domain/codomain order in the definition and exercise.
+EN-B-173	OLP-0579	The received definition and exercise were restricted to nonzero bases.	The union clause now explicitly requires nonzero base and a separate zero-to-limit clause gives 0; definition and exercise again cover every base.
+EN-B-158	OLP-0584	The Marathi previously used the correct but later-defined gloss A is not finite.	It now says A is not equinumerous with any natural number, exactly matching the supplied correction.
+EN-B-152	OLP-0589	Already maps f to an ordered pair of functions.	Retained the correctly typed map.
+EN-B-153	OLP-0589	Already uses the actual Cartesian product as the uncurried map domain.	Retained and verified domain explanation.
+EN-B-154	OLP-0589	Late strict inequality still cited only the power-set cardinality identity.	Now cites cantorcor directly; earlier identity citation unchanged.
+EN-B-155	OLP-0589	Already restricts n to nonzero natural numbers.	Retained; n=0 gives the singleton empty function and hence cardinal1.
+EN-B-150	OLP-0590	Explicit omega base case and infinite-only induction/union domain already present in prose.	Retained the mathematically equivalent prose restriction; all three displayed unions are expressly scoped by it.
+EN-B-151	OLP-0590	The bound already assumes infinite base and nonzero exponent.	Retained; a^0=1 and finite-base counterexamples confirm why the conditions matter.
+EN-B-156	OLP-0591	Seed was the successor cardinal of |A|, already avoiding the fixed-point stall.	Aligned to the supplied correction |A| ordinal-plus1, which also gives the strict bound and increasing W recursion.
+EN-B-157	OLP-0591	Already expressly excludes the zero value from the beth-fixed-point range and explains the zero stage separately.	Retained; beth0=omega while W0=0.
+EN-B-164	OLP-0594	Already restricts the unbounded-rank objection to nonempty A and explicitly excludes the empty-base case.	Retained the equivalent stronger valid correction; the patch states the singleton counterexample only.
+EN-B-162	OLP-0595	Already B subset A.	Retained the carrier matching the defining Separation condition.
+EN-B-163	OLP-0595	Already uses distinct xi,eta with explicit domain bounds.	Retained the valid transported membership order.
+EN-B-160	OLP-0597	Already states that the reals can be a countable union of countable sets, with explicit relative consistency.	Retained the valid equivalent correction; no ordinal cardinality is assigned to a possibly non-well-orderable set.
+EN-B-161	OLP-0597	Already A_i in the union over i<n.	Retained the corrected index.
+EN-B-159	OLP-0599	The tangent formula already has balanced parentheses.	Retained the correct map.
+EN-B-165	OLP-0600	Already rotationsgroup1.	Retained the defined first half-group index.
+EN-B-166	OLP-0600	Already limited to two generators, but narrower than the supplied corrected English.	Two or more generators, matching the full correction.
+EN-B-167	OLP-0600	Already flags the omitted fixed-point treatment and incomplete outline.	Retained that qualification; no unsupported full free-action proof is claimed.
+EN-B-168	OLP-0600	Already states nonnegative finite measures.	Retained the condition making the zero/positive proof cases exhaustive.
+EN-B-169	OLP-0600	Both quantifiers already range over rotationsgroup.	Retained the correctly typed rotation domains.
+EN-B-170	OLP-0600	Already uses rational fractions of a full turn throughout.	Retained the correct countable group and its half-circle subsets.
+EN-B-192	OLP-0718	Already explicitly0 through n and0 through0.	Retained the correct inclusive ranges and base case.
+EN-B-193	OLP-0718	Already k^2+k+2k+2.	"Retained the valid algebraic expansion. Unnumbered companion in the same supplied correction branch: ENGLISH_ERRATA_BRANCH_2e19d095_59854425.diff, hunk beginning at diff line2999 (original source hunk93–99), changes ""functions}. The set of !!{formula}s is closed these functions:"" to ""functions}. The set of !!{formula}s is closed under these functions:"". The class-b list gives this companion no independent ID; Marathi already correctly expresses closure under the functions. It is recorded here with EN-B-192/193 provenance, not counted as a new English discovery."
+EN-B-089	OLP-0616	Already P(l) under for every l<0.	Retained the antecedent with the correctly bound predicate argument.
+EN-B-090	OLP-0618	Already explicitly restricts proper prefixes to nonempty strings throughout.	Retained the corrected domain; empty prefix has0opening and0closing brackets and cannot satisfy a strict inequality.
+EN-B-068	OLP-0635	Received display and prose already contain0<|x-c|<delta.	Retained punctured-neighborhood restriction; tightened prose to every qualifying argument.
+EN-B-069	OLP-0636	Received अखंडपणे already means continuously rather than smoothly.	रेषेचे प्रतलावर सतत प्रतिचित्रण; continuous map, no smoothness claim.
+EN-B-067	OLP-0639	Received corrected proof already quantifies x over unitline.	Retained unitline domain in approximants, limit and continuity; unitsquare is codomain and ultimately image.

@@ -1,7 +1,7 @@
 % Part: normal-modal-logic
 % Chapter: sequent-calculus
 % Section: proofs-in-K
-%READERNOTE{SOL6-A184: Dual च्या सिद्धतेतील पहिल्या नकार-पायरीत उजव्या बाजूचे सूत्र नकारासह डावीकडे जाते. त्यामुळे चुकीचे उजवा-नकार नियम-नाव डावा-नकार असे केले. अंतिम संयोग-नियमाच्या पायरीत द्विशर्ती दोन सशर्त सूत्रांच्या संयोगाचे संक्षिप्त रूप म्हणून घेतली आहे हे स्पष्ट केले; मूळ सिद्धतेतील सूत्रे जपली.}
+%READERNOTE{SOL6-A184:}
 
 \documentclass[../../../include/open-logic-section]{subfiles}
 
@@ -9,7 +9,7 @@
 
 \olfileid{nml}{seq}{prk}
 
-\olsection{\Log{K} साठी क्रमवर्ती \usetoken{P}{derivation}}
+\olsection{\Log{K} साठीच्या क्रमवर्ती \usetoken{P}{derivation}}
 
 \iftag{prvBox}{
 
@@ -83,9 +83,9 @@
 
 \iftag{notprvBox,notprvDiamond}{}{
   येथे~\Dual ची !!a{derivation} दिली आहे.
-  या सिद्धतेत $!B \liff !C$ हे
+  या निष्पत्तीत $!B \liff !C$ हे
   $(!B \lif !C) \land (!C \lif !B)$ चे संक्षिप्त रूप घेतले आहे;
-  म्हणून शेवटची पायरी दोन सशर्त सूत्रांचा संयोग बनवते.
+  म्हणून शेवटची पायरी दोन सशर्त सूत्रांचा संधियोग बनवते.
   \begin{prooftree}
     \Axiom$!A \fCenter !A$
     \RightLabel{\LeftR{\lnot}}
@@ -105,7 +105,7 @@
     \UnaryInf$\fCenter \Diamond\lnot !A, \Box !A$
     \RightLabel{\RightR{\Exchange}}
     \UnaryInf$\fCenter \Box !A, \Diamond\lnot !A$
-    \RightLabel{\RightR{\lnot}}
+    \RightLabel{\LeftR{\lnot}}
     \UnaryInf$\lnot\Diamond\lnot !A \fCenter \Box !A$
     \RightLabel{\RightR{\lif}}
     \UnaryInf$\fCenter \lnot \Diamond \lnot !A \lif \Box !A$
@@ -122,7 +122,7 @@
 
 \begin{prob}
   पुढील !!{formula}s साठी~$\Log{K}$ मध्ये
-  क्रमवर्ती कलनातील सिद्धता शोधा:
+  क्रमवर्ती कलनातील निष्पत्त्या शोधा:
   \begin{enumerate}
     \item $\Box \lnot p \lif \Box(p \lif q)$
     \item $(\Box p \lor \Box q) \lif \Box(p \lor q)$

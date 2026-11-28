@@ -98,7 +98,7 @@ $g$ हे समरूपण आहे हेही पडताळायचे
   $g(\Assign{+}{N}(n, m)) = \Assign{+}{M}(g(n), g(m))$ मिळते.
 \item $g(\Assign{\times}{N}(n, m)) = \Assign{\times}{M}(g(n), g(m))$:
   सराव.
-\item $\tuple{n,m} \in \Assign{<}{N}$ हे तेव्हाच, जेव्हा $n < m$. जर
+\item $\tuple{n,m} \in \Assign{<}{N}$ हे तेव्हा आणि केवळ तेव्हाच, जेव्हा $n < m$. जर
   $n < m$, तर $\Th{Q} \Proves \num{n} < \num{m}$ आणि
   $\Sat{M}{\num{n} < \num{m}}$ सुद्धा. त्यामुळे
   $\tuple{\Value{\num{n}}{M}, \Value{\num{m}}{M}} \in \Assign{<}{M}$,
@@ -106,7 +106,7 @@ $g$ हे समरूपण आहे हेही पडताळायचे
   $\Th{Q} \Proves \lnot \num{n} < \num{m}$ आणि परिणामी
   $\Sat/{M}{\num{n} < \num{m}}$. त्यामुळे पूर्वीप्रमाणे
   $\tuple{g(n), g(m)} \notin \Assign{<}{M}$. दोन्ही एकत्र केल्यास:
-  $\tuple{n,m} \in \Assign{<}{N}$ हे तेव्हाच, जेव्हा
+  $\tuple{n,m} \in \Assign{<}{N}$ हे तेव्हा आणि केवळ तेव्हाच, जेव्हा
   $\tuple{g(n), g(m)} \in \Assign{<}{M}$.
 \end{enumerate}
 \end{proof}
@@ -117,14 +117,14 @@ $\Lang{L_A}$ साठीच्या इतर कोणत्याही !!{s
 कारण अशा प्रत्येक $\Struct{M}$ मध्ये $\num{0}$, $\num{1}$, $\num{2}$
 इत्यादींनी नाव दिलेले !!{element}s असतात. त्यामुळे, $\Struct{M}$ ने
 $\num{n}$ विषयीची किमान काही मूलभूत विधाने~$\Struct{N}$ प्रमाणेच सत्य
-केली आणि $g$ हे एकास-एक व आच्छादकही असेल, तर $g$ हे समरूपण ठरेल यात नवल
+केली आणि $g$ हे एकास-एक आच्छादन असेल, तर $g$ हे समरूपण ठरेल यात नवल
 नाही. किंबहुना, $\Domain{M}$ मध्ये $\num{n}$ यांनी नाव दिलेल्यांव्यतिरिक्त
 दुसरे !!{element}s नसतील, तर असे समरूपण एकमेव असते.
 \end{explain}
 
 \begin{prop}
 \ollabel{prop:thq-unique-iso} जर $\Struct{M}$ मानक असेल, तर
-\olref{prop:thq-standard} च्या पुराव्यातील $g$ हे~$\Struct{N}$ कडून
+\olref{prop:thq-standard} च्या सिद्धतेतील $g$ हे~$\Struct{N}$ कडून
 $\Struct{M}$ कडे जाणारे एकमेव समरूपण आहे.
 \end{prop}
 
@@ -168,7 +168,7 @@ $x \in M \setminus \{z\}$ असेल की तो~$s$ च्या व्य�
 !!{sentence} $\lforall[x][(\eq[x][\Obj 0] \lor
 \lexists[y][\eq[y'][x]])]$ हे~$\Struct{M}$ मध्ये असत्य होईल---पण ते
 $\Struct{N}$ मध्ये सत्य आहे.
-%READERNOTE{OLFOL-030 — गोठवलेल्या इंग्रजीतील शेवटच्या तर्कात x हा s च्या प्रांतात नसतो असे म्हटले आहे; परंतु s चा प्रांत M असल्यामुळे x त्यात असतोच. आच्छादकता अपयशी होण्यासाठी x हा s च्या व्याप्तीत नसणे आवश्यक आहे, आणि मराठी मजकुरात ते दुरुस्त केले आहे.}
+%READERNOTE{OLFOL-030:}
 \end{explain}
 
 

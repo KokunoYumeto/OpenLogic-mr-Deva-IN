@@ -1,4 +1,5 @@
 """Prepare the ten-chapter reader through OLP-0097 without launching TeX."""
+from reader_terms import read_edition_text
 
 import hashlib
 import json
@@ -11,7 +12,7 @@ from marathi_reader_source import read_source
 P = Path(__file__).resolve().parents[1]
 B = P / "build" / "core"
 ns = runpy.run_path(str(P / "tools" / "prepare_core65.py"))
-base = (B / "openlogic-mr-core.tex").read_text(encoding="utf-8")
+base = read_edition_text(B / "openlogic-mr-core.tex", encoding="utf-8")
 
 old_scope = (
     "संच, संबंध, फलने, संचांचे आकारमान, अंकगणितीकरण, अनंत संच, "
@@ -248,6 +249,7 @@ for chapter in chapters:
 
 external_references = set()
 projection_counts = {"OLSEQ-001": 0, "OLSEQ-002": 0}
+source_correction_counts = {"OLSEQ-001": 0, "OLSEQ-002": 0}
 
 
 def project_sequent_source_issues(name, text):
@@ -257,17 +259,21 @@ def project_sequent_source_issues(name, text):
         r"(\\BinaryInf\$\s*\\lnot !A \\lor !B, !A \\fCenter !B\s*\$\s*)"
         r"\\RightLabel\{\\RightR\{\\Exchange\}\}"
     )
-    text, projection_counts["OLSEQ-001"] = exchange_pattern.subn(
-        r"\1\\RightLabel{\\LeftR{\\Exchange}}", text
+    # V2 corrects these errors in the editable unit. Verify the correction;
+    # do not mutate a reviewed formula or proof label again in the assembler.
+    assert not exchange_pattern.search(text)
+    corrected_exchange = re.compile(
+        r"(\\BinaryInf\$\s*\\lnot !A \\lor !B, !A \\fCenter !B\s*\$\s*)"
+        r"\\RightLabel\{\\LeftR\{\\Exchange\}\}"
     )
+    source_correction_counts["OLSEQ-001"] = len(corrected_exchange.findall(text))
     anchor = r"आता \LeftR{\land} नियम पाहायचा"
     start = text.index(anchor)
     end = text.index("निवडू:", start) + len("निवडू:")
     paragraph = text[start:end]
-    assert paragraph.count(r"\lnot !A \lor !B") == 2
-    paragraph = paragraph.replace(r"\lnot !A \lor !B", r"\lnot !A \lor \lnot !B")
-    projection_counts["OLSEQ-002"] = 2
-    return text[:start] + paragraph + text[end:]
+    assert paragraph.count(r"\lnot !A \lor !B") == 0
+    source_correction_counts["OLSEQ-002"] = paragraph.count(r"\lnot !A \lor \lnot !B")
+    return text
 
 
 chunks = []
@@ -321,7 +327,8 @@ for chapter in chapters:
         ), (chapter["key"], name)
         chunks.append(text)
 
-assert projection_counts == {"OLSEQ-001": 4, "OLSEQ-002": 2}
+assert projection_counts == {"OLSEQ-001": 0, "OLSEQ-002": 0}
+assert source_correction_counts == {"OLSEQ-001": 4, "OLSEQ-002": 2}
 
 new_issue_notes = r"""
 \item \textbf{OLSEQ-001}: OLP-0075 मधील चार पायऱ्यांत पूर्वपक्षातील
@@ -383,8 +390,7 @@ assert not re.search(r"![ABCD]", out)
 
 manifest = [
     json.loads(line)
-    for line in (P / "provenance" / "SOURCE_MANIFEST.jsonl")
-    .read_text(encoding="utf-8")
+    for line in read_edition_text(P / "provenance" / "SOURCE_MANIFEST.jsonl", encoding="utf-8")
     .splitlines()
     if line.strip()
 ]
@@ -467,6 +473,7 @@ print(
             "processed_section_ids": len(processed_ids),
             "external_references": len(external_references),
             "reader_projections": projection_counts,
+            "corrections_verified_in_v2_units": source_correction_counts,
             "sha256": hashlib.sha256(out.encode()).hexdigest(),
         },
         ensure_ascii=False,

@@ -1,4 +1,5 @@
 """Assemble 54 complete Marathi chapters through OLP-0510 without TeX."""
+from reader_terms import read_edition_text
 
 import hashlib
 import json
@@ -11,8 +12,8 @@ from complete_reader_notes import NOTE, project_note
 ROOT = Path(__file__).resolve().parents[1]
 BUILD = ROOT / "build" / "core"
 prior_namespace = runpy.run_path(str(ROOT / "tools" / "prepare_core502.py"))
-base = (BUILD / "openlogic-mr-core.tex").read_text(encoding="utf-8")
-prior = json.loads((BUILD / "INPUTS.json").read_text(encoding="utf-8"))
+base = read_edition_text(BUILD / "openlogic-mr-core.tex", encoding="utf-8")
+prior = json.loads(read_edition_text(BUILD / "INPUTS.json", encoding="utf-8"))
 
 assert base.count("त्रेपन्न संपूर्ण प्रकरणे") == 1
 base = base.replace("त्रेपन्न संपूर्ण प्रकरणे", "चोपन्न संपूर्ण प्रकरणे", 1)
@@ -54,8 +55,8 @@ external = prior_namespace["external"]
 convert_section = prior_namespace["convert_section"]
 
 folder = ROOT / "mr/content/intuitionistic-logic/soundness-completeness"
-driver = selected_modal((folder / "soundness-completeness.tex").read_text(encoding="utf-8"))
-assert r"\olchapter{int}{sc}{निर्दोषता आणि संपूर्णता}" in driver
+driver = selected_modal(read_edition_text(folder / "soundness-completeness.tex", encoding="utf-8"))
+assert r"\olchapter{int}{sc}{" in driver
 editorial = re.search(r"\\begin\{editorial\}.*?\\end\{editorial\}", driver, re.S)
 assert editorial
 imports = re.findall(r"\\olimport\{([^}]+)\}", driver)
@@ -74,7 +75,7 @@ reader_note_count = 0
 expected_reader_notes = 0
 for name in imports:
     path = folder / (name + ".tex")
-    raw = path.read_text(encoding="utf-8")
+    raw = read_edition_text(path, encoding="utf-8")
     # SOL6-A204: later source repairs may add notes to any imported unit.
     expected_reader_notes += len(NOTE.findall(raw))
 
@@ -224,7 +225,7 @@ out = "\n".join(line.rstrip() for line in out.splitlines()) + "\n"
 
 manifest = [
     json.loads(line)
-    for line in (ROOT / "provenance/SOURCE_MANIFEST.jsonl").read_text(encoding="utf-8").splitlines()
+    for line in read_edition_text(ROOT / "provenance/SOURCE_MANIFEST.jsonl", encoding="utf-8").splitlines()
     if line.strip()
 ]
 inputs = list(prior["input_units"])

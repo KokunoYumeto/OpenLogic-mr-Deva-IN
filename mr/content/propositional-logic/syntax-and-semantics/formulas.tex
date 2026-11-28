@@ -13,15 +13,15 @@
 विधानीय तर्कशास्त्रातील !!^{formula}s ही
 \emph{!!{propositional
     variable}s}\iftag{prvFalse}{\iftag{prvTrue}{,}{ आणि} विधानीय
-  स्थिर~$\lfalse$}{}\iftag{prvTrue}{\iftag{prvFalse}{
-    आणि}{} विधानीय स्थिर~$\ltrue$}{} यांपासून \emph{तार्किक
+  स्थिरांक~$\lfalse$}{}\iftag{prvTrue}{\iftag{prvFalse}{
+    आणि}{} विधानीय स्थिरांक~$\ltrue$}{} यांपासून \emph{तार्किक
   संयोजके} वापरून तयार होतात.
 
 \begin{enumerate}
 \item !!^a{denumerable} संच~$\PVar$: त्यातील !!{propositional variable}s
   $\Obj p_0$, $\Obj p_1$, \dots
-\tagitem{prvFalse}{!!{falsity} साठीचे विधानीय स्थिर~$\lfalse$.}{}
-\tagitem{prvTrue}{!!{truth} साठीचे विधानीय स्थिर~$\ltrue$.}{}
+\tagitem{prvFalse}{!!{falsity} साठीचे विधानीय स्थिरांक~$\lfalse$.}{}
+\tagitem{prvTrue}{!!{truth} साठीचे विधानीय स्थिरांक~$\ltrue$.}{}
 \item तार्किक संयोजके:
   \startycommalist
   \iftag{prvNot}{\ycomma $\lnot$ (नकरण)}{}%
@@ -64,7 +64,7 @@
 चिन्हे तुम्हाला परिचित असू शकतात. तर्कशास्त्राच्या ग्रंथांत (आणि
 अध्यापनात) ``नकरण'' यासाठी सामान्यतः $\sim$, $\neg$, आणि~!\ यांपैकी
 एखादे, तर ``संधियोग'' यासाठी $\wedge$, $\cdot$, आणि $\&$ यांपैकी
-एखादे चिन्ह वापरतात. ``सशर्त (संकेतार्थक)'' किंवा ``अभिव्यंजन'' यांसाठी
+एखादे चिन्ह वापरतात. ``सशर्त'' किंवा ``अभिव्यंजन'' यांसाठी
 $\rightarrow$, $\Rightarrow$, आणि $\supset$ ही चिन्हे सामान्यतः
 वापरली जातात.
 \iftag{prvIff,defIff}{``द्विसशर्त'', ``द्वि-अभिव्यंजन'' किंवा
@@ -132,7 +132,7 @@ $\Obj p_i$ यांच्या बाबींशी जुळते. म्�
 
 \begin{tagblock}{defNot,defOr,defAnd,defIf,defIff,defTrue,defFalse,defEx,defAll}
 \begin{defn}
-परिभाषित कारके वापरून तयार केलेली सूत्रे पुढीलप्रमाणे समजायची:
+परिभाषित संकारक वापरून तयार केलेली सूत्रे पुढीलप्रमाणे समजायची:
 
 \begin{tagenumerate}{defTrue,defFalse,defNot,defOr,defAnd,defIf,defIff,defEx,defAll}
 
@@ -156,7 +156,7 @@ $\Obj p_i$ यांच्या बाबींशी जुळते. म्�
 
 \tagitem{defIf}{$!A \lif !B$ हा
   \iftag{prvOr}{$\lnot !A \lor !B$}{$\lnot (!A \land \lnot !B)$} चा संक्षेप आहे.}{}
-%READERNOTE{MRPL-001: गोठवलेल्या इंग्रजीतील पहिल्या संक्षेपात जुळणारा आरंभीचा कंस नसतानाही शेवटचा कंस आहे. मराठीत मानक नकार-विकल्पयोग सूत्र दिले असून इंग्रजी बाइट्स बदललेले नाहीत.}
+%READERNOTE{MRPL-001:}
 
 \tagitem{defIff}{$!A \liff !B$ हा $(!A \lif !B) \land (!B
   \lif !A)$ चा संक्षेप आहे.}{}

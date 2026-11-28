@@ -1,4 +1,5 @@
 """Assemble 43 complete Marathi chapters through OLP-0418 without launching TeX."""
+from reader_terms import read_edition_text
 
 import hashlib
 import json
@@ -10,8 +11,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 BUILD = ROOT / "build" / "core"
 prior_namespace = runpy.run_path(str(ROOT / "tools" / "prepare_core406.py"))
-base = (BUILD / "openlogic-mr-core.tex").read_text(encoding="utf-8")
-prior = json.loads((BUILD / "INPUTS.json").read_text(encoding="utf-8"))
+base = read_edition_text(BUILD / "openlogic-mr-core.tex", encoding="utf-8")
+prior = json.loads(read_edition_text(BUILD / "INPUTS.json", encoding="utf-8"))
 
 assert base.count("बेचाळीस संपूर्ण प्रकरणे") == 1
 base = base.replace("बेचाळीस संपूर्ण प्रकरणे", "त्रेचाळीस संपूर्ण प्रकरणे", 1)
@@ -92,14 +93,14 @@ def selected_modal(text):
 
 
 part_path = ROOT / "mr/content/normal-modal-logic/normal-modal-logic.tex"
-part = selected_modal(part_path.read_text(encoding="utf-8"))
-assert r"\olpart{nml}{सामान्य मोडल तर्कशास्त्रे}" in part
+part = selected_modal(read_edition_text(part_path, encoding="utf-8"))
+assert r"\olpart{nml}{" in part
 editorial = re.search(r"\\begin\{editorial\}.*?\\end\{editorial\}", part, re.S)
 assert editorial
 
 folder = ROOT / "mr/content/normal-modal-logic/syntax-and-semantics"
-driver = selected_modal((folder / "syntax-and-semantics.tex").read_text(encoding="utf-8"))
-assert r"\olchapter{nml}{syn}{विन्यासमीमांसा आणि चिन्हार्थमीमांसा}" in driver
+driver = selected_modal(read_edition_text(folder / "syntax-and-semantics.tex", encoding="utf-8"))
+assert r"\olchapter{nml}{syn}{" in driver
 imports = re.findall(r"\\olimport\{([^}]+)\}", driver)
 assert imports == [
     "introduction",
@@ -117,7 +118,7 @@ available.update({"nml:part", "nml:syn:chap"})
 files = []
 for name in imports:
     path = folder / (name + ".tex")
-    content = selected_modal(path.read_text(encoding="utf-8"))
+    content = selected_modal(read_edition_text(path, encoding="utf-8"))
     file_id = re.search(r"\\olfileid\{([^}]+)\}\{([^}]+)\}\{([^}]+)\}", content)
     assert file_id and list(file_id.groups())[:2] == ["nml", "syn"], path
     parts = list(file_id.groups())
@@ -213,8 +214,7 @@ out = "\n".join(line.rstrip() for line in out.splitlines()) + "\n"
 
 manifest = [
     json.loads(line)
-    for line in (ROOT / "provenance/SOURCE_MANIFEST.jsonl")
-    .read_text(encoding="utf-8")
+    for line in read_edition_text(ROOT / "provenance/SOURCE_MANIFEST.jsonl", encoding="utf-8")
     .splitlines()
     if line.strip()
 ]

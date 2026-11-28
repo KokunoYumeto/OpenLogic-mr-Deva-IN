@@ -1,0 +1,5055 @@
+unit	check_unit.py output	remaining faults explained
+OLP-0001	"math	OK
+struct	OK
+braces	OK
+latin	OK
+forms	OK
+RESULT	OK
+"	
+OLP-0002	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 13, of which 13 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0003	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 4, of which 4 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0004	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 3, of which 3 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0005	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0006	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0007	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 2, of which 2 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0008	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0009	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0721	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0010	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0011	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 2, of which 2 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0012	"math	6 strings moved differently from the English: $H=G \cup I$ | $H=G \cup \Id{\Nat}$ | $I$ | $K=L\cup I$ | $K=L\cup \Id{\Nat}$ | $\Id{\Nat}$
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	CHECK
+"	math: EN-B-196 explicitly authorizes $I$ → $\Id{\Nat}$, $K=L\cup I$ → $K=L\cup \Id{\Nat}$, and $H=G \cup I$ → $H=G \cup \Id{\Nat}$. The supplied checker only models the two upstream commits, so these six removed/added math strings are expected erratum differences. No other formula differs.
+OLP-0013	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0014	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0015	"math	2 strings moved differently from the English: $b \in \Nat$ | $b$
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	CHECK
+"	math: EN-B-194 replaces the one math string $b$ in the initial modular-example quantification with $b \in \Nat$. The checker reports the removed and added strings because the known errata branch is not one of its upstream comparison inputs; this is the precise authorized correction. All other formulas retained.
+OLP-0016	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0017	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0018	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0019	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0020	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0021	"math	1 strings moved differently from the English: $x$
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	CHECK
+"	math: the received prose had a bare Latin x, already implementing OLFUN-003 without math delimiters. EN-B-187 makes this the math variable ~$x$; the checker sees one additional $x$ because its upstream snapshots exclude the errata branch. The new math delimiters restore correct typography for exactly that authorized source correction; all original formulas retained.
+OLP-0022	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0023	"math	4 strings moved differently from the English: $A$ | $B$ | $C$ | $R_f \cap C^2$
+struct	OK
+braces	OK
+latin	OK (in all 3, of which 3 were in the input)
+forms	OK
+RESULT	CHECK
+"	math: EN-B-189 typesets previously bare A and B as $A$ and $B$ in the already-correct heterogeneous-relation sentence. EN-B-190 typesets four previously bare C occurrences as $C$ and supplies the explicitly corrected comparison $R_f \cap C^2$. These are the complete authorized additions reported by the checker; all pre-existing symbolic formulas and structural commands are retained.
+OLP-0024	"math	1 strings moved differently from the English: $A \neq \emptyset$
+struct	the structure differs from the English at 2e19d095
+braces	OK
+latin	OK (in all 4, of which 4 were in the input)
+forms	OK
+RESULT	CHECK
+"	math: two $A \neq \emptyset$ occurrences restore exactly the current-English hypothesis in the proposition and proof, previously expressed as bare A अरिक्त (RESTORED rows). struct: the added \olref{prop:inverse-unique} is exactly EN-B-191. The checker models upstream commit changes but not these authorized restorations/errata; no other formula or structural change is present.
+OLP-0025	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 3, of which 3 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0717	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0026	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0027	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 3, of which 3 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0028	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0029	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0030	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 3, of which 3 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0031	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0032	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0033	"math	OK
+struct	the structure differs from the English at 2e19d095
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	CHECK
+"	The sole structural difference is the explicitly required EN-B-207 correction of the editorial cross-reference enm-alt→nen-alt. No formula, array entry, proof label or mathematical argument was changed.
+OLP-0034	"math	1 strings moved differently from the English: $n$
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	CHECK
+"	The additional math island $n$ only restores math typesetting to the prose variable n in the inherited explanation of EN-B-213. Received s/s(n) and infinite 111… corrections are authorized EN-B-212/213; they remain unchanged.
+OLP-0035	"math	OK
+struct	OK (input already differed from the English; compared as changes)
+braces	OK
+latin	OK (in all 2, of which 2 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0036	"math	1 strings moved differently from the English: $x \notin g(x)$
+struct	OK
+braces	OK
+latin	OK (in all 8, of which 8 were in the input)
+forms	OK
+RESULT	CHECK
+"	All math changes implement EN-B-201 exactly: the second case now starts x∉g(x) and explicitly concludes x∈Abar. The previously corrected quantifier x∈A is retained. No other symbolic content changed.
+OLP-0037	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 2, of which 2 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0038	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0039	"math	2 strings moved differently from the English: \[ \begin{array}{r@{}rrrrrrr} N_0 = \{ & \mathbf{0}, & 1, & 2, & & & & \dots\}\\ N_1 = \{ & & \mathbf{1}, & & 3, & & 5, & \dots\}\\ N_2 = \{ & 0, & 1, & & & 4\phantom{,} & & \}\\ N_3 = \{ & & & 2, & \mathbf{3}, & 4, & & \dots\}\\ &\vdots & & & & & & \ddots\phantom{\}} \end{array} \] | \[ \begin{array}{r@{}rrrrrrr} N_0 = \{ & \mathbf{0}, & 1, & 2, & 3, & 4, & 5, & \dots\}\\ N_1 = \{ & & \mathbf{1}, & & 3, & & 5, & \dots\}\\ N_2 = \{ & 0, & 1, & & & 4\phantom{,} & & \}\\ N_3 = \{ & & & 2, & \mathbf{3}, & 4, & 5, & \dots\}\\ &\vdots & & & & & & \ddots\phantom{\}} \end{array} \]
+struct	the structure differs from the English at 2e19d095
+braces	OK
+latin	Latin-script runs: sth:card-arithmetic:opps:sec (in all 2, of which 1 were in the input)
+forms	OK
+RESULT	CHECK
+"	The changed display contains exactly the four EN-B-203 missing numeric cells. Structural differences are EN-B-204: corrected conditional label/reference and footnote scope. The inherited index-order and bit-flip corrections are EN-B-205/206; no other symbolic content changes.
+OLP-0040	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0041	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 2, of which 2 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0042	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0043	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0044	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0045	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0046	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0047	"math	3 strings moved differently from the English: $0 \neq 1$ | $a < b \lor a = b \lor a > b$ | $a \leq b \lor a = b \lor a \geq b$
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	CHECK
+"	Math changes are exactly EN-B-186 (< and > in trichotomy) and the newly demonstrated missing field requirement $0\neq1$. All algebraic derivation lines, including disabled source lines, are otherwise untouched.
+OLP-0048	"math	4 strings moved differently from the English: $\equivrep{f}{}\neq 0_\Rat$ | $\equivrep{f}{}\neq 0_\Real$ | \[ f \Realequiv g \text{ तेव्हा आणि केवळ तेव्हाच जेव्हा $(f-g)$ ची सीमा $0$ आहे}. \] | \[ f \Realequiv g \text{ तेव्हाच आणि तेव्हाच जेव्हा $(f-g)$ ची सीमा $0$ आहे}. \]
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	CHECK
+"	Two additional $\Realequiv$ math strings restore the exact newer-English field theorem and exercise. All recurrence formulas and existing order tests remain unchanged. Other checker math differences, if any, arise solely from Marathi iff wording inside text commands; no symbolic content is changed.
+OLP-0049	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0050	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0051	"math	7 strings moved differently from the English: $0$ | $X$ | $X\subseteq A$ | $f$ | $f\colon A\to A$ | $o$ | $o\in A$
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	CHECK
+"	Added math islands only state the demonstrated missing assumptions:0 in successor minimality, f:A→A (definition and lemma), X⊆A and o∈A. All original displayed formulas, labels, quantified closure properties and restriction proof are preserved.
+OLP-0052	"math	3 strings moved differently from the English: $N \cap X$ | $o$ | $s$
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	CHECK
+"	The only new math islands are N∩X, o and s in the explanatory closure step. They make explicit the subset of N already present in the theorem premise and justify the original conclusion after the corrected carrier definition in OLP0051.
+OLP-0053	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0054	"math	6 strings moved differently from the English: $B$ | $B\subseteq U$ | $U$ | $X$ | $f$ | $f\colon U\to U$
+struct	OK
+braces	OK
+latin	OK (in all 2, of which 2 were in the input)
+forms	OK
+RESULT	CHECK
+"	New math islands only specify the missing ambient endofunction f:U→U and seed B⊆U and explain closed X⊆U. Existing displayed closure, piecewise g, cardinal chains, image expressions and inverse/composition notation are unchanged.
+OLP-0055	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 9, of which 9 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0056	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0057	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	A lexical propositional-variable token is expanded as विधानीय चरांची to express the required all-variable plural scope. This is prose localization only, not alteration of mathematical syntax, identifiers or proof machinery.
+OLP-0058	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0059	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0060	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 2, of which 2 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0061	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 2, of which 2 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0062	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 3, of which 3 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0063	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0064	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0065	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	MATH: received Marathi ends the right side at !B_n whereas current English incorrectly repeats !B_m; this is the independent-length source error recorded as ENNEW-SEQUENT-INDEPENDENT-LENGTHS. No proof-tree or rule formula changed.
+OLP-0066	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0067	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	Received Marathi correctly substitutes conjunction for conditional in the two final tableau justifications and names the false-conjunction rule by its connective. It explicitly supplies that rule’s false-conjunction premise. These source corrections are recorded in ENGLISH_ERRATA_NEW; Marathi prose inside the math display translates or as किंवा. No branch or formula meaning changed.
+OLP-0068	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0069	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 4, of which 4 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0070	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0071	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0073	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0074	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0075	"math	4 strings moved differently from the English: $!A, \lnot !A \lor !B \Sequent \quad$ | $!A, \lnot !A \lor \lnot !B \Sequent \quad$ | $!B, \lnot !A \lor !B \Sequent \quad$ | $!B, \lnot !A \lor \lnot !B \Sequent \quad$
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	CHECK
+"	STRUCT: precisely four RightR{Exchange} annotations become LeftR{Exchange}, since each swaps only the antecedent (OLSEQ-001). MATH: the two candidate upper sequents in the De Morgan example acquire the omitted lnot before B (OLSEQ-002), as already present in the stated goal and trees. These are recorded source errors; no other tree or exercise formula changed.
+OLP-0077	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0078	"math	1 strings moved differently from the English: $\Gamma$
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	CHECK
+"	MATH: one additional standalone $\Gamma$ occurs in the explicit finite-context abbreviation that repairs ENNEW-LK-FINITE-CONTEXT; all original sequent/proof formulas are unchanged.
+OLP-0079	"math	3 strings moved differently from the English: $!A, !B \fCenter !A$ | $!A, !B \fCenter !B$ | $!B, !A \fCenter !A$
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	CHECK
+"	MATH/STRUCT: added the three intermediate sequents A,B⇒A; B,A⇒A; A,B⇒B and their weakening/exchange rules to make the conjunction-right application instantiate the defined common-context rule (ENNEW-LK-CONJ-CONTEXTS). Original conclusions, labels and all other trees remain.
+OLP-0081	"math	OK
+struct	OK (input already differed from the English; compared as changes)
+braces	OK
+latin	OK (in all 7, of which 7 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0084	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 4, of which 4 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0085	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0086	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0088	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0089	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0091	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0092	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0093	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0095	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 4, of which 4 were in the input)
+forms	OK
+RESULT	OK
+"	STRUCT: the structure/valuation word choice is now inside the relevant FOL/PL branches (ENNEW-ND-SOUNDNESS-VALUATION-TAG); Elim{lnot} is added to the multi-premise rule list, whose source already includes that case below (ENNEW-ND-SOUNDNESS-RULE-LIST). No inference tree or quantified formula changed.
+OLP-0098	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 4, of which 4 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0099	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0100	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0102	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0103	"math	2 strings moved differently from the English: $\sFmla{\True}{!A \lor !B, \lnot !B}, \sFmla{\False}{!A}$ | $\sFmla{\True}{!A \lor !B}, \sFmla{\True}{\lnot !B}, \sFmla{\False}{!A}$
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	CHECK
+"	MATH: the malformed single signed premise T(A∨B,¬B) is replaced by the two required signed premises T(A∨B), T¬B, exactly as EN-B-062 prescribes. The exercise’s F A premise and all other formulas remain.
+OLP-0105	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	Token normalization !!{tableau}x→!!{tableau}s supplies the Marathi plural rather than an untranslated literal x. The received finite-set subset formula is a valid existing EN-B-058 repair, equivalent to the current erratum’s membership formulation.
+OLP-0106	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0107	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0109	"math	OK
+struct	the structure differs from the English at 2e19d095
+braces	OK
+latin	OK (in all 8, of which 8 were in the input)
+forms	OK
+RESULT	CHECK
+"	New FOL/PL prose tags implement EN-B-065. Added Cut{} only in prose to exempt the premise-free rule; formulas, labels, semantic clauses and references remain unchanged.
+OLP-0112	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 7, of which 7 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0113	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0114	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0116	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0118	"math	2 strings moved differently from the English: $!B_i = !A$ | $B_i = !A$
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	CHECK
+"	The sole altered math string $B_i = !A$ → $!B_i = !A$ is the explicit EN-B-032 correction supplied in the errata patch; no logical content, labels or references changed.
+OLP-0119	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 2, of which 2 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0121	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 3, of which 3 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0122	"math	OK
+struct	OK (input already differed from the English; compared as changes)
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0715	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0714	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0124	"math	21 strings moved differently from the English: $!A$ | $!B(x)$ | $!C \lif !B(c)$ | $!C \lif \lforall[x][!B(x)]$ | $!C$ | $\Assign{c}{M'} = d$ | $\Gamma$ | $\Sat{M'}{!B(c)}[s]$ | $\Sat{M'}{!B(x)}[s']$ | $\Sat{M}{!B(x)}[s']$ | $\Sat{M}{\lforall[x][!B(x)]}[s]$ | $\Struct{M'}$ | $\Struct{M}$ | $\lforall[x][!B(x)]$ | $\lforall[x][B(x)]$ | $\varAssign{s'}{s}{x}$ | $c$ | $d \in \Domain{M}$ | $d$ | $s$ | $s'(x)=d$
+struct	the structure differs from the English at 2e19d095
+braces	OK
+latin	OK (in all 11, of which 11 were in the input)
+forms	OK
+RESULT	CHECK
+"	The remaining source-difference report is fully authorized: EN-B-040 changes the one remaining B(x) to !B(x); the new sentence-domain clause and assignment-wise QR proof add the explicitly listed M,s,d,M′,s′ satisfaction/substitution formulas required by ENNEW-AXD-SOUNDNESS-OPEN-INTERMEDIATE. The original closed-formula argument and all of its references remain as a special case. All original labels, displays and conclusions are preserved.
+OLP-0126	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 3, of which 3 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0127	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0128	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	All existing formulas, labels and references remain; terminology and explicit domain/closure qualifications repair the documented English outline errors.
+OLP-0129	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 73, of which 73 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0131	"math	1 strings moved differently from the English: $n=0$
+struct	OK
+braces	OK
+latin	OK (in all 17, of which 17 were in the input)
+forms	OK
+RESULT	CHECK
+"	Only the new $n=0$ case is an additional math string, explicitly required by ENNEW-LINDENBAUM-EMPTY-FINITE; original formulas, cases, labels and references are unchanged.
+OLP-0132	"math	1 strings moved differently from the English: $t$
+struct	OK
+braces	OK
+latin	OK (in all 10, of which 10 were in the input)
+forms	OK
+RESULT	CHECK
+"	The extra $t$ introduces the already required closed-term domain in the value lemma. No existing formula, label, reference or tag changed; OLCOM-002/003 corrections were already in the input.
+OLP-0134	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 10, of which 10 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0135	"math	4 strings moved differently from the English: $\Delta'$ | $n=1$ | \[ \Delta = \Setabs{\eq/[c][t]}{t \in \Trm[L],\ t \text{ हे बंद पद आहे}}. \] | \[ \Delta = \Setabs{\eq/[c][t]}{t \in \Trm[L]}. \]
+struct	OK
+braces	OK
+latin	OK (in all 17, of which 17 were in the input)
+forms	OK
+RESULT	CHECK
+"	The Delta set-comprehension adds only a closed-term side condition; its original c≠t and Trm[L] symbols remain. Added $Delta-prime$ and $n=1$ state the empty-family boundary. These changes are explicitly documented; all other displayed formulas and labels remain unchanged.
+OLP-0136	"math	2 strings moved differently from the English: $\eq[t][u] \in \Gamma^*$ | $t \approx u$
+struct	structure changed differently from the English
+braces	OK
+latin	OK (in all 9, of which 9 were in the input)
+forms	OK
+RESULT	CHECK
+"	The added $t≈u$ and equality-membership formulas plus three identity-section references implement ENNEW-DIRECT-COMPACTNESS-IDENTITY. All prior text, formulas, labels and references remain; no use of derivability or completeness is introduced.
+OLP-0138	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 3, of which 3 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0139	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 2, of which 2 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0140	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0141	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0142	"math	OK
+struct	OK (input already differed from the English; compared as changes)
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0143	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0144	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0145	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0146	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0147	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0148	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0149	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 3, of which 3 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0150	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0645	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0151	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0152	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0153	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 4, of which 4 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0154	"math	6 strings moved differently from the English: $(!A \land !B$ | $(!A \land !B)$ | $(!A \lif !B$ | $(!A \lif !B)$ | $(!A \lor !B$ | $(!A \lor !B)$
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	CHECK
+"	math: six changed strings are the three old table formulas ending before ) and their three corrected forms ending after ); each is an authorized source LaTeX correction recorded in CHANGES and ENGLISH_ERRATA_NEW OLP-0154/table-math-delimiters. The displayed expressions have identical operands and connective grouping.
+OLP-0155	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 3, of which 3 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0156	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 6, of which 6 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0157	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 2, of which 2 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0158	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0159	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0160	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0161	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0162	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0163	"math	2 strings moved differently from the English: \begin{align*} \Value{f(a,b)}{M}[s] & = \Assign{f}{M}(\Value{a}{M}[s], \Value{b}{M}[s]). \intertext{$a$ आणि $b$ ही !!{constant}s असल्यामुळे $\Value{a}{M}[s] = \Assign{a}{M} = 1$ आणि $\Value{b}{M}[s] = \Assign{b}{M} = 2$. म्हणून} \Value{f(a,b)}{M}[s] & = \Assign{f}{M}(1, 2) = 1+2 = 3. \intertext{$f(f(a,b),a)$ चे मूल्य काढण्यासाठी पुढील अभिव्यक्ती विचारात घ्यावी लागते:} \Value{f(f(a,b),a)}{M}[s] & = \Assign{f}{M}(\Value{f(a, b)}{M}[s], \Value{a}{M}[s])\olmrdisplaybreak{}= \Assign{f}{M}(3, 1) = 3, \intertext{कारण $3+1 > 3$. $s(x) = 1$ आणि $\Value{x}{M}[s] = s(x)$ असल्यामुळे आपल्याकडे पुढील समीकरण
+struct	OK
+braces	OK
+latin	OK (in all 3, of which 3 were in the input)
+forms	OK
+RESULT	CHECK
+"	The two reported math strings are the old/new whole align* block. Its sole change is Marathi intertext agreement: a आणि b ही स्थिरांक → a आणि b हे स्थिरांक. Every mathematical token, number, application and equality in the block is unchanged; the checker includes intertext prose in its math string.
+OLP-0164	"math	4 strings moved differently from the English: $s_1$ | $s_2$ | \begin{align*} \Value{t}{M}[s_1] & = \Value{\Atom{f}{t_1, \dots, t_k}}{M}[s_1] \\ & = \Assign{f}{M}(\Value{t_1}{M}[s_1], \dots, \Value{t_k}{M}[s_1]). \intertext{$j = 1$, \dots,~$k$ साठी~$t_j$ मधील !!{variable}s ही $x_1$, \dots,~$x_n$ यांपैकी आहेत. विगमन गृहीतकानुसार $\Value{t_j}{M}[s_1] = \Value{t_j}{M}[s_2]$. म्हणून,} \Value{t}{M}[s_1] & = \Value{\Atom{f}{t_1, \dots, t_k}}{M}[s_1] \\ & = \Assign{f}{M}(\Value{t_1}{M}[s_1], \dots, \Value{t_k}{M}[s_1]) \\ & = \Assign{f}{M}(\Value{t_1}{M}[s_2], \dots, \Value{t_k}{M}[s_2]) \\ & = \Value{\Atom{f}{t_1, \dots, t_k}}{M}[s_2] = \Value{t
+struct	OK
+braces	OK
+latin	OK (in all 3, of which 3 were in the input)
+forms	OK
+RESULT	CHECK
+"	The old/new align* block differs only in Marathi intertext ही→हे. Added inline s_1,s_2 name the universally quantified assignment pair in EN-B-053 strengthened induction hypothesis. Mathematical expressions otherwise unchanged.
+OLP-0165	"math	2 strings moved differently from the English: $!A$ | $x$
+struct	OK
+braces	OK
+latin	OK (in all 4, of which 4 were in the input)
+forms	OK
+RESULT	CHECK
+"	Added inline !A and x replace raw Latin A/x in the existing explicit free-for hypothesis; they correct the notation without changing the condition. All other mathematical content is preserved.
+OLP-0166	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 2, of which 2 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0167	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 3, of which 3 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0168	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0169	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0170	"math	3 strings moved differently from the English: $\Assign{<}{M}$ | $\Domain M$ | $\Struct M$
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	CHECK
+"	Added inline Struct M, Assign(<,M), and Domain M occurrences state the actual converse required by EN-B-052. Existing formulas/axioms are unchanged.
+OLP-0171	"math	1 strings moved differently from the English: $n > 1$
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	CHECK
+"	The only added math string n > 1 is the necessary EN-B-050 correction to exclude 1 from primes.
+OLP-0172	"math	4 strings moved differently from the English: \[ \lforall[z][\lexists[y][\lforall[x][(x \in y \liff (x \in z \land !A(x)))]]]. \] | \[ \lforall[z][\lexists[y][\lforall[x][(x \in y \liff (x \in z \land !A(x))]]]. \] | \begin{align*} \lforall[u][(u \in f \lif {}] & \lexists[x][\lexists[y][(x \in X \land y \in Y \land \tuple{x, y} = u)]]) \land {}\\ \lforall[x][(x \in X \lif {}] & (\lexists[y][(y \in Y \land \mathrm{maps}(f, x, y))] \land {}\\ & (\lforall[y][\lforall[y'][((\mathrm{maps}(f, x, y) \land \mathrm{maps}(f, x, y')) \lif y = y')]])) \end{align*} | \begin{align*} \lforall[u][(u \in f \lif {}] & \lexists[x][\lexists[y][(x \in X \land
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	CHECK
+"	Exactly the two EN-B-051 displays change: one closing parenthesis is added after the functionhood uniqueness clause, and one after the separation conjunction. Checker old/new math strings document these authorized delimiter repairs; all operands and quantifier parameters are unchanged.
+OLP-0173	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0072	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0076	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0080	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0082	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0083	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 5, of which 5 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0087	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0090	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0094	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0096	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0097	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 2, of which 2 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0101	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0104	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0108	"math	1 strings moved differently from the English: $t$
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	CHECK
+"	The sole added math string is $t$ in an explicit closed-term qualification; all original formulas, tableaux, and labels remain unchanged.
+OLP-0110	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0111	"math	2 strings moved differently from the English: $\sFmla{S}{!A(t_2)}$ | $\sFmla{\True}{!A(t_2)}$
+struct	OK
+braces	OK
+latin	OK (in all 5, of which 5 were in the input)
+forms	OK
+RESULT	CHECK
+"	The one changed math string replaces unspecified S by \True in the added formula, exactly the EN-B-063 correction; every other math expression is unchanged.
+OLP-0115	"math	1 strings moved differently from the English: $!A(x)$
+struct	the structure differs from the English at 2e19d095
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	CHECK
+"	The enumerate pair is the known EN-B-028 structural repair. Each QR side condition adds one $!A(x)$ math string and separates $!B$ from surrounding prose; these are the documented ENNEW-QR-MATRIX-FRESHNESS corrections, not changes to rule conclusions.
+OLP-0117	"math	3 strings moved differently from the English: $a$ | \begin{align*} (\lforall[x][!A(x)] \land \lforall[y][!B(y)]) & \lif \lforall[x][!A(x)]\\ \intertext{हे \olref[prp]{ax:land1} चे उदाहरण आहे, आणि} \lforall[x][!A(x)] & \lif !A(a) \\ \intertext{हे \olref[qua]{ax:q1} चे उदाहरण आहे. म्हणून \olref[pro]{prop:chain} वरून आपल्याला माहीत आहे की} (\lforall[x][!A(x)] \land \lforall[y][!B(y)]) & \lif !A(a) \\ \intertext{हे !!{derivable} आहे. त्याचप्रमाणे,} (\lforall[x][!A(x)] \land \lforall[y][!B(y)]) & \lif \lforall[y][!B(y)] \qquad\text{आणि}\\ \lforall[y][!B(y)] & \lif !B(a)\\ \intertext{ही अनुक्रमे \olref[prp]{ax:land2} आणि \olref[qua]{ax:q1} यांच
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	CHECK
+"	One $a$ is added in the fresh-constant choice. Two Marathi intertext clauses change सिद्धतायोग्य to निष्पन्न; the checker may include entire align blocks, but no displayed formula or derivation step is altered.
+OLP-0120	"math	1 strings moved differently from the English: $!D(x)$
+struct	OK
+braces	OK
+latin	OK (in all 2, of which 2 were in the input)
+forms	OK
+RESULT	CHECK
+"	One $!D(x)$ is added to the recalled QR freshness condition under ENNEW-QR-MATRIX-FRESHNESS. The already-correct displayed formulas are unchanged.
+OLP-0123	"math	2 strings moved differently from the English: $!A(x)$ | $t$
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	CHECK
+"	Added $!A(x)$ repeats the theorem hypothesis in the QR justification; added $t$ states EN-B-036 closedness. No original displayed formula or inference is changed.
+OLP-0643	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0125	"math	2 strings moved differently from the English: $t_1$ | $t_2$
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	CHECK
+"	Only $t_1$ and $t_2$ are added as names in the explicit EN-B-031 closed-term hypothesis; the identity formulas and axiom instances are unchanged.
+OLP-0644	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 19, of which 19 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0130	"math	OK
+struct	the structure differs from the English at 2e19d095
+braces	OK
+latin	OK (in all 17, of which 17 were in the input)
+forms	OK
+RESULT	CHECK
+"	Only one structural tag changes from prvAll to prvEx in the existential explanatory clause (ENNEW-HENKIN-PRVEX-TAG). Every mathematical expression is unchanged.
+OLP-0133	"math	9 strings moved differently from the English: $T$ | $\Domain{\equivclass{M}{\approx}} = \equivclass{T}{\approx}$ | $\Domain{\equivclass{M}{\approx}} = \equivclass{\Trm[L]}{\approx}$ | $\equivclass{T}{\approx} = \Setabs{\equivrep{t}{\approx}}{t \in T}$ | $\equivclass{T}{\approx}$ | $\equivclass{\Trm[L]}{\approx} = \Setabs{\equivrep{t}{\approx}}{t \in \Trm[L]}$ | $\equivclass{\Trm[L]}{\approx}$ | \[ \equivrep{t}{\approx} = \Setabs{t'}{t'\in T, t \approx t'} \] | \[ \equivrep{t}{\approx} = \Setabs{t'}{t'\in \Trm[L], t \approx t'} \]
+struct	OK
+braces	OK
+latin	OK (in all 3, of which 3 were in the input)
+forms	OK
+RESULT	CHECK
+"	Two $T$ mentions declare the closed-term carrier; five Trm[L] occurrences in class/quotient expressions become T under ENNEW-CLOSED-TERM-CARRIER. All term arguments, equality/congruence clauses and proof steps remain unchanged.
+OLP-0137	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0174	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 5, of which 5 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0175	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0176	"math	2 strings moved differently from the English: \[ \lforall[a][\lforall[x][(\Atom{\Obj{MarriedTo}}{a,x} \lif (\Atom{\Obj{DrinksWine}}{a} \lor \lnot \Atom{\Obj{EatsWurst}}{x}))]] \] | \[ \olmrimplicationdisplay{\lforall[a]\lforall[x]}{\Atom{\Obj{MarriedTo}}{a,x}} {\Atom{\Obj{DrinksWine}}{a}}{\lnot \Atom{\Obj{EatsWurst}}{x}} \]
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	CHECK
+"	The old layout-helper math block is replaced by the balanced two-quantifier formula from EN-B-043; the legacy helper’s projection reproduced the malformed source. All predicate arguments and logical connective choices are unchanged.
+OLP-0177	"math	4 strings moved differently from the English: $\Atom{R}{t_1,\dots,t_k}$ | $\Obj{R}{t_1,\dots,t_k}$ | $\lforall[x][\lforall[y][(s(x) = s(y) \lif x = y)]]$ | $\lforall[x][\lforall[y][(x' = y' \lif x = y)]]$
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	CHECK
+"	EN-B-044 changes the single successor-injectivity math formula from s(x),s(y) to x-prime,y-prime. EN-B-045 changes Obj to Atom in the atomic-application example. All other formulas and axiom order are preserved.
+OLP-0178	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0179	"math	2 strings moved differently from the English: \begin{align*} !A^N & \ident \lnot\lnot !A \quad \text{अण्वीय !!{formula}s $!A$ साठी} \\ (!A \land !B)^N & \ident (!A^N \land !B^N) \\ (!A \lor !B)^N & \ident \lnot\lnot (!A^N \lor !B^N) \\ (!A \lif !B)^N & \ident (!A^N \lif !B^N) \\ (\lforall[x][!A])^N & \ident \lforall[x][!A^N] \\ (\lexists[x][!A])^N & \ident \lnot\lnot\lexists[x][!A^N] \end{align*} | \begin{align*} !A^N & \ident \lnot\lnot !A \quad \text{आण्विक !!{formula}s $!A$ साठी} \\ (!A \land !B)^N & \ident (!A^N \land !B^N) \\ (!A \lor !B)^N & \ident \lnot\lnot (!A^N \lor !B^N) \\ (!A \lif !B)^N & \ident (!A^N \lif !B^N) \\ (\lforall[
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	CHECK
+"	The align-star formula block differs only in the Marathi atomic adjective inside text: अण्वीय becomes आण्विक. All symbolic translation clauses are identical.
+OLP-0180	"math	2 strings moved differently from the English: \begin{align*} & \Box (!A \lif !B) \lif (\Box !A \lif \Box !B)\\ & \Box !A \lif !A \\ & \Box !A \lif \Box \Box !A \intertext{आणि “$!A$ गृहीतकांशिवाय निष्पन्न असेल, तर $\Box !A$ निष्पन्न करा” हा नियमही असतो. $\Log{S5}$ मध्ये पुढील स्वयंसिद्धक जोडले जाते:} & \Diamond !A \lif \Box \Diamond !A \end{align*} | \begin{align*} & \Box (!A \lif !B) \lif (\Box !A \lif \Box !B)\\ & \Box !A \lif !A \\ & \Box !A \lif \Box \Box !A \intertext{आणि “$!A$ पासून $\Box !A$ हा निष्कर्ष काढा” हा नियमही असतो. $\Log{S5}$ मध्ये पुढील स्वयंसिद्धक जोडले जाते:} & \Diamond !A \lif \Box \Diamond !A \end{align*}
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	CHECK
+"	The align-star block differs only in its Marathi intertext spelling out the theorem-only scope of necessitation. Its three S4 formulas and S5 axiom are unchanged.
+OLP-0181	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0685	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 3, of which 3 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0712	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0700	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 2, of which 2 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0704	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0707	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0711	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0705	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0708	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0709	"math	OK
+struct	OK (input already differed from the English; compared as changes)
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0710	"math	3 strings moved differently from the English: $ \Gamma \fCenter \Delta, \lforall[x][!A(x)]$ | $ \Gamma \fCenter \lforall[x][!A(x)]$ | $\lfalse, \Gamma \Sequent \Delta$
+struct	OK (input already differed from the English; compared as changes)
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	CHECK
+"	The sole rule-formula change adds Delta to the conclusion of universal-right while leaving its singleton premise unchanged; the eigenconstant remains absent from the whole conclusion. The source-critical footnote restores the previously omitted mG1m/mG1i caption claim and its bottom/Gamma/Delta formula as an attributed statement, with explicit unresolved-definition qualification. Footnotemark/footnotetext structure is added solely for that restored note.
+OLP-0702	"math	5 strings moved differently from the English: $!A \ident \lforall[x][!B(x)]$ | $!A \ident \lforall[x][A(x)]$ | $c$ | \[ \Axiom$!C \fCenter !C$ \RightLabel{\LeftR{\Weakening}} \UnaryInf$!D, !C \fCenter !C$ \RightLabel{\RightR{\Weakening}} \UnaryInf$!D, !C \fCenter !E, !C$ \DisplayProof \] | \[ \Axiom$!C \fCenter !C$ \RightLabel{\LeftR{\Weakening}} \UnaryInf$!D, !C \fCenter !C$ \RightLabel{\RightR{\Weakening}} \UnaryInf$!D, !C \fCenter !E, !C$ \]
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	CHECK
+"	Added DisplayProof to the standalone two-weakening tree so it renders and clears the stack; all its sequents/rule labels remain unchanged. The illustrative quantified matrix is consistently B(x), and the final G3c proof now names its already-used fresh constant c. These are the only new symbolic/structural changes; prior received corrections remain as recorded.
+OLP-0699	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0706	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0703	"math	2 strings moved differently from the English: $\pi$ | $c$
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	CHECK
+"	Only the explanatory regularization paragraph adds the already-used c and pi symbols to justify c not being an eigenconstant of the upper subproof. All rule displays and their received corrected labels are unchanged.
+OLP-0698	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0701	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	No mathematical symbols were changed by this edit. The pre-existing translated intertext in align* explains the unchanged height identities and induction inequalities.
+OLP-0713	"math	1 strings moved differently from the English: $S$
+struct	structure changed differently from the English
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	CHECK
+"	One added S makes explicit that pi derives the fixed end-sequent; the restored prop:lor-G3-adm cross-reference is placed in the direction it proves. All displayed mathematics, including the received comma correction, is unchanged.
+OLP-0657	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0659	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0656	"math	8 strings moved differently from the English: $!B(t)$ | $!B(x)$ | $\pi$ | $\pi_1'$ | $\pi_2''$ | $\pi_2'''$ | $t$ | $x$
+struct	OK
+braces	OK
+latin	OK (in all 2, of which 2 were in the input)
+forms	OK
+RESULT	CHECK
+"	The vacuous-witness explanation adds only the already-used x,B(x),B(t),t,c and pi_1-prime/pi_2 symbols. The upper-cut prose index is corrected to pi_2-triple-prime to match the received repaired tree. All displayed trees and their prior corrections remain unchanged; paragraph/case clarifications account for structure changes.
+OLP-0655	"math	10 strings moved differently from the English: $!A \ident \lexists[x][!B(x)]$ | $!B(t)$ | $\lexists[x][!B(x)]$ | $\lfalse$ | $\pi$ | $\pi_1$ | $\pi_1'$ | $\pi_2$ | $c$ | $t$
+struct	structure changed differently from the English
+braces	OK
+latin	OK (in all 4, of which 4 were in the input)
+forms	OK
+RESULT	CHECK
+"	Added bottom in the rank-zero scope, fresh-constant/substitution explanations, and the supplied missing existential case with its existing symbols and reference. The full old displayed trees are unchanged. Extra formulas and item structure therefore arise from explicit mathematical repairs and EN-B-139 restoration, each recorded separately.
+OLP-0660	"math	OK
+struct	OK
+braces	OK
+latin	OK
+forms	OK
+RESULT	OK
+"	
+OLP-0661	"math	5 strings moved differently from the English: $\lforall[x][!A(x)]$ | $\pi_3$ | $\pi_3'$ | \[ \AxiomC{} \RightLabel{$\pi_2'$} \Deduce$\Gamma' \fCenter \Delta', \lforall[x][!A(x)], !A(c), !B$ \AxiomC{} \RightLabel{$\pi_3$} \Deduce$!C, \Gamma' \fCenter \Delta', \lforall[x][!A(x)], !A(c)$ \RightLabel{\LeftR{\lif}} \BinaryInf$!B \lif !C, \Gamma' \fCenter \Delta', \lforall[x][!A(x)], !A(c)$ \RightLabel{\RightR{\lforall}} \UnaryInf$!B \lif !C, \Gamma' \fCenter \Delta', \lforall[x][!A(x)], \lforall[x][!A(x)]$ \DisplayProof \] | \[ \AxiomC{} \RightLabel{$\pi_2'$} \Deduce$\Gamma' \fCenter \Delta', \lforall[x][!A(x)], !A(c), !B$ \AxiomC{} \RightLabe
+struct	the structure differs from the English at 2e19d095
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	CHECK
+"	One forall permutation branch label changes pi_3 to pi_3-prime because weakening changes its end-sequent; the following prose names its added universal formula. The generalized-identity cross-reference documents the already-displayed non-atomic leaves. Other displayed mathematics is unchanged.
+OLP-0658	"math	10 strings moved differently from the English: $!A$ | $!B$ | \begin{align*} !A, \Gamma_1 & \Sequent \Delta_1, !C_1 &&\text{आणि} & !C_1, \Gamma_2 & \Sequent \Delta_2 \intertext{निष्पन्न करता येतात. आता आपल्याला असे !!a{formula}~$!C$ हवे की पुढील दोन्ही !!{provable} असतील:} \Gamma_1 & \Sequent \Delta_1, \lnot !A, !C &&\text{आणि} & !C, \Gamma_2 & \Sequent \Delta_2 \end{align*} | \begin{align*} !A, \Gamma_1 & \Sequent \Delta_1, !C_1 &&\text{आणि} & !C_1, \Gamma_2 & \Sequent \Delta_2 \intertext{सिद्ध करता येतात. आता आपल्याला असे !!a{formula}~$!C$ हवे की पुढील दोन्ही !!{provable} असतील:} \Gamma_1 & \Sequent \Delta_1, \lnot !A, !C &&\text{आणि} & !
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	CHECK
+"	Introductory sentence scope adds explicit A/B sentence markers; the general formula theorem is unchanged. Beth’s construction adds the missing RightR land rule in prose, and closure now uses a fresh closed constant rather than an open witness. Existing align* displays contain translated intertext; their received parameter-language and common-language corrections are retained. The supplementary variable-witness formulas are unchanged and their scope is now explicit.
+OLP-0664	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0663	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0668	"math	2 strings moved differently from the English: \[ \AxiomC{$\Discharge{!A}{y}$} \DischargeRule{\Intro{\lif}}{x} \UnaryInfC{$!B \lif !A$} \DischargeRule{\Intro{\lif}}{y} \UnaryInfC{$!A \lif (!B \lif !A)$} \DisplayProof \] | \[ \AxiomC{$\Discharge{!A}{y}$} \RightLabel{\Intro{\lif}} \UnaryInfC{$!B \lif !A$} \DischargeRule{\Intro{\lif}}{y} \UnaryInfC{$!A \lif (!B \lif !A)$} \DisplayProof \]
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	CHECK
+"	Only the first vacuous implication-introduction label changes from DischargeRule{x} to an unlabelled RightLabel, exactly matching the adjacent prose. No formula or genuine discharge label changes; all other displayed mathematics is unchanged.
+OLP-0666	"math	1 strings moved differently from the English: $t$
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	CHECK
+"	The only new mathematical token is t in the caption’s explicit closed-witness convention, already required by the chapter’s rule definition. All rule diagrams are unchanged.
+OLP-0669	"math	1 strings moved differently from the English: $\delta_1'$
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	CHECK
+"	The only new formula occurrence explicitly names delta_1-prime in its introductory sentence; the received corrected output-tree labels remain unchanged. Existing translated “or” text in displays is retained.
+OLP-0667	"math	3 strings moved differently from the English: $\lexists[x][!A(x)]$ | $a$ | $t$
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	CHECK
+"	Caption-only additions introduce t and the already-displayed existential major-premise formula to state inherited conditions. Every rule diagram, label and context is unchanged.
+OLP-0665	"math	3 strings moved differently from the English: $\delta$ | $\delta_2$ | $c$
+struct	OK
+braces	OK
+latin	OK (in all 2, of which 2 were in the input)
+forms	OK
+RESULT	CHECK
+"	The only added mathematical occurrences are c,delta_2 and delta in the explicit justification that c is not an upper eigenconstant. All displayed trees, including the received correct binary existential-elimination tree, are unchanged.
+OLP-0662	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0670	"math	3 strings moved differently from the English: $\Gamma_1 \cup \Gamma_2$ | $\Gamma_1, \Gamma_2$ | \[ \Axiom$!A,\Gamma_1\fCenter\Delta$ \Axiom$!B,\Gamma_2\fCenter\Delta$ \RightLabel{\LeftR{\lor}} \BinaryInf$!A\lor!B,\Gamma_1,\Gamma_2\fCenter\Delta$ \DisplayProof \]
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	CHECK
+"	The added G2i disjunction-left display states the previously missing shared-succedent rule; added rule macro references describe the omitted cases. Two inline Gamma1-union-Gamma2 expressions are corrected to multiset sums. Existing received formula and calculus-name corrections remain individually recorded.
+OLP-0671	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	All original displayed trees remain unchanged from the received corrected Marathi. Added rule macro occurrences specify the formerly omitted induction cases; the added G2c name explains simulation of the shared-succedent disjunction rule. No labels or reference targets changed.
+OLP-0674	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0672	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	The opening conditional formula is unchanged; its Marathi sentence order is improved. Every displayed formula, label and reference is unchanged.
+OLP-0677	"math	1 strings moved differently from the English: $0$
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	CHECK
+"	Two added zero occurrences explicitly define cut rank and cut length for a cut-free derivation. All trees and all existing mathematical expressions remain unchanged.
+OLP-0675	"math	4 strings moved differently from the English: \[6ex] \quad\AxiomC{$!D \lor !E$} \AxiomC{$\Discharge{!D}{x}$} \shortDeduce \DeduceC{$!B \land !C$} \RightLabel{\Elim{\land}[1]} \UnaryInfC{$!B$} \AxiomC{$\Discharge{!E}{y}$} \shortDeduce \DeduceC{$!B \land !C$} \RightLabel{\Elim{\land}[1]} \UnaryInfC{$!B$} \DischargeRule{\Elim{\lor}}{x\,y} \TrinaryInfC{$!B$} \DisplayProof \\[10ex] \AxiomC{$!D \lor !E$} \AxiomC{$\Discharge{!D}{x}$} \shortDeduce \DeduceC{$!B \lif !C$} \AxiomC{$\Discharge{!E}{y}$} \shortDeduce \DeduceC{$!B \lif !C$} \DischargeRule{\Elim{\lor}}{x\,y} \TrinaryInfC{$!B \lif !C$} \AxiomC{$!B$} \RightLabel{\Elim{\lif}} \BinaryInfC{$!
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	CHECK
+"	The only removed displayed material is the one duplicate active row deleted by the actual upstream diff. All remaining tree formulas, labels, references, comments and exercise questions are preserved; the rank/length qualification changes prose only.
+OLP-0676	"math	1 strings moved differently from the English: $t$
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	CHECK
+"	One new t occurrence states the substitution prerequisite. Added FalseInt macro occurrences complete the already-defined length-one cut alternatives. All original displayed formulas and corrected discharge trees remain unchanged.
+OLP-0673	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0678	"math	1 strings moved differently from the English: $i<n$
+struct	structure changed differently from the English
+braces	OK
+latin	Latin-script runs: thm:cut-elim (in all 2, of which 1 were in the input)
+forms	OK
+RESULT	CHECK
+"	Added i<n bounds the branch indices. Added G1c/G2c/G3c calculus names and the existing cut-elimination reference supply the missing classical proof; all prior formula-tree repairs remain unchanged. The new reference target thm:cut-elim-G3c-topmost was verified in pt/cut/top.
+OLP-0681	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0680	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0683	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0679	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0684	"math	1 strings moved differently from the English: $!A$
+struct	the structure differs from the English at 2e19d095
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	CHECK
+"	Added A identifies the compound closing formula; two new references supply admissible contraction and generalized identity derivations. Both target labels were verified in pt/seq/inv and pt/seq/ex. No original display, tableau node, sign, rule label or source comment changed.
+OLP-0682	"math	1 strings moved differently from the English: $t$
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	CHECK
+"	The only added mathematical occurrence is t in the caption’s closed-term convention.
+OLP-0690	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 3, of which 3 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0686	"math	3 strings moved differently from the English: $M$ | $N$ | $x$
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	CHECK
+"	The checker sees added inline M/N in the explicit capture-avoidance convention and a reordered lambda-x expression; no existing term, type, sequent or proof-tree formula has been changed.
+OLP-0694	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	Received A∧B opening formulas replace the source A∧A inconsistency. The final received tree removes only one stray lif token and four unmatched opening parentheses. No further tree formula changed.
+OLP-0688	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	The three received source corrections are c^land(N,M) for lowercase m, c_1(N) for the omitted injection argument, and inj[A]{i}{N} for undefined formula-marked M. No other constructor/tree formula changes.
+OLP-0692	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	The only new math-bearing macro is a caption reference to Log{N2i}; all rule/table formulas and labels are byte-preserved.
+OLP-0689	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0695	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0697	"math	2 strings moved differently from the English: $\inj[!B]{i}{!M}$ | $\inj[!B]{i}{N}$
+struct	structure changed differently from the English
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	CHECK
+"	The checker reports the old !M/new N injection operand and structure because both current-English changes were already carried by the received Marathi. Manually compared the complete diff: inj[!B]{i}{N} and olref{tab:tN3ip} exactly match current English; no new formula or reference was changed in this revision. The iff wording changed within the same first item only.
+OLP-0693	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0691	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0696	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0687	"math	OK
+struct	OK (input already differed from the English; compared as changes)
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	The existing rank and proof repairs are independently recorded against current English in ENGLISH_ERRATA_NEW (OLINC-413–420 and SOL6-A318). This revision changes no protected formula or reference; only the theorem prose explicitly says propositional, and normal-form/variable/derivation terminology is normalized. Existing custom proof replaces a false global induction under the source-error exception, with the decision recorded.
+OLP-0182	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 3, of which 3 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0183	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 2, of which 2 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0184	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0185	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0186	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0187	"math	OK
+struct	OK (input already differed from the English; compared as changes)
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0188	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0189	"math	8 strings moved differently from the English: $!A$ | $I$ | $\Assign f M (a_1, \dots,a_n)$ | $b_r$ | $b_{r-1}$ | $k$ | $p \in I$ | $p$
+struct	the structure differs from the English at 2e19d095
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	CHECK
+"	Protected differences are exactly required EN-B-094 (function-value guard), EN-B-095 (b_(r-1)), EN-B-096 (p in I and definition reference), EN-B-091 (free-variable induction scope), EN-B-092 (math k), and EN-B-093 (finite representatives and reference). These corrections were compared directly with the supplied diff. Added free-variable scope clarifies the existing tuple interpretation; no conclusion or unrelated formula changed.
+OLP-0190	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0653	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0191	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 3, of which 3 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0192	"math	3 strings moved differently from the English: $\Th{Q}$ | \begin{align*} \Assign{\Obj{0}}{M} & = \emptyset\\ \Assign{\prime}{M}(s) & = s \concat a\\ \Assign{+}{M}(a^n, a^m) & = a^{n + m}\\ \Assign{\times}{M}(a^n, a^m) & = a^{nm} \end{align*} | \begin{align*} \Assign{\Obj{0}}{M} & = \emptyset\\ \Assign{\prime}{M}(s) & = s \concat a\\ \Assign{+}{M}(n, m) & = a^{n + m}\\ \Assign{\times}{M}(n, m) & = a^{nm} \end{align*}
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	CHECK
+"	The two string inputs (a^n,a^m) and two Q qualifiers are exactly the protected changes in EN-B-111/112. The already-repaired witness argument is retained under EN-B-113. All other formulas, references and machinery are unchanged.
+OLP-0193	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 2, of which 2 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0194	"math	5 strings moved differently from the English: $\Struct{N}$ | $\Th{Q}$ | $c$ | $x \neq \Value{\num{n}}{M^c}$ | $x \neq \Value{\num{n}}{M}$
+struct	the structure differs from the English at 2e19d095
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	CHECK
+"	The new prop:thq-standard reference and Q qualifier implement EN-B-123; M^c in the numeral value implements EN-B-125. The already-present boundary-case prose now typesets c and Struct N, correcting its mathematical notation. The counted-language clause completes EN-B-124. No other formula or reference was changed.
+OLP-0195	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 3, of which 3 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0196	"math	4 strings moved differently from the English: $[x] \neq [y]$ | $\Struct{M}$ | $\lforall[x][\lforall[y][((x < y \lor y < x) \lor \eq[x][y]))]]$ | $\lforall[x][\lforall[y][((x < y \lor y < x) \lor \eq[x][y])]]$
+struct	OK
+braces	OK
+latin	OK (in all 2, of which 2 were in the input)
+forms	OK
+RESULT	CHECK
+"	Protected differences are exactly EN-B-119 (one parenthesis), EN-B-115 (distinct-block condition), and EN-B-116 (nonstandard M hypothesis). EN-B-114 changes only the block-proof scope and states neighbour closure. Received EN-B-117/118/120 corrections remain intact; no unrelated formulas or references changed.
+OLP-0197	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 2, of which 2 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0198	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0199	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0200	"math	2 strings moved differently from the English: $\Gamma \cup \{\lexists[x][!S] \}$ | $\Gamma \cup \{\lexists[x]{!S} \}$
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	CHECK
+"	The only mathematical/macro difference newly applied is the explicit EN-B-101 repair of \lexists[x]{!S} to \lexists[x][!S]; inherited H-for-delta repair remains authorized by the same erratum. All proof steps, labels and figure geometry remain intact.
+OLP-0201	"math	8 strings moved differently from the English: $\Lang{L_1} \cup \Lang{L_2}$ | $\Lang{L}'_1 \cup \Lang{L}'_2$ | $\Lang{L}'_1$ | $\Lang{L}'_2$ | $\Lang{L}_1 \cup \Lang{L}_2$ | $\Lang{L}_1$ | $\Lang{L}_2$ | $\Struct{M'_2}$
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	CHECK
+"	Expanded-language enumeration is the mandatory EN-B-100 correction. The final amalgam language and common fresh-constant interpretation are recorded as V2-BUILD-025; the explanatory common-name sentence makes the existing Henkin witness argument explicit. The inherited M1-prime transport is EN-B-099. All original labels, references, environments and argument stages are preserved.
+OLP-0202	"math	2 strings moved differently from the English: $P$ | $P'$
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	CHECK
+"	The formula-token to sentence-token change is explicitly required by EN-B-098. The received Atom macro is equivalent to the source prefix notation and retained; its historical allegation of mathematical malformedness is rejected. All displayed entailments and protected machinery otherwise remain.
+OLP-0203	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0204	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 2, of which 2 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0205	"math	10 strings moved differently from the English: $!E \in L(\Lang{L'})$ | $!F \in L(\Lang{L'})$ | $!F \in L(\Lang{L})$ | $\Domain{N} = \Setabs{a\in \Domain{M}}{\Assign{R}{M}(a, b_1, \dots, b_n)}$ | $\Domain{N} = \Setabs{a\in \Domain{M}}{\tuple{a, b_1, \dots, b_n} \in X}$ | $\Domain{N}$ | $\lexists[x][!F]$ | $\lexists[x][(\Atom{R}{x, c_1, \dots, c_n} \land !F)]$ | \[ \Mod[L'](L){!F} = \Setabs{\Struct{M}}{\Expan{M}{a} \in \Mod[L](L){!E} \text{ अशा काही } a \in \Domain{M}\text{ साठी}}, \] | \[ \Mod[L'](L){!F} = \Setabs{\Struct{M}}{\Expan{M}{a} \in \Mod[L](L){!E} \text{ काही } a \in \Domain{M}}, \]
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	CHECK
+"	EN-B-102/103 authorize the changed language memberships and selected-domain formula. V2-BUILD-027 states the necessary substructure hypotheses; V2-BUILD-028 adds the existential-quantifier case needed by the general relativization claim. The added Marathi set-builder words restore the complete for-some qualification without changing its quantification.
+OLP-0206	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	The inherited A/A0 names and starred-domain regularization are the recorded OLFOL-046/048 repairs. EN-B-108 adds the enumerable-language restriction. V2-BUILD-030 explains the new separate-vocabulary and reduct clarification required when constants occur; all original proof stages and figure geometry remain.
+OLP-0207	"math	12 strings moved differently from the English: $J(m, n, \mathbf{a}, \mathbf{b})$ | $J(m,m,\emptyset,\emptyset)$ | $J(n, \mathbf{a}, \mathbf{b})$ | $J(n^*, n^*-k, \mathbf{a}, \mathbf{b})$ | $J(n^*-k, \mathbf{a}, \mathbf{b})$ | $\Domain{M_m}$ | $\Domain{N_m}$ | $\Struct{M}_m$ | $\Struct{N}_m$ | $\mathbf{a}$ | $\mathbf{b}$ | $m$
+struct	OK
+braces	OK
+latin	OK (in all 2, of which 2 were in the input)
+forms	OK
+RESULT	CHECK
+"	EN-B-104 requires finite representative conjunctions; EN-B-106 requires all four-place J formulas. The source normality repair is EN-B-105. Received A/A-star and abstract-satisfaction subscripts are the individually recorded OLFOL repairs. The added J(m,m,empty,empty) clause is V2-BUILD-031. Compatible copies and finite satisfiability are explicit justifications of the existing construction; all original stages, labels and references remain.
+OLP-0208	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0209	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 5, of which 5 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0210	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0211	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0212	"math	2 strings moved differently from the English: $\Proj{k}{i}$ | $\Proj{n}{i}$
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	CHECK
+"	The only newly changed protected formula is Proj(k,i) to Proj(n,i), explicitly mandated by EN-B-020. The inherited h-input correction is the other part of that same erratum.
+OLP-0213	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 3, of which 3 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0214	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0215	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0216	"math	6 strings moved differently from the English: $\fn{const}_2(x)$ | $\fn{const}_n(x)$ | \begin{align*} \fn{exp}(x, 0) & = 1\\ \fn{exp}(x, y+1) & = \Mult(x, \fn{exp}(x,y)). \intertext{काटेकोरपणे पाहता ही आदिम पुनरावर्ती फलनांपासून केलेली पुनरावर्ती व्याख्या नाही. मात्र आकारिक रूपात आपल्याकडे पुढील व्याख्या आहे:} \fn{exp}(x, 0) & = f(x)\\ \fn{exp}(x, y+1) & = g(x, y, \fn{exp}(x,y)). \intertext{येथे} f(x) & = \Succ(\Zero(x)) = 1\\ g(x, y, z) & = \Mult(\Proj{3}{0}(x, y, z), \Proj{3}{2}(x, y, z)) = x \cdot z \end{align*} | \begin{align*} \fn{exp}(x, 0) & = 1\\ \fn{exp}(x, y+1) & = \Mult(x, \fn{exp}(x,y)). \intertext{काटेकोरपणे पाहता ही आदिम पुनर
+struct	OK
+braces	OK
+latin	OK (in all 2, of which 2 were in the input)
+forms	OK
+RESULT	CHECK
+"	const_n(x) → const_2(x) in the 2x example is the recorded source correction V2-BUILD-013; the displayed composition already uses const_2. Changes inside intertext are Marathi formal-terminology edits only. No defining recursive equation changed.
+OLP-0217	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0218	"math	2 strings moved differently from the English: $m_R$ | $m_R(\vec x, 0)$
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	CHECK
+"	The inline expression m_R(vec x,0) before the recursion becomes m_R, exactly source correction V2-BUILD-014. The actual base and successor equations are untouched, including the received EN-B-019 tuple repair.
+OLP-0219	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0220	"math	2 strings moved differently from the English: \begin{align*} \fn{concat}(s,t) = {} & \bmin{v < \fn{sequenceBound}(s+t,\len{s} + \len{t})}{} \\ & \quad(\len{v} = \len{s} + \len{t} \land {}\\ & \qquad (\bforall{i < \len{s}}{((v)_i = (s)_i)}) \land {} \\ & \qquad (\bforall{j < \len{t}}{((v)_{\len{s}+j} = (t)_j)})) \end{align*} | \begin{align*} \fn{concat}(s,t) = {} & \bmin{v < \fn{sequenceBound}(s+t,\len{s} + \len{t})}{} \\ & \quad(\len{v} = \len{s} + \len{t} \land {}\\ & \qquad (\bforall{i < \len{v}}{(p_i \mid v)}) \land {}\\ & \qquad (\bforall{i < \len{s}}{((v)_i = (s)_i)}) \land {} \\ & \qquad (\bforall{j < \len{t}}{((v)_{\len{s}+j} = (t)
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	CHECK
+"	The additional bounded prime-divisibility condition in the concatenation display is mandatory EN-B-025. All original element and length formulas remain unchanged; prefix/suffix quantifier separation is the received other part of that same correction.
+OLP-0221	"math	4 strings moved differently from the English: $g_f(s, k) = f((s)_0) \concat \dots \concat f((s)_k)$ | $g_f(s, k) = f((s)_0) \concat \dots \concat f((s)_{k-1})$ | \begin{align*} g(s, 0) & = \emptyseq\\ g(s, k+1) & = g(s, k) \concat f((s)_k) \end{align*} | \begin{align*} g(s, 0) & = f((s)_0)\\ g(s, k+1) & = g(s, k) \concat f((s)_{k+1}) \end{align*}
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	CHECK
+"	The three restored g formulas exactly match current English and reverse the earlier unnecessary off-by-one repair. This is documented in RESTORED and the OLCMP-011 rejection; the cumulative hSubtreeSeq recursion itself is unchanged.
+OLP-0222	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0223	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0224	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0225	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0226	"math	2 strings moved differently from the English: $e$ | $y$
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	CHECK
+"	The three restored unindexed-code branches are documented in RESTORED and the OLCMP-012 rejection; no displayed halting or diagonal formula changed.
+OLP-0227	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0228	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 10, of which 10 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0229	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0230	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0231	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0232	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0233	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0234	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0235	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0236	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0237	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0238	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0239	"math	OK
+struct	OK (input already differed from the English; compared as changes)
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	The added empty third argument to iftag is source correction V2-BUILD-015, verified against the supplied three-argument macro definition. No mathematical formula, reference or environment changed.
+OLP-0240	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0241	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0242	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0243	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0244	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0245	"math	2 strings moved differently from the English: $K$ | $K_1$
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	CHECK
+"	The proof now explicitly mentions K1 and K, and the exercise reverses its two set names exactly as mandatory EN-B-007 requires. EN-B-008 adds the required many-one/Turing historical distinction; no independent source error was counted.
+OLP-0246	"math	OK
+struct	OK (input already differed from the English; compared as changes)
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0247	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0248	"math	2 strings moved differently from the English: $\cfind{s(e,x)}(y) = h_x(y)$ | $\cfind{s(e,x)}(y) \simeq h_x(y)$
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	CHECK
+"	The sole mathematical-symbol change is the ordinary equality to simeq mandated by EN-B-016; it preserves undefinedness as well as equal defined values.
+OLP-0249	"math	4 strings moved differently from the English: \begin{align*} \cfind{e}(y) & = \cfind{f(e)}(y) \\ & = g(e,y). \end{align*} | \begin{align*} \cfind{e}(y) & = \fn{Un}(f(e),y) \\ & = \cfind{f(e)}(y). \end{align*} | \begin{align*} \cfind{e}(y) & \simeq \cfind{f(e)}(y) \\ & \simeq g(e,y). \end{align*} | \begin{align*} \cfind{e}(y) & \simeq \fn{Un}(f(e),y) \\ & \simeq \cfind{f(e)}(y). \end{align*}
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	CHECK
+"	Four equality signs in the two lemma-proof chains are changed to simeq under verified source correction V2-BUILD-018, consistent with the lemma statement and the analogous mandatory EN-B-016 and EN-B-009. All other formulas, code examples and references are unchanged.
+OLP-0250	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0251	"math	2 strings moved differently from the English: $\cfind{e}(y) = g(e,y)$ | $\cfind{e}(y) \simeq g(e,y)$
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	CHECK
+"	The only formula change is the partial-equality sign required by EN-B-009.
+OLP-0252	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0253	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 2, of which 2 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0254	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 4, of which 4 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0255	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0256	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0257	"math	2 strings moved differently from the English: \[ \tuple{\TMendtape \frown I \frown \TMblank, 1, q_0}. \] | \[ \tuple{\TMendtape \frown I, 1, q_0}. \]
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	CHECK
+"	math differences are precisely the two initial-tuple display strings changed by authorized EN-B-215 blank padding; the checker only models upstream 3aacf4af→2e19d095 and therefore flags the separately mandated erratum. All other formulas, transition clauses, labels and references are preserved.
+OLP-0258	"math	2 strings moved differently from the English: \[ \begin{tikzpicture}[->,>=stealth',shorten >=1pt,auto,node distance=2.8cm, semithick] \tikzstyle{every state}=[fill=none,draw=black,text=black] \node[initial,state] (A) {$q_0$}; \node[state] (B) [right of=A] {$q_1$}; \node[state] (C) [right of=B] {$q_2$}; \path (A) edge node {\TMtrans{\TMblank}{\TMstroke}{\TMstay}} (B) edge [loop above] node {\TMtrans{\TMstroke}{\TMstroke}{\TMright}} (A) (B) edge [loop above] node {\TMtrans{\TMstroke}{\TMstroke}{\TMright}} (B) edge node {\TMtrans{\TMblank}{\TMblank}{\TMleft}} (C) (C) edge [loop above] node {\TMtrans{\TMstroke}{\TMblank}{\TMstay}} (C); \end{t
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	CHECK
+"	math differs only because restored English TikZ loop source uses endpoint (B) rather than the received (A). TikZ loop ignores that endpoint, so rendered self-loop and transition semantics are unchanged. This corrects source-mismatching machinery under rule 6, with the class-c finding recorded.
+OLP-0259	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0260	"math	2 strings moved differently from the English: \[ \begin{tikzpicture}[->,>=stealth',shorten >=1pt,auto,node distance=2.8cm, semithick] \tikzstyle{every state}=[fill=none,draw=black,text=black] \node[initial,state] (A) {$q_0$}; \node[state] (B) [right of=A] {$q_1$}; \node[state] (C) [below right of=B] {$q_2$}; \node[state] (D) [below left of=C] {$q_3$}; \node[state] (H) [left of=D] {$h$}; \path (A) edge node {\TMtrans{\TMblank}{\TMstroke}{\TMstay}} (B) edge [loop below] node {\TMtrans{\TMstroke}{\TMstroke}{\TMright}} (A) (B) edge [loop below] node {\TMtrans{\TMstroke}{\TMstroke}{\TMright}} (B) edge node {\TMtrans{\TMblank}{\TMblank}{\TMleft
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	CHECK
+"	math flags only the two whole TikZ-display strings differing in the nominal endpoint of a loop edge: restored original (B), whose target TikZ ignores. Graph semantics unchanged; source-matching machinery correction is recorded under rule 6.
+OLP-0261	"math	6 strings moved differently from the English: \[ \begin{tikzpicture}[->,>=stealth',shorten >=1pt,auto,node distance=2.8cm, semithick] \ifdefined\SLCCombinedMachineLayout\SLCCombinedMachineLayout\fi \tikzstyle{every state}=[fill=none,draw=black,text=black] \node[initial,state] (A) {$q_0$}; \node[state] (B) [right of=A] {$q_1$}; \node[state] (C) [right of=B] {$q_2$}; \node[state] (D) [below left of=C] {$q_3$}; \node[state] (E) [below left of=D] {$q_4$}; \node[state] (2) [right of=E] {$q_5$}; \node[state] (3) [right of=2] {$q_6$}; \node[state] (4) [below of=3] {$q_7$}; \node[state] (5) [left of=4] {$q_8$}; \node[state] (6) [left of=5] {$q_9$
+struct	OK
+braces	OK
+latin	OK (in all 2, of which 2 were in the input)
+forms	OK
+RESULT	CHECK
+"	math flags only the three TikZ display pairs whose nominal loop endpoint was restored from received (A) to English (B). TikZ ignores this target for loop paths, so no mathematical transition changed. Rule-6 source-matching restoration recorded for all three occurrences.
+OLP-0262	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0263	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0264	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 2, of which 2 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0265	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0266	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 5, of which 5 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0267	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0268	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 2, of which 2 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0269	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0270	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0271	"math	4 strings moved differently from the English: \begin{align*} & \lforall[x][\lforall[y][((\Obj Q_{q}(x', y) \land \Obj S_{\sigma}(x', y)) \lif {}]]\\ & \qquad (\Obj Q_{q'}(x, y') \land \Obj S_{\sigma'}(x', y') \land !A(x', y))) \land {}\\ & \lforall[y][((\Obj Q_{q_i}(\num{0}, y) \land \Obj S_{\sigma}(\num{0}, y)) \lif {}]\\ & \qquad (\Obj Q_{q_j}(\num{0}, y') \land \Obj S_{\sigma'}(\num{0}, y') \land !A(\num{0}, y))) \intertext{हा $!T(M,w)$ चा एक संधियोगघटक आहे. $m>0$ असेल, तर $l = m - 1$ असे घ्या (म्हणजे $m = l+1$). वरील \printtoken{oblique}{sentence}च्या पहिल्या संधियोगघटकावरून पुढील मिळते:} & (\Obj Q_{q}(\num{l}', \num{n}) \land \Obj S_
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	CHECK
+"	The four math strings are the old/new pairs of the right-move and left-move align* displays. Their mathematical tokens are unchanged from received Marathi; only Marathi intertext changed संयुक्त विधान to properly inflected संधियोगघटक and raw sentence tokens to वाक्य. Hand comparison confirms every quantifier, coordinate, transition symbol, label and frame formula unchanged, including the already-authorized A(x′,y), A(l′,n), and explicit post-transition σ-plus family.
+OLP-0272	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0273	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 7, of which 7 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0274	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0275	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0276	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 3, of which 3 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0277	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0278	"math	1 strings moved differently from the English: $\omega$
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	CHECK
+"	The only additional mathematical token introduced by this terminology migration is $\omega$, replacing the Marathi transliteration ओमेगा in the same omega-consistency head. No hypothesis, quantifier, formula or theorem content is changed.
+OLP-0279	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0280	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 4, of which 4 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0281	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0282	"math	4 strings moved differently from the English: $\liff$ | $\ltrue$ | $\tuple{0, 11}$ | $\tuple{0, 12}$
+struct	the structure differs from the English at 2e19d095
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	CHECK
+"	EN-B-072 authorizes the two new iftag branches prvTrue/prvIff and their formulas ltrue, liff, tuple{0,11}, tuple{0,12}. Every pre-existing formula, symbol table entry, label and example exponent is unchanged. Any checker structural/math insertion is exactly these supplied errata additions.
+OLP-0283	"math	1 strings moved differently from the English: $j$
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	CHECK
+"	The sole new mathematical string is $j$ in clause3, explicitly required by EN-B-073. All displays, symbols, labels and remaining bounds are unchanged.
+OLP-0284	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 4, of which 4 were in the input)
+forms	OK
+RESULT	OK
+"	Only protected-command change is heading printtoken{P}{formula} यांचे → printtoken{oblique plural}{formula}चे to yield grammatical सूत्रांचे. All mathematics, tags, labels and references remain identical to received Marathi and its already-authorized EN-B-070/071 corrections.
+OLP-0285	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 2, of which 2 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0286	"math	3 strings moved differently from the English: $\pi$ | \[2ex] \text{नियम:} & \LeftR{\lnot} & \RightR{\lnot} & \LeftR{\land} & \RightR{\land} & \LeftR{\lor} & \RightR{\lor} \\ $k$: & 7 & 8 & 9 & 10 & 11 & 12 \\[2ex] \text{नियम:} & \LeftR{\lif} & \RightR{\lif} & \LeftR{\lforall} & \RightR{\lforall} & \LeftR{\lexists} & \RightR{\lexists} \\ $k$: & 13 & 14 & 15 & 16 & 17 & 18 \\[2ex] \text{नियम:} & \Cut & = \\ $k$: & 19 & 20 \end{tabular} \end{enumerate} \end{defn} \begin{ex} पुढील अगदी सोपी !!{derivation} पाहा: \begin{prooftree} \Axiom$!A \fCenter !A$ \RightLabel{\LeftR{\land}} \UnaryInf$!A \land !B \fCenter !A$ \RightLabel{\RightR{\lif}} \Un
+struct	OK (input already differed from the English; compared as changes)
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	CHECK
+"	One extra inline $π$ was removed from a duplicated Marathi phrase (her immediate π subderivations). The source has only the ordinary immediate-subderivation reference; this is prose duplication, not a mathematical argument removal. All displays and protected labels/rules are unchanged from received corrections. The other two reported strings are the old/new versions of a long span beginning at the tabular row-spacing \\[2ex]: the checker reads the embedded \[ as a display opener and consumes subsequent prose. That span differs only in the recorded Marathi inflections and initial-derivation description; every table entry, proof-tree rule and code formula was compared and is unchanged.
+OLP-0287	"math	5 strings moved differently from the English: \[ \fn{Seq}(u) \defiff u=0 \lor u=\prod_{i<\len{u}}p_i^{(u)_i+1}. \] | \[1.5ex] \text{नियम:} & \Intro{\lif} & \Elim{\lif} & \Intro{\lnot} & \Elim{\lnot} \\ $k$: & 5 & 6 & 7 & 8 \\[1.5ex] \text{नियम:} & \FalseInt & \FalseCl & \Intro{\lforall} & \Elim{\lforall} \\ $k$: & 9 & 10 & 11 & 12 \\[1.5ex] \text{नियम:} & \Intro{\lexists} & \Elim{\lexists} & \Intro{\eq} & \Elim{\eq} \\ $k$: & 13 & 14 & 15 & 16 \end{tabular} \end{enumerate} \end{defn} \begin{ex} पुढील अगदी सोपी !!{derivation} पाहा: \begin{prooftree} \AxiomC{$\Discharge{!A \land !B}{1}$} \RightLabel{\Elim{\land}} \UnaryInfC{$!A$} \Discharge
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	CHECK
+"	Authorized new source correction modifies the implication-introduction display by adding DischargeLabel(d)=0 as an alternative to Discharge(...); explicit source rule allows vacuous discharge. A local Seq definition supports the received SOL6-A066 node guard under ND-only import. Table-row spacing may cause whole-span checker matches; all table entries, tree labels, remaining formulas and references are unchanged.
+OLP-0288	"math	11 strings moved differently from the English: $!A$ | $!A(x)$ | $!B$ | $(c)_0$ | $\Gamma$ | $\delta$ | $c$ | $x$ | \[ \fn{Seq}(u) \defiff u=0 \lor u=\prod_{i<\len{u}}p_i^{(u)_i+1} \] | \begin{multline*} \fn{QR}_1(d, i) \defiff \bexists{j<i}{\bexists{b < (d)_i}{\bexists{x < (d)_i}{\bexists{a < (d)_i}{\bexists{c < (d)_j}{(}}}}} \\ \fn{Var}(x) \land \fn{Const}(c) \land {} \\ (d)_i = \Gn{(} \concat b \concat \Gn{\lif} \concat \Gn{\lforall} \concat x \concat a \concat \Gn{)} \land {}\\ (d)_j = \Gn{(} \concat b \concat \Gn{\lif} \concat \fn{Subst}(a,c,x) \concat \Gn{)} \land {}\\ \fn{Frm}(b) \land \fn{Frm}(a) \land {} \bforall{k < \len{b}}{(b)_k
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	CHECK
+"	Authorized source-defect corrections account for all reported math-string discrepancies: added A(x) occurrence states QR matrix freshness; B,c and (c)0 occurrences distinguish both formula scopes and term/symbol codes; x,Gamma,delta occurrences change only in corrected OLINC022 transformed-code statement/objective. QR1 multline gains exactly the no-c-in-A bounded conjunct. Seq display supplies the local canonical-sequence definition. No other formula, label, reference, tag or branch altered.
+OLP-0289	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0290	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0291	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 8, of which 8 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0292	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0293	"math	2 strings moved differently from the English: \[ \hat h(\vec x, y) = \umin{d}{(\beta(d,0) = f(\vec x) \land \bforall{i < y}{\beta(d,i+1) = g(\vec x, i,\beta(d,i))})}. \] | \[ \hat h(\vec x, y) = \umin{d}{(\beta(d,0) = f(\vec x) \land \bforall{i < y}{\beta(d,i+1) = g(\vec x, i,\beta(d,i)})}. \]
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	CHECK
+"	Exactly one missing round parenthesis added inside g in the displayed bounded condition: beta(d,i)) closes g before the quantifier body ends; following parenthesis closes the outer conjunction. This is a newly recorded source typesetting defect; no change to mathematical recurrence or quantifier scope intended.
+OLP-0294	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 2, of which 2 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0648	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0647	"math	2 strings moved differently from the English: \begin{multline*} \lexists[z_0\dots][\lexists[z_{k-1}][(!A_{g_0}(x_0,\dots,x_{l-1},z_0) \land \dots \land !A_{g_{k-1}}(x_0,\dots,x_{l-1},z_{k-1}) \land\\ !A_f(z_0,\dots,z_{k-1},y))]]. \end{multline*} | \begin{multline*} \lexists[z_0\dots][\lexists[z_{k-1}][(!A_{g_0}(x_0,\dots,x_{l-1},z_0) \land \dots \land !A_{g_{k-1}}(x_0,\dots,x_{l-1},z_{k-1}) \land]]\\ !A_f(z_0,\dots,z_{k-1},y)). \end{multline*}
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	CHECK
+"	Only protected display change from received Marathi restores original source placement of two optional-argument closures ]] before multline row break. Actual lexists definition (upstream/open-logic-config.sty137–148, SHA256 76af3674c68139572b71de9908d690700cd7e324d221d649930ecda020935724) inserts no scope-closing delimiter, so source printed parentheses already bind every conjunct. Prior alteration was unsupported. All actual EN-B077 changes retained.
+OLP-0295	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 2, of which 2 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0296	"math	2 strings moved differently from the English: \begin{align} \Th{Q} & \Proves \eq[(a' + \num n')][(a' + \num n)'] \quad \text{स्वयंसिद्धक $!Q_5$ ने} \ollabel{step5}\\ \Th{Q} & \Proves \eq[(a' + \num n)'][(a + \num n')'] \quad \text{विगमन गृहीतक, बेरीजेचे स्वयंसिद्धक आणि समतेचे नियम वापरून} \ollabel{step6}\\ \Th{Q} & \Proves \eq[(a' + \num n')][(a + \num n')'] \quad \text{\olref{step5} आणि \olref{step6} वरून.} \notag \end{align} | \begin{align} \Th{Q} & \Proves \eq[(a' + \num n')][(a' + \num n)'] \quad \text{स्वयंसिद्धक $!Q_5$ ने} \ollabel{step5}\\ \Th{Q} & \Proves \eq[(a' + \num n)'][(a + \num n')'] \quad \text{विगमनगृहीतक, बेरीजेचे स्वयंस
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	CHECK
+"	The two reported math strings are the same align environment before/after Marathi text annotation changes विगमन गृहीतक→विगमनगृहीतक. Every equation, quantifier, label, reference and line order in that environment is unchanged from received Marathi; checker treats the whole text-bearing align as mathematics. Other changes are prose; no unauthorized formula change.
+OLP-0297	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 2, of which 2 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0298	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0299	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 3, of which 3 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0300	"math	4 strings moved differently from the English: $\lexists[x][!A(x)]$ | $\lexists{x}!A(x)$ | $\lnot \bexists{x<t}!A(x)$ | $\lnot \bexists{x<t}{!A(x)}$
+struct	OK
+braces	OK
+latin	OK (in all 3, of which 3 were in the input)
+forms	OK
+RESULT	CHECK
+"	Protected differences restore two valid original source spellings: lnot bexists{x<t}!A(x) and lexists{x}!A(x). Macro definitions upstream/open-logic-config.sty137–148,628 (SHA256 76af3674c68139572b71de9908d690700cd7e324d221d649930ecda020935724) print equivalent full mathematical expressions; optional/braced argument boundaries are not logical delimiters. Remaining changes are Marathi prose/terms. No successful independent rendering asserted.
+OLP-0301	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 2, of which 2 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0302	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 5, of which 5 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0303	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0304	"math	OK
+struct	OK (input already differed from the English; compared as changes)
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	EN-B079 explicitly authorizes moving thm:oconsis-q from definition to theorem. Received alias retained for cross-reference compatibility; no formula or theorem hypothesis changed.
+OLP-0305	"math	OK
+struct	OK (input already differed from the English; compared as changes)
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0306	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0307	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0308	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0309	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0310	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0311	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0312	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 4, of which 4 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0313	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0314	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0315	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0316	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 3, of which 3 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0317	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0318	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	इंग्रजीतील एकमेव existential body Prf→OPrf हा ज्ञात OLINC-055 दोषदुरुस्त अपवाद; अधिभाषिक संबंधाऐवजी आधी परिभाषित वस्तुभाषिक सूत्र आवश्यक. प्राप्त मराठीत ही दुरुस्ती आधीपासून आहे; इतर सर्व संरक्षित सूत्रे कायम.
+OLP-0319	"math	2 strings moved differently from the English: \begin{align} & !G \liff \lnot \OProv(\gn{!G}) \ollabel{G2-1}\\ & \qquad\text{$!G$ हे गोडेल-वाक्य आहे}\notag \\ & !G \lif \lnot \OProv(\gn{!G}) \ollabel{G2-2}\\ & \qquad\text{\olref{G2-1} वरून} \notag\\ & !G \lif (\OProv(\gn{!G}) \lif \lfalse) \ollabel{G2-3}\\ & \qquad\text{\olref{G2-2} व तर्कशास्त्रावरून}\notag\\ & \OProv(\gn{ !G \lif (\OProv(\gn{!G}) \lif \lfalse) }) \ollabel{G2-4}\\ & \qquad\text{\olref{G2-3} आणि अट P1 वरून} \notag\\ & \OProv(\gn{!G}) \lif \OProv(\gn{ (\OProv(\gn{!G}) \lif \lfalse) }) \ollabel{G2-5}\\ & \qquad\text{\olref{G2-4} आणि अट P2 वरून} \notag\\ & \OProv(\gn{!G}) \li
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	CHECK
+"	प्राप्त OLINC-056 Prov→OProv, OLINC-057 gn(G)→gn(!G), OLINC-058 OCon[T]→OCon[Th{T}], OLINC-059 आरंभी eq[0][1] च्या code ऐवजी lfalse या चार नोंदवलेल्या स्रोतदुरुस्त्या. align मधील प्रतिवर्ती विधान→प्रतिपरिवर्तन हा फक्त मराठी text annotation बदल; सर्व G2 सूत्रे, labels, inference order कायम.
+OLP-0320	"math	OK
+struct	OK (input already differed from the English; compared as changes)
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	मूळ शेवटच्या ओळीतील L-8→L-9 व P1–P3 चे section 2in→prc हे SOL6-A088 प्राप्त संदर्भदुरुस्तीचे अपवाद. कोणतेही दर्शित गणितीय सूत्र बदलले नाही; proof पर्यायी शीर्षकाचा मराठी शब्दक्रमच बदलला.
+OLP-0321	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0322	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 5, of which 5 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0323	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0324	"math	2 strings moved differently from the English: $\lforall[\Obj{v_0}][(\Obj{V^1_0}(\Obj v_0) \lor \lnot \Obj{V^1_0}(v_0))]$ | $\lforall[\Obj{v_0}][(\Obj{V^1_0}(\Obj{v_0}) \lor \lnot \Obj{V^1_0}(\Obj{v_0}))]$
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	CHECK
+"	EN-B-148 मधील अंतिम displayed-inline formula: Obj v_0 व bare v_0 या दोन आस्थिती Obj{v_0} झाल्या. हाच ज्ञात b वर्गातील संकेतनदोष; इतर सर्व सूत्रे कायम.
+OLP-0716	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0325	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0326	"math	1 strings moved differently from the English: $X$
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	CHECK
+"	EN-B-149 प्राप्त assignment LHS: Subst{s}{m}{y}→Subst{s}{m}{x}(y), M/X, f/u समतुल्य दुरुस्त्या. cases मधील if/otherwise चे जर/अन्यथा मराठी text आधीपासून. नव्या $X$ आस्थितीचा एकमेव उद्देश प्राप्त आवश्यक freshness वाक्यातील plain X ला त्याच विधेय-चराचे योग्य math typography देणे; मूळ समस्या-सूत्र जसाचे तसे.
+OLP-0327	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0328	"math	12 strings moved differently from the English: $R \subseteq R^*$ | $R \subseteq R^+$ | $R^*$ | $R^*(a,b)$ | $R^+$ | $R^+(a,b)$ | $\Sat{M}{R^*(X)}[s]$ | $\Sat{M}{R^+(X)}[s]$ | $s(X) = R^*$ | $s(X) = R^+$ | \[ R^*(X) \ident !B_R(X) \land \lforall[Y][(!B_R(Y) \lif \lforall[x][\lforall[y][(X(x, y) \lif Y(x,y))]])]. \] | \[ R^+(X) \ident !B_R(X) \land \lforall[Y][(!B_R(Y) \lif \lforall[x][\lforall[y][(X(x, y) \lif Y(x,y))]])]. \]
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	CHECK
+"	प्राप्त R^+ च्या सात आस्थिती इंग्रजी 2e19d095 प्रमाणे R^* केल्या; ENGLISH_ERRATA_LIST class-c स्पष्ट वैध स्थानिक व्याख्या असल्याने हा मूळ संरक्षित गणिताचा पुनर्स्थापना अपवाद. गणितीय संबंध व सर्व quantifier/body सूत्रे बदललेली नाहीत.
+OLP-0329	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0330	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 3, of which 3 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0331	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0332	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 3, of which 3 were in the input)
+forms	OK
+RESULT	OK
+"	EN-B-143 नुसार addition display मधील ∀w अंतर्गत u(x\prime)=u(x)\prime ऐवजी u(w\prime)=u(w)\prime प्राप्त दुरुस्ती जपली. olfileid[mr] योग्य localization marker; referencing macro optional locale ओळखते. इतर दर्शित सूत्रे, labels, references व comments कायम.
+OLP-0333	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	प्राप्त olfileid[mr] वैध localization marker आहे (OLP-0332 मध्ये प्रत्यक्ष referencing macro12–29 तपासला); English ला [mr] नसणे अपेक्षित. कोणतेही formula/label/reference बदलले नाही. स्रोत Sat delimiter स्वतः आधीपासून योग्य आहे.
+OLP-0334	"math	2 strings moved differently from the English: $!A^{\ge k} \in \Gamma$ | $!A^{\ge k} \in \Gamma_0$
+struct	structure changed differently from the English
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	CHECK
+"	EN-B-141 अंतर्गत received first membership Gamma→Gamma_0, आणि no-size case चे गद्य. Source ollabel{thm:sol-undecidable} पुनर्स्थापित: sol:met:com namespace मुळे collision नाही; received sol-not-compact ची बाह्य reference नाही. इतर सूत्रे कायम.
+OLP-0335	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0336	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 2, of which 2 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0337	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0338	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	olfileid[mr] हा प्राप्त योग्य localization marker; macro त्याला अनुमती देते. दर्शित guards sourceमध्ये आधीच आहेत आणि कोणतेही सूत्र बदलले नाही.
+OLP-0339	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	तीन आवश्यक प्राप्त source corrections: Inf मध्ये X→X closure व X-restricted injectivity; Count मध्ये empty disjunct, Y⊆X guard आणि योग्य closing delimiters; Aleph1 मध्ये not Count(X) व strictly smaller-cardinality subsets. सर्व OLINC-066–068/SOL6-A097, नवीन इंग्रजी त्रुटी व independent proof recordsमध्ये स्पष्ट. मूळ defective formulas पुनर्स्थापित केलेली नाहीत; इतर math कायम.
+OLP-0340	"math	2 strings moved differently from the English: \begin{multline*} \lforall[X][\lforall[Y][\lforall[R][(\fn{Pow}(Y, R, X) \lif \\ \lnot \lexists[u][(\lforall[x][\lforall[y][((Y(x) \land Y(y) \land \eq[u(x)][u(y)]) \lif \eq[x][y])]] \land {}\\ \lforall[x][(Y(x) \lif X(u(x)))])])]]] \end{multline*} | \begin{multline*} \lforall[X][\lforall[Y][\lforall[R][(\fn{Pow}(Y, R, X) \lif \\ \lnot \lexists[u][(\lforall[x][\lforall[y][(\eq[u(x)][u(y)] \lif \eq[x][y])]] \land {}\\ \lforall[x][(Y(x) \lif X(u(x)))])])]]] \end{multline*}
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	CHECK
+"	Known repairs EN-B-144 s(Z)→s(X), EN-B-146 Pow outer closing parenthesis, EN-B-145 complete-domain Cont encoding (official injection variantशी proven equivalent). Cont inner iff grouping preserved as explicit printed-matrix parenthesis correction. Received Y-restricted Cantor injectivity restored to valid original global formula under class-c. Other formulas/labels/comments preserved; inherited corrected cardinal predicates cross-linked to OLP-0339.
+OLP-0341	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0342	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 3, of which 3 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0343	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0344	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0345	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0346	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0347	"math	2 strings moved differently from the English: \begin{multline*} (\lambd[x_1][\lambd[x_2][\ldots\lambd[x_n][N]]]) M_1 \dots M_n \bredone\\ \begin{aligned} \bredone {} & (\Subst{(\lambd[x_2][\ldots\lambd[x_n][N]])}{M_1}{x_1}) M_2 \dots M_n\\ \eqs {} & (\lambd[x_2][\ldots\lambd[x_n][\Subst{N}{M_1}{x_1}]]) M_2 \dots M_n \\ \vdots & \\ \bredone {} &\Subst{\Subst{N}{M_1}{x_1}\ldots}{M_n}{x_n} \end{aligned} \end{multline*} | \begin{multline*} (\lambd[x_1][\lambd[x_2][\ldots\lambd[x_n][N]]]) M_1 \dots M_n\\ \begin{aligned} \bredone {} & (\Subst{(\lambd[x_2][\ldots\lambd[x_n][N]])}{M_1}{x_1}) M_2 \dots M_n\\ \eqs {} & (\lambd[x_2][\ldots\lambd[x_n
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	CHECK
+"	Source final body P→N ही OLINC-074 प्राप्त दुरुस्ती. General display first lineच्या शेवटी duplicate bredone काढला कारण next aligned row already begins bredone; actual one-step relation now occurs once. Config651–661 तपासून नोंदले. इतर math, olfileid व comments कायम.
+OLP-0348	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	Source n-ary→k-स्थानी आणि F, numerals→F applied numerals हे OLINC-075/076 प्राप्त योग्य mathematical corrections. Raw lexical token !!{lambda define}s ला !!{lambda define} करते केल्यामुळे योग्य finite Marathi predicate; mathematical machinery बदलले नाही.
+OLP-0349	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0350	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0351	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0352	"math	OK
+struct	OK (input already differed from the English; compared as changes)
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0353	"math	1 strings moved differently from the English: $S$
+struct	OK (input already differed from the English; compared as changes)
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	CHECK
+"	The only reported math difference is $S$: bare S in the received explanatory prose was put in math mode to identify exactly the successor term used in the unchanged display. This is a typography/LaTeX correction recorded in CHANGES. All displayed mathematics is unchanged from the received, independently verified source repairs.
+OLP-0354	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0355	"math	1 strings moved differently from the English: $F$
+struct	OK (input already differed from the English; compared as changes)
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	CHECK
+"	The sole math warning is one additional $F$ in the sentence justifying that the total function representative may be chosen closed. It is the same witness already declared, not a new formula or change of scope; the necessary clarification of SOL6-A112 is recorded in CHANGES and the decision. All displays and references are unchanged from the received correction.
+OLP-0356	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0357	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0358	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0359	"math	2 strings moved differently from the English: $(\lambd[x][((MN)P)])$ | $(\lambd[x][MNP])$
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	CHECK
+"	The reported formula difference, if any, is the one documented source-alignment repair: received RHS (λx.((MN)P)) restored to current English (λx.MNP). It is an abbreviation example, not a claim that the body is fully expanded; all other formulas, labels and references unchanged.
+OLP-0360	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0361	"math	4 strings moved differently from the English: \begin{multline*} \FV{\Subst{(\lambd[y][P])}{N}{x}} = \\ \begin{aligned} & = \FV{\lambd[y][\Subst{P}{N}{x}]} \\ & = \FV{\Subst{P}{N}{x}} \setminus \{y\} \\ & = ((\FV{P} \setminus \{x\}) \cup \FV{N}) \setminus \{y\} && \text{विगमन गृहीतकानुसार} \\ & = (\FV{P} \setminus \{x, y\}) \cup \FV{N} && y \notin \FV{N} \\ & = (\FV{\lambd[y][P]} \setminus \{x\}) \cup \FV{N} \end{aligned} \end{multline*} | \begin{multline*} \FV{\Subst{(\lambd[y][P])}{N}{x}} \\ \begin{aligned} & = \FV{\lambd[y][\Subst{P}{N}{x}]} \\ & = \FV{\Subst{P}{N}{x}} \setminus \{y\} \\ & = ((\FV{P} \setminus \{x\}) \cup \FV{N}) \setmi
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	CHECK
+"	The two changed multline blocks remove only the initial trailing = before the next row starts =, an English mathematical typography defect recorded in ENGLISH_ERRATA_NEW. Remaining differences inside display text are Marathi proof labels; all received P/x/y/freshness repairs independently checked and retained. No theorem hypothesis changed.
+OLP-0362	"math	OK
+struct	OK (input already differed from the English; compared as changes)
+braces	OK
+latin	OK (in all 2, of which 2 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0363	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0364	"math	3 strings moved differently from the English: $z$ | \begin{align} \Subst{\lambd[x][x]}{y}{x} & =\ollabel{eq:1}\\ &= \Subst{\lambd[z][z]}{y}{x} \ollabel{eq:2}\\ &= \lambd[z][\Subst{z}{y}{x}] \\ &= \lambd[z][z] \end{align} | \begin{align} \Subst{\lambd[x][x]}{y}{x} & \ollabel{eq:1}\\ &= \Subst{\lambd[z][z]}{y}{x} \ollabel{eq:2}\\ &= \lambd[z][\Subst{z}{y}{x}] \\ &= \lambd[z][z] \end{align}
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	CHECK
+"	Reported changes are the declared $z$ placed in prose math mode and one initial duplicate equality removed from the align chain. The labels eq:1/eq:2 and all substantive formulas are preserved; both typography repairs are in CHANGES, equality defect also ENGLISH_ERRATA_NEW.
+OLP-0365	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0366	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0651	"math	OK
+struct	the structure differs from the English at 2e19d095
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	CHECK
+"	Three newly added olref commands point to verified existing file IDs lam/syn/alp, lam/int/bet and lam/syn/eta, sec labels. They are the documented repair of source incompleteness OLINC332, replacing an unfulfilled promise without inventing content; no old reference or formula removed.
+OLP-0367	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 5, of which 5 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0368	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0369	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0370	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0371	"math	OK
+struct	OK (input already differed from the English; compared as changes)
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0372	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0373	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 4, of which 4 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0374	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0375	"math	6 strings moved differently from the English: $0$ | $\eta$ | \[ \fn{Exp} \ident \lambd[be][\lambd[fx][e b f x]]. \] | \[ \fn{Exp} \ident \lambd[be][e b]. \] | \begin{align*} \fn{Mult}' & \ident \lambd[ab][a (\fn{Add}\, b) \num{0}] \text{ and}\\ \fn{Exp}' & \ident \lambd[be][e (\fn{Mult}\, b) \num{1}]. \end{align*} | \begin{align*} \fn{Mult}' & \ident \lambd[ab][a (\fn{Add}\, b) \num{0}] \text{ आणि}\\ \fn{Exp}' & \ident \lambd[be][e (\fn{Mult}\, b) \num{1}]. \end{align*}
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	CHECK
+"	New prop:mult-exp-ld, proof/exercise, updated olref, moved Exp′ display and added editorial environment follow the attached upstream diff. Short Exp formula restored to current source with explicit exponent0 caveat; old eta-expanded formula superseded by upstream change. Mult′/Exp′ \text{and} translated to आणि; retained old one-step→multistep repairs are separately justified by curried contraction counts. [mr] locale option is valid source machinery and retained.
+OLP-0376	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0650	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0377	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0378	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0379	"math	4 strings moved differently from the English: \[ \fn{Mult} \ident \lambd[ab][a (\fn{Add}\, b) 0] \] | \[ \fn{Mult} \ident \lambd[ab][a (\fn{Add}\, b) \num{0}] \] | \begin{align*} B &\ident \lambd[m][\fn{IsZero}\,m\,\num{1} (\fn{Mult}\,m\,(\fn{Fac}(\fn{Pred}\,m)))]\\ \fn{Fac} &\ident \lambd[n][\fn{IsZero}\,n\,\num{1} (\fn{Mult}\,n\,(B(\fn{Pred}\,n)))] \end{align*} | \begin{align*} \fn{Fac} & \ident \lambd[n][\fn{IsZero}\, n\, \num{1}] \\ & \qquad (\fn{Mult}\, n ((\lambd[n][\fn{IsZero} \, n \, \num 1\, (\fn{Mult}\, n\, (\fn{Fac} (\fn{Pred}\, n)))]) (\fn{Pred}\, n))) \end{align*}
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	CHECK
+"	Authorized math differences from received Marathi: (1) the B-helper align block is replaced by the actual, valid current-English factorial expansion after direct inspection of lambd (no automatic scope delimiter); the spurious B symbol is removed; (2) the literal 0 in the illustrative Mult term is corrected to \num{0}, the Church numeral. No other formula, label, reference or environment is changed.
+OLP-0380	"math	1 strings moved differently from the English: $g$
+struct	OK (input already differed from the English; compared as changes)
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	CHECK
+"	The only new checker math token is $g$ in explanatory Marathi identifying the existing Search parameter and distinguishing it from the recursive fixed point. No displayed formula or structural command changed; the previously corrected recursive-call delimiters and Turing reference remain verified.
+OLP-0381	"math	OK
+struct	OK (input already differed from the English; compared as changes)
+braces	OK
+latin	OK (in all 2, of which 2 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0382	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0383	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 7, of which 7 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0384	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0385	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0386	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0387	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0388	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0389	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0390	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0391	"math	2 strings moved differently from the English: $!A \ident \lnot !B$ | $!A \ident \lnot B$
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	CHECK
+"	The sole new math-string difference is !A ident lnot B → !A ident lnot !B in the negation induction case, documented as NEW-OLP-0391-METAVARIABLE; it restores the formula metavariable used consistently in all subsequent equalities.
+OLP-0392	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0393	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0394	"math	2 strings moved differently from the English: \[2ex] \begin{tabular}{c|ccc} $\tf{\lor}[\LogLuk[3]]$ & $\True$ & $\Undef$ & $\False$ \\ \hline $\True$ & $\True$ & $\True$ & $\True$ \\ $\Undef$ & $\True$ & $\Undef$ & $\Undef$ \\ $\False$ & $\True$ & $\Undef$ & $\False$ \end{tabular} \quad \begin{tabular}{c|ccc} $\tf{\lif}[\LogLuk[3]]$ & $\True$ & $\Undef$ & $\False$ \\ \hline $\True$ & $\True$ & $\Undef$ & $\False$ \\ $\Undef$ & $\True$ & $\True$ & $\Undef$ \\ $\False$ & $\True$ & $\True$ & $\True$ \end{tabular} \end{center} \end{enumerate} \end{defn} सहज लक्षात येते की केवळ $\lnot$, $\land$ आणि $\lor$ असलेल्या कोणत्याही !!{formula}~$!A$ मध
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	CHECK
+"	The two reported math-string movements are a checker delimiter artefact: the second backslash of table row gap \\[2ex] is treated as an opening display delimiter and later Marathi prose is included. Every table entry, formula and row-gap token is unchanged in this revision; only the explicitly logged prose terminology and truth-functional scope sentence changed.
+OLP-0395	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	Table row spacing \[2ex] can cause the checker to include prose in a false math span. Every table entry, formula, and row-spacing token is unchanged; the changed prose is the documented terminology, either-computation scope clarification, and impossible-exercise repair NEW-OLP-0395-EXTERNAL-NEGATION.
+OLP-0396	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0397	"math	OK
+struct	OK (input already differed from the English; compared as changes)
+braces	OK
+latin	OK (in all 6, of which 6 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0398	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0399	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0400	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 2, of which 2 were in the input)
+forms	OK
+RESULT	OK
+"	Only ससीम→सांत changes. If the table row gap \\[2ex] is parsed as an opening display by the checker, the later changed Marathi finite-premise prose lies inside a false math span; all mathematical tokens and tables are unchanged.
+OLP-0401	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 2, of which 2 were in the input)
+forms	OK
+RESULT	OK
+"	Only the finite-premise prose changes ससीम→सांत. A checker span beginning at the second backslash of \\[2ex] includes that prose incorrectly; no mathematical token, table entry, label, or environment is altered.
+OLP-0402	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 2, of which 2 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0403	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0404	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0405	"math	2 strings moved differently from the English: \[2ex] \AxiomC{$ \Gamma_1 \nSequent \dots \nSequent !A, !A, \Gamma_i \nSequent \dots \nSequent \Gamma_n $} \RightLabel{$\iR{\Contraction}{i}$} \UnaryInfC{$\Gamma_1 \nSequent \dots \nSequent \phantom{!A,}!A, \Gamma_i \nSequent \dots \nSequent \Gamma_n$} \DisplayProof \\[2ex] \AxiomC{$ \Gamma_1 \nSequent \dots \nSequent \Gamma_i, !A, !B, \Gamma_i' \nSequent \dots \nSequent \Gamma_n $} \RightLabel{$\iR{\Exchange}{i}$} \UnaryInfC{$\Gamma_1 \nSequent \dots \nSequent \Gamma_i, !B, !A, \Gamma_i' \nSequent \dots \nSequent \Gamma_n$} \DisplayProof \end{center} \end{defish} दुर्बलीकरण, आकुंचन आणि अदलाबद
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	CHECK
+"	The checker treats the second backslash of the proof-tree row gap \\[2ex] as a display opener, so the changed prose word अनुमानांची is included in a false math span. Every formula, rule label, tree command, and row gap is unchanged; the sole edit is the logged Marathi inference noun.
+OLP-0406	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0652	"math	2 strings moved differently from the English: $\Log{LK}$ | $n$
+struct	the structure differs from the English at 2e19d095
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	CHECK
+"	EN-B-083 authorizes the sole reference change from fol/seq/ptn:prop:incons to this unit’s local prop:incons. Two additional inline mathematical spans LogLK and n only state the explicit classical/two-place versus many-valued/n-place scope required by OLINC-333; no existing formula or label was altered.
+OLP-0407	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 3, of which 3 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0408	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 3, of which 3 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0409	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 2, of which 2 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0410	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0411	"math	OK
+struct	OK (input already differed from the English; compared as changes)
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0412	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0413	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0414	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0415	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0416	"math	OK
+struct	OK (input already differed from the English; compared as changes)
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0417	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 4, of which 4 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0418	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0654	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0419	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 3, of which 3 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0420	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0421	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0422	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0423	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 2, of which 2 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0424	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0425	"math	1 strings moved differently from the English: $W$
+struct	OK
+braces	OK
+latin	OK (in all 2, of which 2 were in the input)
+forms	OK
+RESULT	CHECK
+"	The one added math snippet $W$ restores math mode around the set identifier W in the partition-property prose. It changes no symbol, set or mathematical claim.
+OLP-0426	"math	2 strings moved differently from the English: $\Struct{M'}$ | $\mModel{M'}$
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	CHECK
+"	The only newly changed mathematical macro is mModel{M-prime} to Struct{M-prime}, exactly authorized by EN-B-131. The existing true-case, balanced biconditional delimiter and explicit [s]/successor-set proof are retained and recorded under EN-B-129/130, OLINC-161 and SOL6-A153.
+OLP-0427	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 4, of which 4 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0428	"math	OK
+struct	OK (input already differed from the English; compared as changes)
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0429	"math	2 strings moved differently from the English: \begin{align*} & !A_1 \lif (!A_2 \lif \cdots (!A_{n-1} \lif !A_n)\cdots) \in \Sigma \intertext{विगमन गृहीतकावरून मिळते:} & \Box!A_1 \lif (\Box!A_2 \lif \cdots \Box(!A_{n-1} \lif !A_n)\cdots) \in \Sigma \intertext{$\Sigma$ सामान्य मोडल तर्कशास्त्र असल्यामुळे त्यात~$\Ax{K}$ चे सर्व दृष्टांत आहेत; विशेषतः:} & \Box(!A_{n-1} \lif !A_n) \lif (\Box!A_{n-1} \lif \Box!A_n) \in \Sigma \intertext{विध्यात्मक अनुमान आणि योग्य सर्वतः सत्य दृष्टांत वापरून मिळते:} & \Box!A_1 \lif (\Box!A_2 \lif \cdots (\Box!A_{n-1} \lif \Box!A_n)\cdots) \in \Sigma. \end{align*} | \begin{align*} & !A_1 \lif (!A_2 \lif \cdots (
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	CHECK
+"	The checker treats the complete align* block, including translated intertext prose, as one math string. The two reported strings differ only in the canonical Marathi tautology spelling सर्वतः-सत्य → सर्वतः सत्य inside intertext. All mathematical expressions, grouping parentheses, labels and commands in the RK proof are unchanged.
+OLP-0430	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0431	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 2, of which 2 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0432	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0433	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0434	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0435	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0436	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 5, of which 5 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0437	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0438	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0439	"math	OK
+struct	OK (input already differed from the English; compared as changes)
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0440	"math	OK
+struct	OK (input already differed from the English; compared as changes)
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0441	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 2, of which 2 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0442	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0443	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 2, of which 2 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0444	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0445	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 2, of which 2 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0446	"math	OK
+struct	OK (input already differed from the English; compared as changes)
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0447	"math	OK
+struct	OK (input already differed from the English; compared as changes)
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0448	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0449	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0450	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 2, of which 2 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0451	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0452	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0453	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0454	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0455	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0456	"math	OK
+struct	OK (input already differed from the English; compared as changes)
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0457	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0458	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 2, of which 2 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0459	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 3, of which 3 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0460	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0461	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0462	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0463	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0464	"math	2 strings moved differently from the English: $1$ | $\Gamma$
+struct	OK
+braces	OK
+latin	OK (in all 2, of which 2 were in the input)
+forms	OK
+RESULT	CHECK
+"	math: प्रमेयातील नव्या पूर्वचिन्ह-बंदतेच्या गृहीतकासाठी $1$ आणि $\Gamma$ प्रत्येकी एकदा जोडले. SOL6-A176 ची सिद्धतेत आधीच असलेली आवश्यक अट प्रमेयात स्पष्ट केली; इतर गणिती सूत्रे व चिन्हे अपरिवर्तित.
+OLP-0465	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0466	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0467	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0468	"math	2 strings moved differently from the English: \[ R\sigma\sigma' \quad \text{तेव्हा आणि केवळ तेव्हाच} \quad \sigma'=\sigma.n \quad \text{काही~$n$ साठी} \] | \[ R\sigma\sigma' \quad \text{तेव्हा आणि तेव्हाच} \quad \sigma'=\sigma.n \quad \text{काही~$n$ साठी} \]
+struct	OK (input already differed from the English; compared as changes)
+braces	OK
+latin	OK (in all 2, of which 2 were in the input)
+forms	OK
+RESULT	CHECK
+"	math: प्राप्यता-संबंधाच्या प्रदर्शनातील \text{तेव्हा आणि तेव्हाच} चे \text{तेव्हा आणि केवळ तेव्हाच} केले; हा फक्त मराठी iff शब्दरचनेचा बदल आहे. गणिती संबंध, पूर्वचिन्हे, चल आणि परिमाणक अपरिवर्तित.
+OLP-0469	"math	OK
+struct	OK (input already differed from the English; compared as changes)
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0470	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0471	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0472	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0473	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0474	"math	3 strings moved differently from the English: $ \fCenter !A, \Box\lnot\Box!A$ | $ \fCenter \Box\lnot\Box\lnot!A, \Box\lnot!A$ | $!A, \Diamond\lnot\Diamond!A\fCenter $
+struct	OK (input already differed from the English; compared as changes)
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	CHECK
+"	math/struct: V2-BUILD-005 नुसार दोन RightR{Exchange} आणि एक LeftR{Exchange} सह मधल्या क्रमवर्ती जोडल्या; मूळ लक्ष्यसूत्रे, स्वयंसिद्धके आणि कोणतेही अर्थपूर्ण सूत्र बदललेले नाही. LK मध्ये संदर्भ क्रमिका आहेत आणि negation-left शेवटचे उजवे सूत्र घेते; Cut चा निष्कर्ष Gamma,Pi क्रमाने येतो. त्यामुळे ही स्वतंत्र गणिती दुरुस्ती आवश्यक आहे.
+OLP-0475	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0476	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 3, of which 3 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0477	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0478	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0479	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0480	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0481	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0482	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 4, of which 4 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0483	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0484	"math	OK
+struct	OK (input already differed from the English; compared as changes)
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0485	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0486	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0487	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0488	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 3, of which 3 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0489	"math	OK
+struct	OK (input already differed from the English; compared as changes)
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0490	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0491	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0492	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0493	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0494	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0495	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0496	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0497	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0498	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0499	"math	OK
+struct	OK (input already differed from the English; compared as changes)
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0500	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 3, of which 3 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0501	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0649	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 2, of which 2 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0502	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0503	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0504	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0505	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 3, of which 3 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0506	"math	OK
+struct	OK (input already differed from the English; compared as changes)
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0507	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0508	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0509	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0510	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0511	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0512	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0513	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0514	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0515	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 3, of which 3 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0516	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 3, of which 3 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0517	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0518	"math	2 strings moved differently from the English: \begin{align} !A \lif !B & \Entails \lnot !A \lor !B\\ \lnot !A \lor !B & \Entails !A \lif !B \intertext{वास्तविक अभिव्यंजन त्याच्या उत्तरांगावरून आणि पूर्वांगाच्या नकरणावरून तार्किकरीत्या निष्पन्न होते:} !B & \Entails !A \lif !B\\ \lnot !A & \Entails !A \lif !B \intertext{असत्य वास्तविक अभिव्यंजन हे त्याच्या पूर्वांगाचा आणि उत्तरांगाच्या नकरणाचा संधियोग याच्याशी सममूल्य असते: $!A \lif !B$ असत्य असेल, तर $!A \land \lnot !B$ सत्य असते, आणि उलटही:} \lnot(!A \lif !B) & \Entails !A \land \lnot !B\\ !A \land \lnot !B & \Entails \lnot(!A \lif !B) \intertext{वास्तविक अभिव्यंजनामुळे विध्यात्मक अनुमान 
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	CHECK
+"	Checker treats the whole align environment including Marathi intertext as mathematics. Only two Marathi negation inflections inside intertext changed: निषेधावरून→नकरणावरून and निषेधाचा→नकरणाचा. Every formula, relation, macro argument, row and row order is unchanged.
+OLP-0519	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0520	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0521	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0522	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0523	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0524	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0525	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0526	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 2, of which 2 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0527	"math	3 strings moved differently from the English: $\mSat{M}{q \lif r}$ | $\mSat{M}{q \lif r}[w']$ | $w' \in S'$
+struct	OK
+braces	OK
+latin	OK (in all 3, of which 3 were in the input)
+forms	OK
+RESULT	CHECK
+"	Only the middle local satisfaction statement changed: an explicit bound world w′∈S′ and matching [w′] parameter replace the ambiguous world-free M⊨(q→r). The valuation makes q→r true at w and w1 but false at w2. All original sphere sets, valuation sets, counterfactual premises/conclusion and exercise statements remain.
+OLP-0528	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0529	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0530	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 2, of which 2 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0531	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0532	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0533	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0534	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0535	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0536	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0537	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0538	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0539	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0540	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0541	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0542	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0543	"math	OK
+struct	OK (input already differed from the English; compared as changes)
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0544	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0545	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0546	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0547	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0548	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0549	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0550	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0551	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 3, of which 3 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0552	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0553	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0554	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0555	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0556	"math	1 strings moved differently from the English: $A$
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	CHECK
+"	One extra inline A was added in prose to name the set from which the least member a∈A is selected. The previous Marathi incorrectly said a∈A मधील सदस्य, treating the membership assertion as the domain. No displayed formula, quantifier, graph or proof claim was changed.
+OLP-0557	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0558	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0559	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	Only the known EN-B-181 cross-reference changed: sfr:infinite:dedekind → sfr:infinite:induction. The target file declares the latter ID and contains the arithmetic recursion equations. No equation or paragraph was removed.
+OLP-0560	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0561	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0562	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0563	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0564	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0565	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0566	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 3, of which 3 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0567	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0568	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0569	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 2, of which 2 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0570	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0571	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0572	"math	4 strings moved differently from the English: $\Setabs{y}{(\exists x \in A)\phi(x,y)}$ | $\Setabs{y}{(\exists x \in A)\phi(x,y}$ | \begin{align*} (\exists x \psi_i(\overline{a}_i, x))^{V_\beta} &\text{ तेव्हा आणि केवळ तेव्हाच } (\exists x \in V_\beta)\psi_i^{V_\beta}(\overline{a}_i, x) &&\text{व्याख्येनुसार}\\ &\text{ तेव्हा आणि केवळ तेव्हाच } (\exists x \in V_\beta)\psi_i(\overline{a}_i, x) &&\text{विगमन गृहीतकानुसार}\\ &\text{ तेव्हा आणि केवळ तेव्हाच } \exists x \psi_i(\overline{a}_i, x) &&\text{\eqref{reflectionnicelybehaved} नुसार} \end{align*} | \begin{align*} (\exists x \psi_i(\overline{a}_i, x))^{V_\beta} &\text{ तेव्हा आणि केवळ ते
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	CHECK
+"	The checker may report changed Marathi inside a math text node: विगमनगृहीतकानुसार → विगमन गृहीतकानुसार is solely the approved induction-hypothesis label; all mathematical operators, binders, displayed formulas and reference targets remain unchanged.
+OLP-0573	"math	OK
+struct	OK (input already differed from the English; compared as changes)
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0574	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0575	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0576	"math	6 strings moved differently from the English: $\Setabs{\tuple{x,y}\in (\alpha\disjointsum\beta)^2}{x \rlexless y}$ | $\Setabs{\tuple{x,y}\in \alpha\disjointsum\beta}{x \rlexless y}$ | $\alpha\disjointsum1 = (\alpha \times \{0\}) \cup (\{0\} \times \{1\})$ | $\alpha\disjointsum1 = (\alpha \times \{0\}) \disjointsum (\{0\} \times \{1\})$ | \begin{align*} \alpha \ordplus 0 & = \ordtype{(\alpha \times \{0\}) \cup (0 \times \{1\}), \rlexless} \\ &= \ordtype{(\alpha \times \{0\}) \cup \{0\}, \rlexless}\\ &= \alpha\\ \alpha \ordplus (\beta \ordplus 1) &= \ordtype{(\alpha\times \{0\}) \cup (\ordsucc{\beta}\times \{1\}), \rlexless} \\ &= \ordtype{
+struct	the structure differs from the English at 2e19d095
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	CHECK
+"	The removed thmOrdinalRepresentation reference is precisely EN-B-171: recursive uniqueness must be attributed to transfinite induction. The other reference occurrences, formulas, binders and labels are retained; D×D and union with empty 0 are the received equivalent forms of the current English repairs.
+OLP-0577	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0578	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0579	"math	3 strings moved differently from the English: $\alpha$ | \begin{align*} \ordexpo{\alpha}{0} &= 1\\ \ordexpo{\alpha}{\beta\ordplus 1} &=\ordexpo{\alpha}{\beta} \ordtimes \alpha\\ \ordexpo{\alpha}{\beta} &= \bigcup_{\delta < \beta}\ordexpo{\alpha}{\delta}& & \text{$\beta$ ही सीमा क्रमसूचक संख्या असेल तेव्हा} \end{align*} | \begin{align*} \ordexpo{\alpha}{0} &= 1\\ \ordexpo{\alpha}{\beta\ordplus 1} &=\ordexpo{\alpha}{\beta} \ordtimes \alpha\\ \ordexpo{\alpha}{\beta} &= \bigcup_{\delta < \beta}\ordexpo{\alpha}{\delta}& & \text{$\beta$ ही सीमा क्रमसूचक संख्या आणि $\alpha \neq 0$ असेल तेव्हा}\\ \ordexpo{0}{\beta} &= 0& & \text{$\beta$ ही सीमा क
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	CHECK
+"	The extra 0^beta=0 display and alpha != 0 qualification are precisely mandatory EN-B-173. The removed nonzero-base prose restrictions are superseded by this full correction. Every other formula and the repaired finfun(beta,alpha) argument order is retained.
+OLP-0580	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0581	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0582	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 2, of which 2 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0583	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0584	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	The changed reference is the sole upstream change for this unit: finitecardisoequal → z/infinity-again/defnomega. This implements the exact current-English diff and OLI-0584-SUCCESSOR-REFERENCE; other formulas, labels and references remain unchanged.
+OLP-0585	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0586	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0587	"math	2 strings moved differently from the English: $\card{\Pow{A}} = \card{\funfromto{\card{A}}{2}} = 2^{\card{A}}$ | $\card{\Pow{A}} = \card{\funfromto{\card{A}}{2}} = \cardexpo{2}{\card{A}}$
+struct	OK (input already differed from the English; compared as changes)
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	CHECK
+"	The sole mathematical difference from received Marathi restores 2^{card(A)} exactly to English. cardexpo{2}{card(A)} expands to that identical expression; the alleged English error OLINC-265 is rejected with the actual macro definition and hash.
+OLP-0588	"math	1 strings moved differently from the English: $\cardfont{a} \leq \cardfont{a} \cardtimes \cardfont{b} \leq \cardfont{a} \cardtimes \cardfont{a} = \cardfont{a}$
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	CHECK
+"	The new product inequality chain is precisely the authorized repair OLI-0588-PRODUCT-PROOF-OMISSION; all existing displays, labels and references are unchanged.
+OLP-0589	"math	3 strings moved differently from the English: $\cardfont{b} \leq \cardfont{a} \cardtimes \cardfont{b} \leq \cardfont{b} \cardtimes \cardfont{b} = \cardfont{b}$ | \begin{align*} \cardexpo{2}{\cardfont{b}} &\leq \cardexpo{\cardfont{a}}{\cardfont{b}}\text{, कारण $2 \leq \cardfont{a}$}\\ &\leq \cardexpo{(2^\cardfont{a})}{\cardfont{b}} \text{, \olref[opps]{lem:SizePowerset2Exp} नुसार}\\ &= \cardexpo{2}{\cardfont{a} \cardtimes \cardfont{b}} \text{, \olref{simplecardexpo} नुसार} \\ &= \cardexpo{2}{\cardfont{b}} \text{, \olref[simp]{cardplustimesmax} नुसार} \end{align*} | \begin{align*} \cardexpo{2}{\cardfont{b}} &\leq \cardexpo{\cardfont{a}}{\ca
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	CHECK
+"	Restored the bare inner power exactly to English because cardexpo has the identical expansion. Changed only the late reference to cantorcor under EN-B-154. Added the product sandwich and its injection justifications under OLI-0589-FINITE-BASE-PROOF-CASE; no original equation or hypothesis was dropped.
+OLP-0590	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0591	"math	2 strings moved differently from the English: \begin{align*} \tau_0(A) & \defis \cardsucc{\card{A}}\\ \tau_{n+1}(A) & \defis \beth_{\tau_n(A)}\\ \tau(A) & \defis \bigcup_{n < \omega}\tau_n(A) \intertext{\olref{bethfixed} प्रमाणे, कोणत्याही $A$ साठी $\tau(A)$ हा $\beth$-स्थिरबिंदू आहे. सुरुवात उत्तरवर्ती संचांकापासून केल्यामुळे $\card{A} < \tau(A)$ मिळते. म्हणून पुढील पुनरावर्ती व्याख्या पाहा:} W_0 &\defis 0\\ W_{\alpha + 1} & \defis \tau(W_\alpha)\\ W_\alpha & \defis \bigcup_{\beta < \alpha} W_\beta \text{, जेव्हा $\alpha$ सीमा क्रमसूचक संख्या असते} \end{align*} | \begin{align*} \tau_0(A) & \defis \card{A} \ordplus 1\\ \tau_{n+1}(A) & \de
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	CHECK
+"	The sole changed mathematical expression replaces the received cardinal-successor seed by the exact ordinal-successor seed required in EN-B-156. All other formulas, labels, references and quoted page locators are preserved.
+OLP-0592	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0593	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 3, of which 3 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0594	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0595	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0596	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0597	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0598	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0599	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0600	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0601	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0602	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 3, of which 3 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0603	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0604	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0605	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0606	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0607	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0608	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0609	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0610	"math	4 strings moved differently from the English: $A \cap (A \cup B) \subseteq A$ | $A \subseteq A \cap (A \cup B)$ | $z \in A \cup B$ | $z \in A \cup B)$
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	CHECK
+"	All four reported strings are the two supplied English delta pairs: the duplicate forward inclusion is replaced by the reverse inclusion, and the unmatched final parenthesis is removed. Marathi already contained both fixes as received, so no new math edit was needed. The checker compares change multisets and flags this pre-existing match; all four expressions were directly checked against the current English and its diff.
+OLP-0611	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0612	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0613	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0718	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	The only new structural change is the documentclass path from two to three parent directories, matching the actual supplied include location; recorded in CHANGES and ENGLISH_ERRATA_NEW. All received arithmetic and metavariable repairs were verified and retained. Marathi prose in equation tags remains translated without altering its mathematical content.
+OLP-0614	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0615	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0616	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0617	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0618	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0619	"math	2 strings moved differently from the English: \begin{align*} g(s_1 \circ s_2) & = \max(g(\mathrm{a}), g(\mathrm{b} \circ \mathrm{c} \circ \mathrm{d})) + 1 =\\ & = \max(0,2) + 1 = 3 \intertext{तर दुसऱ्या रचनाविश्लेषणानुसार असे मिळते} g(r_1 \circ r_2) & = \max(g(\mathrm{a} \circ \mathrm{b}), g(\mathrm{c} \circ \mathrm{d})) + 1=\\ & = \max(1,1) + 1 = 2 \end{align*} | \begin{align*} g(s_1 \circ s_2) & = \max(g(\mathrm{a}), g(\mathrm{b} \circ \mathrm{c} \circ \mathrm{d})) + 1 =\\ & = \max(0,2) + 1 = 3 \intertext{तर दुसऱ्या वाचनानुसार असे मिळते} g(r_1 \circ r_2) & = \max(g(\mathrm{a} \circ \mathrm{b}), g(\mathrm{c} \circ \mathrm{d})) + 1=\\ & =
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	CHECK
+"	The changed math-span pair differs only in Marathi prose inside intertext: वाचनानुसार→रचनाविश्लेषणानुसार. Both displayed calculations, all formula tokens, equality steps, labels and environment commands are unchanged; the correction identifies the two parses of the same term precisely.
+OLP-0620	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0621	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0622	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0623	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0624	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 3, of which 3 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0625	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 2, of which 2 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0626	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0627	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0628	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 2, of which 2 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0629	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 2, of which 2 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0630	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0631	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0632	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0633	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 2, of which 2 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0634	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 3, of which 3 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0635	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0636	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 7, of which 7 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0637	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0638	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 2, of which 2 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0639	"math	3 strings moved differently from the English: $\epsilon$ | $p=h(x_0)$ | $x_0$
+struct	OK (input already differed from the English; compared as changes)
+braces	OK
+latin	OK (in all 13, of which 13 were in the input)
+forms	OK
+RESULT	CHECK
+"	Any new math snippets are in the restored source circle illustration, corrected to center p=h(x0) with a neighborhood of the already specified x0 (OLINC-319). All original diagrams and the received repaired formulas remain unchanged.
+OLP-0640	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0641	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0642	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 1, of which 1 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0720	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 4, of which 4 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0719	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 2, of which 2 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0722	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 2, of which 2 were in the input)
+forms	OK
+RESULT	OK
+"	
+OLP-0646	"math	OK
+struct	OK
+braces	OK
+latin	OK (in all 3, of which 3 were in the input)
+forms	OK
+RESULT	OK
+"	

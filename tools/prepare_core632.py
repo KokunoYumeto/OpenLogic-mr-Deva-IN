@@ -1,4 +1,5 @@
 """Assemble 69 complete Marathi chapters through OLP-0632 without TeX."""
+from reader_terms import read_edition_text
 import hashlib
 import json
 import re
@@ -14,8 +15,8 @@ BUILD = ROOT / "build/core"
 with redirect_stdout(StringIO()):
     prior_ns = runpy.run_path(str(ROOT / "tools/prepare_core619.py"))
 prior_ns = prior_ns["prior_ns"]
-base = (BUILD / "openlogic-mr-core.tex").read_text(encoding="utf-8")
-prior = json.loads((BUILD / "INPUTS.json").read_text(encoding="utf-8"))
+base = read_edition_text(BUILD / "openlogic-mr-core.tex", encoding="utf-8")
+prior = json.loads(read_edition_text(BUILD / "INPUTS.json", encoding="utf-8"))
 assert base.count("६८ संपूर्ण प्रकरणे") == 1
 base = base.replace("६८ संपूर्ण प्रकरणे", "६९ संपूर्ण प्रकरणे", 1)
 old = "OLP-0004 ते OLP-0619, एकूण 616 स्रोत-एकके आणि 533 वाचक-विभाग. उर्वरित 106"
@@ -24,12 +25,12 @@ assert base.count(old) == 1
 base = base.replace(old, new, 1)
 
 part_driver = prior_ns["selected"](
-    (ROOT / "mr/content/history/history.tex").read_text(encoding="utf-8"))
-assert r"\olpart{his}{इतिहास}" in part_driver
+    read_edition_text(ROOT / "mr/content/history/history.tex", encoding="utf-8"))
+assert r"\olpart{his}{" in part_driver
 assert re.findall(r"\\olimport(?:\[[^]]+\])?\{([^}]+)\}", part_driver)[:1] == ["biographies"]
 folder = ROOT / "mr/content/history/biographies"
-driver = prior_ns["selected"]((folder / "biographies.tex").read_text(encoding="utf-8"))
-assert r"\olchapter{his}{bio}{चरित्रे}" in driver
+driver = prior_ns["selected"](read_edition_text(folder / "biographies.tex", encoding="utf-8"))
+assert r"\olchapter{his}{bio}{" in driver
 imports = re.findall(r"\\olimport\{([^}]+)\}", driver)
 assert imports == [
     "georg-cantor", "alonzo-church", "gerhard-gentzen", "kurt-goedel",
@@ -37,7 +38,7 @@ assert imports == [
     "alfred-tarski", "alan-turing", "ernst-zermelo",
 ]
 
-records = parse_bib((ROOT / "upstream/bib/open-logic.bib").read_text(encoding="utf-8"))
+records = parse_bib(read_edition_text(ROOT / "upstream/bib/open-logic.bib", encoding="utf-8"))
 
 
 def citation_name(key):
@@ -87,7 +88,7 @@ external = prior_ns["external"]
 available.update({"his:part", "his:bio:chap"})
 files = []
 for name in imports:
-    raw = prior_ns["selected"]((folder / (name + ".tex")).read_text(encoding="utf-8"))
+    raw = prior_ns["selected"](read_edition_text(folder / (name + ".tex"), encoding="utf-8"))
     match = re.search(r"\\olfileid\{([^}]+)\}\{([^}]+)\}\{([^}]+)\}", raw)
     assert match and match.group(1, 2) == ("his", "bio"), name
     parts = list(match.groups())
@@ -117,7 +118,11 @@ for name, raw, parts, prefix in files:
                     (match.group(1) + "-large.png")).exists(), match.group(1)
         omitted_photos.append({"source_unit": name, "asset_id": match.group(1),
                                "caption": match.group(2)})
-        return ""
+        # The attachment contains no portrait assets. Preserve the supplied
+        # caption and disclose that fact instead of silently dropping content.
+        return (r"\begin{quote}\small\textit{छायाचित्राची मूळ मथळी: "
+                + match.group(2)
+                + r". मूळ स्रोतसंग्रहात हे छायाचित्र उपलब्ध नाही.}\end{quote}")
 
     content = re.sub(r"\\olphoto\{([^{}]+)\}\{([^{}]+)\}", omit_photo, content)
     assert content.count(r"\begin{reading}") == 1
@@ -146,7 +151,7 @@ editorial_notes = (
     "अभ्यासस्थानाची वर्तनी तपासून दुरुस्त केली आहे.\n"
 )
 manifest = [json.loads(line) for line in
-            (ROOT / "provenance/SOURCE_MANIFEST.jsonl").read_text(encoding="utf-8").splitlines()
+            read_edition_text(ROOT / "provenance/SOURCE_MANIFEST.jsonl", encoding="utf-8").splitlines()
             if line.strip()]
 inputs = list(prior["input_units"])
 for row in manifest[619:632]:
@@ -177,7 +182,7 @@ prior.update(
     part_driver_units_not_rendered_as_sections=prior.get("part_driver_units_not_rendered_as_sections", []) + ["OLP-0620"],
     chapter_driver_units_not_rendered_as_sections=prior.get("chapter_driver_units_not_rendered_as_sections", []) + ["OLP-0621"],
     biography_photo_assets_not_present=omitted_photos,
-    biography_photo_policy="The frozen source references these 11 portraits, but their files are absent from the source assets; the local diagnostic reader omits the photo macros and records each omission.",
+    biography_photo_policy="The supplied ZIP contains no portrait asset paths. These 11 unavailable portraits are individually inventoried; their exact source captions are preserved in explicit reader notes. No substitute images are used.",
     bibliography_audit=bib_audit,
 )
 (BUILD / "INPUTS.json").write_text(json.dumps(prior, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")

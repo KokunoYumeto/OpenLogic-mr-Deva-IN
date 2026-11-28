@@ -1,7 +1,7 @@
 % Part: normal-modal-logic
 % Chapter: completeness
 % Section: completeness-K
-%READERNOTE{SOL6-A168: Determination theorem च्या hypotheses आणि canonical proof पद्धतीचा scope. Canonical model अस्तित्वासाठी consistent normal Sigma ही hypothesis determination theorem मध्ये स्पष्ट केली. K ची consistency पूर्वीच्या soundness आणि falsity च्या nonvalidity वरून मिळते, म्हणून K-completeness proof ला ही अट लागू होते. Arbitrary class completeness साठी canonical model membership नेहमी आवश्यक असे नाही; ही अट या canonical-model proof पद्धतीसाठी आवश्यक असल्याचे शब्दांकन केले. Determination iff आणि K corollary ची दोन्ही directions जपल्या.}
+%READERNOTE{SOL6-A168:}
 
 \documentclass[../../../include/open-logic-section]{subfiles}
 
@@ -20,12 +20,12 @@
 \emph{निर्धारण करते} असे म्हणतात.
 
 \begin{defn}
-  सर्व !!{formula}s पैकी प्रत्येक~$!A$ साठी
+  प्रत्येक !!{formula}~$!A$ साठी
   $\mSat{M}{!A}$ असेल तेव्हा आणि तेव्हाच
-  $\Sigma \Proves !A$ असेल, तर
-  प्रतिमान~$\mModel{M}$ हे सामान्य मोडल
+  $\Sigma \Proves !A$ ही समतुल्यता लागू होत असेल
+  तेव्हा आणि तेव्हाच प्रतिमान~$\mModel{M}$ हे सामान्य मोडल
   तर्कशास्त्र~$\Sigma$ चे
-  \emph{निर्धारण करते}.
+  \emph{निर्धारण करते} असे म्हणतात.
 \end{defn}
 
 \begin{thm}[निर्धारण]\ollabel{thm:determination}
@@ -58,7 +58,7 @@
 निर्दोषतेनुसार \Log{K} सुसंगत आहे, कारण असत्य सूत्र वैध नाही.
 \Log{K} साठीचे कॅनॉनिकल प्रतिमान~\Log{K}
 चे निर्धारण करत असल्याने
-\Log{K} ची संपूर्णता लगेच निष्पन्नतेने मिळते:
+\Log{K} च्या संपूर्णतेचे पुढील अनुप्रमेय लगेच मिळते:
 
 \begin{cor}\ollabel{cor:Kcomplete}
   मूलभूत मोडल तर्कशास्त्र~\Log{K}

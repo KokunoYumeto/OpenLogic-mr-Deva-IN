@@ -11,8 +11,8 @@
 \olsection{नैसर्गिक निगमन}
 
 $\FalseCl$ चे नियम वगळलेले नैसर्गिक निगमन ही
-अंतःप्रज्ञावादी तर्कशास्त्रासाठीची प्रमाणित
-!!{derivation} व्यवस्था आहे. येथे ते नियम पुन्हा
+अंतःप्रज्ञावादी तर्कशास्त्रासाठीची मानक
+!!{derivation} प्रणाली आहे. येथे ते नियम पुन्हा
 देऊन BHK अर्थनिर्धारणाच्या साहाय्याने त्यामागची
 प्रेरणा स्पष्ट करू. प्रत्येक नियम असा समजू शकतो
 की आधारविधानांच्या रचना असतील, तर निष्कर्षाचीही
@@ -30,10 +30,10 @@ $!A$ ची !!a{derivation} असेल, तर BHK अर्थनिर्ध
 
 गृहीतक~$!A$ स्वतःच त्या !!{undischarged}
 गृहीतक~$!A$ पासून~$!A$ ची !!a{derivation} आहे.
-हे BHK अर्थनिर्धारणाशी जुळते: रचनांवरील ओळख फलन
+हे BHK अर्थनिर्धारणाशी जुळते: रचनांवरील एकरूपता फलन
 $!A$ ची कोणतीही रचना घेऊन~$!A$ चीच रचना देते.
 
-\subsection{संयोग}
+\subsection{संधियोग}
 
 \begin{defish}
 \AxiomC{$!A$}
@@ -62,7 +62,7 @@ $\tuple{N_1, N_2}$.
 
 BHK अर्थनिर्धारणानुसार $!A_1 \land !A_2$ ची
 रचना म्हणजे $\tuple{N_1, N_2}$ ही जोडी. अशी जोडी
-आपल्याकडे आहे असे समजा. मग प्रत्येक संयुक्त घटकाची
+आपल्याकडे आहे असे समजा. मग प्रत्येक संधियोगघटकाची
 रचना आहे: $N_1$ ही~$!A_1$ ची आणि $N_2$ ही
 $!A_2$ ची रचना आहे.
 
@@ -175,7 +175,7 @@ $\lnot !A$ ची व्याख्या $!A \lif \lfalse$ अशी
 \subsection{\usetoken{P}{derivation} ची उदाहरणे}
 
 \begin{enumerate}
-\item $\Proves !A \lif (\lnot !A \lif \lfalse)$, i.e., $\Proves !A
+\item $\Proves !A \lif (\lnot !A \lif \lfalse)$, म्हणजे, $\Proves !A
   \lif ((!A \lif \lfalse) \lif \lfalse)$
   \begin{prooftree}
     \AxiomC{$\Discharge{!A}{2}$}
@@ -205,7 +205,7 @@ $\lnot !A$ ची व्याख्या $!A \lif \lfalse$ अशी
     \UnaryInfC{$((!A \land !B) \lif !C) \lif (!A \lif (!B \lif !C))$}
   \end{prooftree}
 
-\item $\Proves \lnot(!A \land \lnot !A)$, i.e., $\Proves (!A \land (!A
+\item $\Proves \lnot(!A \land \lnot !A)$, म्हणजे, $\Proves (!A \land (!A
   \lif \lfalse))\lif \lfalse$
   \begin{prooftree}
     \AxiomC{$\Discharge{!A \land (!A \lif \lfalse)}{1}$}
@@ -220,7 +220,7 @@ $\lnot !A$ ची व्याख्या $!A \lif \lfalse$ अशी
     \UnaryInfC{$(!A \land (!A \lif \lfalse))\lif \lfalse$}
   \end{prooftree}
 
-\item $\Proves \lnot\lnot(!A \lor \lnot !A)$, i.e., $\Proves ((!A \lor
+\item $\Proves \lnot\lnot(!A \lor \lnot !A)$, म्हणजे, $\Proves ((!A \lor
   (!A \lif \lfalse))\lif \lfalse)\lif \lfalse$
   \begin{prooftree}\hskip-3em
     \AxiomC{$\Discharge{(!A \lor (!A \lif \lfalse))\lif \lfalse}{2}$}

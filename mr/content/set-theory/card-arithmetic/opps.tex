@@ -27,7 +27,7 @@ $\cardfont{a}$ आणि $\cardfont{b}$ हे संचांक असती�
 या व्याख्येचे स्पष्टीकरण उपयोगी ठरेल. बेरीजेसाठी आपण \olref[ord-arithmetic][add]{defdissum} मध्ये परिभाषित केलेली विभक्त बेरीज $\disjointsum$ वापरतो; सांत प्रकरणांत या व्याख्येतून योग्य उत्तर मिळते, हे सहज दिसते. गुणाकारासाठी, \olref[sfr][set][pai]{cardnmprod} सांगते की $A$ मध्ये $n$ आणि $B$ मध्ये $m$ घटक असतील, तर $A \times B$ मध्ये $n \cdot m$ घटक असतात; म्हणून आपली व्याख्या ही कल्पना अनंतपार गुणाकारापर्यंत विस्तारते. घातांकनाची बाबही तशीच: सांत प्रकरणातील कल्पना अनंतपार प्रकरणात नेतो. खरे तर काही बाबतींत अनंतपार संचांकांचे अंकगणित हे अनंतपार क्रमसूचक अंकगणितापेक्षा “सामान्य” अंकगणिताशी अधिक जुळते:
 
 \begin{prop}\ollabel{cardplustimescommute}
-$\cardplus$ आणि $\cardtimes$ या क्रिया क्रमनिरपेक्ष व सहयोगी आहेत.
+$\cardplus$ आणि $\cardtimes$ या क्रिया क्रमनिरपेक्ष व सहचारी आहेत.
 \end{prop}
 
 \begin{proof}
@@ -35,11 +35,11 @@ $\cardplus$ आणि $\cardtimes$ या क्रिया क्रमनि�
 $\cardeq{(\cardfont{a} \disjointsum
 \cardfont{b})}{(\cardfont{b} \disjointsum \cardfont{a})}$ आणि
 $\cardeq{(\cardfont{a} \times \cardfont{b})}{(\cardfont{b} \times
-\cardfont{a})}$ एवढे पाहिले की पुरे. सहयोगित्व सरावासाठी सोडतो.
+\cardfont{a})}$ एवढे पाहिले की पुरे. सहचारिता सरावासाठी सोडतो.
 \end{proof}
 
 \begin{prob}
-$\cardplus$ आणि $\cardtimes$ या क्रिया सहयोगी आहेत, हे सिद्ध करा.
+$\cardplus$ आणि $\cardtimes$ या क्रिया सहचारी आहेत, हे सिद्ध करा.
 \end{prob}
 
 \begin{prop}
@@ -72,10 +72,10 @@ $A$ अनंत असेल तेव्हा आणि केवळ ते�
 \to \funfromto{A}{2}$ हे !!a{bijection} मिळते. म्हणून $\cardeq{\Pow{A}}{\funfromto{A}{2}}$. त्यामुळे
 $\cardeq{\Pow{A}}{\funfromto{\card{A}}{2}}$; आणि म्हणून
 $\card{\Pow{A}} = \card{\funfromto{\card{A}}{2}} =
-\cardexpo{2}{\card{A}}$.
+2^{\card{A}}$.
 \end{proof}
 
-या संक्षिप्त पुराव्यात \olref[sfr][siz][red-alt]{sec} मधील चर्चा बहुतांशी सामावली आहे. तेथे आपण $\Pow{\omega}$ ची अगणनीयता अनंत द्विमान चिन्हमालांच्या संचाच्या, म्हणजे $\Bin^\omega$ च्या, अगणनीयतेकडे कशी “न्यून” करता येते ते दाखवले. प्रत्यक्षात $\Bin^{\omega}$ म्हणजेच $\funfromto{\omega}{2}$; आणि आधीच्या पुराव्यावरून \olref[sfr][siz][red-alt]{sec} मधील युक्तिवाद~$\omega$ ऐवजी कोणताही संच~$A$ वापरून करता येतो. यावरून संचांक घातांकनाविषयीही एक झटपट निष्कर्ष मिळतो:
+या संक्षिप्त सिद्धतेत \olref[sfr][siz][red-alt]{sec} मधील चर्चा बहुतांशी सामावली आहे. तेथे आपण $\Pow{\omega}$ ची अगणनीयता अनंत द्विमान चिन्हमालांच्या संचाच्या, म्हणजे $\Bin^\omega$ च्या, अगणनीयतेकडे कशी “न्यून” करता येते ते दाखवले. प्रत्यक्षात $\Bin^{\omega}$ म्हणजेच $\funfromto{\omega}{2}$; आणि आधीच्या सिद्धतेवरून \olref[sfr][siz][red-alt]{sec} मधील युक्तिवाद~$\omega$ ऐवजी कोणताही संच~$A$ वापरून करता येतो. यावरून संचांक घातांकनाविषयीही एक झटपट निष्कर्ष मिळतो:
 
 \begin{cor}\ollabel{cantorcor}
 कोणत्याही संचांक~$\cardfont{a}$ साठी $\cardfont{a} < \cardexpo{2}{\cardfont{a}}$.
@@ -95,7 +95,7 @@ $\card{\Pow{A}} = \card{\funfromto{\card{A}}{2}} =
 $\card{\Real} = \cardexpo{2}{\omega}$
 \end{thm}
 
-\begin{proof}[पुराव्याची रूपरेषा]
+\begin{proof}[सिद्धतेची रूपरेषा]
 हे सिद्ध करण्याचे अनेक मार्ग आहेत. सर्वांत सरळ म्हणजे $\cardle{\Pow{\omega}}{\Real}$ आणि
 $\cardle{\Real}{\Pow{\omega}}$ दाखवणे; मग श्रेडर--बर्नस्टाइन वापरून
 $\cardeq{\Real}{\Pow{\omega}}$ मिळते, आणि
@@ -106,7 +106,7 @@ $\card{\Real} = \cardexpo{2}{\omega}$ मिळते. $f \colon
 
 \begin{prob}
 $\cardle{\Pow{\omega}}{\Real}$ आणि
-$\cardle{\Real}{\Pow{\omega}}$ दाखवून \olref[sth][card-arithmetic][opps]{continuumis2aleph0} चा पुरावा पूर्ण करा.
+$\cardle{\Real}{\Pow{\omega}}$ दाखवून \olref[sth][card-arithmetic][opps]{continuumis2aleph0} ची सिद्धता पूर्ण करा.
 \end{prob}
 
 \end{document}

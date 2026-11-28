@@ -1,4 +1,5 @@
 """Prepare the seven-chapter reader through OLP-0062 without launching TeX."""
+from reader_terms import read_edition_text
 
 import hashlib
 import json
@@ -17,7 +18,7 @@ subprocess.run(
     check=True,
     capture_output=True,
 )
-base = (B / "openlogic-mr-core.tex").read_text(encoding="utf-8")
+base = read_edition_text(B / "openlogic-mr-core.tex", encoding="utf-8")
 
 old_scope = "संच, संबंध, फलने, संचांचे आकारमान, अंकगणितीकरण आणि अनंत संच"
 new_scope = "संच, संबंध, फलने, संचांचे आकारमान, अंकगणितीकरण, अनंत संच आणि विधानीय तर्कशास्त्र"
@@ -210,7 +211,7 @@ names = [
     "introduction", "formulas", "preliminaries", "formation-sequences",
     "valuations-sat", "semantic-notions",
 ]
-raw = [(directory / f"{name}.tex").read_text(encoding="utf-8") for name in names]
+raw = [read_edition_text(directory / f"{name}.tex", encoding="utf-8") for name in names]
 available = set(re.findall(r"\\label\{([^}]+)\}", before))
 available.add("pl:syn::chap")
 for name, text in zip(names, raw):
@@ -302,7 +303,7 @@ assert "!!" not in out
 
 manifest = [
     json.loads(line)
-    for line in (P / "provenance" / "SOURCE_MANIFEST.jsonl").read_text(encoding="utf-8").splitlines()
+    for line in read_edition_text(P / "provenance" / "SOURCE_MANIFEST.jsonl", encoding="utf-8").splitlines()
     if line.strip()
 ]
 inputs = []

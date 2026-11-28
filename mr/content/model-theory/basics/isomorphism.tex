@@ -34,9 +34,9 @@ $\Struct M'$ दिलेल्या असताना, $\Lang{L}$ मधी�
 \begin{defn}
 \ollabel{defn:isomorphism} एकाच !!{language}~$\Lang L$ साठीच्या दोन
 !!{structure}s $\Struct{M}$ आणि $\Struct M'$ दिलेल्या असताना, पुढील अटी
-पूर्ण करणारे $h \colon \Domain{M} \to \Domain{M'}$ फलन असेल, तर
-$\Struct{M}$ ही~$\Struct M'$ शी \emph{समरूपी} आहे असे म्हणतो आणि
-$\Struct{M} \simeq \Struct M'$ असे लिहितो:
+पूर्ण करणारे $h \colon \Domain{M} \to \Domain{M'}$ फलन अस्तित्वात असते
+तेव्हा आणि केवळ तेव्हाच $\Struct{M}$ ही~$\Struct M'$ शी \emph{समरूपी}
+असते, असे म्हणतो आणि $\Struct{M} \simeq \Struct M'$ असे लिहितो:
 \begin{enumerate}
 \item $h$ हे !!{injective} आहे: $h(x) =
   h(y)$ असेल, तर $x = y$;
@@ -65,8 +65,8 @@ $\Struct{M} \iso \Struct M'$ असेल, तर $\Struct{M} \elemequiv
 
 \begin{proof}
 $h$ हे $\Struct{M}$ पासून $\Struct M'$ वरचे समरूपण असू द्या. कोणत्याही
-मूल्यांकन~$s$ साठी $h \circ s$ हे $h$ आणि $s$ यांचे संयोजन असते, म्हणजे
-ते $\Struct{M'}$ मधील असे मूल्यांकन आहे की $(h \circ s)(x) = h(s(x))$.
+चर-मूल्यांकन~$s$ साठी $h \circ s$ हे $h$ आणि $s$ यांचे संयोजन असते, म्हणजे
+ते $\Struct{M'}$ मधील असे चर-मूल्यांकन आहे की $(h \circ s)(x) = h(s(x))$.
 $t$ आणि $!A$ यांवरील विगमनाने पुढील अधिक सबळ दावे सिद्ध करता येतात:
 \begin{enumerate}
   \item[a.] $h(\Value{t}{M}[s]) = \Value{t}{M'}[h\circ s]$.
@@ -88,7 +88,7 @@ $t$ आणि $!A$ यांवरील विगमनाने पुढी�
   \Value{t}{M'}[h \circ s] & = \Assign{f}{M'}(\Value{t_1}{M'}[h \circ
     s], \dots, \Value{t_n}{M'}[h \circ s]).
   \end{align*}
-  %READERNOTE{OLFOL-026 — गोठवलेल्या इंग्रजी सूत्रात M-प्राइममधील पदमूल्य काढताना f चे अर्थनिर्धारण चुकून M मधील दिले आहे. व्याख्या आणि पुढील गणना यांनुसार येथे M-प्राइम असणे आवश्यक आहे; मराठी सूत्रात ती खूण दुरुस्त केली आहे.}
+  %READERNOTE{OLFOL-026:}
   प्रत्येक $i$ साठी $h(\Value{t_i}{M}[s])
   = \Value{t_i}{M'}[h\circ s]$ हे विगमन गृहीतक आहे. म्हणून
   \begin{align}
@@ -103,15 +103,15 @@ $t$ आणि $!A$ यांवरील विगमनाने पुढी�
   येथे \olref{iso-1} हे \olref{defn:isomorphism} मधील
   \olref{defn:iso-func} वरून, तर \olref{iso-2} हे विगमन गृहीतकावरून मिळते.
 \end{enumerate}
-(b) भागाचा पुरावा सरावासाठी सोडला आहे.
+(b) भागाची सिद्धता सरावासाठी सोडली आहे.
 
-$!A$ हे वाक्य असेल, तर मूल्यांकने~$s$ आणि $h \circ s$ महत्त्वाची राहत
+$!A$ हे वाक्य असेल, तर चर-मूल्यांकने~$s$ आणि $h \circ s$ महत्त्वाची राहत
 नाहीत; म्हणून $\Sat{M}{!A}$ तेव्हा आणि केवळ तेव्हाच जेव्हा
 $\Sat{M'}{!A}$.
 \end{proof}
 
 \begin{prob}
-\olref[mod][bas][iso]{thm:isom} मधील (b) चा पुरावा सविस्तर पूर्ण करा.
+\olref[mod][bas][iso]{thm:isom} मधील (b) ची सिद्धता सविस्तर पूर्ण करा.
 \olref[mod][bas][iso]{defn:isomorphism} मध्ये समरूपणाचे वैशिष्ट्य ठरवणाऱ्या
 पाचही गुणधर्मांपैकी प्रत्येक गुणधर्म कुठे वापरला आहे, ते नोंदवण्याची
 खात्री करा.

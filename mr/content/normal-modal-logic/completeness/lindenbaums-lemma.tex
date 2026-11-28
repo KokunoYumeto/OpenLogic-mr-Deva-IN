@@ -1,7 +1,7 @@
 % Part: normal-modal-logic
 % Chapter: completeness
 % Section: lindenbaums-lemma
-%READERNOTE{SOL6-A164: Lindenbaum proof मधील रिकाम्या finite premise list चा निर्देशांक. Finite witness list शून्य-लांबीची असू शकते. मूळ proof मध्ये त्या list मधील indices चा largest घेतला होता, पण empty list ला largest नसतो. Max of zero plus the listed indices ही नेमकी convention दिली; k=0 साठी n=0 मिळतो. Increasing chain मधील finite witness containment आणि सर्व Delta_n ची consistency proof जपली. पूर्वीची exhaustive enumeration साठी length-at-most-n दुरुस्ती योग्य.}
+%READERNOTE{SOL6-A164:}
 
 \documentclass[../../../include/open-logic-section]{subfiles}
 
@@ -29,7 +29,7 @@ $\Sigma$-सुसंगत संच एखाद्या \emph{संपू�
 भाषेतील सर्व सूत्रांची $!A_0$, $!A_1$, \dots{} अशी यादी असू द्या;
 त्यात एखादे सूत्र पुन्हा येऊ शकते. उदाहरणार्थ, आधी
 $\Obj p_0$ नोंदवा आणि नंतर प्रत्येक $n \ge 1$ टप्प्यावर
-$\Obj p_0$, \dots,~$\Obj p_n$ यांमधीलच चल वापरून
+$\Obj p_0$, \dots,~$\Obj p_n$ यांमधीलच चरे वापरून
 बनणारी व लांबी~$n$ पर्यंतची सर्व सूत्रे नोंदवा;
 अशा सूत्रांची संख्या सांत असते. आपण~$n$ वरील विगमनाने
 !!{formula}s चे संच~$\Delta_n$ परिभाषित करू आणि मग
@@ -53,10 +53,10 @@ $\Delta_{n+1}$ ची व्याख्या अशी करू:
 $\Gamma \subseteq \Delta$ हे उघड आहे, कारण रचनेनुसार
 $\Delta_0 \subseteq \Delta$ आणि $\Delta_0 = \Gamma$.
 खरे तर प्रत्येक~$n$ साठी $\Delta_n \subseteq \Delta$,
-कारण~$\Delta$ हा सर्व $\Delta_n$ चा संघ आहे. (रचनेच्या
+कारण~$\Delta$ हा सर्व $\Delta_n$ चा संयोग आहे. (रचनेच्या
 प्रत्येक पायरीवर आधीच्या संचात !!a{formula} जोडतो; म्हणून
 $\Delta_n \subseteq \Delta_{n+1}$. तसेच
-$\subseteq$ संक्रमणशील असल्याने $n \le m$ असेल तेव्हा
+$\subseteq$ संक्रमक असल्याने $n \le m$ असेल तेव्हा
 $\Delta_n \subseteq \Delta_{m}$.) रचनेच्या प्रत्येक
 टप्प्यावर आपण $!A_n$ किंवा $\lnot !A_n$ जोडतो आणि
 प्रत्येक !!{formula} हे सर्व~$!A_n$ च्या यादीत किमान
@@ -106,7 +106,7 @@ $\Delta_{n+1}$ सुसंगत असतो.
   $\Sigma$-सुसंगत संच~$\Delta$ मध्ये $!A \in \Delta$
   असते. ($\Gamma = \emptyset$ असतानाही हे लागू होते;
   त्या बाबतीत मोडल प्रणाली~$\Sigma$ चे आणखी एक
-  लक्षणन मिळते.)
+  लक्षणचित्रण मिळते.)
 \end{cor}
 
 \begin{proof}

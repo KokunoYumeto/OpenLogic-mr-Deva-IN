@@ -1,7 +1,7 @@
 % Part: normal-modal-logic
 % Chapter: sequent-calculus
 % Section: more-rules
-%READERNOTE{SOL6-A185: मोडल क्रमवर्ती प्रणाल्यांच्या तक्त्यात मूळ नियमांची नावे primitive Box/Diamond निवडीनुसार केली; दोन्ही primitive असताना दोन्ही नियम दाखवले. Diamond-only कट-सिद्धतेतील डाव्या सूत्रांच्या अदलाबदलीचे चुकीचे उजवे नियम-नाव डावे केले. कटविना असंपूर्णतेचा दावा या विभागातील विशिष्ट कलनापुरता स्पष्ट केला.}
+%READERNOTE{SOL6-A185:}
 
 \documentclass[../../../include/open-logic-section]{subfiles}
 
@@ -9,10 +9,10 @@
 
 \olfileid{nml}{seq}{mru}
 
-\olsection{इतर प्राप्यता-संबंधांसाठी नियम}
+\olsection{इतर प्राप्यता-संबंधांसाठीचे नियम}
 
 विशिष्ट प्राप्यता-संबंधांनी निर्धारित होणाऱ्या
-तर्कशास्त्रांचा विचार करण्यासाठी आपण
+तर्कप्रणालींचा विचार करण्यासाठी आपण
 \olref{tab:more-rules} मधील अतिरिक्त नियम पाहू.
 
 \iftag{prvBox}{\iftag{prvDiamond}{% [] and <> primitive
@@ -165,14 +165,14 @@
 }
 
 हे नियम जोडल्यावर \olref{tab:logics-rules} मध्ये
-दिलेल्या तर्कशास्त्रांसाठी निर्दोष आणि संपूर्ण
+दिलेल्या तर्कप्रणालींसाठी निर्दोष आणि संपूर्ण
 पद्धती मिळतात.
 
 \begin{table}
   \begin{center}
     \begin{tabular}{lll}
       \hline
-      तर्कशास्त्र & $R$ हा \dots आहे & नियम\\
+      तर्कप्रणाली & $R$ हा \dots आहे & नियम\\
       \hline
       $\Log{T} = \Log{KT}$ & परावर्ती & \iftag{prvBox}{$\Box$\iftag{prvDiamond}{, }{}}{}%
       \iftag{prvDiamond}{$\Diamond$}{},
@@ -224,7 +224,7 @@
       \\ \hline
     \end{tabular}
   \end{center}
-  \caption{विविध मोडल तर्कशास्त्रांसाठी क्रमवर्ती नियम.}
+  \caption{विविध मोडल तर्कप्रणालींसाठी क्रमवर्ती नियम.}
   \ollabel{tab:logics-rules}
 \end{table}
 
@@ -280,6 +280,8 @@
     \UnaryInf$\fCenter \Box\lnot!A, \lnot\Box\lnot!A$
     \RightLabel{5$\Box$}
     \UnaryInf$ \fCenter \Box\lnot!A, \Box\lnot\Box\lnot!A$
+    \RightLabel{\RightR{\Exchange}}
+    \UnaryInf$ \fCenter \Box\lnot\Box\lnot!A, \Box\lnot!A$
     \RightLabel{\LeftR{\lnot}}
     \UnaryInf$\lnot\Box\lnot!A \fCenter \Box\lnot\Box\lnot!A$
     \RightLabel{\RightR{\lif}}
@@ -337,6 +339,8 @@
 \UnaryInf$\Box!A \fCenter !A$
 \RightLabel{\Cut}
 \BinaryInf$ \fCenter \Box\lnot\Box!A, !A$
+\RightLabel{\RightR{\Exchange}}
+\UnaryInf$ \fCenter !A, \Box\lnot\Box!A$
 \RightLabel{\LeftR{\lnot}}
 \UnaryInf$\lnot\Box\lnot\Box!A \fCenter !A$
 \RightLabel{\RightR{\lif}}
@@ -355,7 +359,9 @@
 \UnaryInf$\Diamond!A, \Diamond\lnot\Diamond!A\fCenter $
 
 \RightLabel{\Cut}
-\BinaryInf$\Diamond\lnot\Diamond!A, !A\fCenter $
+\BinaryInf$!A, \Diamond\lnot\Diamond!A\fCenter $
+\RightLabel{\LeftR{\Exchange}}
+\UnaryInf$\Diamond\lnot\Diamond!A, !A\fCenter $
 \RightLabel{\RightR{\lnot}}
 \UnaryInf$!A \fCenter \lnot\Diamond\lnot\Diamond!A$
 \RightLabel{\RightR{\lif}}

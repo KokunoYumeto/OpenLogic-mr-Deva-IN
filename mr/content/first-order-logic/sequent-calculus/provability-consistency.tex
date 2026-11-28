@@ -21,9 +21,9 @@
 \end{prop}
 
 \begin{proof}
-अशी सांत $\Gamma_0$ आणि $\Gamma_1 \subseteq \Gamma$ असतात की
-$\Log{LK}$ !!{derive}s $\Gamma_0 \Sequent !A$ आणि $!A, \Gamma_1
-\Sequent \quad$. $\Gamma_0 \Sequent !A$ ची $\Log{LK}$-!!{derivation}
+असे सांत संच $\Gamma_0$ आणि $\Gamma_1 \subseteq \Gamma$ असतात की
+$\Log{LK}$ मध्ये $\Gamma_0 \Sequent !A$ आणि $!A, \Gamma_1
+\Sequent \quad$ या क्रमवर्ती निष्पन्न होतात. $\Gamma_0 \Sequent !A$ ची $\Log{LK}$-!!{derivation}
 ~$\pi_0$ आणि $\Gamma_1, !A \Sequent \quad$ ची $\Log{LK}$-!!{derivation}
 ~$\pi_1$ अशी नावे देऊ. मग आपण !!{derive} करू शकतो
 \begin{prooftree}
@@ -48,8 +48,10 @@ $\Gamma \Proves !A$ तेव्हा आणि केवळ तेव्हा
 \end{prop}
 
 \begin{proof}
-प्रथम $\Gamma \Proves !A$ असे गृहीत धरा; म्हणजे $\Gamma \Sequent !A$ ची
-!!a{derivation}~$\pi_0$ आहे. $\LeftR{\lnot}$ नियम जोडल्यावर आपल्याला
+प्रथम $\Gamma \Proves !A$ असे गृहीत धरा. या सिद्धतेतील क्रमवर्तींमध्ये
+$\Gamma$ हे मूळ संचातील संबंधित सांत उपसंचाच्या क्रमिकेसाठी संक्षेप म्हणून
+वापरले आहे; मूळ संच सांत असणे आवश्यक नाही. या संक्षेपानुसार
+$\Gamma \Sequent !A$ ची !!a{derivation}~$\pi_0$ आहे. $\LeftR{\lnot}$ नियम जोडल्यावर आपल्याला
 $\lnot !A, \Gamma
 \Sequent \quad$ ची !!a{derivation} मिळते; म्हणजे $\Gamma \cup \{\lnot !A\}$
 विसंगत आहे.
@@ -105,10 +107,11 @@ $\Gamma \Proves \lnot !A$ तेव्हा आणि केवळ तेव्
 \end{prop}
 
 \begin{proof}
-अशी सांत संच $\Gamma_0 \subseteq \Gamma$ आणि $\Gamma_1
-\subseteq \Gamma$, तसेच $\Log{LK}$-!!{derivation}s $\pi_0$ आणि $\pi_1$
-$!A, \Gamma_0 \Sequent \quad$ आणि $\lnot !A, \Gamma_1 \Sequent
-\quad$ यांचे अनुक्रमे, असतात. मग आपण !!{derive} करू शकतो
+असे सांत संच $\Gamma_0 \subseteq \Gamma$ आणि $\Gamma_1
+\subseteq \Gamma$ असतात की $!A, \Gamma_0 \Sequent \quad$ आणि
+$\lnot !A, \Gamma_1 \Sequent \quad$ यांच्या अनुक्रमे
+$\Log{LK}$-!!{derivation}s $\pi_0$ आणि $\pi_1$ असतात. मग पुढील
+क्रमवर्ती निष्पन्न करता येते:
 \begin{prooftree}
 \AxiomC{}
 \RightLabel{$\pi_0$}

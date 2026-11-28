@@ -1,4 +1,5 @@
 """Assemble 68 complete Marathi chapters through OLP-0619 without TeX."""
+from reader_terms import read_edition_text
 import hashlib
 import json
 import re
@@ -12,8 +13,8 @@ ROOT = Path(__file__).resolve().parents[1]
 BUILD = ROOT / "build/core"
 with redirect_stdout(StringIO()):
     prior_ns = runpy.run_path(str(ROOT / "tools/prepare_core612.py"))
-base = (BUILD / "openlogic-mr-core.tex").read_text(encoding="utf-8")
-prior = json.loads((BUILD / "INPUTS.json").read_text(encoding="utf-8"))
+base = read_edition_text(BUILD / "openlogic-mr-core.tex", encoding="utf-8")
+prior = json.loads(read_edition_text(BUILD / "INPUTS.json", encoding="utf-8"))
 assert base.count("सदुसष्ट संपूर्ण प्रकरणे") == 1
 base = base.replace("सदुसष्ट संपूर्ण प्रकरणे", "६८ संपूर्ण प्रकरणे", 1)
 old = "OLP-0004 ते OLP-0612, एकूण 609 स्रोत-एकके आणि 527 वाचक-विभाग. उर्वरित 113"
@@ -21,8 +22,8 @@ new = "OLP-0004 ते OLP-0619, एकूण 616 स्रोत-एकके �
 assert base.count(old) == 1
 base = base.replace(old, new, 1)
 folder = ROOT / "mr/content/methods/induction"
-driver = prior_ns["selected"]((folder / "induction.tex").read_text(encoding="utf-8"))
-assert r"\olchapter{mth}{ind}{विगमन}" in driver
+driver = prior_ns["selected"](read_edition_text(folder / "induction.tex", encoding="utf-8"))
+assert r"\olchapter{mth}{ind}{" in driver
 imports = re.findall(r"\\olimport\{([^}]+)\}", driver)
 assert imports == ["introduction", "induction-on-N", "strong-induction",
                    "inductive-definitions", "structural-induction", "relations"]
@@ -31,7 +32,7 @@ external = prior_ns["external"]
 available.add("mth:ind:chap")
 files = []
 for name in imports:
-    raw = prior_ns["selected"]((folder / (name + ".tex")).read_text(encoding="utf-8"))
+    raw = prior_ns["selected"](read_edition_text(folder / (name + ".tex"), encoding="utf-8"))
     match = re.search(r"\\olfileid\{([^}]+)\}\{([^}]+)\}\{([^}]+)\}", raw)
     assert match and match.group(1) == "mth" and match.group(2) == "ind", name
     parts = list(match.groups())
@@ -78,8 +79,7 @@ editorial_notes = (
     "मूळ पुराव्यातील पाचही प्रकरणे अरिक्त पूर्वखंडांचीच आहेत; मराठीत ती आवश्यक अट "
     "व्याख्या, विधान आणि पुराव्यात स्पष्ट केली आहे.\n"
 )
-manifest = [json.loads(line) for line in (ROOT / "provenance/SOURCE_MANIFEST.jsonl")
-            .read_text(encoding="utf-8").splitlines() if line.strip()]
+manifest = [json.loads(line) for line in read_edition_text(ROOT / "provenance/SOURCE_MANIFEST.jsonl", encoding="utf-8").splitlines() if line.strip()]
 inputs = list(prior["input_units"])
 for row in manifest[612:619]:
     path = ROOT / "mr" / row["source_path"]

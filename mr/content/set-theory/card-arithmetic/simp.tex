@@ -24,7 +24,7 @@
 \end{lem}
 
 \begin{proof}
-$\alpha \times \alpha$ वर $\canonord$ हा क्रम तुलनीय आहे, हे स्पष्ट आहे. समजा $\tuple{\alpha_1, \alpha_2}$ आणि $\tuple{\beta_1,
+$\alpha \times \alpha$ वर $\canonord$ हा क्रम संयोजित आहे, हे स्पष्ट आहे. समजा $\tuple{\alpha_1, \alpha_2}$ आणि $\tuple{\beta_1,
 \beta_2}$ यांपैकी कोणतीही जोडी दुसरीपेक्षा $\canonord$-लहान नाही. मग $\max(\alpha_1,
 \alpha_2) = \max(\beta_1, \beta_2)$ आणि $\alpha_1 = \beta_1$ आणि
 $\alpha_2 = \beta_2$; म्हणून $\tuple{\alpha_1, \alpha_2} =
@@ -32,9 +32,9 @@ $\alpha_2 = \beta_2$; म्हणून $\tuple{\alpha_1, \alpha_2} =
 
 सुक्रमण सिद्ध करण्यासाठी रिकामा नसलेला $X \subseteq \alpha\times\alpha$ घ्या. $\alpha$ क्रमसूचक संख्या असल्यामुळे
 $\Setabs{\max(\gamma_1, \gamma_2)}{\tuple{\gamma_1,
-\gamma_2} \in X}$ या संचाचा लघुतम सदस्य एखादा $\delta$ असतो. आता
+\gamma_2} \in X}$ या संचाचा लघुतम घटक एखादा $\delta$ असतो. आता
 $\Setabs{\tuple{\gamma_1,\gamma_2} \in X}{\max(\gamma_1, \gamma_2) =
-\delta}$ मधून पहिला निर्देशांक लघुतम नसलेल्या सर्व जोड्या काढून टाका; उरलेल्यांपैकी दुसरा निर्देशांक लघुतम असलेली जोडी हा $X$ चा $\canonord$-लघुतम सदस्य आहे.
+\delta}$ मधून पहिला निर्देशांक लघुतम नसलेल्या सर्व जोड्या काढून टाका; उरलेल्यांपैकी दुसरा निर्देशांक लघुतम असलेली जोडी हा $X$ चा $\canonord$-लघुतम घटक आहे.
 \end{proof}
 \noindent
 आता एक अगदी छोटे आणि सोपे निरीक्षण:
@@ -45,23 +45,23 @@ $\cardeq{\alpha}{\beta}$ असेल, तर $\cardeq{\alpha \times \alpha}{\be
 \end{prop}
 
 \begin{proof}
-$f \colon \alpha \to \beta$ वरून $\tuple{\gamma_1,
+$f \colon \alpha \to \beta$ हे एकास-एक आच्छादन घेतल्यास त्यावरून $\tuple{\gamma_1,
 \gamma_2} \mapsto \tuple{f(\gamma_1), f(\gamma_2)}$ हे फलन मिळते.
 \end{proof}
 \noindent
-आता एका महत्त्वाच्या सहायक प्रमेयासाठी ही सगळी निरीक्षणे वापरू:
+आता एका महत्त्वाच्या पूर्वप्रमेयासाठी ही सगळी निरीक्षणे वापरू:
 \begin{lem}\ollabel{alphatimesalpha}
 कोणत्याही अनंत क्रमसूचक संख्या $\alpha$ साठी $\cardeq{\alpha}{\alpha \times \alpha}$.
 \end{lem}
 
 \begin{proof}
-विसंगतीने सिद्ध करण्यासाठी, हे विधान खोटे ठरते अशी लघुतम अनंत क्रमसूचक संख्या $\alpha$ घ्या. \olref[sfr][siz][zigzag]{natsquaredenumerable} नुसार
+व्याघाताने सिद्ध करण्यासाठी, हे विधान खोटे ठरते अशी लघुतम अनंत क्रमसूचक संख्या $\alpha$ घ्या. \olref[sfr][siz][zigzag]{natsquaredenumerable} नुसार
 $\cardeq{\omega}{\omega\times\omega}$, म्हणून $\omega \in \alpha$.
 याशिवाय $\alpha$ हा संचांक आहे: नसल्याचे गृहीत धरू; मग
 $\card{\alpha} \in \alpha$ आणि विगमन-गृहीतकानुसार
 $\cardeq{\card{\alpha}}{\card{\alpha} \times \card{\alpha}}$.
 व्याख्येनुसार $\cardeq{\card{\alpha}}{\alpha}$; त्यामुळे
-\olref{simplecardproduct} नुसार $\cardeq{\alpha}{\alpha\times\alpha}$, ही विसंगती आहे.
+\olref{simplecardproduct} नुसार $\cardeq{\alpha}{\alpha\times\alpha}$, हा व्याघात आहे.
 
 आता प्रत्येक $\tuple{\gamma_1, \gamma_2} \in \alpha \times \alpha$ साठी पुढील आरंभीचा खंड पाहा:
 \begin{align*}
@@ -98,7 +98,12 @@ $\cardfont{a}, \cardfont{b}$ हे अनंत संचांक असती
 \cardfont{b})$ असे समजा. मग \olref{alphatimesalpha} वापरून
 $\cardfont{a}\cardtimes\cardfont{a} = \cardfont{a} \leq \cardfont{a}
 \cardplus \cardfont{b} \leq \cardfont{a} \cardplus \cardfont{a} \leq
-\cardfont{a} \cardtimes \cardfont{a}$ मिळते. \end{proof}\noindent त्याचप्रमाणे,
+\cardfont{a} \cardtimes \cardfont{a}$ मिळते. गुणाकारासाठीही
+$\cardfont{a} \leq \cardfont{a} \cardtimes \cardfont{b} \leq
+\cardfont{a} \cardtimes \cardfont{a} = \cardfont{a}$.
+पहिली असमता मिळवण्यासाठी रिक्त नसलेल्या दुसऱ्या घटकातील एक घटक निश्चित करा;
+दुसरी असमता त्या घटकाचा पहिल्या संचांकात समावेश असल्यामुळे मिळते.
+\end{proof}\noindent त्याचप्रमाणे,
 $\cardfont{a}$ अनंत असेल, तर $\leq\cardfont{a}$ आकारमानाच्या $\cardfont{a}$ इतक्या संचांच्या संयोगाचे आकारमानही $\leq\cardfont{a}$ असते:
 
 \begin{prop}\ollabel{kappaunionkappasize}

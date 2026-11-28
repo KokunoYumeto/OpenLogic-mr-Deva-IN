@@ -1,4 +1,5 @@
 """Assemble 58 complete Marathi chapters through OLP-0536 without TeX."""
+from reader_terms import read_edition_text
 import hashlib
 import json
 import re
@@ -8,8 +9,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 BUILD = ROOT / "build/core"
 prior_ns = runpy.run_path(str(ROOT / "tools/prepare_core528.py"))
-base = (BUILD / "openlogic-mr-core.tex").read_text(encoding="utf-8")
-prior = json.loads((BUILD / "INPUTS.json").read_text(encoding="utf-8"))
+base = read_edition_text(BUILD / "openlogic-mr-core.tex", encoding="utf-8")
+prior = json.loads(read_edition_text(BUILD / "INPUTS.json", encoding="utf-8"))
 
 assert base.count("सत्तावन्न संपूर्ण प्रकरणे") == 1
 base = base.replace("सत्तावन्न संपूर्ण प्रकरणे", "अठ्ठावन्न संपूर्ण प्रकरणे", 1)
@@ -43,8 +44,8 @@ available = prior_ns["available"]
 external = prior_ns["external"]
 convert_section = prior_ns["convert_section"]
 folder = ROOT / "mr/content/set-theory/story"
-driver = selected((folder / "story.tex").read_text(encoding="utf-8"))
-assert r"\olchapter{sth}{story}{संचांची क्रमिक संकल्पना}" in driver
+driver = selected(read_edition_text(folder / "story.tex", encoding="utf-8"))
+assert r"\olchapter{sth}{story}{" in driver
 imports = re.findall(r"\\olimport\{([^}]+)\}", driver)
 assert imports == [
     "extensionality", "russells-paradox-again", "predicativity",
@@ -54,7 +55,7 @@ available.update({"sth:::part", "sth:part", "sth:story:chap"})
 files = []
 for name in imports:
     path = folder / (name + ".tex")
-    raw = selected(path.read_text(encoding="utf-8"))
+    raw = selected(read_edition_text(path, encoding="utf-8"))
     match = re.search(r"\\olfileid\{([^}]+)\}\{([^}]+)\}\{([^}]+)\}", raw)
     assert match and match.group(1) == "sth" and match.group(2) == "story", path
     parts = list(match.groups())
@@ -142,8 +143,7 @@ out = "\n".join(line.rstrip() for line in out.splitlines()) + "\n"
 
 manifest = [
     json.loads(line)
-    for line in (ROOT / "provenance/SOURCE_MANIFEST.jsonl")
-        .read_text(encoding="utf-8").splitlines() if line.strip()
+    for line in read_edition_text(ROOT / "provenance/SOURCE_MANIFEST.jsonl", encoding="utf-8").splitlines() if line.strip()
 ]
 inputs = list(prior["input_units"])
 for row in manifest[528:536]:

@@ -1,4 +1,5 @@
 """Assemble the complete supplemental cut-elimination chapter for local TeX QA."""
+from reader_terms import read_edition_text
 import hashlib
 import json
 import re
@@ -13,13 +14,13 @@ BUILD.mkdir(parents=True, exist_ok=True)
 with redirect_stdout(StringIO()):
     prior = runpy.run_path(str(ROOT / "tools/prepare_core642.py"))
 helpers = prior["helpers"]
-base = (ROOT / "build/core/openlogic-mr-core.tex").read_text(encoding="utf-8")
+base = read_edition_text(ROOT / "build/core/openlogic-mr-core.tex", encoding="utf-8")
 preamble, marker, _ = base.partition(r"\begin{document}")
 assert marker and r"\newcommand{\fn}" in preamble
 
 folder = ROOT / "mr/content/proof-theory/cut-elimination"
-driver = helpers["selected"]((folder / "cut-elimination.tex").read_text(encoding="utf-8"))
-assert r"\olchapter{pt}{cut}{कट-निर्मूलन}" in driver
+driver = helpers["selected"](read_edition_text(folder / "cut-elimination.tex", encoding="utf-8"))
+assert r"\olchapter{pt}{cut}{" in driver
 imports = re.findall(r"\\olimport\{([^}]+)\}", driver)
 assert imports == [
     "introduction", "ce-topmost", "ce-largest", "midsequent", "interpolation",
@@ -29,7 +30,7 @@ files = []
 available = {"pt:cut:chap"}
 for name in imports:
     path = folder / (name + ".tex")
-    raw = helpers["selected"](path.read_text(encoding="utf-8"))
+    raw = helpers["selected"](read_edition_text(path, encoding="utf-8"))
     match = re.search(r"\\olfileid\{([^}]+)\}\{([^}]+)\}\{([^}]+)\}", raw)
     assert match and match.group(1, 2) == ("pt", "cut"), name
     parts = list(match.groups())

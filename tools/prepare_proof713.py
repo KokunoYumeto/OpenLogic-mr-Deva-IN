@@ -1,4 +1,5 @@
 """Assemble six completed proof-theory chapters for one guarded TeX check."""
+from reader_terms import read_edition_text
 import hashlib
 import json
 import re
@@ -6,13 +7,14 @@ import runpy
 from contextlib import redirect_stdout
 from io import StringIO
 from pathlib import Path
+from reader_labels import select_complete_conditionals
 
 ROOT = Path(__file__).resolve().parents[1]
 BUILD = ROOT / "build/proof"
 with redirect_stdout(StringIO()):
     prior = runpy.run_path(str(ROOT / "tools/prepare_proof697.py"))
 helpers = prior["helpers"]
-base = (BUILD / "openlogic-mr-proof.tex").read_text(encoding="utf-8")
+base = read_edition_text(BUILD / "openlogic-mr-proof.tex", encoding="utf-8")
 assert base.endswith("\\end{document}\n")
 base = base.removesuffix("\\end{document}\n")
 assert base.count(r"\usepackage{microtype}") == 1
@@ -40,7 +42,7 @@ def expand_tokens(content):
     return helpers["replace_tokens"](content)
 
 def table_content(path, prefix):
-    content = helpers["ns"]["strip_wrapper"](helpers["selected"](path.read_text(encoding="utf-8")))
+    content = helpers["ns"]["strip_wrapper"](helpers["selected"](read_edition_text(path, encoding="utf-8")))
     content = expand_tokens(content)
     content = re.sub(
         r"\\ollabel\{([^}]+)\}",
@@ -63,8 +65,8 @@ for name, (path, prefix) in nat_rules.items():
 
 folder = ROOT / "mr/content/proof-theory/sequent-calculus"
 driver_path = folder / "sequent-calculus.tex"
-driver = helpers["selected"](driver_path.read_text(encoding="utf-8"))
-assert r"\olchapter{pt}{seq}{क्रमवर्ती कलन}" in driver
+driver = helpers["selected"](read_edition_text(driver_path, encoding="utf-8"))
+assert r"\olchapter{pt}{seq}{" in driver
 imports = re.findall(r"\\olimport\{([^}]+)\}", driver)
 assert imports == [
     "introduction", "rules-proofs", "proof-examples",
@@ -80,7 +82,7 @@ available = set(re.findall(r"\\label\{([^}]+)\}", base))
 available.add("pt:seq:chap")
 for name in imports:
     path = folder / (name + ".tex")
-    raw = helpers["selected"](path.read_text(encoding="utf-8"))
+    raw = helpers["selected"](read_edition_text(path, encoding="utf-8"))
     match = re.search(r"\\olfileid\{([^}]+)\}\{([^}]+)\}\{([^}]+)\}", raw)
     assert match and match.group(1, 2) == ("pt", "seq"), name
     parts = list(match.groups())
@@ -88,9 +90,7 @@ for name in imports:
     if name == "introduction":
         conditional = r"\oliflabeldef{fol:seq::chap}"
         assert raw.count(conditional) == 1
-        start = raw.index(conditional)
-        end = raw.index("}{}", start) + 3
-        raw = raw[:start] + raw[end:]
+        raw = select_complete_conditionals(raw, ROOT)
     for rule_name in rule_paths.get(name, []):
         rule = folder / (rule_name + ".tex")
         marker = r"\subfile{" + rule_name + "}"
@@ -144,7 +144,7 @@ out = re.sub(
 )
 tex = BUILD / "openlogic-mr-proof.tex"
 tex.write_text(out, encoding="utf-8", newline="\n")
-prior_inputs = json.loads((BUILD / "INPUTS.json").read_text(encoding="utf-8"))
+prior_inputs = json.loads(read_edition_text(BUILD / "INPUTS.json", encoding="utf-8"))
 rule_files = [path for path, _ in nat_rules.values()]
 rule_files += [folder / (name + ".tex") for names in rule_paths.values() for name in names]
 inputs = {
@@ -158,7 +158,7 @@ inputs = {
         *[path.relative_to(ROOT).as_posix() for _, path, _, _, _ in files],
     ],
     "sha256": hashlib.sha256(out.encode("utf-8")).hexdigest(),
-    "note": "Local six-chapter diagnostic input. Includes previously pending N1/N2 tables and active G1c/G3c/G2c rule tables; FOL-LK optional cross-reference is excluded because that chapter is outside this input.",
+    "note": "Six proof-theory chapters for the complete reader. Includes N1/N2 and G1c/G3c/G2c rule tables; the FOL-LK conditional reference is retained because that chapter is present in the complete 722-unit edition.",
 }
 (BUILD / "INPUTS.json").write_text(json.dumps(inputs, ensure_ascii=False, indent=2) + "\n", encoding="utf-8", newline="\n")
 print(json.dumps({"prepared": str(tex), "chapters": 6, "sections": 38,

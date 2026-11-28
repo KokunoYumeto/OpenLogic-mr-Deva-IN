@@ -43,7 +43,7 @@ $\cardneq{A}{B}$.
 
 हा संबंध अपरावर्ती आणि संक्रमक आहे, हे स्पष्ट आहे. (हे सरावासाठी
 सोडले आहे.) या संकेतनाने संच $A$ हा !!{enumerable} असतो तेव्हा आणि
-केवळ तेव्हाच $\cardle{A}{\Nat}$, आणि $A$ हा !!{nonenumerable} असतो
+केवळ तेव्हाच $\cardle{A}{\Nat}$; तसेच निवडीचे स्वयंसिद्धक वापरल्यास, $A$ हा !!{nonenumerable} असतो
 तेव्हा आणि केवळ तेव्हाच $\cardless{\Nat}{A}$, असे म्हणता येते. त्यामुळे
 \oliflabeldef{sfr:siz:nen-alt:thm:nonenum-pownat}{%
 \olref[sfr][siz][nen-alt]{thm:nonenum-pownat}
@@ -85,10 +85,10 @@ $f(x) = \{x\}$ हे $f \colon A \to \Pow{A}$ असे !!a{injection} आह�
   $\overline{A} \neq g(x)$ दाखवू. $x \in g(x)$ असेल, तर तो
   $x \notin g(x)$ हा गुणधर्म पूर्ण करत नाही, आणि म्हणून~$\overline{A}$
   च्या व्याख्येवरून $x \notin
-  \overline{A}$. $x \in \overline{A}$ असेल, तर त्याने~$\overline{A}$
-  चा व्याख्यात्मक गुणधर्म पूर्ण केला पाहिजे; म्हणजे $x \in A$ आणि
+  \overline{A}$. $x \notin g(x)$ असेल, तर तो~$\overline{A}$
+  चा व्याख्यात्मक गुणधर्म पूर्ण करतो; म्हणजे $x \in A$ आणि
   $x \notin
-  g(x)$. $x$ स्वैर असल्याने प्रत्येक $x \in A$ साठी $x \in g(x)$ तेव्हा
+  g(x)$, आणि म्हणून $x \in \overline{A}$. $x$ स्वैर असल्याने प्रत्येक $x \in A$ साठी $x \in g(x)$ तेव्हा
   आणि केवळ तेव्हाच $x \notin \overline{A}$; म्हणून
   $g(x) \neq \overline{A}$.
   दुसऱ्या शब्दांत, $\overline{A}$ हा~$g$ च्या व्याप्तीत येऊ शकत नाही;
@@ -106,7 +106,7 @@ $f(x) = \{x\}$ हे $f \colon A \to \Pow{A}$ असे !!a{injection} आह�
     y \in g(y) \text{ तेव्हा आणि केवळ तेव्हाच } y \in D \text{ तेव्हा आणि केवळ तेव्हाच } y \notin g(y).
   \]
   हा व्याघात आहे; म्हणून $\cardneq{A}{\Pow{A}}$.}{}
-%READERNOTE{OLSIZ-007: गोठवलेल्या संथ सिद्धतेत x स्वैरपणे A मधून घेतल्यानंतर निष्कर्षाचा आवाका चुकून “प्रत्येक x जो A-bar मध्ये आहे” असा दिला आहे. g(x) आणि A-bar वेगळे आहेत हे प्रत्येक x∈A साठी दाखवणे आवश्यक आहे; मराठी सिद्धतेत तो आवाका दुरुस्त केला आहे.}
+%READERNOTE{OLSIZ-007:}
 \end{proof}
 
 \begin{explain}
@@ -153,7 +153,7 @@ $f(x) = \{x\}$ हे $f \colon A \to \Pow{A}$ असे !!a{injection} आह�
   A$ असे !!a{injection} असू शकत नाही, हे दाखवा. सूचना: $g\colon
   \Pow{A} \to A$ हे !!{injective} आहे, असे समजा. पुढील संच विचारात घ्या:
   $D = \Setabs{g(B)}{B \subseteq A \text{ आणि
-  } g(B) \notin B}$. $x = g(D)$ असे घ्या. $g$ हे !!{injective} आहे हा
+  } g(B) \notin B}$. $x = g(D)$ असे घ्या. $g$ हे !!{injective} आहे
   हे तथ्य वापरून व्याघात मिळवा.
 \end{prob}
 

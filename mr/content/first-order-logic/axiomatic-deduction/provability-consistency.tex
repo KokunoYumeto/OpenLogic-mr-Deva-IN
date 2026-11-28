@@ -32,7 +32,7 @@
 \begin{prop}
 \ollabel{prop:prov-incons}
 $\Gamma \Proves !A$ तेव्हा आणि केवळ तेव्हाच, जेव्हा $\Gamma \cup \{\lnot !A\}$
-विसंगत असते.
+विसंगत असतो.
 \end{prop}
 
 \begin{proof}
@@ -40,7 +40,7 @@ $\Gamma \Proves !A$ तेव्हा आणि केवळ तेव्हा
 वरून $\Gamma \cup \{\lnot !A\} \Proves !A$. \olref[ptn]{prop:reflexivity}
 वरून $\Gamma \cup \{\lnot !A\} \Proves \lnot !A$. तसेच
 \olref[prp]{ax:lnot2} वरून $\Proves \lnot !A \lif (!A \lif \lfalse)$.
-म्हणून \olref[ded]{prop:mp} चे दोन उपयोग करून $\Gamma \cup \{\lnot
+म्हणून \olref[ded]{prop:mp} ची दोन उपयोजने करून $\Gamma \cup \{\lnot
 !A\} \Proves \lfalse$ मिळते.
 
 आता $\Gamma \cup \{\lnot !A\}$ विसंगत आहे असे गृहीत धरा, म्हणजे
@@ -49,13 +49,13 @@ $\Gamma \cup \{\lnot !A\} \Proves \lfalse$. निगमन प्रमेय�
 \Proves (\lnot !A \lif \lfalse) \lif \lnot\lnot !A$, म्हणून
 \olref[ded]{prop:mp} वरून $\Gamma \Proves \lnot\lnot !A$. आपल्याकडे
 $\Gamma \Proves \lnot\lnot !A \lif !A$ हेही असल्यामुळे
-(\olref[prp]{ax:dne}), \olref[ded]{prop:mp} च्या आणखी एका उपयोगाने
+(\olref[prp]{ax:dne}), \olref[ded]{prop:mp} च्या आणखी एका उपयोजनाने
 $\Gamma \Proves !A$ मिळते.
 \end{proof}
 
 \begin{prob}
 $\Gamma \Proves \lnot !A$ तेव्हा आणि केवळ तेव्हाच, जेव्हा $\Gamma \cup \{!A\}$
-विसंगत असते, हे सिद्ध करा.
+विसंगत असतो, हे सिद्ध करा.
 \end{prob}
 
 \begin{prop}\ollabel{prop:explicit-inc}
@@ -65,7 +65,7 @@ $\Gamma \Proves \lnot !A$ तेव्हा आणि केवळ तेव्
 
 \begin{proof}
   \olref[prp]{ax:lnot2} वरून $\Gamma \Proves \lnot !A \lif (!A \lif \lfalse)$.
-  \olref[ded]{prop:mp} चे दोन उपयोग करून $\Gamma \Proves \lfalse$ मिळते.
+  \olref[ded]{prop:mp} ची दोन उपयोजने करून $\Gamma \Proves \lfalse$ मिळते.
 \end{proof}
 
 

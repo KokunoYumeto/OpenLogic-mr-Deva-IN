@@ -14,18 +14,18 @@
 
 \begin{explain}
 क्रमवर्ती कलनासारखी !!^a{derivation} पद्धत \emph{निर्दोष} असते, जर ती
-प्रत्यक्षात धारण न करणाऱ्या गोष्टी !!{derive} करू शकत नसेल. त्यामुळे
+प्रत्यक्षात सत्य नसलेल्या गोष्टी !!{derive} करू शकत नसेल. त्यामुळे
 निर्दोषता हा !!{derivation} पद्धतींसाठी हमी दिलेल्या सुरक्षिततेचा एक प्रकार
 आहे. कोणता सिद्धता-उपपत्तीय गुणधर्म विचारात आहे यावर अवलंबून, उदाहरणार्थ,
 आपल्याला पुढील गोष्टी हव्या असतात:
 \begin{enumerate}
 \item प्रत्येक !!{derivable}~$!A$ हे \iftag{FOL}{वैध}{सर्वतः सत्य सूत्र} असते;
 \item एखादे !!a{sentence} इतर काही वाक्यांपासून !!{derivable} असेल, तर ते
-  त्यांचे तार्किक परिणामही असते;
+  त्यांच्यापासून तार्किकदृष्ट्या निष्पन्नही होते;
 \item \printtoken{oblique plural}{sentence}चा संच विसंगत असेल, तर तो अपूर्ततायोग्य असतो.
 \end{enumerate}
 हे !!a{derivation} पद्धतीचे महत्त्वाचे गुणधर्म आहेत. यांपैकी एखादा गुणधर्म
-खरा नसेल, तर !!{derivation} पद्धतीत दोष आहे—ती खूप जास्त निष्पत्ती
+खरा नसेल, तर !!{derivation} पद्धतीत दोष आहे—ती अपेक्षेपेक्षा अधिक विधाने
 !!{derive} करेल. म्हणून !!{derivation} पद्धतीची निर्दोषता सिद्ध करणे अत्यंत
 महत्त्वाचे आहे.
 
@@ -34,24 +34,24 @@
 !!{derivable} क्रमवर्तींच्या चिन्हार्थविषयक गुणधर्मांबद्दल काहीतरी सिद्ध करावे
 लागते. प्रथम क्रमवर्ती \emph{वैध} असणे म्हणजे काय ते परिभाषित करू आणि मग
 प्रत्येक !!{derivable} क्रमवर्ती वैध असते हे दाखवू. त्यानंतर (1)--(3) या
-परिणामाच्या उपपरिणामांप्रमाणे मिळतील.
+फलिताची अनुप्रमेये म्हणून मिळतील.
 \end{explain}
 
 \begin{defn}
 \iftag{FOL}{!!^a{structure}~$\Struct
   M$}{!!^a{valuation}~$\pAssign{v}$} क्रमवर्ती
-$\Gamma \Sequent \Delta$ \emph{पूर्ण करते} तेव्हा आणि केवळ तेव्हाच, जेव्हा
+$\Gamma \Sequent \Delta$ ची \emph{पूर्ति करते} तेव्हा आणि केवळ तेव्हाच, जेव्हा
 $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!A}$ हे एखाद्या $!A \in \Gamma$ साठी किंवा
 $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$ हे एखाद्या $!A \in \Delta$ साठी असते.
 
 क्रमवर्ती \emph{वैध} असते तेव्हा आणि केवळ तेव्हाच, जेव्हा प्रत्येक
 \iftag{FOL}{!!{structure}~$\Struct
-  M$}{!!{valuation}~$\pAssign{v}$} ते पूर्ण करते.
+  M$}{!!{valuation}~$\pAssign{v}$} तिची पूर्ति करते.
 \end{defn}
 
 \begin{thm}[निर्दोषता]
-\ollabel{thm:sequent-soundness} जर $\Log{LK}$ !!{derive}s $\Theta
-\Sequent \Xi$, तर $\Theta \Sequent \Xi$ वैध आहे.
+\ollabel{thm:sequent-soundness} जर $\Log{LK}$ मध्ये $\Theta
+\Sequent \Xi$ ही क्रमवर्ती निष्पन्न होत असेल, तर $\Theta \Sequent \Xi$ वैध आहे.
 \end{thm}
 
 \begin{proof}
@@ -64,11 +64,11 @@ $!A \Sequent !A$ या रूपाची प्रत्येक आरंभ
   $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!A}$ किंवा
 $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$.
 \iftag{prvFalse}{$\lfalse \Sequent \quad$ ही आरंभीची क्रमवर्तीही वैध
-असते, कारण \iftag{FOL}{कोणतीही रचना}{कोणतेही सत्य-मूल्यांकन}~$\lfalse$
-पूर्ण करत नाही.}{}
+असते, कारण \iftag{FOL}{कोणतीही रचना}{कोणतेही सत्य-मूल्यांकन}~$\lfalse$ ची
+पूर्ति करत नाही.}{}
 \iftag{prvTrue}{$\quad \Sequent \ltrue$ ही आरंभीची क्रमवर्तीही वैध
-असते, कारण प्रत्येक \iftag{FOL}{रचना}{सत्य-मूल्यांकन}~$\ltrue$
-पूर्ण करते.}{}
+असते, कारण प्रत्येक \iftag{FOL}{रचना}{सत्य-मूल्यांकन}~$\ltrue$ ची
+पूर्ति करते.}{}
 
   अनुमानांची संख्या~0 पेक्षा जास्त असेल, तर सर्वांत खालच्या अनुमानाच्या
 प्रकारानुसार प्रकरणे वेगळी करू. विगमन गृहीतकानुसार त्या अनुमानाची आधारविधाने
@@ -125,12 +125,10 @@ $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$.
   \Sequent \Xi$ देखील वैध आहे हे दाखवायचे आहे. \iftag{FOL}{$\Struct{M}$
     ही !!a{structure}}{$\pAssign{v}$ हे !!a{valuation}} घ्या. (a) असल्यास,
   एखादे $!C \in \Gamma$ असे आहे की
-  $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!C}$, आणि $!C \in \Theta$ मध्ये
-  देखील आहे. (b) असल्यास, एखादे $!C \in \Delta$ असे आहे की
-  $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!C}$, आणि $!C \in \Xi$ मध्ये
-  देखील आहे. शेवटी, जर $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$ असेल, तर
+  $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!C}$, आणि $!C \in \Theta$ हेही सत्य आहे. (b) असल्यास, एखादे $!C \in \Delta$ असे आहे की
+  $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!C}$, आणि $!C \in \Xi$ हेही सत्य आहे. शेवटी, जर $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$ असेल, तर
   $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{\lnot !A}$. कारण $\lnot !A \in
-  \Theta$ मध्ये असल्याने, एखादे $!C \in \Theta$ असे आहे की
+  \Theta$ असल्याने, एखादे $!C \in \Theta$ असे आहे की
   $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!C}$. म्हणून $\Theta
   \Sequent \Xi$ वैध आहे.
 \item शेवटचे अनुमान \RightR{\lnot} आहे: सरावासाठी.
@@ -160,7 +158,7 @@ $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$.
   $!C \in \Xi$ देखील आहे. म्हणून प्रत्येक प्रकरणात
   \iftag{FOL}{$\Struct
     M$}{$\pAssign{v}$} $!A \land !B, \Gamma \Sequent
-  \Delta$, म्हणजेच $\Theta \Sequent \Xi$, पूर्ण करते. \iftag{FOL}{$\Struct{M}$}{$\pAssign{v}$} स्वेच्छ
+  \Delta$ ची, म्हणजेच $\Theta \Sequent \Xi$ ची, पूर्ति करते. \iftag{FOL}{$\Struct{M}$}{$\pAssign{v}$} स्वेच्छ
   असल्याने $\Theta \Sequent \Xi$ वैध आहे. $!A \land !B$ हे $!B$ पासून
   निष्पन्न होण्याचे प्रकरणही असेच हाताळता येते; फक्त $!A$ ऐवजी $!B$ घ्या.
 \item शेवटचे अनुमान \RightR{\lor} आहे. याचे दोन प्रकार आहेत: आधारविधानाच्या
@@ -184,8 +182,8 @@ $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$.
   $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!C}$. (c) प्रकरणात एखादे $!C
   \in \Delta$ असे आहे की $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!C}$. म्हणून
   प्रत्येक प्रकरणात \iftag{FOL}{$\Struct{M}$}{$\pAssign{v}$}
-  $\Gamma \Sequent \Delta, !A \lor !B$, म्हणजेच $\Theta \Sequent \Xi$ पूर्ण
-  करते. \iftag{FOL}{$\Struct{M}$}{$\pAssign{v}$} स्वेच्छ असल्याने
+  $\Gamma \Sequent \Delta, !A \lor !B$ ची, म्हणजेच $\Theta \Sequent \Xi$ ची,
+  पूर्ति करते. \iftag{FOL}{$\Struct{M}$}{$\pAssign{v}$} स्वेच्छ असल्याने
   $\Theta \Sequent \Xi$ वैध आहे. $!A \lor !B$ हे $!B$ पासून निष्पन्न होण्याचे
   प्रकरणही असेच हाताळता येते; फक्त $!A$ ऐवजी $!B$ घ्या.
 \item शेवटचे अनुमान \RightR{\lif} आहे. मग $\pi$ पुढील रूपात संपते:
@@ -208,7 +206,7 @@ $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$.
   \Gamma$ साठी $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!C}$. (d) प्रकरणात
   एखाद्या $!C \in \Delta$ साठी $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!C}$. प्रत्येक
   प्रकरणात \iftag{FOL}{$\Struct{M}$}{$\pAssign{v}$} $\Gamma
-  \Sequent \Delta, !A \lif !B$, म्हणजेच $\Theta \Sequent \Xi$, पूर्ण करते. \iftag{FOL}{$\Struct{M}$}{$\pAssign{v}$}
+  \Sequent \Delta, !A \lif !B$ ची, म्हणजेच $\Theta \Sequent \Xi$ ची, पूर्ति करते. \iftag{FOL}{$\Struct{M}$}{$\pAssign{v}$}
   स्वेच्छ असल्याने $\Theta \Sequent \Xi$ वैध आहे. \iftag{FOL}{%
 \item शेवटचे अनुमान \LeftR{\lforall} आहे. मग !!a{formula}~$!A(x)$ आणि
   बंद पद~$t$ असे आहेत की $\pi$ पुढील रूपात संपते:
@@ -231,9 +229,9 @@ $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$.
   रचनेचा प्रांत अरिक्त असल्याने, या प्रकरणातही
   $\Sat{M}{\lforall[x][!A(x)]}$ असल्यास $\Sat{M}{!A(t)}$.
   म्हणून $\Sat/{M}{!A(t)}$ असल्याने $\Sat/{M}{\lforall[x][!A(x)]}$ आणि
-  त्यामुळे निष्कर्ष-क्रमवर्ती पूर्ण होते. (b) आणि
+  त्यामुळे निष्कर्ष-क्रमवर्तीची पूर्ति होते. (b) आणि
   (c) प्रकरणांत $\Struct{M}$ देखील $\lforall[x][!A(x)], \Gamma
-  \Sequent \Delta$ पूर्ण करते. $\Struct M$ स्वेच्छ असल्याने,
+  \Sequent \Delta$ ची पूर्ति करते. $\Struct M$ स्वेच्छ असल्याने,
   $\lforall[x][!A(x)], \Gamma \Sequent \Delta$, म्हणजेच $\Theta \Sequent \Xi$, वैध आहे.
 \item शेवटचे अनुमान \RightR{\lexists} आहे: सरावासाठी.
 \item शेवटचे अनुमान \RightR{\lforall} आहे. मग
@@ -256,7 +254,7 @@ $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$.
   काम झाले; म्हणून दोन्ही लागू नाहीत असे गृहीत धरा: प्रत्येक $!C \in
   \Gamma$ साठी $\Sat{M}{!C}$ आणि प्रत्येक $!C \in \Delta$ साठी
   $\Sat/{M}{!C}$. आता (a), म्हणजेच $\Sat{M}{\lforall[x][!A(x)]}$, हे दाखवायचे
-  आहे. \olref[syn][sat]{defn:satisfaction} मधील सर्ववाची संख्यापकाच्या
+  आहे. \olref[syn][sat]{defn:satisfaction} मधील वैश्विक संख्यापकाच्या
   पूर्ति-अटीनुसार प्रत्येक चर-मूल्यांकन~$s$ साठी $\Sat{M}{!A(x)}[s]$
   दाखवणे पुरेसे आहे. म्हणून कोणतेही चर-मूल्यांकन~$s$ घ्या.
   $\Struct{M'}$ ही $\Struct{M}$ सारखीच रचना घ्या, फक्त
@@ -287,14 +285,14 @@ $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$.
   \end{prooftree}
   \iftag{FOL}{$\Struct{M}$ ही !!a{structure}}{$\pAssign{v}$ हे
     !!a{valuation}} घ्या. विगमन गृहीतकानुसार आधारविधाने वैध असल्याने
-  \iftag{FOL}{$\Struct{M}$}{$\pAssign{v}$} दोन्ही आधारविधाने पूर्ण करते.
+  \iftag{FOL}{$\Struct{M}$}{$\pAssign{v}$} दोन्ही आधारविधानांची पूर्ति करते.
   दोन प्रकरणे पाहू: (a) $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!A}$ आणि (b)
-  $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$. (a) प्रकरणात डावे आधारविधान पूर्ण
+  $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$. (a) प्रकरणात डाव्या आधारविधानाची पूर्ति
   करण्यासाठी \iftag{FOL}{$\Struct{M}$}{$\pAssign{v}$} ने
-  $\Gamma \Sequent \Delta$ पूर्ण केले पाहिजे; मग ते निष्कर्षही पूर्ण करते.
-  (b) प्रकरणात उजवे आधारविधान पूर्ण करण्यासाठी
-  \iftag{FOL}{$\Struct{M}$}{$\pAssign{v}$} ने $\Pi \Sequent \Lambda$ पूर्ण
-  केले पाहिजे. पुन्हा, \iftag{FOL}{$\Struct{M}$}{$\pAssign{v}$} निष्कर्ष पूर्ण करते.
+  $\Gamma \Sequent \Delta$ ची पूर्ति केली पाहिजे; मग ते निष्कर्षाचीही पूर्ति करते.
+  (b) प्रकरणात उजव्या आधारविधानाची पूर्ति करण्यासाठी
+  \iftag{FOL}{$\Struct{M}$}{$\pAssign{v}$} ने $\Pi \Sequent \Lambda$ ची पूर्ति
+  केली पाहिजे. पुन्हा, \iftag{FOL}{$\Struct{M}$}{$\pAssign{v}$} निष्कर्षाची पूर्ति करते.
 \item शेवटचे अनुमान \RightR{\land} आहे. मग $\pi$ पुढील रूपात संपते:
   \begin{prooftree}
     \AxiomC{}
@@ -306,10 +304,10 @@ $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$.
   \end{prooftree}
   \iftag{FOL}{!!a{structure}~$\Struct
     M$}{!!a{valuation}~$\pAssign{v}$} घ्या. \iftag{FOL}{$\Struct{M}$}{$\pAssign{v}$}
-  ने $\Gamma \Sequent \Delta$ पूर्ण केले तर काम झाले. तसे नसल्याचे गृहीत धरा.
+  ने $\Gamma \Sequent \Delta$ ची पूर्ति केली तर काम झाले. तसे नसल्याचे गृहीत धरा.
   विगमन गृहीतकानुसार $\Gamma \Sequent
   \Delta, !A$ वैध असल्याने,
-  $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$. त्याचप्रमाणे, कारण $\Gamma
+  $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$. त्याचप्रमाणे, $\Gamma
   \Sequent \Delta, !B$ वैध असल्याने,
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!B}$. म्हणून
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A \land !B}$.
@@ -325,11 +323,11 @@ $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$.
   \end{prooftree}
   \iftag{FOL}{!!a{structure}~$\Struct{M}$}{!!a{valuation}~$\pAssign{v}$}
   घ्या. \iftag{FOL}{$\Struct{M}$}{$\pAssign{v}$} ने $\Gamma, \Pi \Sequent
-  \Delta, \Lambda$ पूर्ण केलेले नाही असे गृहीत धरा. आपल्याला
+  \Delta, \Lambda$ ची पूर्ति केलेली नाही असे गृहीत धरा. आपल्याला
   $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!A \lif !B}$ दाखवायचे आहे.
   \iftag{FOL}{$\Struct{M}$}{$\pAssign{v}$} ने $\Gamma,
-  \Pi \Sequent \Delta, \Lambda$ पूर्ण केलेले नसल्याने ते $\Gamma \Sequent
-  \Delta$ किंवा $\Pi \Sequent \Lambda$ यांपैकी कोणतेही पूर्ण करत नाही. $\Gamma
+  \Pi \Sequent \Delta, \Lambda$ ची पूर्ति केलेली नसल्याने ते $\Gamma \Sequent
+  \Delta$ किंवा $\Pi \Sequent \Lambda$ यांपैकी कोणत्याही क्रमवर्तीची पूर्ति करत नाही. $\Gamma
   \Sequent \Delta, !A$ वैध असल्याने $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$.
   $!B, \Pi \Sequent \Lambda$ वैध असल्याने
   $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!B}$. म्हणून
@@ -361,30 +359,30 @@ $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$.
 
 \begin{proof}
 जर $\Gamma \Proves !A$ असेल, तर $\Gamma_0 \subseteq \Gamma$ असा काही
-मर्यादित संच आणि $\Gamma_0 \Sequent !A$ ची !!a{derivation} असते. \olref{thm:sequent-soundness}
+सांत संच आणि $\Gamma_0 \Sequent !A$ ची !!a{derivation} असते. \olref{thm:sequent-soundness}
 नुसार, प्रत्येक
 \iftag{FOL}{!!{structure}~$\Struct{M}$}{!!{valuation}~$\pAssign{v}$}
-किंवा $!B \in \Gamma_0$ असत्य करते, किंवा $!A$ सत्य करते. म्हणून,
+एकतर एखादे $!B \in \Gamma_0$ असत्य करते, किंवा $!A$ सत्य करते. म्हणून,
 जर $\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma}$ असेल, तर
 $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$ देखील असेल.
 \end{proof}
 
 \begin{cor}
 \ollabel{cor:consistency-soundness}
-जर $\Gamma$ पूर्ण करण्यायोग्य असेल, तर तो सुसंगत आहे.
+जर $\Gamma$ पूर्ततायोग्य असेल, तर तो सुसंगत आहे.
 \end{cor}
 
 \begin{proof}
 प्रतिपरिवर्तनाने सिद्ध करू. $\Gamma$ सुसंगत नाही असे गृहीत धरा. मग
-$\Gamma_0 \subseteq \Gamma$ असा काही मर्यादित संच आणि
+$\Gamma_0 \subseteq \Gamma$ असा काही सांत संच आणि
 $\Gamma_0 \Sequent \quad$ ची !!a{derivation} असते. \olref{thm:sequent-soundness}
 नुसार $\Gamma_0 \Sequent \quad$ वैध आहे. दुसऱ्या शब्दांत, प्रत्येक
 \iftag{FOL}{!!{structure}~$\Struct{M}$}{!!{valuation}~$\pAssign{v}$} साठी
 $!C \in \Gamma_0$ असे आहे की
 $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!C}$; आणि $\Gamma_0 \subseteq \Gamma$
 असल्याने ते $!C$ $\Gamma$ मध्येही आहे. त्यामुळे कोणतेही
-\iftag{FOL}{$\Struct{M}$}{$\pAssign{v}$} $\Gamma$ पूर्ण करत नाही, आणि
-$\Gamma$ पूर्ण करण्यायोग्य नाही.
+\iftag{FOL}{$\Struct{M}$}{$\pAssign{v}$} $\Gamma$ ची पूर्ति करत नाही, आणि
+$\Gamma$ पूर्ततायोग्य नाही.
 \end{proof}
 
 \end{document}

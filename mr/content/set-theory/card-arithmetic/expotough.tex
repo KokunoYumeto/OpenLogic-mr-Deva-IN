@@ -5,7 +5,7 @@
 
 \olsection[काही सुलभीकरणे]{संचांक घातांकनाची काही सुलभीकरणे}
 
-$\canonord$ ची व्याख्या थोडी गुंतागुंतीची होती; पण त्यातून संचांक बेरीज आणि गुणाकाराविषयी \olref[simp]{cardplustimesmax} हा उपयोगी निष्कर्ष मिळाला. अनंतपार घातांकन मात्र इतक्या सरळ रीतीने सुलभ करता येत नाही. असे का, हे समजावण्यासाठी सांत प्रकरणातील परिचित नमुन्याचा विस्तार करणाऱ्या निष्कर्षापासून सुरुवात करू (त्याचा पुरावा मात्र बऱ्याच अमूर्त पातळीवर आहे):
+$\canonord$ ची व्याख्या थोडी गुंतागुंतीची होती; पण त्यातून संचांक बेरीज आणि गुणाकाराविषयी \olref[simp]{cardplustimesmax} हा उपयोगी निष्कर्ष मिळाला. अनंतपार घातांकन मात्र इतक्या सरळ रीतीने सुलभ करता येत नाही. असे का, हे समजावण्यासाठी सांत प्रकरणातील परिचित नमुन्याचा विस्तार करणाऱ्या निष्कर्षापासून सुरुवात करू (त्याची सिद्धता मात्र बऱ्याच अमूर्त पातळीवर आहे):
 
 \begin{prop}\ollabel{simplecardexpo}
 कोणत्याही संचांक $\cardfont{a}, \cardfont{b}, \cardfont{c}$ साठी
@@ -46,16 +46,21 @@ $2 \leq \cardfont{a} \leq \cardfont{b}$ आणि $\cardfont{b}$ अनंत �
 \begin{align*}
   \cardexpo{2}{\cardfont{b}} &\leq
   \cardexpo{\cardfont{a}}{\cardfont{b}}\text{, कारण $2 \leq \cardfont{a}$}\\
-  &\leq \cardexpo{(\cardexpo{2}{\cardfont{a}})}{\cardfont{b}}
+  &\leq \cardexpo{(2^\cardfont{a})}{\cardfont{b}}
   \text{, \olref[opps]{lem:SizePowerset2Exp} नुसार}\\
   &= \cardexpo{2}{\cardfont{a} \cardtimes \cardfont{b}}
   \text{, \olref{simplecardexpo} नुसार} \\
   &= \cardexpo{2}{\cardfont{b}}
   \text{, \olref[simp]{cardplustimesmax} नुसार}
 \end{align*}
+शेवटच्या समतेसाठी, पहिला संचांक सांत असतानाही
+$\cardfont{b} \leq \cardfont{a} \cardtimes \cardfont{b} \leq
+\cardfont{b} \cardtimes \cardfont{b} = \cardfont{b}$ हे लागू होते.
+पहिली असमता शून्येतर पहिल्या संचांकातील एक घटक निश्चित केल्याने मिळते;
+दुसरी समावेशाने मिळते. त्यामुळे उद्धृत प्रमेय फक्त अनंत संचांकांच्या जोडीला लावले आहे.
 \end{proof}
 
-यापुढे आणखी सुलभीकरण मिळेल अशी फारशी अपेक्षा ठेवू नये: \olref[card-arithmetic][opps]{lem:SizePowerset2Exp} नुसार $\cardfont{b} < \cardexpo{2}{\cardfont{b}}$. पण $\cardfont{b} <
+यापुढे आणखी सुलभीकरण मिळेल अशी फारशी अपेक्षा ठेवू नये: \olref[card-arithmetic][opps]{cantorcor} नुसार $\cardfont{b} < \cardexpo{2}{\cardfont{b}}$. पण $\cardfont{b} <
 \cardfont{a}$ असेल, तर $\cardexpo{\cardfont{a}}{\cardfont{b}}$ बद्दल काय सांगावे, हे यावरून ठरत नाही. अर्थात $\cardfont{b}$ \emph{सांत} असेल, तर काय करायचे ते माहीत आहे.
 
 \begin{prop}

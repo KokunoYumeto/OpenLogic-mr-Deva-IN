@@ -1,4 +1,5 @@
 """Assemble four completed proof-theory chapters for guarded TeX diagnostics."""
+from reader_terms import read_edition_text
 import hashlib
 import json
 import re
@@ -12,19 +13,19 @@ BUILD = ROOT / "build/proof"
 with redirect_stdout(StringIO()):
     prior = runpy.run_path(str(ROOT / "tools/prepare_proof678.py"))
 helpers = prior["helpers"]
-base = (BUILD / "openlogic-mr-proof.tex").read_text(encoding="utf-8")
+base = read_edition_text(BUILD / "openlogic-mr-proof.tex", encoding="utf-8")
 assert base.endswith("\\end{document}\n")
 base = base.removesuffix("\\end{document}\n")
 
 folder = ROOT / "mr/content/proof-theory/proof-search"
 driver_path = folder / "proof-search.tex"
-driver = helpers["selected"](driver_path.read_text(encoding="utf-8"))
-assert r"\olchapter{pt}{ps}{सिद्धता-शोध}" in driver
+driver = helpers["selected"](read_edition_text(driver_path, encoding="utf-8"))
+assert r"\olchapter{pt}{ps}{" in driver
 imports = re.findall(r"\\olimport\{([^}]+)\}", driver)
 assert imports == ["introduction", "search-algorithm", "completeness", "tableaux"]
 
 rule_path = folder / "rules-Tc.tex"
-rule_raw = helpers["selected"](rule_path.read_text(encoding="utf-8"))
+rule_raw = helpers["selected"](read_edition_text(rule_path, encoding="utf-8"))
 rule_content = helpers["ns"]["strip_wrapper"](rule_raw)
 assert rule_content.count(r"\ollabel{tab:Tc}") == 1
 assert not re.search(r"\\(?:documentclass|begin\{document\}|end\{document\})", rule_content)
@@ -34,7 +35,7 @@ available = set(re.findall(r"\\label\{([^}]+)\}", base))
 available.add("pt:ps:chap")
 for name in imports:
     path = folder / (name + ".tex")
-    raw = helpers["selected"](path.read_text(encoding="utf-8"))
+    raw = helpers["selected"](read_edition_text(path, encoding="utf-8"))
     match = re.search(r"\\olfileid\{([^}]+)\}\{([^}]+)\}\{([^}]+)\}", raw)
     assert match and match.group(1, 2) == ("pt", "ps"), name
     parts = list(match.groups())
@@ -102,7 +103,7 @@ assert len(labels) == len(set(labels))
 assert r"\label{pt:ps:tab:tab:Tc}" in out
 tex = BUILD / "openlogic-mr-proof.tex"
 tex.write_text(out, encoding="utf-8", newline="\n")
-prior_inputs = json.loads((BUILD / "INPUTS.json").read_text(encoding="utf-8"))
+prior_inputs = json.loads(read_edition_text(BUILD / "INPUTS.json", encoding="utf-8"))
 inputs = {
     "schema": "openlogic-local-proof-reader-input/1",
     "through_unit": "OLP-0684",

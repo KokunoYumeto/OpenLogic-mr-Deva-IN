@@ -1,6 +1,7 @@
 """Preserve editorial prose from every translated part and chapter driver."""
 import hashlib
 import re
+from reader_terms import read_edition_text
 
 
 def normalize(text):
@@ -24,7 +25,7 @@ def preserve_notes(root, manifest, reader, selected, replace_tokens, projections
     missing, inventory, verified_notes = [], [], []
     for uid, unit in manifest.items():
         path = root / "mr" / unit["source_path"]
-        raw = path.read_text(encoding="utf-8")
+        raw = read_edition_text(path, encoding="utf-8")
         header = re.search(r"\\ol(part|chapter)\{", raw)
         if not header:
             continue

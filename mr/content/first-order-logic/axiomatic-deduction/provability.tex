@@ -1,9 +1,9 @@
 % Part: first-order-logic
 % Chapter: axiomatic-deduction
 % Section: provability
-%READERNOTE{SOL6-A285: निषेधाच्या गुणधर्माची सिद्धता आता त्याच्या स्वतःच्या गृहीतकापासून not-A काढते.}
+%READERNOTE{SOL6-A285:}
 
-% संपूर्णता प्रकरणातील कमाल सुसंगत संचांसाठी आवश्यक असलेल्या सिद्धतायोग्यतेच्या गुणधर्मांची पडताळणी.
+% संपूर्णता प्रकरणातील कमाल सुसंगत संचांसाठी आवश्यक असलेल्या निष्पन्नतेच्या गुणधर्मांची पडताळणी.
 
 \documentclass[../../../include/open-logic-section]{subfiles}
 
@@ -19,7 +19,7 @@
 असेल, तर $\Delta \Proves !A$ सुद्धा. \end{prop}
 
 \begin{proof} कोणताही परिमित $\Gamma_0 \subseteq \Gamma$ हा~$\Delta$ चासुद्धा
-परिमित उपसंच असतो. म्हणून $\Gamma_0 \Proves !A$ चे !!a{derivation}
+परिमित उपसंच असतो. म्हणून $\Gamma_0 \Proves !A$ ची !!a{derivation}
 $\Delta \Proves !A$ हेही दाखवते. \end{proof}
 
 \begin{prop}\ollabel{prop:provability} $\Gamma \Proves !A$ तेव्हा आणि केवळ
@@ -81,11 +81,11 @@ $\Gamma_0 \cup \Gamma_1 \subseteq \Gamma$; म्हणून $\Gamma \Proves \l
 3. & $\Gamma_0 \Proves (!A \lif \lfalse) \lif \lnot !A$ & Ax0\\
 4. & $\Gamma_0 \Proves \lnot !A$ & MP 2, 3 \\
 \end{derivation}
-%READERNOTE{OLINC-321: मूळ हिशोब निषेधाच्या विधानाऐवजी आधीच्या समतुल्यतेची उलट दिशा सिद्ध करत होता. SOL6-A285 मध्ये A या अतिरिक्त गृहीतकापासून असत्य मिळते या आधारावर not-A काढला आहे.}
+%READERNOTE{OLINC-321:}
 
 \item $\Gamma_0 \cup \{ !A \} \Proves \lfalse$ आणि
 $\Gamma_1 \cup \{\lnot !A \} \Proves \lfalse$ असे गृहीत धरा.
-%READERNOTE{OLINC-326: पहिल्या गृहीतकातील आधारसंच पुढील हिशोबाप्रमाणे Gamma_0 केला आहे.}
+%READERNOTE{OLINC-326:}
 
 \begin{derivation}
 1. & $\Gamma_0 \cup\{!A\} \Proves \lfalse$ & गृहीत \\
@@ -125,9 +125,9 @@ $\Gamma_0 \Proves !A \land !B$ असे गृहीत धरा
 2. & $\Gamma_0 \Proves (!A\land !B) \lif !A $ & Ax0\\
 3. & $\Gamma_0 \Proves !A$ & MP 1, 2 \\
 \end{derivation}
-%READERNOTE{OLINC-322: A आणि B यांच्या संयुक्तातून A काढणाऱ्या हिशोबात स्रोताच्या तिसऱ्या ओळीत चुकीने A किंवा B आहे.}
+%READERNOTE{OLINC-322:}
 
-म्हणून $\Gamma \Proves !A$. याचप्रमाणे सुरू होणारे !!{derivation}
+म्हणून $\Gamma \Proves !A$. याचप्रमाणे सुरू होणारी !!{derivation}
 $\Gamma \Proves !B$ हे दाखवते.}}
 
 % prop:provability-land-right
@@ -144,7 +144,7 @@ $\Gamma \Proves !B$ हे दाखवते.}}
 
 कारण $\Gamma_0 \subseteq \Gamma$, यावरून $\Gamma
 \Proves !B$ मिळते.}}
-%READERNOTE{OLINC-323: या हिशोबात Gamma_1 परिभाषित नाही; वापरलेला परिमित आधारसंच Gamma_0 आहे.}
+%READERNOTE{OLINC-323:}
 
 % prop:provability-lif
 \tagitem{defIf}{}{\iftag{probIf}{सराव.}{प्रथम $\Gamma \Proves \lnot !A$ असे माना.
@@ -171,13 +171,13 @@ $\Gamma \Proves !B$ यासाठीही सिद्धता याचप�
 \end{probtag}
 
 \begin{thm}[व्यापकीकरण] \ollabel{thm:Generalization} जर $\Gamma \Proves
-!A$ असेल आणि $x$ हे $\Gamma$ मधील कोणत्याही !!{formula} मध्ये मुक्त नसेल,
+!A$ असेल आणि $x$ हा $\Gamma$ मधील कोणत्याही !!{formula} मध्ये मुक्त नसेल,
 तर $\Gamma \Proves \lforall[x][!A]$.
 \end{thm}
 
 \begin{proof} $\mathsf{Thm}_\Gamma$ वर विगमन वापरा: जर $!A$ स्वयंसिद्धक
 असेल, तर $\lforall[x][!A]$ हेसुद्धा स्वयंसिद्धक असते. जर $!A\in \Gamma$
-असेल, तर $x$ हे $!A$ मध्ये मुक्त नसते. म्हणून $!A \lif \lforall[x][!A]$
+असेल, तर $x$ हा $!A$ मध्ये मुक्त नसतो. म्हणून $!A \lif \lforall[x][!A]$
 हे स्वयंसिद्धक (\textbf{Ax3}) आहे आणि विध्यात्मक अनुमानाने $\Gamma
 \Proves \lforall[x][!A]$. आता $\Gamma \Proves !B$ आणि $\Gamma \Proves
 !B \lif !A$ यांमुळे विध्यात्मक अनुमानाने $!A$ मिळते असे माना. विगमन
@@ -190,25 +190,25 @@ $\Gamma \Proves !B$ यासाठीही सिद्धता याचप�
 
 \begin{thm}\ollabel{thm:WeakGen} (\emph{स्थिरांकांवरील दुर्बल व्यापकीकरण})
 जर $\Gamma \Proves !A$ असेल आणि $c$ हा $\Gamma$ मध्ये न येणारा
-!!a{constant} असेल, तर $!A$ मध्ये न येणारा असा चल $x$ असतो की
-$\Gamma \Proves \lforall[x][\Subst{!A}{x}{c}]$; आणि सिद्धतेत $c$ येत नाही.
+!!a{constant} असेल, तर $!A$ मध्ये न येणारा असा चर $x$ असतो की
+$\Gamma \Proves \lforall[x][\Subst{!A}{x}{c}]$; आणि निष्पत्तीत $c$ येत नाही.
 \end{thm}
 
-\begin{proof} $!A_1,\ldots,!A_n$ ही $\Gamma$ पासून $!A$ ची सिद्धता
-असू द्या; म्हणजे $!A=!A_n$. $!A_1,\ldots,!A_n$ यांमध्ये न येणारा चल $x$
-निवडा आणि पुढील नवा अनुक्रम पाहा:
-$\Subst{!A_1}{x}{c},\ldots,\Subst{!A_n}{x}{c}.$ हा अनुक्रम
-$\Gamma$ पासून $\Subst{!A}{x}{c}$ ची सिद्धता असतो. खरेच, प्रत्येक
+\begin{proof} $!A_1,\ldots,!A_n$ ही $\Gamma$ पासून $!A$ ची निष्पत्ती
+असू द्या; म्हणजे $!A=!A_n$. $!A_1,\ldots,!A_n$ यांमध्ये न येणारा चर $x$
+निवडा आणि पुढील नवी क्रमिका पाहा:
+$\Subst{!A_1}{x}{c},\ldots,\Subst{!A_n}{x}{c}.$ ही क्रमिका
+$\Gamma$ पासून $\Subst{!A}{x}{c}$ ची निष्पत्ती असते. खरेच, प्रत्येक
 $i=1,\ldots,n$ साठी: \begin{itemize}
 \item जर $!A_i$ स्वयंसिद्धक असेल, तर $\Subst{!A_i}{x}{c}$ हेसुद्धा स्वयंसिद्धक असते;
-\item जर $!A_i \in \Gamma$ असेल, तर $c$ हे $\Gamma$ मध्ये नसल्यामुळे
+\item जर $!A_i \in \Gamma$ असेल, तर $c$ हा $\Gamma$ मध्ये नसल्यामुळे
 $\Subst{!A_i}{x}{c} = !A_i \in \Gamma$;
 \item जर $!A_i$ हे $!A_j$ आणि $!A_j \lif !A_i$ यांपासून मिळाले असेल,
 तर $\Subst{!A_i}{x}{c}$ हे $\Subst{!A_j}{x}{c}$ आणि
 $\Subst{(!A_j \lif !A_i)}{x}{c}
 = \Subst{!A_j}{x}{c} \lif \Subst{!A_i}{x}{c}$ यांपासून विध्यात्मक
 अनुमानाने मिळते. \end{itemize}
-नव्या अनुक्रमात !!{constant} $c$ उरलेला नाही, हे स्पष्ट आहे. आता
+नव्या क्रमिकेत !!{constant} $c$ उरलेला नाही, हे स्पष्ट आहे. आता
 $\Subst{!A}{x}{c}$ च्या !!{derivation} मध्ये येणाऱ्या $\Gamma$ मधील
 !!{formula}s चा संच $\Gamma'$ असू द्या. मग $\Gamma'$ मधील कोणत्याही
 !!{formula} मध्ये $x$ मुक्त नाही आणि $\Gamma' \Proves \Subst{!A}{x}{c}$.
@@ -216,7 +216,7 @@ $\Subst{!A}{x}{c}$ च्या !!{derivation} मध्ये येणाऱ�
 \Proves \lforall[x][\Subst{!A}{x}{c}]$; म्हणून एकस्वनिकतेने
 अपेक्षेप्रमाणे $\Gamma \Proves
 \lforall[x][\Subst{!A}{x}{c}]$. \end{proof}
-%READERNOTE{OLINC-325: सिद्धता-अनुक्रमाच्या प्रत्येक टप्प्यातील स्वयंसिद्धक A_i आहे; स्रोताने A म्हटले आहे.}
+%READERNOTE{OLINC-325:}
 
 \begin{explain}
 \olref{thm:WeakGen} मधील $x$ हा $!A$ मध्ये (अजिबात) येत नाही, ही अट
@@ -233,21 +233,21 @@ $y$ च्या जागी बसवण्यासाठी !!{free for} अ
 \end{lem}
 
 \begin{proof} जर $x$ हा $\Subst{!A}{y}{c}$ मध्ये $y$ च्या जागी
-बसवण्यासाठी !!{free for} नसेल, तर $\Subst{!A}{y}{c}$ मधील $y$ चा एखादा
-मुक्त उद्भव $\lforall[x]$ या संख्यापकाच्या कार्यक्षेत्रात येतो. पण
-गृहीतकानुसार $y$ हा $!A$ मध्ये मुक्त नाही; म्हणून असे सर्व उद्भव
-$\Subst{}{y}{c}$ या आदेशनातूनच येतात. अशा रीतीने $c$ चा एखादा
-उद्भव $\lforall[x]$ च्या कार्यक्षेत्रात येतो आणि $x$ हा $!A$ मध्ये
+बसवण्यासाठी !!{free for} नसेल, तर $\Subst{!A}{y}{c}$ मधील $y$ ची एखादी
+मुक्त आस्थिती $\lforall[x]$ या संख्यापकाच्या व्याप्तीत येते. पण
+गृहीतकानुसार $y$ हा $!A$ मध्ये मुक्त नाही; म्हणून अशा सर्व आस्थिती
+$\Subst{}{y}{c}$ या आदेशनातूनच येतात. अशा रीतीने $c$ ची एखादी
+आस्थिती $\lforall[x]$ च्या व्याप्तीत येते आणि $x$ हा $!A$ मध्ये
 $c$ च्या जागी बसवण्यासाठी !!{free for} राहत नाही.
 \end{proof}
-%READERNOTE{OLINC-324: पहिल्या आदेशनात स्रोताने c ऐवजी x लिहिला आहे; उरलेल्या विधानानुसार c केला आहे.}
+%READERNOTE{OLINC-324:}
 
 \begin{lem}[बद्ध चराचा बदल]
 \ollabel{lem:ChangeBdVar}
 जर $x$ आणि $y$ हे $!A$ मध्ये मुक्त नसतील आणि $!A$ मध्ये $c$ च्या जागी
 बसवण्यासाठी दोन्ही !!{free for} असतील, तर
 $\Proves \lforall[x][\Subst{!A}{x}{c}] \equiv
-\lforall[y][\Subst{!A}{y}{c}]$ (आणि सिद्धतेत $c$ येत नाही).
+\lforall[y][\Subst{!A}{y}{c}]$ (आणि निष्पत्तीत $c$ येत नाही).
 \end{lem}
 
 \begin{proof}

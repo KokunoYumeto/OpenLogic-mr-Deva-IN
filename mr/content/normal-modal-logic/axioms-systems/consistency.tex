@@ -1,7 +1,7 @@
 % Part: normal-modal-logic
 % Chapter: axioms-systems
 % Section: consistency
-%READERNOTE{SOL6-A161: सापेक्ष विसंगतता आणि योग्य प्रतिमानांचा वर्ग. एखाद्या मजबूत प्रणालीच्या सापेक्ष विसंगत Gamma मनमानी Kripke प्रतिमानात satisfiable असू शकतो. उदाहरणार्थ KT च्या सापेक्ष Boxp आणि not-p विसंगत आहेत, पण nonreflexive model मध्ये एकत्र सत्य होतात. No-model दावा संबंधित system च्या सर्व axiom instances सर्व worlds मध्ये सत्य असलेल्या models पुरता केला. पुढील consistency definition आणि तीन facts बदलले नाहीत.}
+%READERNOTE{SOL6-A161:}
 
 \documentclass[../../../include/open-logic-section]{subfiles}
 
@@ -19,7 +19,7 @@ $\lfalse$ सारखा व्याघात !!{derivable} असेल,
 प्रतिमानाच्या सर्व जगांत सत्य असतील, तर त्या प्रणालीच्या सापेक्ष
 विसंगत संचातील सर्व !!{formula}s प्रतिमानाच्या एका जगात
 एकत्र सत्य असू शकत नाहीत. संपूर्णता प्रमेयासाठी आपण याचा
-व्यत्यास सिद्ध करू: प्रत्येक सुसंगत संच
+प्रतिलोम सिद्ध करू: प्रत्येक सुसंगत संच
 एका प्रतिमानातील एका जगात सत्य असतो; ते
 प्रतिमान म्हणजे ``कॅनॉनिकल प्रतिमान.''
 
@@ -71,7 +71,7 @@ p \lif q, \lnot q \}$ हा संच \Log{K5}-सुसंगत नाही.
   $\Gamma \Proves[\Sigma] \lnot!A \lif \lfalse$.
   पण $(!A \lif
   \lfalse) \lif ((\lnot!A \lif \lfalse) \lif \lfalse)$
-  हा सर्वतः-सत्य दृष्टांत आहे; म्हणून
+  हा सर्वतः सत्य दृष्टांत आहे; म्हणून
   \olref[prp]{prop:derivabilityfacts}\olref[prp]{prop:derivabilityfacts-ruleT}
   वरून $\Gamma \Proves[\Sigma] \lfalse$.
 \end{proof}

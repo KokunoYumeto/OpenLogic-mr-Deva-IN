@@ -40,7 +40,7 @@
 नवी अवस्था~$h$ जोडायची आणि मूळ~$\delta$ ज्या
 $\tuple{q,\sigma}$ जोडीवर अपरिभाषित आहे, त्या प्रत्येक जोडीसाठी
 $\delta(q, \sigma) = \tuple{h, \sigma, N}$ ही सूचना जोडायची.
-पुरावा किचकट असला तरी कोणतेही ट्यूरिंग यंत्र~$M$ अशा
+सिद्धता किचकट असली तरी कोणतेही ट्यूरिंग यंत्र~$M$ अशा
 शिस्तबद्ध ट्यूरिंग यंत्रात~$M'$ बदलता येते की जे त्याच आदानांवर
 थांबते आणि तेच प्रदान देते. उदाहरणार्थ, यंत्र थांबत असताना
 घर~$1$ वर नसेल, तर शीर्ष फितीच्या डाव्या टोकाचे चिन्ह सापडेपर्यंत
@@ -49,7 +49,7 @@ $\delta(q, \sigma) = \tuple{h, \sigma, N}$ ही सूचना जोडा�
 येतील याचा विचार तुम्ही करा.
 मूळ यंत्राने डाव्या टोकाचे चिन्ह पुसले किंवा तेच चिन्ह दुसऱ्या घरावर
 लिहिले असेल, तर एवढी साधी शोध-पद्धत पुरेशी नाही; सर्वसाधारण
-रूपांतराच्या पुराव्यात हा प्रसंग वेगळा हाताळावा लागतो.
+रूपांतराच्या सिद्धतेत हा प्रसंग वेगळा हाताळावा लागतो.
 %
 \end{explain}
 
@@ -68,7 +68,7 @@ $\delta(q, \sigma) = \tuple{h, \sigma, N}$ ही सूचना जोडा�
   \node[state]         (H) [left of=D] {$h$};
 
   \path (A) edge node {\TMtrans{\TMblank}{\TMstroke}{\TMstay}} (B)
-           edge [loop below] node {\TMtrans{\TMstroke}{\TMstroke}{\TMright}} (A)
+           edge [loop below] node {\TMtrans{\TMstroke}{\TMstroke}{\TMright}} (B)
         (B) edge [loop below] node {\TMtrans{\TMstroke}{\TMstroke}{\TMright}} (B)
             edge node {\TMtrans{\TMblank}{\TMblank}{\TMleft}} (C)
         (C) edge node {\TMtrans{\TMstroke}{\TMblank}{\TMleft}} (D)

@@ -21,11 +21,11 @@
 \begin{enumerate}
 \item प्रत्येक !!{derivable} !!{sentence} हे \iftag{FOL}{वैध}{सर्वतः सत्य सूत्र} असते;
 \item एखादे !!a{sentence} इतर काही वाक्यांपासून !!{derivable} असेल, तर ते
-  त्यांचा तार्किक परिणामही असते;
+  त्यांच्यापासून तार्किकदृष्ट्या निष्पन्नही होते;
 \item \printtoken{oblique plural}{sentence}चा संच विसंगत असेल, तर तो अपूर्ततायोग्य असतो.
 \end{enumerate}
 हे !!a{derivation} पद्धतीचे महत्त्वाचे गुणधर्म आहेत. यांपैकी एखादा गुणधर्म
-खरा नसेल, तर !!{derivation} पद्धतीत दोष आहे---ती खूप जास्त गोष्टी
+खरा नसेल, तर !!{derivation} पद्धतीत दोष आहे---ती अपेक्षेपेक्षा अधिक विधाने
 !!{derive} करेल. म्हणून !!{derivation} पद्धतीची निर्दोषता सिद्ध करणे अत्यंत
 महत्त्वाचे आहे.
 \end{explain}
@@ -43,17 +43,17 @@ $\delta$ ही $!A$ ची !!a{derivation} असू द्या. $\delta$ म
 विगमनाच्या आधारपायरीसाठी अनुमानांची संख्या~$0$ असेल तेव्हा दावा सिद्ध करू.
 या प्रकरणात $\delta$ मध्ये फक्त एकच !!{sentence}~$!A$, म्हणजे एक गृहीतक,
 असते. ते गृहीतक !!{undischarged} असते, कारण गृहीतके फक्त अनुमानांद्वारे
-!!{discharge} होऊ शकतात आणि येथे कोणतेही अनुमान नाही. म्हणून सिद्धतेतील
-सर्व !!{undischarged} गृहीतके पूर्ण करणारी कोणतीही
+!!{discharge} होऊ शकतात आणि येथे कोणतेही अनुमान नाही. म्हणून निष्पत्तीतील
+सर्व !!{undischarged} गृहीतकांची पूर्ति
 \iftag{FOL}{!!{structure}~$\Struct{M}$}{!!{valuation}~$\pAssign{v}$}
-$!A$ हेदेखील पूर्ण करते.
+करत असेल, तर त्याद्वारे $!A$ चीही पूर्ति होते.
 
 आता विगमन पायरी पाहू. $\delta$ मध्ये $n$ अनुमाने आहेत असे समजा. सर्वांत
 खालच्या अनुमानाची आधारविधाने अशा उप-!!{derivation}s वापरून !!{derive} केली
 आहेत की प्रत्येकामध्ये $n$ पेक्षा कमी अनुमाने आहेत. विगमन गृहीतक असे धरू:
 सर्वांत खालच्या अनुमानाची आधारविधाने, त्या आधारविधानांवर संपणाऱ्या
 उप-\printtoken{oblique plural}{derivation}च्या !!{undischarged} गृहीतकांपासून निष्पन्न होतात. संपूर्ण
-सिद्धतेच्या !!{undischarged} गृहीतकांपासून निष्कर्ष~$!A$ निष्पन्न होतो, हे
+निष्पत्तीच्या !!{undischarged} गृहीतकांपासून निष्कर्ष~$!A$ निष्पन्न होतो, हे
 आपल्याला दाखवायचे आहे.
 
 सर्वांत खालच्या अनुमानाच्या प्रकारानुसार प्रकरणे वेगळी करू. प्रथम एकच
@@ -71,11 +71,11 @@ $!A$ हेदेखील पूर्ण करते.
   \end{prooftree}
   विगमन गृहीतकानुसार $\Gamma \cup \{!A\} \Entails \lfalse$.
   येथे $\Gamma \cup \{!A\}$ हा $\delta_1$ ची !!{undischarged}
-  गृहीतके असलेला संच आहे. एखादी
+  गृहीतके असलेला संच आहे. एक
   \iftag{FOL}{!!a{structure}~$\Struct{M}$}{!!a{valuation}~$\pAssign{v}$}
   विचारात घ्या. जर $\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma}$, तर
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{\lnot !A}$, हे दाखवायचे आहे.
-  विसंगतीद्वारे सिद्धतेसाठी असे समजा की
+  व्याघाताद्वारे सिद्धतेसाठी असे समजा की
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma}$, पण
   $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{\lnot !A}$, म्हणजे
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$. याचा अर्थ
@@ -94,8 +94,8 @@ $!A$ हेदेखील पूर्ण करते.
     \UnaryInfC{$!A$}
   \end{prooftree}
   विगमन गृहीतकानुसार $\Gamma \Entails !A \land !B$.
-  येथे $\Gamma$ हा $\delta_1$ ची !!{undischarged} गृहीतके असलेला संच आहे. एखादी
-  !!a{structure}~\iftag{FOL}{$\Struct{M}$}{$\pAssign{v}$} विचारात घ्या.
+  येथे $\Gamma$ हा $\delta_1$ ची !!{undischarged} गृहीतके असलेला संच आहे. एक
+  \iftag{FOL}{!!a{structure}~$\Struct{M}$}{!!a{valuation}~$\pAssign{v}$} विचारात घ्या.
   जर $\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma}$, तर
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$, हे दाखवायचे आहे.
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma}$ असे समजा. आपल्या विगमन
@@ -117,7 +117,7 @@ $!A$ हेदेखील पूर्ण करते.
     \UnaryInfC{$!A \lor !B$}
   \end{prooftree}
   विगमन गृहीतकानुसार $\Gamma \Entails !A$.
-  येथे $\Gamma$ हा $\delta_1$ ची !!{undischarged} गृहीतके असलेला संच आहे. एखादी
+  येथे $\Gamma$ हा $\delta_1$ ची !!{undischarged} गृहीतके असलेला संच आहे. एक
   \iftag{FOL}{!!a{structure}~$\Struct{M}$}{!!a{valuation}~$\pAssign{v}$}
   विचारात घ्या. जर $\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma}$, तर
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A \lor !B}$, हे दाखवायचे आहे.
@@ -128,7 +128,7 @@ $!A$ हेदेखील पूर्ण करते.
   ($!B$ पासून $!A \lor !B$ निष्पन्न करण्याचे प्रकरणही असेच हाताळता येते.)
 
 \item शेवटचे अनुमान \Intro{\lif} आहे. $!A$ हे गृहीतक आणि $!B$ हा निष्कर्ष
-  असलेल्या उपसिद्धतेपासून $!A \lif !B$ निष्पन्न केले जाते, म्हणजे:
+  असलेल्या उपनिष्पत्तीपासून $!A \lif !B$ निष्पन्न केले जाते, म्हणजे:
   \begin{prooftree}
     \AxiomC{$\Gamma, \Discharge{!A}{n}$}
     \RightLabel{$\delta_1$}
@@ -138,19 +138,19 @@ $!A$ हेदेखील पूर्ण करते.
   \end{prooftree}
   विगमन गृहीतकानुसार $!B$ हे $\delta_1$ च्या !!{undischarged}
   गृहीतकांपासून निष्पन्न होते, म्हणजे $\Gamma \cup \{!A\} \Entails !B$.
-  एखादी
+  एक
   \iftag{FOL}{!!a{structure}~$\Struct{M}$}{!!a{valuation}~$\pAssign{v}$}
-  विचारात घ्या. शेवटच्या अनुमानात $!A$ चे विसर्जन झाल्यामुळे $\delta$
+  विचारात घ्या. शेवटच्या अनुमानात $!A$ हे गृहीतक मुक्त केल्यामुळे $\delta$
   ची !!{undischarged} गृहीतके फक्त $\Gamma$ आहेत. म्हणून
-  $\Gamma \Entails !A \lif !B$ हे दाखवायचे आहे. विसंगतीद्वारे सिद्धतेसाठी
+  $\Gamma \Entails !A \lif !B$ हे दाखवायचे आहे. व्याघाताद्वारे सिद्धतेसाठी
   असे समजा की एखाद्या
   \iftag{FOL}{!!{structure}~$\Struct{M}$}{!!{valuation}~$\pAssign{v}$}
   साठी $\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma}$, पण
   $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!A \lif !B}$. मग
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$ आणि
-  $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!B}$. पण गृहीतकानुसार $!B$ हा
-  $\Gamma \cup \{!A\}$ चा तार्किक परिणाम आहे, म्हणजे
-  $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!B}$; ही विसंगती आहे. म्हणून
+  $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!B}$. पण गृहीतकानुसार $!B$ हे
+  $\Gamma \cup \{!A\}$ पासून तार्किकदृष्ट्या निष्पन्न होते, म्हणजे
+  $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!B}$; हा व्याघात आहे. म्हणून
   $\Gamma \Entails !A \lif !B$.
 
 \item शेवटचे अनुमान \FalseInt आहे. येथे $\delta$ पुढीलप्रमाणे संपते:
@@ -182,10 +182,10 @@ $!A$ हेदेखील पूर्ण करते.
   \end{prooftree}
   विगमन गृहीतकानुसार $\Gamma \Entails !A(a)$.
   येथे $\Gamma$ या संचात !!{undischarged} गृहीतके आहेत.
-  $\Sat{M}{\Gamma}$ अशी एखादी रचना~$\Struct{M}$ विचारात घ्या. आपल्याला
+  $\Sat{M}{\Gamma}$ अशी एक रचना~$\Struct{M}$ विचारात घ्या. आपल्याला
   $\Sat{M}{\lforall[x][!A(x)]}$ हे दाखवायचे आहे.
   $\lforall[x][!A(x)]$ हे !!a{sentence} असल्यामुळे
-  \olref[syn][sat]{defn:satisfaction} मधील सर्ववाची संख्यापकाच्या
+  \olref[syn][sat]{defn:satisfaction} मधील वैश्विक संख्यापकाच्या
   पूर्ति-अटीनुसार प्रत्येक चर-मूल्यांकन~$s$ साठी
   $\Sat{M}{!A(x)}[s]$ दाखवायचे आहे. $\Gamma$ मध्ये केवळ वाक्ये असल्यामुळे
   \olref[syn][sat]{defn:satisfaction} नुसार प्रत्येक $!B \in \Gamma$ साठी
@@ -210,7 +210,7 @@ $!A$ हेदेखील पूर्ण करते.
 \end{enumerate}
 
 आता अनेक आधारविधाने असलेली संभाव्य अनुमाने पाहू:
-\Elim{\lor}, \Intro{\land}, \iftag{FOL}{\Elim{\lif} आणि
+\Elim{\lor}, \Intro{\land}, \Elim{\lnot}, \iftag{FOL}{\Elim{\lif} आणि
   \Elim{\lexists}}{आणि \Elim{\lif}}.
 \begin{enumerate}
 
@@ -231,7 +231,7 @@ $!A$ हेदेखील पूर्ण करते.
   अनुक्रमे $\delta_1$ आणि $\delta_2$ यांची !!{undischarged} गृहीतके आहेत. $\delta$ ची
   !!{undischarged} गृहीतके $\Gamma_1 \cup \Gamma_2$ आहेत; म्हणून
   $\Gamma_1 \cup \Gamma_2 \Entails !A \land !B$ हे दाखवायचे आहे.
-  $\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma_1 \cup \Gamma_2}$ असलेली एखादी
+  $\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma_1 \cup \Gamma_2}$ असलेली एक
   \iftag{FOL}{!!a{structure}~$\Struct{M}$}{!!a{valuation}~$\pAssign{v}$}
   विचारात घ्या. $\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma_1}$ आणि
   $\Gamma_1 \Entails !A$ असल्यामुळे
@@ -259,7 +259,7 @@ $!A$ हेदेखील पूर्ण करते.
   विगमन गृहीतकानुसार $\Gamma_1 \Entails !A \lif !B$ आणि
   $\Gamma_2 \Entails !A$. येथे $\Gamma_1$ आणि $\Gamma_2$ या संचांत
   अनुक्रमे $\delta_1$ आणि $\delta_2$ यांची !!{undischarged} गृहीतके आहेत.
-  एखादी
+  एक
   \iftag{FOL}{!!a{structure}~$\Struct{M}$}{!!a{valuation}~$\pAssign{v}$}
   विचारात घ्या. जर $\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma_1 \cup
     \Gamma_2}$, तर $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!B}$, हे दाखवायचे आहे.
@@ -306,12 +306,11 @@ $!A$ हेदेखील पूर्ण करते.
 प्रतिपरिवर्तनाने सिद्ध करू. $\Gamma$ सुसंगत नाही असे समजा. मग
 $\Gamma \Proves \lfalse$, म्हणजे $\Gamma$ मधील !!{undischarged}
 गृहीतकांपासून $\lfalse$ ची !!a{derivation} आहे. \olref{thm:soundness}
-नुसार $\Gamma$ पूर्ण करणारी कोणतीही
+नुसार $\Gamma$ ची पूर्ति
 \iftag{FOL}{!!{structure}~$\Struct{M}$}{!!{valuation}~$\pAssign{v}$}
-$\lfalse$ देखील पूर्ण करते. प्रत्येक
+करत असेल, तर त्याद्वारे $\lfalse$ चीही पूर्ति होते. प्रत्येक
 \iftag{FOL}{!!{structure}~$\Struct{M}$}{!!{valuation}~$\pAssign{v}$}
-साठी $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{\lfalse}$ असल्यामुळे कोणतीही
-\iftag{FOL}{$\Struct{M}$}{$\pAssign{v}$} $\Gamma$ पूर्ण करू शकत नाही,
+साठी $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{\lfalse}$ असल्यामुळे \iftag{FOL}{$\Struct{M}$}{$\pAssign{v}$} यांपैकी कोणाकडूनही $\Gamma$ ची पूर्ति होऊ शकत नाही,
 म्हणजे $\Gamma$ पूर्ततायोग्य नाही.
 \end{proof}
 

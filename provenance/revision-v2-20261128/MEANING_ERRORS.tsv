@@ -1,0 +1,507 @@
+unit	English	old Marathi	new Marathi
+OLP-0721	sets are identical iff they have the same !!{element}s	असतील तेव्हाच ते समान असतात	असतील तेव्हा आणि केवळ तेव्हाच ते समान असतात
+OLP-0010	the property of not having itself as !!a{element}, of being non-self-membered	\emph{स्वतःचे घटक नसणाऱ्या}	\emph{स्वतःचाच घटक नसणाऱ्या}
+OLP-0010	the set of all sets that are not !!{element}s of themselves	स्वतःचे !!{element}s नसणाऱ्या सर्व संचांचा संच	स्वतःचाच !!{element} नसणाऱ्या सर्व संचांचा संच
+OLP-0014	for no pair x,y in A we have both Rxy and Ryx	कोणत्याही जोडीसाठी $Rxy$ आणि $Ryx$ दोन्ही सत्य नसतात.	कोणत्याही जोडीसाठी $Rxy$ आणि $Ryx$ दोन्ही एकाच वेळी सत्य नसतात.
+OLP-0021	Corrected English: only returning the non-negative square root.	"वर्गमुळे असतात: $\sqrt{n}$ आणि~$-\sqrt{n}$. फक्त धन वर्गमूळ देऊन
+आपण तिचे फलन करू शकतो: फक्त ऋणेतर (प्रधान) वर्गमूळ परत द्यायचे,"	"वर्गमुळे असतात: $\sqrt{n}$ आणि~$-\sqrt{n}$. फक्त ऋणेतर (प्रधान) वर्गमूळ
+देऊन आपण तिचे फलन करू शकतो:"
+OLP-0030	the tuple <n,m> in Nat×Nat	या क्रमित घटकाशी जोडणारे	या क्रमित जोडीशी जोडणारे
+OLP-0033	For any enumerable set A there is a surjective function from PosInt to A; corrected: non-empty enumerable set.	कोणत्याही !!{enumerable} संच~$A$ साठी	कोणत्याही रिक्तेतर !!{enumerable} संच~$A$ साठी
+OLP-0036	and, using the Axiom of Choice, A is nonenumerable iff Nat < A	केवळ तेव्हाच $\cardle{A}{\Nat}$, आणि $A$ हा !!{nonenumerable} असतो	केवळ तेव्हाच $\cardle{A}{\Nat}$; तसेच निवडीचे स्वयंसिद्धक वापरल्यास, $A$ हा !!{nonenumerable} असतो
+OLP-0036	If x notin g(x), it satisfies the defining property of Abar ... and so x in Abar.	"\overline{A}$. $x \in \overline{A}$ असेल, तर त्याने~$\overline{A}$
+  चा व्याख्यात्मक गुणधर्म पूर्ण केला पाहिजे; म्हणजे $x \in A$ आणि
+  $x \notin
+  g(x)$."	"\overline{A}$. $x \notin g(x)$ असेल, तर तो~$\overline{A}$
+  चा व्याख्यात्मक गुणधर्म पूर्ण करतो; म्हणजे $x \in A$ आणि
+  $x \notin
+  g(x)$, आणि म्हणून $x \in \overline{A}$."
+OLP-0039	to say that A is nonenumerable is to say that there is no bijection f:Nat→A	कारण $A$ हा !!{nonenumerable} आहे असे	कारण अनंत संच $A$ हा !!{nonenumerable} आहे असे
+OLP-0044	its !!{element}s< are all smaller than 3	!!{element}s< $3$	!!{element}s $3$
+OLP-0047	An ordered field is an ordered ring which also satisfies: every nonzero element has a multiplicative inverse.	\emph{क्रमित क्षेत्र} म्हणजे पुढील अटही पूर्ण करणारे क्रमित वलय:	\emph{क्रमित क्षेत्र} म्हणजे $0 \neq 1$ असलेले आणि पुढील अटही पूर्ण करणारे क्रमित वलय:
+OLP-0048	Let S be any non-empty set of Cauchy sequences with an upper bound; the proof then uses [h] for h∈S.	$S$ हा ऊर्ध्वबंध असलेल्या कोशी क्रमिकांचा कोणताही अरिक्त संच असू द्या.	दिलेल्या अरिक्त तुल्यतावर्ग-संचातील वर्गांचे प्रतिनिधित्व करणाऱ्या सर्व कोशी क्रमिकांचा संच $S$ घ्या. पुढील सिद्धतेत क्रमिकांना वास्तव क्रम लावताना त्यांचे तुल्यतावर्ग अभिप्रेत आहेत.
+OLP-0048	the difference between f and g halves at each step	$g$ मधील फरक निम्मा होत असल्यामुळे	$g$ मधील फरक आधीच्या फरकाच्या जास्तीतजास्त निम्मा राहत असल्यामुळे
+OLP-0051	The natural numbers are the smallest set that is closed under the successor function.	"नैसर्गिक संख्यांचा संच हा \emph{उत्तरवर्ती फलनाखाली
+	बंद} असलेला लघुतम संच आहे:"	"नैसर्गिक संख्यांचा संच हा $0$ घटक असलेला आणि \emph{उत्तरवर्ती फलनाखाली
+	बंद} असलेला लघुतम संच आहे:"
+OLP-0051	For any function f ... any o; lemma: for any function f and any o∈A (A not introduced).	"कोणत्याही फलन $f$ साठी, संच $X$ हा $f$-\emph{बंद} असतो जर आणि तरच
+	$(\forall x \in X)f(x) \in X$. आता कोणत्याही $o$ साठी अशी व्याख्या करू:"	"फलन $f\colon A\to A$ असू द्या. संच $X\subseteq A$ हा $f$-\emph{बंद} असतो तेव्हा आणि केवळ तेव्हाच, जेव्हा
+	$(\forall x \in X)f(x) \in X$. आता कोणत्याही $o\in A$ साठी अशी व्याख्या करू:"
+OLP-0053	a single set, with infinitely many elements	पण~$S$ ला अनेक !!{element}s असलेला	पण~$S$ ला अनंत !!{element}s असलेला
+OLP-0057	Whenever the truth value of the propositional variable in a formula is determined, so is the truth value of any formulas formed from them.	"!!a{formula} मधील !!{propositional variable} चे
+``सत्यतामूल्य'' ठरले की,"	"!!a{formula} मधील सर्व विधानीय चरांची
+``सत्यतामूल्ये'' ठरली की,"
+OLP-0060	every string of symbols with a formation sequence of length m<n	"हे सिद्ध करू. लांबी
+$m < n$ असलेली रचनाक्रमिका"	"हे सिद्ध करू. अंतिम निर्देशांक
+$m < n$ असलेली रचनाक्रमिका"
+OLP-0060	they both have length less than n	"उचित आरंभीच्या उपक्रमिका असल्यामुळे दोन्हींची लांबी
+$n$ पेक्षा कमी आहे."	"उचित आरंभीच्या उपक्रमिका असल्यामुळे दोन्हींचे अंतिम निर्देशांक
+$n$ पेक्षा कमी आहेत."
+OLP-0068	and Γ is taken as the set of sentences in that derivation which are justified by (2) above	"(आणि वरच्या~(2) मुळे समर्थन मिळालेल्या त्या
+\printtoken{oblique}{derivation}मधील \printtoken{oblique plural}{sentence}चा संच म्हणजे $\Gamma$ असे घेतले जाते)"	"(आणि वरच्या~(2) मुळे समर्थन मिळालेली त्या
+\printtoken{oblique}{derivation}मधील सर्व !!{sentence}s ही $\Gamma$ मध्ये असतात)"
+OLP-0068	often considered the first work of modern logic	पहिला ग्रंथ मानला जातो	पहिला ग्रंथ अनेकदा मानला जातो
+OLP-0077	consistency for natural deduction	नैसर्गिक निगमनासाठी	क्रमवर्ती कलनासाठी
+OLP-0078	Γ ⊢ A, i.e., there is a derivation of Γ ⇒ A	"प्रथम $\Gamma \Proves !A$ असे गृहीत धरा; म्हणजे $\Gamma \Sequent !A$ ची
+!!a{derivation}~$\pi_0$ आहे."	"प्रथम $\Gamma \Proves !A$ असे गृहीत धरा. या सिद्धतेतील क्रमवर्तींमध्ये
+$\Gamma$ हे मूळ संचातील संबंधित सांत उपसंचाच्या क्रमिकेसाठी संक्षेप म्हणून
+वापरले आहे; मूळ संच सांत असणे आवश्यक नाही. या संक्षेपानुसार
+$\Gamma \Sequent !A$ ची !!a{derivation}~$\pi_0$ आहे."
+OLP-0086	are very similar	हे अगदी सारखे आहेत	यांच्यात खूप साम्य आहे
+OLP-0095	!!a{structure}~\iftag{FOL}{$\Struct{M}$}{$\pAssign{v}$}	!!a{structure}~\iftag{FOL}{$\Struct{M}$}{$\pAssign{v}$}	\iftag{FOL}{!!a{structure}~$\Struct{M}$}{!!a{valuation}~$\pAssign{v}$}
+OLP-0099	a closed tableau with root F A	मूळ~$\sFmla{\False}{!A}$ आहे असा बंद !!{tableau}	मूळ व एकमेव गृहीतक~$\sFmla{\False}{!A}$ आहे असा बंद !!{tableau}
+OLP-0109	We prove the contrapositive.	प्रतिलोम विधान	प्रतिपरिवर्तित विधान
+OLP-0109	let ... be the signed formula to which the rule is applied	द्या. नियम लावल्यावर शाखा विभागली जात नसेल	द्या. \Cut{} च्या बाबतीत मात्र अशा आधारसूत्राची गरज नसते. नियम लावल्यावर शाखा विभागली जात नसेल
+OLP-0113	there is a derivation from Gamma ending in A	जर $\Gamma$ पासून सुरू होऊन $!A$ वर संपणारी !!a{derivation} असेल	जर $\Gamma$ पासूनची, $!A$ वर संपणारी !!a{derivation} असेल
+OLP-0118	a derivation from Gamma ending in A	जर~$\Gamma$ पासून सुरू होऊन~$!A$ वर संपणारी	जर~$\Gamma$ पासूनची, $!A$ वर संपणारी
+OLP-0118	or follows from previous formulas by modus ponens (incorrect restriction in FOL)	विध्यात्मक अनुमानाने निष्पन्न झालेले	निगमन नियमाने निष्पन्न झालेले
+OLP-0119	because the last sentence A implies B is the same as A implies A	कारण शेवटचे !!{sentence}~$!A	कारण शेवटचे !!{formula}~$!A
+OLP-0715	By induction on theorems.	प्रमेयांवर विगमन करू.	निष्पत्तीच्या पायऱ्यांवर विगमन करू.
+OLP-0714	v(p_i)=True if and only if p_i is in Gamma*	$p_i \in \Gamma^*$ असेल तेव्हाच $v(p_i) = \True$	$p_i \in \Gamma^*$ असेल तेव्हा आणि केवळ तेव्हाच $v(p_i) = \True$
+OLP-0124	things that do not actually hold	प्रत्यक्षात निष्पन्न न होणाऱ्या गोष्टी	प्रत्यक्षात सत्य नसलेली विधाने
+OLP-0124	We prove the contrapositive.	प्रतिलोम विधान	प्रतिपरिवर्तित विधान
+OLP-0128	put the tuple into the interpretation of P	हे क्रमित बहुपद	हा क्रमित घटकसमूह
+OLP-0128	for every possible atomic sentence A ... (a) and (b) is enough ... called complete	संभाव्य आण्विक !!{sentence}~$!A$	संभाव्य !!{sentence}~$!A$
+OLP-0128	let the domain be all terms of the language	भाषेतील सर्व \emph{पदांचा} संच	भाषेतील सर्व \emph{बंद पदांचा} संच
+OLP-0129	a theory which is complete and axiomatizable is always decidable	तिच्याविषयी नेहमी निर्णय घेता येतो	ती नेहमी निर्णेय असते
+OLP-0131	Let n be the largest of these.	सर्वांत मोठा निर्देशांक $n$ असू द्या.	सर्वांत मोठा निर्देशांक $n$ असू द्या; सांत उपसंच रिक्त असल्यास $n=0$ घ्या.
+OLP-0136	either ... or ... in the connective membership conditions	यांपैकी एक लागू होते	यांपैकी किमान एक लागू होते
+OLP-0145	which as it happens is true iff ... for at least one s	आणि तो योगायोगाने किमान एका~$s$ साठी	आणि तो प्रत्यक्षात किमान एका~$s$ साठी
+OLP-0152	we write the identity symbol between its arguments	युक्तिवादांच्या	फलसाधकांच्या
+OLP-0152	the successor function ... written after its argument	युक्तिवादाच्या	फलसाधकाच्या
+OLP-0155	arguments that come before the one we are defining	युक्तिवादाच्या	फलसाधकाच्या
+OLP-0155	values of the function for arguments that come before	युक्तिवादांसाठीचीच	फलसाधकांसाठीचीच
+OLP-0157	the free variable occurrences ... are those in B together with those in C	"!!{variable}-आस्थिती म्हणजे $!B$ मधील आस्थिती आणि त्यांच्यासोबत
+  $!C$ मधील आस्थिती."	"!!{variable}-आस्थिती म्हणजे $!B$ मधील मुक्त आस्थिती आणि त्यांच्यासोबत
+  $!C$ मधील मुक्त आस्थिती."
+OLP-0157	If forall x B is an occurrence of a subformula in a formula A	"$\lforall[x][!B]$ ची एखाद्या उपसूत्राची
+  आस्थिती"	"$\lforall[x][!B]$ या उपसूत्राची
+  एखादी आस्थिती"
+OLP-0157	If exists x B is an occurrence of a subformula in a formula A	$\lexists[x][!B]$ ची एखाद्या उपसूत्राची आस्थिती	$\lexists[x][!B]$ या उपसूत्राची एखादी आस्थिती
+OLP-0158	substitution may be vacuous	आदेशन निष्फळ असू शकते	आदेशन रिक्त असू शकते
+OLP-0160	functions from the domain to itself	!!{domain} पासून त्याच प्रांताकडे जाणारी फलने	\printtoken{oblique}{domain}च्या योग्य कार्तीय घातापासून त्याच प्रांताकडे जाणारी फलने
+OLP-0162	Assign(+,M)(2,3) maps to 5	$\Assign{+}{M}(2,3)$ हे~$5$ कडे पाठवते	$\Assign{+}{M}(2,3)$ चे मूल्य~$5$ आहे
+OLP-0164	Now assume, for all formulas B less complex than A and all variable assignments s1,s2 that agree on the free variables of B, that ...	"आता~$!A$ पेक्षा कमी जटिल असलेल्या सर्व !!{formula}s~$!B$ साठी
+$\Sat{M}{!B}[s_1]$ तेव्हा आणि केवळ तेव्हाच, जेव्हा
+$\Sat{M}{!B}[s_2]$, असे समजू."	"आता~$!A$ पेक्षा कमी जटिल असलेल्या सर्व !!{formula}s~$!B$ साठी आणि
+त्या सूत्राच्या मुक्त चरांना समान मूल्ये देणाऱ्या सर्व चर-मूल्यांकनांच्या
+जोड्यांसाठी पुढील गोष्ट गृहीत धरू: $\Sat{M}{!B}[s_1]$ तेव्हा आणि केवळ
+तेव्हाच, जेव्हा $\Sat{M}{!B}[s_2]$."
+OLP-0165	First prove ... that for every term, Value(t,M1)[s]=Value(t,M2)[s].	प्रत्येक पदासाठी	त्या सूत्रात येणारेच स्थिरांक आणि फलनचिन्हे वापरणाऱ्या प्रत्येक पदासाठी
+OLP-0166	For the contrapositive of the reverse direction	उलट दिशेच्या व्यत्यासासाठी	उलट दिशेच्या प्रतिपरिवर्तित रूपासाठी
+OLP-0170	if R is a strict linear order on a non-empty X ... and vice versa, if M is a model then <^M is a strict linear order on Domain(M)	"ही उपपत्ती अभिप्रेत !!{structure}s पूर्णपणे पकडते: प्रत्येक काटेकोर
+रेषीय क्रम या स्वयंसिद्धक-प्रणालीचे प्रतिमान असतो; आणि उलट, $R$ हा
+संच~$X$ वरील रेषीय क्रम असेल, तर $\Domain M = X$ आणि
+$\Assign{<}{M} = R$ असलेली रचना~$\Struct M$ या उपपत्तीचे प्रतिमान असते."	"ही उपपत्ती अभिप्रेत \printtoken{oblique plural}{structure}चे नेमके वर्णन करते: $R$ हा
+अरिक्त संच~$X$ वरील काटेकोर रेषीय क्रम असेल, तर $\Domain M = X$ आणि
+$\Assign{<}{M} = R$ असलेली रचना~$\Struct M$ या उपपत्तीचे प्रतिमान असते.
+उलट, $\Struct M$ हे या उपपत्तीचे प्रतिमान असेल, तर $\Assign{<}{M}$ हा
+$\Domain M$ वरील काटेकोर रेषीय क्रम असतो."
+OLP-0170	has no parts in common with y, and so that the fusion of y and z is x	सामाईक अवयव नसतो आणि त्यामुळे~$y$ व	सामाईक अवयव नसतो आणि~$y$ व
+OLP-0171	n is a prime number (i.e., n > 1 and no number other than 1 and n evenly divides n)	"$n$ ही अविभाज्य संख्या आहे (म्हणजे $1$ आणि~$n$ यांखेरीज कोणत्याही
+  संख्येने~$n$ ला निःशेष भाग जात नाही)."	"$n$ ही अविभाज्य संख्या आहे (म्हणजे $n > 1$ आणि $1$ व~$n$ यांखेरीज
+  कोणत्याही संख्येने~$n$ ला निःशेष भाग जात नाही)."
+OLP-0172	it is by far the most widely used and studied	ती आतापर्यंत सर्वाधिक वापरली आणि अभ्यासली गेलेली प्रणाली आहे	इतर प्रणालींच्या तुलनेत तिचा कितीतरी अधिक वापर आणि अभ्यास केला जातो
+OLP-0172	Add the missing closing parenthesis in the functionhood display.	\mathrm{maps}(f, x, y')) \lif y = y')]]))	\mathrm{maps}(f, x, y')) \lif y = y')]])))
+OLP-0172	Add the missing closing parenthesis in the separation schema.	!A(x))]]].	!A(x)))]]].
+OLP-0173	although not every infinite structure is a model of them	(जरी प्रत्येक अनंत !!{structure} त्यांचे प्रतिमान नसते)	(जरी प्रत्येक अनंत !!{structure} त्यांचे प्रतिमान असेलच असे नाही)
+OLP-0175	formal idealizations of various kinds of reasoning, logical or otherwise	"खालील प्रणाली तार्किक असोत वा नसोत, विविध प्रकारच्या युक्तिविचारांची आकारिक
+आदर्शीकरणे म्हणून त्यांच्याकडे पाहूया."	"खालील प्रणालींकडे तार्किक व अन्य प्रकारच्या युक्तिविचारांची आकारिक
+आदर्शीकरणे म्हणून पाहूया."
+OLP-0179	Though one can provide some intuitive motivation for Kripke semantics	काही अंतःप्रज्ञ स्पष्टीकरण	काही सहजबोधावर आधारित स्पष्टीकरण
+OLP-0180	he is drunk, naked, and dancing on the chairs	त्याने मद्यपान केलेले आहे	तो मद्यधुंद आहे
+OLP-0656	induction base case	विगमन आधारविधानाचा प्रसंग~(a) येतो	विगमनाच्या आधारप्रकरणातील बाब~(a) येते
+OLP-0656	induction base case	"हा
+विगमन आधारविधानाचा प्रसंग~(b) आहे"	"ही
+विगमनाच्या आधारप्रकरणातील बाब~(b) आहे"
+OLP-0655	and then keep doing that until no cuts remain	आणि एकही कट उरेपर्यंत असेच करत राहतो.	आणि एकही कट उरणार नाही तोपर्यंत असेच करत राहतो.
+OLP-0655	successively applying it to the topmost sub-proofs ending in maximal CutCS	"सर्वोच्च~\CutCS{} ने संपणाऱ्या
+सर्वोच्च उप-!!{proof}s वर ते एकामागोमाग"	"सर्वोच्च कोटीच्या कटांपैकी सर्वोच्च स्थानी असलेल्या
+\CutCS{} वर संपणाऱ्या उप-!!{proof}s वर ते एकामागोमाग"
+OLP-0661	the order of the RightR exists inference permuted with RightR land has decreased by 1	"फक्त~\RightR{\land}
+च्या वर हलवलेल्या"	"फक्त~\RightR{\land}
+च्या खाली हलवलेल्या"
+OLP-0668	Topmost formula occurrences in the new proof count as open assumptions	"सर्वात वरची
+  !!{formula} उदाहरणे"	"सर्वात वरच्या
+  सूत्रांच्या आस्थिती"
+OLP-0668	It has two occurrences of A and B as assumptions, both are open.	"या गृहीतकाची दोन
+उदाहरणे आहेत; दोन्ही
+उघडी आहेत."	"या गृहीतकाच्या दोन
+आस्थिती आहेत; दोन्ही
+उघड्या आहेत."
+OLP-0686	the corresponding occurrences of x ... are bound by the lambda x operator	"$N$ मध्ये~$x$ हे चर
+असेल, तर $\lambd[x][N]$ मधील~$x$ ची संबंधित स्थाने
+$\lambd[x]$ या संकारकाने बद्ध होतात;"	"$N$ मधील~$x$ च्या मुक्त आस्थिती
+$\lambd[x][N]$ मध्ये बाहेरच्या $\lambd[x]$ या संकारकाने बद्ध होतात;"
+OLP-0686	the result of replacing every free occurrence of x in N by M	बदलल्यावर मिळणारे पद).	"आदेशन केल्यावर मिळणारे पद; त्यासाठी~$M$ मधील मुक्त चरे
+अनवधानाने बद्ध होऊ नयेत म्हणून~$N$ मधील बद्ध चरांची नावे
+आवश्यकतेनुसार आधी बदलावीत)."
+OLP-0686	the typing rule for composition terms	संयुक्त पदांसाठीच्या प्रकार-नियमाशी	उपयोजन-पदांसाठीच्या प्रकार-नियमाशी
+OLP-0697	The type of x is A iff x:A is in Gamma.	$x:!A \in \Gamma$ असेल तेव्हाच~$x$ चा प्रकार~$!A$ असतो.	$x$ चा प्रकार~$!A$ असतो तेव्हा आणि केवळ तेव्हाच, जेव्हा $x:!A \in \Gamma$ असते.
+OLP-0696	the proof term of the proof on the right, i.e., delta1-prime is N_i	"उजवीकडील !!{proof} चे सिद्धता-पद, म्हणजे~$\delta_1'$
+  हे~$N_i$ आहे."	"उजवीकडील !!{proof}~$\delta_1'$ चे सिद्धता-पद
+  हे~$N_i$ आहे."
+OLP-0687	all derivations reduce to normal derivations	प्रत्येक अंतःप्रज्ञावादी !!{derivation}	प्रत्येक विधानीय अंतःप्रज्ञावादी !!{derivation}
+OLP-0185	The domain of a structure M may be a subset of another M-prime.	"हा दुसऱ्या
+$\Struct{M'}$ चा उपसंच"	"हा दुसऱ्या
+$\Struct{M'}$ या रचनेच्या प्रांताचा उपसंच"
+OLP-0185	then any N subset of the domain determines a substructure	"तर कोणताही $N
+"	"तर कोणताही रिक्तेतर $N
+"
+OLP-0187	M is isomorphic to M-prime iff there is a function h satisfying the five clauses.	"पूर्ण करणारे $h \colon \Domain{M} \to \Domain{M'}$ फलन असेल, तर
+$\Struct{M}$ ही~$\Struct M'$ शी \emph{समरूपी} आहे असे म्हणतो आणि
+$\Struct{M} \simeq \Struct M'$ असे लिहितो:"	"पूर्ण करणारे $h \colon \Domain{M} \to \Domain{M'}$ फलन अस्तित्वात असते
+तेव्हा आणि केवळ तेव्हाच $\Struct{M}$ ही~$\Struct M'$ शी \emph{समरूपी}
+असते, असे म्हणतो आणि $\Struct{M} \simeq \Struct M'$ असे लिहितो:"
+OLP-0189	if a1,...,an are in the domain of p, then p(f^M(a1,...,an))=...	हे $p$ च्या प्रांतात असतील, तर $p(\Assign f M (a_1, \dots,a_n))	आणि $\Assign f M (a_1, \dots,a_n)$ हे $p$ च्या प्रांतात असतील, तर $p(\Assign f M (a_1, \dots,a_n))
+OLP-0189	and b_r is in the range of p_(n+1)	आणि $b_r$ हा $p_{n+1}$ च्या व्याप्तीत	आणि $b_{r-1}$ हा $p_{n+1}$ च्या व्याप्तीत
+OLP-0189	there is a partial isomorphism p mapping each a_i to b_i	नेणारे आंशिक समरूपण $p$ असेल, तसेच	"नेणारे आंशिक समरूपण $p \in I$ असेल, येथे $I$ हा
+  \olref{defn:partialisom} मधील पुढे-मागे गुणधर्म असलेला संच असेल, तसेच"
+OLP-0189	Let L be a finite purely relational language, i.e. finitely many predicates and constants, no functions.	$\Lang{L}$ ही सांत निव्वळ संबंधात्मक !!{language} असू द्या, म्हणजे	$\Lang{L}$ ही सांत !!{language} असू द्या, म्हणजे
+OLP-0189	By induction on n.	  $n$ वरील विगमनाने.	"  मुक्त चरे एका निश्चित सांत चर-संचात असलेल्या !!{formula}s साठी
+  $n$ वरील विगमनाने."
+OLP-0189	T^a_n is finite, so we can assume it is a single first-order formula.	$!T^a_n$ सांत आहे, म्हणून त्यातील सूत्रांचा संधियोग असलेले एकच प्रथम-क्रम	"$!T^a_n$ हा तार्किक सममूल्यतेपर्यंत सांत आहे
+  (\olref{prop:qr-finite}); म्हणून त्याच्या सममूल्यता-वर्गांतून प्रत्येकी
+  एक सूत्र निवडून त्यांच्या संधियोगाचे एकच प्रथम-क्रम"
+OLP-0192	\Assign{+}{M}(n, m)	\Assign{+}{M}(n, m)	\Assign{+}{M}(a^n, a^m)
+OLP-0192	\Assign{\times}{M}(n, m)	\Assign{\times}{M}(n, m)	\Assign{\times}{M}(a^n, a^m)
+OLP-0192	if M is non-standard, then there is at least one element unequal to all numeral values	पण अमानक प्रतिमानांत तसे नसते: $\Struct{M}$ अमानक असेल, तर किमान एक	"पण~$\Th{Q}$ च्या अमानक प्रतिमानांत तसे नसते: $\Struct{M}$ हे~$\Th{Q}$ चे
+अमानक प्रतिमान असेल, तर किमान एक"
+OLP-0193	iff	हे तेव्हाच, जेव्हा	हे तेव्हा आणि केवळ तेव्हाच, जेव्हा
+OLP-0194	Consequently, a non-standard structure must contain at least one non-standard element.	"मानक !!{structure} मध्ये फक्त मानक !!{element}s असतात. त्यामुळे अमानक
+!!{structure} मध्ये किमान एक अमानक घटक असलाच पाहिजे. किंबहुना, अमानक
+!!{element} अस्तित्वात असणे हे ती !!{structure} अमानक असल्याची हमी देते."	"मानक !!{structure} मध्ये फक्त मानक !!{element}s असतात. त्यामुळे अमानक
+!!{element} अस्तित्वात असणे हे ती !!{structure} अमानक असल्याची हमी देते.
+उलट दिशेने, \olref[stm]{prop:thq-standard} नुसार~$\Th{Q}$ च्या अमानक
+प्रतिमानात किमान एक अमानक घटक असलाच पाहिजे; मनमानी !!{structure}s साठी
+मात्र हा दावा खरा नाही."
+OLP-0194	x neq Value(num(n),M) before the reduct M is introduced	$n \in \Nat$ साठी $x \neq \Value{\num{n}}{M}$.	$n \in \Nat$ साठी $x \neq \Value{\num{n}}{M^c}$.
+OLP-0195	Weaker theories are easier to satisfy: they have more models.	दुर्बलतर उपपत्ती पूर्ण करणे सोपे असते: त्यांना	दुर्बलतर उपपत्त्यांची पूर्ति करणे सोपे असते: त्यांना
+OLP-0196	((x < y lor y < x) lor eq[x][y]))	((x < y \lor y < x) \lor \eq[x][y]))]]	((x < y \lor y < x) \lor \eq[x][y])]]
+OLP-0196	every element y has a unique successor and unique predecessor	"$\Domain{M}$ मधील प्रत्येक अशून्य !!{element}~$y$ ला एकमेव
+उत्तरवर्ती~$y^\nssucc$ आणि एकमेव पूर्ववर्ती~$^\nssucc y$ असतो."	"$\Domain{M}$ मधील प्रत्येक अमानक !!{element}~$y$ ला एकमेव
+उत्तरवर्ती~$y^\nssucc$ आणि एकमेव पूर्ववर्ती~$^\nssucc y$ असतो; हे दोन्ही
+पुन्हा अमानक असतात."
+OLP-0196	[x]<[y] iff x<y	$[x] \nsless [y]$ हे तेव्हाच, जेव्हा $x \nsless y$;	$[x] \nsless [y]$ हे तेव्हा आणि केवळ तेव्हाच, जेव्हा $[x] \neq [y]$ आणि $x \nsless y$;
+OLP-0196	There is no largest block.	"\begin{prop}
+महत्तम खंड नाही."	"\begin{prop}
+$\Struct{M}$ अमानक असेल, तर महत्तम खंड नाही."
+OLP-0197	any countable structure can be built on any denumerable set	कोणतीही गणनीय !!{structure}	कोणतीही गणनीय अनंत !!{structure}
+OLP-0200	infinitely many new constants c_n for n >= 0	"प्रत्येक $n \ge 0$ साठी अनंत नवीन !!{constant}s
+$\Obj c_n$ जोडून"	"$n \ge 0$ अशा निर्देशांकांनी दिलेले अनंत नवीन !!{constant}s
+$\Obj c_n$ जोडून"
+OLP-0205	the set of first-order sentences built from the constants in the language	स्थिर चिन्हांपासून	अतार्किक चिन्हांपासून
+OLP-0205	for some a in Domain M	\text{ काही } a \in \Domain{M}	\text{ अशा काही } a \in \Domain{M}\text{ साठी}
+OLP-0206	only to the constants provided by the language	ने दिलेल्या स्थिरांच्या	ने दिलेल्या अतार्किक चिन्हांच्या
+OLP-0206	via the partial isomorphism I	या आंशिक समरूपणाद्वारे	या आंशिक समरूपणांच्या संबंधाद्वारे
+OLP-0214	it is the result of defining a function by composition from the 1-ary Succ and 3-ary projection	"यांच्यापासून संयोजनाने परिभाषित
+केलेल्या फलनाचा परिणाम असल्यामुळे"	"यांच्यापासून संयोजनाने
+मिळणारे फलन असल्यामुळे"
+OLP-0216	if we want to define f(x)=2x ... from const_n(x) and multiplication	तर $\fn{const}_n(x)$ आणि	तर $\fn{const}_2(x)$ आणि
+OLP-0216	From now on we will be a bit more laissez-faire and not give the official definitions	"यापुढे आपण थोडी अधिक औपचारिक मोकळीक घेऊ आणि संयोजन व आदिम
+  पुनरावर्तन यांच्या साहाय्याने केलेल्या पूर्ण औपचारिक व्याख्या प्रत्येक"	"यापुढे आपण मांडणीत थोडी मोकळीक घेऊ आणि संयोजन व आदिम
+  पुनरावर्तन यांच्या साहाय्याने केलेल्या पूर्ण आकारिक व्याख्या प्रत्येक"
+OLP-0218	So we can define m_R(vec x,0) by primitive recursion as follows	म्हणून आदिम पुनरावर्तनाने $m_R(\vec x, 0)$ ची व्याख्या	म्हणून आदिम पुनरावर्तनाने $m_R$ ची व्याख्या
+OLP-0220	The supplied EN-B-025 correction adds bounded forall i<len(v), p_i divides v.	"& \quad(\len{v} = \len{s} + \len{t} \land {}\\
+    & \qquad (\bforall{i < \len{s}}{((v)_i = (s)_i)})"	"& \quad(\len{v} = \len{s} + \len{t} \land {}\\
+    & \qquad (\bforall{i < \len{v}}{(p_i \mid v)}) \land {}\\
+    & \qquad (\bforall{i < \len{s}}{((v)_i = (s)_i)})"
+OLP-0222	try unwinding the computation by hand	संगणन हाताने उलट क्रमाने उलगडून पाहा	संगणन हाताने उलगडून पाहा
+OLP-0223	one can not computably avoid these repetitions; supplied correction: one cannot computably decide which notations represent the same function	या पुनरुक्ती संगणनक्षम रीतीने टाळता येत नाहीत. उदाहरणार्थ, दिलेले चिन्हांकन	कोणती चिन्हांकने तेच फलन दर्शवतात हे संगणनक्षम रीतीने ठरवता येत नाही. उदाहरणार्थ, दिलेले चिन्हांकन
+OLP-0226	given the specification of a computable function ... whether the computation halts; contextual partial-computation sense	"संगणनक्षम फलनाचे
+विनिर्देशन"	"आंशिक संगणनक्षम फलनाचे
+विनिर्देशन"
+OLP-0239	\iftag{TMs}{... otherwise, it returns a.} followed immediately by We need to show ...	"अन्यथा ते~$a$ परत करते.}
+
+$S$ ही"	"अन्यथा ते~$a$ परत करते.}{}
+
+$S$ ही"
+OLP-0241	suppose A is the domain of the partial function m(x)	आंशिक फलन $m(x)$	आंशिक संगणनक्षम फलन $m(x)$
+OLP-0241	B is the domain of the partial function n(x)	आंशिक फलन $n(x)$	आंशिक संगणनक्षम फलन $n(x)$
+OLP-0244	B is the domain of a partial function g	आंशिक फलन~$g$	आंशिक संगणनक्षम फलन~$g$
+OLP-0245	K can be reduced to K_0 in much the same way.	$K_0$ चे~$K$ कडेही अशाच प्रकारे न्यूनीकरण करता येते.	$K_0$ चे~$K_1$ कडे जसे न्यूनीकरण केले, तशाच प्रकारे त्याचे~$K$ कडेही न्यूनीकरण करता येते; म्हणून $K$ देखील संपूर्ण आहे.
+OLP-0245	Give a reduction of K to K_0.	$K$ चे $K_0$ कडे न्यूनीकरण द्या.	$K_0$ चे~$K$ कडे न्यूनीकरण द्या.
+OLP-0245	yes, but it was not until the middle of the 1950s ... Friedberg and Muchnik	"आहे; मात्र 1950 च्या दशकाच्या मध्यापर्यंत हे सिद्ध झाले
+नव्हते. फ्रीडबर्ग आणि मुछ्निक यांनी स्वतंत्रपणे ते सिद्ध केले."	"आहे: पोस्ट यांनी 1944 मध्ये हे दाखवले. संपूर्णतेची व्याख्या अनेक-एक
+न्यूनीकरणक्षमतेऐवजी अधिक व्यापक ट्यूरिंग न्यूनीकरणक्षमता वापरून केली,
+तर मात्र 1950 च्या दशकाच्या मध्यापर्यंत हा निष्कर्ष सिद्ध झाला
+नव्हता. फ्रीडबर्ग आणि मुछ्निक यांनी स्वतंत्रपणे तो सिद्ध केला."
+OLP-0248	\cfind{s(e,x)}(y) = h_x(y)	\cfind{s(e,x)}(y) = h_x(y)	\cfind{s(e,x)}(y) \simeq h_x(y)
+OLP-0249	obtained by fixing the original program as its first argument	मूळ कार्यक्रमाचा पहिला युक्तिवाद त्याच कार्यक्रमावर निश्चित	मूळ फलनाचा पहिला फलसाधक त्याच कार्यक्रमाच्या निर्देशांकावर निश्चित
+OLP-0249	another numeric argument y	संख्यात्मक युक्तिवाद $y$	संख्यात्मक फलसाधक $y$
+OLP-0249	runs g on the program itself and y	आणि $y$ ला $g$ चे युक्तिवाद म्हणून देतो	आणि $y$ ला $g$ चे फलसाधक म्हणून देतो
+OLP-0249	\cfind{e}(y) & = \fn{Un}(f(e),y)	\cfind{e}(y) & = \fn{Un}(f(e),y)	\cfind{e}(y) & \simeq \fn{Un}(f(e),y)
+OLP-0249	& = \cfind{f(e)}(y).	& = \cfind{f(e)}(y).	& \simeq \cfind{f(e)}(y).
+OLP-0249	\cfind{e}(y) & = \cfind{f(e)}(y)	\cfind{e}(y) & = \cfind{f(e)}(y)	\cfind{e}(y) & \simeq \cfind{f(e)}(y)
+OLP-0249	& = g(e,y).	& = g(e,y).	& \simeq g(e,y).
+OLP-0250	since it gives the wrong answer on input 0	उत्तर देते.	उत्तर देत नाही.
+OLP-0251	\cfind{e}(y) = g(e,y)	\cfind{e}(y) = g(e,y)	\cfind{e}(y) \simeq g(e,y)
+OLP-0262	the action of the Turing machine may not be uniquely determined	"तर यंत्राची कृती एकमेवपणे
+निश्चित होणार नाही: सूचना-संबंधात"	"तर यंत्राची कृती एकमेवपणे
+निश्चित असेलच असे नाही: संक्रमण संबंधात"
+OLP-0288	for some constant c, and c does on occur in B	आणि $c$ हा $!B$ मध्ये येत नाही.	आणि $c$ हा $!B$ किंवा $!A(x)$ मध्ये येत नाही.
+OLP-0288	there is a sentence B and a formula A(x) with a single variable x free	"\item एखादे !!a{sentence}~$!B$ असते (येथे हा विशेष प्रसंग;
+    सर्वसाधारण नियमात सूत्रही चालते), आणि
+  \item $x$ हाच मुक्त चल असू शकणारे !!a{formula}~$!A(x)$ असते, ज्यासाठी"	"\item एखादे सूत्र~$!B$ असते, आणि
+  \item $x$ मुक्त असू शकणारे सूत्र~$!A(x)$ असते, ज्यासाठी"
+OLP-0288	every symbol of B is different from c	"सूत्ररूपता तपासून, $!B$ मधील प्रत्येक चिन्ह $c$ पेक्षा
+  वेगळे आहे ही अट ठेवून $c$ हा $!B$ मध्ये येत नाही,
+  याची खात्री करतो."	"सूत्ररूपता तपासतो आणि $!B$ व $!A(x)$ यांतील प्रत्येक
+  चिन्ह स्थिरांकाच्या $(c)_0$ या चिन्हसंकेतांकापेक्षा वेगळे
+  असल्याची अट ठेवतो. त्यामुळे हा स्थिरांक दोन्ही सूत्रांत येत नाही."
+OLP-0288	x is the code of a derivation delta of A from Gamma	"तो असे व्यक्त करतो: $x$ हा $\Gamma$ पासून $!A$ च्या
+निष्पत्ती~$\delta$ चा संकेतांक आहे आणि $y$ ही
+$!A$ ची गोडेल संख्या आहे."	"येथे $y$ ही वाक्य~$!A$ ची गोडेल संख्या आहे. $x$ हा
+$\Gamma$ मधील सांत आधारवाक्ये पूर्वांगे आणि $!A$ अंतिम उत्तरांग
+असलेल्या अंतर्भूत सशर्त वाक्याच्या, रिकाम्या आधारांपासूनच्या
+निष्पत्तीचा संकेतांक आहे. अशा $x$ चे अस्तित्व हे
+$\Gamma$ पासून $!A$ सिद्धतायोग्य असण्याशी समतुल्य आहे."
+OLP-0288	The goal is to show that the relation delta is a derivation of A from Gamma is primitive recursive in their Gödel numbers.	"``$\delta$ ही $\Gamma$ पासून $!A$ ची !!a{derivation} आहे''
+हा संबंध $\delta$ आणि $!A$ यांच्या गोडेल संख्यांचा आदिम
+पुनरावर्ती संबंध आहे, हे दाखवणे आपले उद्दिष्ट आहे."	"सिद्धतेचे योग्य सांकेतीकरण निवडून, $\Gamma$ पासून $!A$
+सिद्धतायोग्य आहे हे साक्षांकाच्या साहाय्याने व्यक्त करणारा
+आदिम पुनरावर्ती संबंध तयार करणे हे आपले उद्दिष्ट आहे.
+खाली थेट निष्पत्तीऐवजी संबंधित सशर्त वाक्याच्या निष्पत्तीचा
+संकेतांक वापरला आहे."
+OLP-0295	where f and g_i have arity greater than 1	$f$ आणि~$g_i$ यांची आदाने $1$ पेक्षा अधिक असलेल्या	$f$ आणि~$g_i$ यांच्या आदानांची संख्या $1$ पेक्षा अधिक असलेल्या
+OLP-0299	Q proves exists y B_T(e,n,y) iff there is an s such that T(e,n,s), i.e., iff phi_e(n) is defined.	\Proves \lexists[y][!B_T(\num{e}, \num{n}, y)]$ तर आणि तरच असा एखादा $s$ असतो की $T(e, n, s)$; म्हणजे तर आणि तरच $\cfind{e}(n) \fdefined$. $e$ आणि~$n$ पासून	"\Proves \lexists[y][!B_T(\num{e}, \num{n}, y)]$ तेव्हा आणि केवळ तेव्हाच,
+जेव्हा $T(e, n, s)$ खरे करणारा एखादा $s$ असतो. ही अट
+$\cfind{e}(n) \fdefined$ याच्याशी समतुल्य आहे. $e$ आणि~$n$ पासून"
+OLP-0302	we can code formula of Q as numbers; if A is such a formula, Gn(A) denotes the number coding A	"$\Th{Q}$ मधील सूत्रांना संख्यांनी
+सांकेतिक करता येते, हे लक्षात ठेवा. $!A$ असे
+सूत्र असेल, तर $!A$ ला सांकेतिक करणारी
+संख्या $\Gn{!A}$ ने दर्शवू."	"$\Th{Q}$ च्या भाषेतील सूत्रांचे संख्यांनी
+सांकेतीकरण करता येते, हे लक्षात ठेवा. $!A$ असे
+सूत्र असेल, तर $!A$ चा संकेतांक
+$\Gn{!A}$ ने दर्शवू."
+OLP-0303	set of (codes for) sentences y such that there is a proof x of y in Q	"तो अशा वाक्यांच्या संकेतांकांचा संच आहे की
+$y$ हा वाक्याचा संकेतांक असेल, तर $\Th{Q}$ मध्ये
+$y$ ने सांकेतिक केलेल्या वाक्याची एखादी सिद्धता $x$ अस्तित्वात असते:"	"तो सिद्ध होणाऱ्या वाक्यांच्या संकेतांकांचा संच आहे:
+$y$ हा वाक्याचा संकेतांक त्यात असतो तेव्हा आणि केवळ तेव्हाच,
+जेव्हा $\Th{Q}$ मध्ये $y$ ने सांकेतिक केलेल्या वाक्याच्या
+एखाद्या सिद्धतेचा संकेतांक $x$ अस्तित्वात असतो:"
+OLP-0309	Sentences Provable and Refutable in Q are Computably Inseparable	"$\Th{Q}$ मध्ये सिद्ध होणारी आणि ज्यांचे निषेध सिद्ध होतात
+  अशा वाक्यांचे संच संगणनक्षमपणे अविलगनीय आहेत"	"$\Th{Q}$ मध्ये सिद्ध होणाऱ्या वाक्यांचा संच आणि निषेध सिद्ध
+  होणाऱ्या वाक्यांचा संच संगणनक्षमपणे अविलगनीय आहेत"
+OLP-0313	Yields falsehood when preceded by its quotation yields falsehood when preceded by its quotation.	"“उद्धृत रूप आधी जोडल्यास असत्य विधान मिळते” उद्धृत रूप
+आधी जोडल्यास असत्य विधान मिळते."	"“स्वतःचे उद्धृत रूप आधी जोडल्यास असत्य विधान मिळते” स्वतःचे
+उद्धृत रूप आधी जोडल्यास असत्य विधान मिळते."
+OLP-0314	Taking an expression and preceding it by its own quotation is diagonalizing; the liar sentence diagonalizes a property that itself involves diagonalization.	"सिद्धतेची कल्पना समजून घेण्यासाठी $!A$ विषयी क्वाइनच्या
+अनौपचारिक मांडणीशी तुलना करू: “उद्धृत रूप आधी जोडल्यास
+असत्य विधान मिळते” उद्धृत रूप आधी जोडल्यास असत्य विधान
+मिळते. एखादा शब्दसमूह घेऊन त्याच्या आधी त्याचेच उद्धृत
+रूप जोडून वाक्य तयार करण्याच्या क्रियेला त्या शब्दसमूहाचे
+\emph{विकर्णीकरण} म्हणू शकतो; तयार झालेला परिणाम हे
+त्याचे विकर्णरूप. म्हणून “उद्धृत रूप आधी जोडल्यास असत्य
+विधान मिळते” या शब्दसमूहाचे विकर्णरूप म्हणजे “उद्धृत रूप
+आधी जोडल्यास असत्य विधान मिळते” उद्धृत रूप आधी
+जोडल्यास असत्य विधान मिळते. आता लक्षात घ्या की क्वाइनचे
+खोटारड्याचे वाक्य हे “असत्य विधान मिळते” याचे नव्हे,
+तर “उद्धृत रूप आधी जोडल्यास असत्य विधान मिळते” याचे
+विकर्णरूप आहे. म्हणजेच खोटारड्याचे वाक्य मिळवण्यासाठी
+ज्याचे विकर्णीकरण करतो, त्या गुणधर्मातच विकर्णीकरण
+समाविष्ट असते!{}"	"सिद्धतेची कल्पना समजून घेण्यासाठी $!A$ विषयी क्वाइनच्या
+अनौपचारिक मांडणीशी तुलना करू: “स्वतःचे उद्धृत रूप आधी जोडल्यास
+असत्य विधान मिळते” स्वतःचे उद्धृत रूप आधी जोडल्यास असत्य विधान
+मिळते. एखादी अभिव्यक्ती घेऊन तिच्या आधी तिचेच उद्धृत
+रूप जोडून वाक्य तयार करण्याच्या क्रियेला त्या अभिव्यक्तीचे
+\emph{कर्णीकरण} म्हणू शकतो. या क्रियेने मिळणारे वाक्य हे त्या
+अभिव्यक्तीच्या कर्णीकरणाचे फलित आहे. म्हणून “स्वतःचे उद्धृत रूप
+आधी जोडल्यास असत्य विधान मिळते” या अभिव्यक्तीचे कर्णीकरण केल्यास
+“स्वतःचे उद्धृत रूप आधी जोडल्यास असत्य विधान मिळते” स्वतःचे उद्धृत
+रूप आधी जोडल्यास असत्य विधान मिळते, हे वाक्य मिळते.
+आता लक्षात घ्या की क्वाइनचे खोटारड्याचे वाक्य हे
+“असत्य विधान मिळते” याच्या कर्णीकरणाने मिळत नाही;
+ते “स्वतःचे उद्धृत रूप आधी जोडल्यास असत्य विधान मिळते” याच्या
+कर्णीकरणाने मिळते. म्हणजेच खोटारड्याचे वाक्य मिळवण्यासाठी
+ज्या गुणधर्माचे कर्णीकरण करतो, त्यातच कर्णीकरण समाविष्ट असते!{}"
+OLP-0316	By the fixed-point lemma	स्थिरबिंदू उपपत्तीवरून	स्थिरबिंदू पूर्वप्रमेयावरून
+OLP-0317	This is the origin of the $\beta$-lemma	$\beta$-उपपत्ती	$\beta$-पूर्वप्रमेय
+OLP-0319	contraposition of \olref{G2-8}	च्या प्रतिवर्ती विधानावरून	च्या प्रतिपरिवर्तनावरून
+OLP-0320	fixed-point lemma	स्थिरबिंदू उपपत्ती	स्थिरबिंदू पूर्वप्रमेय
+OLP-0321	By the fixed-point lemma	स्थिरबिंदू उपपत्तीवरून	स्थिरबिंदू पूर्वप्रमेयावरून
+OLP-0326	is never satisfied	"कधीच पूर्ण
+  होत नाही:"	"याची पूर्ती कधीच
+  होत नाही:"
+OLP-0326	is satisfied relative to any assignment	"च्या सापेक्ष
+  पूर्ण होते,"	"च्या सापेक्ष
+  याची पूर्ती होते,"
+OLP-0329	without repetitions but possibly finite	"(पण शक्यतो
+सांत असलेली)"	"(सांतही
+असू शकणारी)"
+OLP-0331	capture its validities	त्याची वैधता ओळखणे	त्यातील वैध वाक्यांचा संच ओळखणे
+OLP-0331	its validities are not even computably enumerable	"पण त्याची वैधता
+!!{computably"	"पण त्यातील वैध वाक्यांचा संच
+!!{computably"
+OLP-0334	sets that entail some A without a finite subset entailing A	"आणि ते एखाद्या~$!A$ चे परिणाम देतात, पण त्यांचा
+कोणताही सांत उपसंच त्या~$!A$ चे परिणाम देत नाही."	"आणि त्या संचांतून एखादे~$!A$ तार्किकदृष्ट्या निष्पन्न होते, पण त्यांच्या
+कोणत्याही सांत उपसंचातून ते~$!A$ तार्किकदृष्ट्या निष्पन्न होत नाही."
+OLP-0340	equinumerous with any set Y that codes the power set of set X of size aleph_0; missing uniqueness qualifier in English too	"चा घातसंच सांकेतिक करणाऱ्या कोणत्याही
+संच~$Y$ शी तुल्यबल आहे."	"चा घातसंच सांकेतिक करणाऱ्या आणि प्रत्येक उपसंचासाठी
+नेमका एक संकेत असलेल्या कोणत्याही संच~$Y$ शी तुल्यबल आहे."
+OLP-0348	We say a lambda-term F lambda defines f iff ...	एखादे बंद $\lambd$-पद~$F$	एखादे $\lambd$-पद~$F$
+OLP-0354	The abstraction variable x must be fresh for the given arbitrary term g; choose a different bound variable if needed.	"येथील अमूर्त केलेले चर दिलेल्या पदात मुक्त नसावे.
+आवश्यक असल्यास त्याचे आधी नामांतर करा:"	"येथे अमूर्तीकरणासाठी निवडलेला चर दिलेल्या पदात मुक्त नसावा.
+आवश्यक असल्यास अमूर्तीकरणासाठी वेगळा चर निवडा:"
+OLP-0362	replacing this occurrence ... resulting in M′ is called a change of bound variable	"ने बदलून मिळणाऱ्या $M'$ ला \emph{बद्ध चराचे नामांतर}
+  म्हणतात"	"ने बदलून $M'$ मिळवण्याच्या क्रियेला \emph{बद्ध चराचे नामांतर}
+  म्हणतात"
+OLP-0362	The binder is distinct from y AND not free in R; both are necessary for defined raw substitution.	"प्रत्येक पायरी alpha परिवर्तन असल्याने $M\aeq M'$.
+आता कोणतेही बद्ध नाव $y$ नाही किंवा $R$ मध्ये मुक्त नाही."	"प्रत्येक पायरी अल्फा-परिवर्तन असल्याने $M\aeq M'$.
+आता प्रत्येक बद्ध नाव $y$ पेक्षा वेगळे आहे आणि $R$ मध्ये मुक्त नाही."
+OLP-0365	a term can be reduced to a normal form by some strategy iff ... using the natural strategy	"कोणत्याही पद्धतीने प्रमाण रूपात न्यूनीकरण करता येते
+  तेव्हाच स्वाभाविक पद्धतीनेही ते करता येते."	"एखाद्या पद्धतीने प्रमाण रूपात न्यूनीकरण करता येते
+  तर आणि तरच स्वाभाविक पद्धतीनेही ते करता येते."
+OLP-0651	we formallize this idea as follows: [document ends immediately]	ही कल्पना आपण पुढीलप्रमाणे औपचारिक करू:	या कल्पनेचे आकारिकीकरण \olref[lam][syn][alp]{sec} मध्ये दिले आहे. बीटा आणि ईटा प्रकारांसाठी अनुक्रमे \olref[lam][int][bet]{sec} आणि \olref[lam][syn][eta]{sec} पाहा.
+OLP-0368	reduce the full expression to 4×1+4×2+3 by first distributing its subexpression 4×(1+2)	"आधी $4 \times (1+2)$ चे $4 \times 1+4
+\times 2+3$ असे रूप करता येते."	"आधी $4 \times (1+2)$ चे वितरण केल्यावर संपूर्ण अभिव्यक्तीचे
+$4 \times 1+4
+\times 2+3$ असे रूप मिळते."
+OLP-0374	a lambda term F lambda defines f under the stated numeral/undefinedness conditions; no closed restriction	"नसेल, तेव्हा बंद लॅम्डा पद~$F$ हे $f$ ला
+\emph{!!{lambda define}s} असे म्हणतो."	"नसेल तर आणि तरच लॅम्डा पद~$F$ हे $f$
+\emph{!!{lambda define}} करते असे म्हणतो."
+OLP-0377	if there is a term R such that ... whenever R(n_1,...,n_k) ... otherwise	"जर आणि फक्त जर असे बंद पद~$R$ असते की
+प्रत्येक नैसर्गिक निविष्टांसाठी पुढील अटी पूर्ण होतात:"	"तर आणि तरच असे पद~$R$ असते की
+नैसर्गिक संख्यांच्या प्रत्येक आदानक्रमिकेसाठी पुढील अटी पूर्ण होतात:"
+OLP-0379	\fn{Mult} \ident \lambd[ab][a (\fn{Add}\, b) 0]	\fn{Mult} \ident \lambd[ab][a (\fn{Add}\, b) 0]	\fn{Mult} \ident \lambd[ab][a (\fn{Add}\, b) \num{0}]
+OLP-0379	Alonzo Church had proposed a different version which we'll call Y_C	"ॲलन ट्यूरिंगने दिला होता. ॲलॉन्झो चर्चने
+दुसरे रूप सुचवले होते; त्याला~$Y_C$ म्हणू:"	"ॲलन ट्यूरिंगने दिला होता. करीचा संयोजक म्हणून ओळखले
+जाणारे दुसरे रूप पुढीलप्रमाणे आहे; त्याला~$Y_C$ म्हणू:"
+OLP-0380	Search is a self-referencing function ... otherwise call itself with Succ y	"संयोजक घेऊ. शोधफलन स्वतःला पुन्हा लागू करते तेव्हा $f$ हा त्याचा
+  पहिला फलसाधक असतो. तो वगळल्यास पुढील सर्व फलसाधकांच्या जागा बदलतात.
+  सहज अर्थाने, $\fn{Search}$ हे स्वतःला पुन्हा
+  बोलावणारे फलन आहे: $y$ पासून सुरू करून"	"संयोजक घेऊ. $\fn{Search}$ हे शोधाची एक पायरी ठरवते;
+  स्थिरबिंदू घेतल्यावर त्यातील $g$ च्या जागी संपूर्ण शोधपद येते.
+  पुनरावर्ती पायरीतही $f$ हा पहिला फलसाधक ठेवला जातो;
+  तो वगळल्यास पुढील सर्व फलसाधकांच्या जागा बदलतील.
+  हा शोध $y$ पासून सुरू करून"
+OLP-0382	fromChurch maps ... from the Gödel numbers of the corresponding Church numeral; received expansion addresses alpha-invariant recognition	"code दिल्यास परिभाषित आहे; alpha-सममूल्य बद्ध
+  नावांची निवड बदलली, तरी अंक तोच ओळखायचा."	"संकेतांक दिल्यास परिभाषित आहे; अल्फा-सममूल्य पदांत बद्ध
+  नावांची निवड बदलली, तरी अंक तोच ओळखायचा."
+OLP-0395	If either computation fails to halt, the whole procedure fails to halt.	दोन्हींपैकी कोणतेही संगणन थांबले नाही	दोन्हींपैकी एखादे जरी संगणन थांबले नाही
+OLP-0420	a non-reflexive model	अपरावर्ती प्रतिमान~	परावर्ती नसलेले प्रतिमान~
+OLP-0420	in a non-reflexive model	अपरावर्ती प्रतिमानात	परावर्ती नसलेल्या प्रतिमानात
+OLP-0420	a non-reflexive model has at least one world w such that not Rww	"अपरावर्ती
+प्रतिमानात"	"परावर्ती नसलेल्या
+प्रतिमानात"
+OLP-0421	a single world t from both u and v	एकच जग~$t$ प्राप्य असेल	एखादे सामायिक जग~$t$ प्राप्य असेल
+OLP-0424	there is no modal formula valid in exactly the universal frames	"मात्र एखादे
+मोडल सूत्र नेमक्या वैश्विक चौकटींमध्येच वैध
+असते असे नाही."	"मात्र नेमक्या वैश्विक चौकटींमध्येच वैध असणारे
+कोणतेही मोडल सूत्र नाही."
+OLP-0425	this makes sense since W-prime is a subset of W	"(कारण $W'
+  \subseteq W$)"	"(दोन्ही बाजूंचे मूल्यमापन अर्थपूर्ण आहे, कारण $W'
+  \subseteq W$)"
+OLP-0448	A model M determines a normal modal logic Sigma precisely when ... for all formulas A.	"$\Sigma \Proves !A$ असेल, तर
+  प्रतिमान~$\mModel{M}$ हे सामान्य मोडल
+  तर्कशास्त्र~$\Sigma$ चे
+  \emph{निर्धारण करते}."	"$\Sigma \Proves !A$ ही समतुल्यता लागू होत असेल
+  तेव्हा आणि तेव्हाच प्रतिमान~$\mModel{M}$ हे सामान्य मोडल
+  तर्कशास्त्र~$\Sigma$ चे
+  \emph{निर्धारण करते} असे म्हणतात."
+OLP-0451	since we want the new model to be a countermodel to A if the old one was.	"जुन्या प्रतिमानात~$!A$ चे
+प्रतिप्रतिमान असेल, तर नवे"	"जुने प्रतिमान~$!A$ चे
+प्रतिप्रतिमान असेल, तर नवे"
+OLP-0454	for any model M, there are many filtrations of M through Gamma	"तरी $\mModel{M}$ ची $\Gamma$ मधून मिळणारी अनेक निस्यंदने असतात.
+त्यांपैकी दोन विशेष निस्यंदने पाहू: सर्वांत सूक्ष्म"	"तरी $\mModel{M}$ चे $\Gamma$ मधून मिळणारे किमान एक निस्यंदन असते.
+निस्यंदन एकमेव असेलच असे नाही. त्याचे दोन विशेष प्रकार पाहू: सर्वांत सूक्ष्म"
+OLP-0455	there is an injective function from W* to Pow(Gamma)	फल आहे आणि त्यामुळे	फलन आहे आणि त्यामुळे
+OLP-0458	If we stipulate R*[u][v] iff both C1(u,v) and C2(u,v) hold, we get a different filtration.	असे ठरवल्यास अधिक सूक्ष्म किंवा तेवढेच सूक्ष्म निस्यंदन मिळते.	असे ठरवल्यास मूळ प्रतिमान सममित असताना अधिक सूक्ष्म किंवा तेवढेच सूक्ष्म निस्यंदन मिळते.
+OLP-0461	a model that might satisfy the formulas on a branch of a tableau	!!{formula}s पूर्ण करू शकेल अशा प्रतिमानातील	!!{formula}s ची पूर्ति होऊ शकेल अशा प्रतिमानातील
+OLP-0462	"[\pFmla{\True}{\formula{A}}{1.1},
+                  just ={\TRule{\True}{\lnot}[5]}, close]"	"[\pFmla{\True}{\formula{A}}{1.1},
+                  just ={\TRule{\True}{\lnot}[5]}, close]"	"[\pFmla{\True}{\formula{A}}{1.1},
+                  just ={\TRule{\False}{\lnot}[5]}, close]"
+OLP-0464	If Gamma has a closed tableau, Gamma is unsatisfiable; proof extends an interpretation by adding a fresh prefix.	"  $\Gamma$ साठी बंद !!{tableau} असेल, तर
+  $\Gamma$ अपूर्ततायोग्य आहे."	"  $\Gamma$ मधील सर्व गृहीतकांचे पूर्वचिन्ह $1$ असू द्या.
+  $\Gamma$ पासून नियमानुसार तयार केलेला बंद !!{tableau} असेल, तर
+  $\Gamma$ अपूर्ततायोग्य आहे."
+OLP-0464	It is easier to prove the contrapositive	"व्यत्यास सिद्ध
+  करणे सोपे आहे"	"प्रतिपरिवर्तन सिद्ध
+  करणे सोपे आहे"
+OLP-0471	S5 is not known to have a sequent calculus that results from LK which is complete without Cut.	"मूळ मसुद्यात~$\Log{LK}$ पासून मिळणारे आणि~\Cut
+नियमाशिवाय संपूर्ण असणारे कलन ज्ञात नसल्याचे म्हटले आहे.
+हे सध्याच्या सर्व क्रमवर्ती कलनांविषयीचे विधान समजू नये."	"या प्रकरणात पुढे~$\Log{LK}$ पासून मिळवलेले विशिष्ट कलन~\Cut
+नियमाशिवाय संपूर्ण नाही. कट-मुक्त संपूर्ण क्रमवर्ती कलनांसाठी
+अतिरिक्त नियम किंवा साधने आवश्यक असतात."
+OLP-0473	"\RightLabel{\RightR{\lnot}}
+    \UnaryInf$\lnot\Diamond\lnot !A \fCenter \Box !A$"	"\RightLabel{\RightR{\lnot}}
+    \UnaryInf$\lnot\Diamond\lnot !A \fCenter \Box !A$"	"\RightLabel{\LeftR{\lnot}}
+    \UnaryInf$\lnot\Diamond\lnot !A \fCenter \Box !A$"
+OLP-0474	"\UnaryInf$ \fCenter \Box\lnot!A, \Box\lnot\Box\lnot!A$
+    \RightLabel{\LeftR{\lnot}}"	"\UnaryInf$ \fCenter \Box\lnot!A, \Box\lnot\Box\lnot!A$
+    \RightLabel{\LeftR{\lnot}}"	"\UnaryInf$ \fCenter \Box\lnot!A, \Box\lnot\Box\lnot!A$
+    \RightLabel{\RightR{\Exchange}}
+    \UnaryInf$ \fCenter \Box\lnot\Box\lnot!A, \Box\lnot!A$
+    \RightLabel{\LeftR{\lnot}}"
+OLP-0474	"\BinaryInf$ \fCenter \Box\lnot\Box!A, !A$
+\RightLabel{\LeftR{\lnot}}"	"\BinaryInf$ \fCenter \Box\lnot\Box!A, !A$
+\RightLabel{\LeftR{\lnot}}"	"\BinaryInf$ \fCenter \Box\lnot\Box!A, !A$
+\RightLabel{\RightR{\Exchange}}
+\UnaryInf$ \fCenter !A, \Box\lnot\Box!A$
+\RightLabel{\LeftR{\lnot}}"
+OLP-0474	"\RightLabel{\Cut}
+\BinaryInf$\Diamond\lnot\Diamond!A, !A\fCenter $"	"\RightLabel{\Cut}
+\BinaryInf$\Diamond\lnot\Diamond!A, !A\fCenter $"	"\RightLabel{\Cut}
+\BinaryInf$!A, \Diamond\lnot\Diamond!A\fCenter $
+\RightLabel{\LeftR{\Exchange}}
+\UnaryInf$\Diamond\lnot\Diamond!A, !A\fCenter $"
+OLP-0478	either both ... or neither ... nor ...	"एकतर $\mSat{M}{!B}[t]$ आणि $\mSat{M}{!C}[t]$ दोन्ही, किंवा
+    $\mSat{M}{!B}[t]$ आणि $\mSat{M}{!C}[t]$ दोन्ही नाहीत"	"एकतर $\mSat{M}{!B}[t]$ आणि $\mSat{M}{!C}[t]$ ही दोन्ही विधाने सत्य असतात, किंवा
+    $\mSat{M}{!B}[t]$ आणि $\mSat{M}{!C}[t]$ ही दोन्ही विधाने असत्य असतात"
+OLP-0486	what exactly they want the Knows_a relation to represent	$\Knows_a$ संबंधाने	$\Knows_a$ संकारकाने
+OLP-0489	some formula is truthfully announced	"सार्वजनिक घोषणा: एखादे सूत्र सत्य असल्याची घोषणा
+होते"	"सार्वजनिक घोषणा: खरोखर सत्य असलेल्या एखाद्या
+सूत्राची घोषणा होते"
+OLP-0497	there is a derivation from Gamma ending in A	पासून सुरू होऊन $!A$ वर संपणारी !!a{derivation} असेल.	पासूनची आणि $!A$ वर संपणारी !!a{derivation} असेल.
+OLP-0518	These are all useful and unproblematic inferences in mathematical reasoning.	हे सर्व निष्कर्ष गणिती युक्तिवादात	ही सर्व अनुमाने गणिती युक्तिवादात
+OLP-0524	The closest worlds to w are w1, w2, w3, so the next larger sphere...	"$w$ च्या सर्वाधिक जवळची
+जगे $w_1, w_2, w_3$"	"$w$ खेरीज त्याच्या सर्वाधिक जवळची
+जगे $w_1, w_2, w_3$"
+OLP-0527	and \mSat/{M}{q \lif r} is true at all worlds in it	"त्यातील सर्व जगांत
+  $\mSat{M}{q \lif r}$
+  सत्य आहे"	"त्यातील प्रत्येक $w' \in S'$ साठी
+  $\mSat{M}{q \lif r}[w']$"
+OLP-0545	Why choose one axiom of Infinity rather than the other?	अनंततेच्या या दोन स्वयंसिद्धकांपैकी एकच का निवडावे?	अनंततेचे एक स्वयंसिद्धक दुसऱ्याऐवजी का निवडावे?
+OLP-0556	there is a least a in A with that property	हा गुणधर्म असणारा $a \in A$ मधील लघुतम सदस्य निवडू	हा गुणधर्म असणारा $A$ मधील लघुतम सदस्य $a \in A$ निवडू
+OLP-0560	agree on all values [on the overlapping domains]	सर्व सामायिक मूल्यांवर जुळतात	सर्व सामायिक आदानांवर जुळतात
+OLP-0560	since our various g_delta s agree on all values	विविध $g_\delta$ सर्व मूल्यांवर जुळत असल्याने	विविध $g_\delta$ सर्व सामायिक आदानांवर जुळत असल्याने
+OLP-0563	Zminus and Z are too weak to define V_alpha; Regularity ... does not make sense.	या पुस्तकाच्या व्याप्तीपलीकडील निष्कर्ष असा की $\Zminus$ आणि $\Z$ या दोन्ही उपपत्ती $V_\alpha$ परिभाषित करण्यास अपुऱ्या आहेत. म्हणून फक्त $\Z$ मध्ये काम करत असाल, तर आपण मांडलेल्या रूपातील नियमिततेला \emph{अर्थच} नाही.	या पुस्तकाच्या व्याप्तीपलीकडील निष्कर्ष असा की $\Zminus$ आणि $\Z$ या दोन्ही उपपत्ती प्रत्येक क्रमसूचक संख्येसाठी $V_\alpha$ अस्तित्वात असतो, हे सिद्ध करण्यास अपुऱ्या आहेत. म्हणून फक्त $\Z$ मध्ये काम करत असाल, तर हा पदानुक्रम सर्व क्रमसूचक संख्यांवर परिभाषित असल्याचे गृहीत धरून आपण मांडलेल्या रूपातील नियमितता थेट वापरता येत नाही. याचा अर्थ पदानुक्रमाच्या खंडाचे वर्णन करणारे सूत्र लिहिताच येत नाही असा नाही.
+OLP-0568	the (possibly merely contingent) fact that no one has yet found a contradiction	(कदाचित निव्वळ योगायोगाच्या) वस्तुस्थितीखेरीज	(कदाचित केवळ परिस्थितीवश खऱ्या असलेल्या) वस्तुस्थितीखेरीज
+OLP-0570	Z is too weak even to define the stages	कारण केवळ $\Z$ मध्ये टप्प्यांची व्याख्या करण्याइतके सामर्थ्य नाही.	कारण केवळ $\Z$ मध्ये प्रत्येक क्रमसूचक संख्येसाठी संबंधित टप्पा अस्तित्वात असतो, हे सिद्ध करण्याइतके सामर्थ्य नाही.
+OLP-0571	arbitrarily many initial segments; the displayed schema states forall alpha exists beta > alpha	पदानुक्रमाच्या हवे तितक्या अनेक \emph{आरंभीच्या खंडांमध्ये}ही $\phi$ सत्य असते.	पदानुक्रमाचा कोणताही टप्पा दिला तरी त्यापुढील एखाद्या \emph{आरंभीच्या खंडात}ही $\phi$ सत्य असते.
+OLP-0571	it is true at arbitrarily many initial segments of the hierarchy; forall alpha exists beta > alpha	ते पदानुक्रमाच्या हवे तितक्या अनेक आरंभीच्या खंडांतही सत्य असते.	पदानुक्रमाचा कोणताही टप्पा दिला तरी त्यापुढील एखाद्या आरंभीच्या खंडातही ते सत्य असते.
+OLP-0572	we used the notation V_alpha, which we cannot define within Z	आणि त्याची व्याख्या $\Z$ मध्ये करता येत नाही	आणि प्रत्येक क्रमसूचक संख्येसाठी त्याचे मूल्य अस्तित्वात आहे हे $\Z$ मध्ये सिद्ध करता येत नाही
+OLP-0572	the resulting formulae apply to exactly the same things; absoluteness for S	ती त्याच वस्तूला लागू होतात.	ती त्या संचातील त्याच वस्तूला लागू होतात.
+OLP-0572	if xi is either formula, then xi(z) iff xi^S(z); contextual domain z in S	असेल, तर $\xi(z) \liff \xi^S(z)$.	असेल, तर त्या संचातील आदानांसाठी $\xi(z) \liff \xi^S(z)$.
+OLP-0576	thmOrdinalRepresentation guarantees that these recursion equations pin down unique ordinals	कारण \olref[ordinals][ordtype]{thmOrdinalRepresentation} नुसार या पुनरावर्तन समीकरणांनी \emph{अद्वितीय} क्रमसूचक संख्या ठरतात.	कारण साध्या अनंतपार विगमनाने या पुनरावर्तन समीकरणांनी \emph{अद्वितीय} क्रमसूचक संख्या ठरतात, हे दिसते.
+OLP-0579	Then we can define alpha^beta as the order type of finfun(beta,alpha), with the corrected zero-base recurrence.	शून्येतर आधार $\alpha$ साठी $\ordexpo{\alpha}{\beta}$ ची व्याख्या	$\ordexpo{\alpha}{\beta}$ ची व्याख्या
+OLP-0579	Unrestricted ordinal exponentiation, with the corrected zero-base limit clause.	शून्येतर क्रमसूचक आधार $\alpha$ साठी:	कोणत्याही क्रमसूचक आधार $\alpha$ साठी:
+OLP-0579	The supplied correction restricts the union clause to alpha != 0 and adds 0^beta=0 for limit beta.	\ordexpo{\alpha}{\beta} &= \bigcup_{\delta < \beta}\ordexpo{\alpha}{\delta}& & \text{$\beta$ ही सीमा क्रमसूचक संख्या असेल तेव्हा}	"\ordexpo{\alpha}{\beta} &= \bigcup_{\delta < \beta}\ordexpo{\alpha}{\delta}& & \text{$\beta$ ही सीमा क्रमसूचक संख्या आणि $\alpha \neq 0$ असेल तेव्हा}\\
+  \ordexpo{0}{\beta} &= 0& & \text{$\beta$ ही सीमा क्रमसूचक संख्या असेल तेव्हा}"
+OLP-0579	Using Transfinite Induction, prove that the finite-support definition yields the corrected recursion equations.	सिद्ध करा की, आधार शून्येतर असेल आणि	सिद्ध करा की,
+OLP-0581	There, working naively, we introduced the notion of the size of a set.	संचाच्या “आकारमाना”ची कल्पना आपण सहजरीत्या मांडली होती.	संचाच्या “आकारमाना”ची कल्पना आपण अनौपचारिकपणे मांडली होती.
+OLP-0584	card(A) notin omega; the supplied correction says A is not equinumerous with any natural number.	$A$ सांत नाही;	$A$ कोणत्याही नैसर्गिक संख्येशी तुल्यबल नाही;
+OLP-0598	for any sets which were formed before S, a set is formed whose members are exactly those sets	$S$ च्या आधी तयार झालेल्या \emph{कोणत्याही} संचांचे नेमके तेच घटक असलेला संच तयार होतो.	$S$ च्या आधी तयार झालेल्या \emph{कोणत्याही} संचांसाठी, नेमके ते संच घटक असलेला संच तयार होतो.
+OLP-0600	any free group on two or more generators (supplied EN-B-166 correction)	दोन जनकांवरील \emph{मुक्त गटाचे}	दोन किंवा अधिक जनकांवरील \emph{मुक्त गटाचे}
+OLP-0606	Here we have made the inference discussed in the preceding subsection!	येथे एका विकल्पघटकावरून विकल्पयोग मिळवण्याचे आधी चर्चिलेले अनुमान केले आहे.	(येथे अगदी आधीच्या उपविभागात चर्चिलेले अनुमान केले आहे!)
+OLP-0612	Philosophers might find ... to be a good primer on mathematical reasoning.	तत्त्वज्ञानाच्या विद्यार्थ्यांसाठी	तत्त्वज्ञांना
+OLP-0718	a universal introduction method of proof	सार्वत्रिक परिचय	वैश्विक प्रवेशन
+OLP-0619	a nice term t1 is a subterm of a nice term t2 if it occurs as a part of it	तर पहिले पद दुसऱ्याचे उपपद आहे	तर दुसरे पद पहिल्याचे उपपद आहे
+OLP-0619	t1=t2, t1 is a subterm of s1, or t1 is a subterm of s2	यांपैकी एक असेल	यांपैकी किमान एक असेल
+OLP-0623	a theory of effective calculability	प्रभावी गणनीयतेची एक उपपत्ती	प्रभावी संगणनक्षमतेचा एक सिद्धान्त
+OLP-0623	The two definitions of computability	गणनीयतेच्या या दोन व्याख्या	संगणनक्षमतेच्या या दोन व्याख्या
+OLP-0623	a function of the natural numbers is effectively computable if and only if it is computable via Turing machine (or lambda calculus)	नैसर्गिक संख्यांवरील एखादे फलन प्रभावीपणे गणनीय असते जर आणि फक्त जर ते ट्यूरिंग यंत्राने (किंवा लॅम्डा कलनाने) गणनीय असेल.	नैसर्गिक संख्यांवरील एखादे फलन ट्यूरिंग यंत्राने (किंवा लॅम्डा कलनाने) संगणनक्षम असेल तेव्हा आणि केवळ तेव्हाच ते प्रभावीपणे संगणनक्षम असते.
+OLP-0626	in1904, when their policy was updated to allow female students	१९०४ मध्ये महिला विद्यार्थिनींना प्रवेश देण्याचे एरलांगेनचे धोरण बदलल्यावर	१९०४ मध्ये महिला विद्यार्थिनींना प्रवेश मिळावा यासाठी एरलांगेनचे धोरण बदलल्यावर
+OLP-0627	the affluent Maria Terezia Girls’ School	प्रतिष्ठित मारिया तेरेझिया	संपन्न मारिया तेरेझिया
+OLP-0630	set fire to a wastebasket while disposing of a cigarette	सिगारेट टाकताना त्यांनी कचरापेटीला आग लावली	सिगारेट टाकताना कचरापेटीला आग लागली
+OLP-0631	the notion of a computable function	गणनीय फलन	संगणनक्षम फलन
+OLP-0631	of a cyanide overdose	सायनाइडचे अतिप्रमाण सेवन झाल्याने	सायनाइडच्या अतिप्रमाणामुळे
+OLP-0635	forall x ... |x-c|<delta implies |g(x)-ell|<epsilon	$c$ पेक्षा वेगळी पण त्याच्या $\delta$ इतक्या जवळची आदाने निवडून (म्हणजे $0 < |x - c| < \delta$), आपली “त्रुटी” $\epsilon$ पेक्षा लहान करता येते (म्हणजे $|g(x) - \ell| < \epsilon$).	$c$ पेक्षा वेगळ्या आणि त्याच्यापासून $\delta$ पेक्षा कमी अंतरावर असलेल्या प्रत्येक फलसाधकासाठी (म्हणजे $0 < |x - c| < \delta$), आपली “त्रुटी” $\epsilon$ पेक्षा लहान असते (म्हणजे $|g(x) - \ell| < \epsilon$).
+OLP-0637	until I obtain from you ... a decision about their correctness	त्यांची अचूकता तुम्ही निश्चित करेपर्यंत	त्यांच्या अचूकतेविषयी तुमचे मत मिळेपर्यंत
+OLP-0639	a line and a square have exactly the same number of points	रेषा आणि चौरस यांवर नेमके सारखेच बिंदू असतात	रेषा आणि चौरस यांवरील बिंदूंची संख्या नेमकी सारखी असते
+OLP-0722	a more elementary version and a more advanced version for use if set theory is discussed in more detail	"काही विभागांच्या दोन आवृत्त्या आहेत: संचसिद्धान्तावर अधिक
+तपशीलवार चर्चा होत असल्यास वापरण्यासाठी एक अधिक प्राथमिक
+आणि एक अधिक प्रगत आवृत्ती."	"काही विभागांच्या दोन आवृत्त्या आहेत: एक अधिक प्राथमिक
+आवृत्ती आणि संच उपपत्तीवर अधिक तपशीलवार चर्चा होत
+असल्यास वापरण्यासाठी एक अधिक प्रगत आवृत्ती."

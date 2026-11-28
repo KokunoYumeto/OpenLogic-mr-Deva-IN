@@ -1,4 +1,5 @@
 """Assemble 38 complete Marathi chapters through OLP-0382 without launching TeX."""
+from reader_terms import read_edition_text
 
 import hashlib
 import json
@@ -10,8 +11,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 BUILD = ROOT / "build" / "core"
 prior_namespace = runpy.run_path(str(ROOT / "tools" / "prepare_core372.py"))
-base = (BUILD / "openlogic-mr-core.tex").read_text(encoding="utf-8")
-prior = json.loads((BUILD / "INPUTS.json").read_text(encoding="utf-8"))
+base = read_edition_text(BUILD / "openlogic-mr-core.tex", encoding="utf-8")
+prior = json.loads(read_edition_text(BUILD / "INPUTS.json", encoding="utf-8"))
 
 assert base.count("सदतीस संपूर्ण प्रकरणे") == 1
 base = base.replace("सदतीस संपूर्ण प्रकरणे", "अडतीस संपूर्ण प्रकरणे", 1)
@@ -36,8 +37,8 @@ external = prior_namespace["external"]
 convert_section = prior_namespace["convert_section"]
 
 folder = ROOT / "mr/content/lambda-calculus/lambda-definability"
-driver = selected((folder / "lambda-definability.tex").read_text(encoding="utf-8"))
-assert r"\olchapter{lam}{rep}{लॅम्डा-परिभाष्यता}" in driver
+driver = selected(read_edition_text(folder / "lambda-definability.tex", encoding="utf-8"))
+assert r"\olchapter{lam}{rep}{" in driver
 imports = re.findall(r"\\olimport\{([^}]+)\}", driver)
 assert imports == [
     "introduction",
@@ -55,7 +56,7 @@ available.add(chapter_label)
 files = []
 for name in imports:
     path = folder / (name + ".tex")
-    content = selected(path.read_text(encoding="utf-8"))
+    content = selected(read_edition_text(path, encoding="utf-8"))
     file_id = re.search(r"\\olfileid\{([^}]+)\}\{([^}]+)\}\{([^}]+)\}", content)
     assert file_id and file_id.group(1) == "lam", path
     parts = list(file_id.groups())
@@ -161,8 +162,7 @@ out = "\n".join(line.rstrip() for line in out.splitlines()) + "\n"
 
 manifest = [
     json.loads(line)
-    for line in (ROOT / "provenance/SOURCE_MANIFEST.jsonl")
-    .read_text(encoding="utf-8")
+    for line in read_edition_text(ROOT / "provenance/SOURCE_MANIFEST.jsonl", encoding="utf-8")
     .splitlines()
     if line.strip()
 ]

@@ -1,7 +1,7 @@
 % Part: many-valued-logic
 % Chapter: three-valued-logics
 % Section: multiple-designation
-%READERNOTE{SOL6-A142: फक्त निर्दिष्ट मूल्ये बदलून लूकासेविच मॅट्रिक्सला R-Mingle म्हणणे अयोग्य होते. R-Mingle चे वेगळे सशर्त कोष्टक Kooi आणि Tamminga यांच्या primary paper मधील विभाग 4, पृ. 10 शी जुळवले; जोडलेल्या असत्यता-स्थिराचे मूल्य F स्पष्ट केले. LP आणि Hallden यांच्या classical tautologies ची समानता केवळ समान चार-संयोजकीय खंडात आहे.}
+%READERNOTE{SOL6-A142:}
 
 \documentclass[../../../include/open-logic-section]{subfiles}
 
@@ -12,7 +12,7 @@
 \olsection{$\True$ व्यतिरिक्तही मूल्य निर्दिष्ट करणे}
 
 आतापर्यंत पाहिलेल्या सर्व तर्कशास्त्रांत निर्दिष्ट
-सत्यतामूल्यांचा संच $V^+ = \{\True\}$ होता; म्हणजे एखाद्या
+सत्यतामूल्यांचा संच $V^+ = \{\True\}$ होता; म्हणजे एखादे
 विधान निर्दिष्ट मानले जाई, जर आणि फक्त जर त्याचे
 सत्यतामूल्य~$\True$ असेल.
 पण एखादे विधान फक्त~$\False$ नसले, तरी ते सत्य मानता येईल.
@@ -41,7 +41,7 @@ Halld\'en यांचे \emph{निरर्थकतेचे तर्क�
   \item सत्यतामूल्यांचा संच $V = \{\True, \Undef, \False\}$.
   \item $\True$ आणि $\Undef$ निर्दिष्ट आहेत, म्हणजे $V^+ = \{\True, \Undef\}$.
   \item सत्यता-फलने दुर्बल क्लिनी तर्कशास्त्रातील फलनांसारखीच
-  आहेत; त्याखेरीज ``अर्थहीन आहे'' हा परिकर्मी आहे:
+  आहेत; त्याखेरीज ``अर्थहीन आहे'' हा संकारक आहे:
   \begin{center}
     \begin{tabular}{c|c}
     $\tf{+}$ & \\
@@ -92,7 +92,7 @@ Halld\'en यांचे \emph{निरर्थकतेचे तर्क�
   $\pValue {v'}(!A)[\LogCL] = \True$.
   \begin{enumerate}
     \item विगमनाचा आधार: $!A \ident p$. (a) किंवा (b) चा
-    पूर्वपक्ष लागू असेल, तेव्हा मूळ मूल्य अनुक्रमे असत्य किंवा
+    पूर्वांग लागू असेल, तेव्हा मूळ मूल्य अनुक्रमे असत्य किंवा
     सत्य असते; त्या प्रकरणांतच
     \olref[syn][val]{defn:pValue} नुसार $\pValue v(!A)[\LogKs]
     = \pAssign v(p) = \pValue {v'}(!A)[\LogCL]$ ही समानता
@@ -103,12 +103,12 @@ Halld\'en यांचे \emph{निरर्थकतेचे तर्क�
     \begin{enumerate}
       \item $\pValue v(\lnot!B)[\LogKs] = \False$ असे समजा.
       $\tf{\lnot}[\LogKs]$ च्या व्याख्येनुसार
-      $\pValue v(!B)[\LogKs]  = \True$. विगमन गृहितकातील
+      $\pValue v(!B)[\LogKs]  = \True$. विगमन गृहीतकातील
       प्रकरण~(b) नुसार $\pValue {v'}(!B)[\LogCL]  = \True$;
       म्हणून $\pValue {v'}(\lnot !B)[\LogCL] = \False$.
       \item $\pValue v(\lnot!B)[\LogKs] = \True$ असे समजा.
       $\tf{\lnot}[\LogKs]$ च्या व्याख्येनुसार
-      $\pValue v(!B)[\LogKs]  = \False$. विगमन गृहितकातील
+      $\pValue v(!B)[\LogKs]  = \False$. विगमन गृहीतकातील
       प्रकरण~(a) नुसार $\pValue {v'}(!B)[\LogCL]  = \False$;
       म्हणून $\pValue {v'}(\lnot !B)[\LogCL] = \True$.
     \end{enumerate}
@@ -118,14 +118,14 @@ Halld\'en यांचे \emph{निरर्थकतेचे तर्क�
       \item $\pValue v(!B \land !C)[\LogKs] = \False$ असे समजा.
       $\tf{\land}[\LogKs]$ च्या व्याख्येनुसार
       $\pValue v(!B)[\LogKs]  = \False$ किंवा
-      $\pValue v(!C)[\LogKs]  = \False$. विगमन गृहितकातील
+      $\pValue v(!C)[\LogKs]  = \False$. विगमन गृहीतकातील
       प्रकरण~(a) नुसार $\pValue {v'}(!B)[\LogCL]  = \False$
       किंवा $\pValue {v'}(!C)[\LogCL]  = \False$;
       म्हणून $\pValue {v'}(!B \land !C)[\LogCL] = \False$.
       \item $\pValue v(!B \land !C)[\LogKs] = \True$ असे समजा.
       $\tf{\land}[\LogKs]$ च्या व्याख्येनुसार
       $\pValue v(!B)[\LogKs]  = \True$ आणि
-      $\pValue v(!C)[\LogKs]  = \True$. विगमन गृहितकातील
+      $\pValue v(!C)[\LogKs]  = \True$. विगमन गृहीतकातील
       प्रकरण~(b) नुसार $\pValue {v'}(!B)[\LogCL]  = \True$
       आणि $\pValue {v'}(!C)[\LogCL]  = \True$;
       म्हणून $\pValue {v'}(!B \land !C)[\LogCL] = \True$.
@@ -133,7 +133,7 @@ Halld\'en यांचे \emph{निरर्थकतेचे तर्क�
   \end{enumerate}
 
   उरलेली दोन प्रकरणे याच प्रकारची आहेत आणि सरावासाठी
-  सोडली आहेत. दुसरा मार्ग असा: वरील पुराव्याने फक्त $\lnot$
+  सोडली आहेत. दुसरा मार्ग असा: वरील सिद्धतेने फक्त $\lnot$
   आणि~$\land$ असलेल्या सर्व !!{formula}s साठी निष्कर्ष
   सिद्ध केला आहे. आता $\LogKs$ आणि $\LogCL$ या दोन्हींमध्ये
   कोणत्याही $\pAssign v$ साठी $\pValue v(!B \lor
@@ -143,7 +143,7 @@ Halld\'en यांचे \emph{निरर्थकतेचे तर्क�
 \end{proof}
 
 \begin{prob}
-  \olref[mvl][thr][mul]{prop:LP-taut-CL} चा पुरावा पूर्ण
+  \olref[mvl][thr][mul]{prop:LP-taut-CL} ची सिद्धता पूर्ण
   करा; म्हणजे $!A \ident (!B \lor !C)$ आणि
   $!A \ident (!B \lif !C)$ या प्रकरणांसाठी (a) व~(b)
   सिद्ध करा.
@@ -183,7 +183,7 @@ $\LogLuk[3]$ मध्ये $\Undef$ हे मूल्यही निर्�
 मॅट्रिक्स मिळत नाही; त्यासाठी सशर्त विधानाचे सत्यता-फलनही बदलते.
 
 \begin{defn}
-  \emph{त्रिमूल्य R-Mingle}~$\LogRM[3]$ चा असत्यता-स्थिरासह
+  \emph{त्रिमूल्य R-Mingle}~$\LogRM[3]$ चा असत्यता-स्थिरांकासह
   विस्तार पुढील मॅट्रिक्सने परिभाषित होतो:
   \begin{enumerate}
     \item $\lfalse$, $\lnot$, $\land$, $\lor$, $\lif$ असलेली मानक विधानीय भाषा $\Lang L_0$.

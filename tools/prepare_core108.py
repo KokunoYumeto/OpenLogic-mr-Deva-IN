@@ -1,4 +1,5 @@
 """Prepare the guarded reader through the completed tableaux chapter."""
+from reader_terms import read_edition_text
 
 import hashlib
 import json
@@ -11,7 +12,7 @@ from marathi_reader_source import read_source
 P = Path(__file__).resolve().parents[1]
 B = P / "build" / "core"
 ns = runpy.run_path(str(P / "tools" / "prepare_core94.py"))
-base = (B / "openlogic-mr-core.tex").read_text(encoding="utf-8")
+base = read_edition_text(B / "openlogic-mr-core.tex", encoding="utf-8")
 
 old_scope = (
     "संच, संबंध, फलने, संचांचे आकारमान, अंकगणितीकरण, अनंत संच, "
@@ -167,7 +168,7 @@ out = "\n".join(line.rstrip() for line in out.splitlines()) + "\n"
 
 manifest = [
     json.loads(line)
-    for line in (P / "provenance" / "SOURCE_MANIFEST.jsonl").read_text(encoding="utf-8").splitlines()
+    for line in read_edition_text(P / "provenance" / "SOURCE_MANIFEST.jsonl", encoding="utf-8").splitlines()
     if line.strip()
 ]
 inputs = []

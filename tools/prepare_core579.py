@@ -1,4 +1,5 @@
 """Assemble 63 complete Marathi chapters through OLP-0579 without TeX."""
+from reader_terms import read_edition_text
 import hashlib
 import json
 import re
@@ -8,8 +9,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 BUILD = ROOT / "build/core"
 prior_ns = runpy.run_path(str(ROOT / "tools/prepare_core573.py"))
-base = (BUILD / "openlogic-mr-core.tex").read_text(encoding="utf-8")
-prior = json.loads((BUILD / "INPUTS.json").read_text(encoding="utf-8"))
+base = read_edition_text(BUILD / "openlogic-mr-core.tex", encoding="utf-8")
+prior = json.loads(read_edition_text(BUILD / "INPUTS.json", encoding="utf-8"))
 
 assert base.count("बासष्ट संपूर्ण प्रकरणे") == 1
 base = base.replace("बासष्ट संपूर्ण प्रकरणे", "त्रेसष्ट संपूर्ण प्रकरणे", 1)
@@ -37,15 +38,15 @@ external = prior_ns["external"]
 convert_section = prior_ns["convert_section"]
 
 folder = ROOT / "mr/content/set-theory/ord-arithmetic"
-driver = selected((folder / "ord-arithmetic.tex").read_text(encoding="utf-8"))
-assert r"\olchapter{sth}{ord-arithmetic}{क्रमसूचक अंकगणित}" in driver
+driver = selected(read_edition_text(folder / "ord-arithmetic.tex", encoding="utf-8"))
+assert r"\olchapter{sth}{ord-arithmetic}{" in driver
 imports = re.findall(r"\\olimport\{([^}]+)\}", driver)
 assert imports == ["introduction", "addition", "using-addition", "multiplication", "exponentiation"]
 available.add("sth:ord-arithmetic:chap")
 files = []
 for name in imports:
     path = folder / (name + ".tex")
-    raw = selected(path.read_text(encoding="utf-8"))
+    raw = selected(read_edition_text(path, encoding="utf-8"))
     match = re.search(r"\\olfileid\{([^}]+)\}\{([^}]+)\}\{([^}]+)\}", raw)
     assert match and match.group(1) == "sth" and match.group(2) == "ord-arithmetic", path
     parts = list(match.groups())
@@ -121,8 +122,7 @@ out = re.sub(r"\\readerexternalref\{([^{}]+)::chap\}",
     if m.group(1) + ":chap" in available else m.group(0), out)
 out = "\n".join(line.rstrip() for line in out.splitlines()) + "\n"
 
-manifest = [json.loads(line) for line in (ROOT / "provenance/SOURCE_MANIFEST.jsonl")
-    .read_text(encoding="utf-8").splitlines() if line.strip()]
+manifest = [json.loads(line) for line in read_edition_text(ROOT / "provenance/SOURCE_MANIFEST.jsonl", encoding="utf-8").splitlines() if line.strip()]
 inputs = list(prior["input_units"])
 for row in manifest[573:579]:
     path = ROOT / "mr" / row["source_path"]

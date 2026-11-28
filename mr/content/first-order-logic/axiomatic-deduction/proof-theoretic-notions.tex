@@ -26,7 +26,7 @@
 
 \begin{defn}[!!^{derivability}]
 !!^a{formula}~$!A$ हे $\Gamma$ \emph{पासून !!{derivable}} असते, म्हणजे
-$\Gamma \Proves !A$, जर~$\Gamma$ पासून सुरू होऊन~$!A$ वर संपणारी
+$\Gamma \Proves !A$, जर~$\Gamma$ पासूनची, $!A$ वर संपणारी
 !!a{derivation} असेल.
 \end{defn}
 
@@ -75,12 +75,12 @@ $\Gamma \Proves !A$ आणि $\{!A\} \cup \Delta \Proves
   $\Gamma$ पासून~$!A$ ची !!a{derivation} असते, म्हणजे !!a{derivation}
   $!A_1$, \dots, $!A_k = !A$ अशी असते की प्रत्येक $!A_i$ हे स्वयंसिद्धक,
   $\Gamma$ चा !!a{element}, किंवा निगमन नियमाने योग्य ठरलेले असते. आता
-  पुढील अनुक्रम विचारात घ्या:
+  पुढील क्रमिका विचारात घ्या:
   \[
   !A_1, \dots, !A_k = !A, !B_1, \dots, !B_l = !B.
   \]
   ही $\Gamma \cup \Delta$ पासून~$!B$ ची योग्य !!{derivation} आहे, कारण
-  प्रत्येक $B_i = !A$ ला आता~$!A_k = !A$ ला समर्थित करणाऱ्या त्याच नियमाने
+  प्रत्येक $!B_i = !A$ ला आता~$!A_k = !A$ ला समर्थित करणाऱ्या त्याच नियमाने
   समर्थन मिळते.
 \end{proof}
 
@@ -123,15 +123,15 @@ $\Gamma \Proves !A$.
 
 \begin{proof}
   \begin{enumerate}
-    \item $\Gamma \Proves !A$ असेल, तर !!{formula}s चा सांत अनुक्रम
-      $!A_1$, \dots,~$!A_n$ असा असतो की $!A \ident !A_n$ आणि प्रत्येक
+    \item $\Gamma \Proves !A$ असेल, तर !!{formula}s ची सांत क्रमिका
+      $!A_1$, \dots,~$!A_n$ अशी असते की $!A \ident !A_n$ आणि प्रत्येक
       $!A_i$ हे एकतर तर्कशास्त्रीय स्वयंसिद्धक, $\Gamma$ चा !!a{element},
-      किंवा आधीच्या !!{formula}s पासून विध्यात्मक अनुमानाने निष्पन्न झालेले
+      किंवा आधीच्या !!{formula}s पासून निगमन नियमाने निष्पन्न झालेले
       असते. $\Gamma$ मध्ये असलेल्या त्या $!A_i$ चा संच~$\Gamma_0$ म्हणून
       घ्या. मग ही !!{derivation} त्याचप्रमाणे~$\Gamma_0$ पासूनची
       !!a{derivation} असते, आणि म्हणून $\Gamma_0 \Proves !A$.
     \item (1) मध्ये $!A
-      \ident \lfalse$ हे विशेष प्रकरण घेतल्यावर मिळणारे हे निषेधात्मक उलट
+      \ident \lfalse$ हे विशेष प्रकरण घेतल्यावर मिळणारे हे प्रतिपरिवर्तित
       विधान आहे.
 \end{enumerate}
 \end{proof}

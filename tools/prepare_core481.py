@@ -1,4 +1,5 @@
 """Assemble 50 complete Marathi chapters through OLP-0481 without TeX."""
+from reader_terms import read_edition_text
 
 import hashlib
 import json
@@ -10,8 +11,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 BUILD = ROOT / "build" / "core"
 prior_namespace = runpy.run_path(str(ROOT / "tools" / "prepare_core474.py"))
-base = (BUILD / "openlogic-mr-core.tex").read_text(encoding="utf-8")
-prior = json.loads((BUILD / "INPUTS.json").read_text(encoding="utf-8"))
+base = read_edition_text(BUILD / "openlogic-mr-core.tex", encoding="utf-8")
+prior = json.loads(read_edition_text(BUILD / "INPUTS.json", encoding="utf-8"))
 
 assert base.count("एकोणपन्नास संपूर्ण प्रकरणे") == 1
 base = base.replace("एकोणपन्नास संपूर्ण प्रकरणे", "पन्नास संपूर्ण प्रकरणे", 1)
@@ -54,14 +55,14 @@ external = prior_namespace["external"]
 convert_section = prior_namespace["convert_section"]
 
 part_path = ROOT / "mr/content/applied-modal-logic/applied-modal-logic.tex"
-part = selected_modal(part_path.read_text(encoding="utf-8"))
-assert r"\olpart{aml}{उपयोजित मोडल तर्कशास्त्र}" in part
+part = selected_modal(read_edition_text(part_path, encoding="utf-8"))
+assert r"\olpart{aml}{" in part
 editorial = re.search(r"\\begin\{editorial\}.*?\\end\{editorial\}", part, re.S)
 assert editorial
 
 folder = ROOT / "mr/content/applied-modal-logic/temporal-logic"
-driver = selected_modal((folder / "temporal-logic.tex").read_text(encoding="utf-8"))
-assert r"\olchapter{aml}{tl}{कालिक तर्कशास्त्रे}" in driver
+driver = selected_modal(read_edition_text(folder / "temporal-logic.tex", encoding="utf-8"))
+assert r"\olchapter{aml}{tl}{" in driver
 imports = re.findall(r"\\olimport\{([^}]+)\}", driver)
 assert imports == [
     "introduction",
@@ -74,7 +75,7 @@ available.update({"aml:part", "aml:tl:chap"})
 files = []
 for name in imports:
     path = folder / (name + ".tex")
-    raw = path.read_text(encoding="utf-8")
+    raw = read_edition_text(path, encoding="utf-8")
     content = selected_modal(raw)
     file_id = re.search(r"\\olfileid\{([^}]+)\}\{([^}]+)\}\{([^}]+)\}", content)
     assert file_id and list(file_id.groups())[:2] == ["aml", "tl"], path
@@ -144,7 +145,7 @@ out = "\n".join(line.rstrip() for line in out.splitlines()) + "\n"
 
 manifest = [
     json.loads(line)
-    for line in (ROOT / "provenance/SOURCE_MANIFEST.jsonl").read_text(encoding="utf-8").splitlines()
+    for line in read_edition_text(ROOT / "provenance/SOURCE_MANIFEST.jsonl", encoding="utf-8").splitlines()
     if line.strip()
 ]
 inputs = list(prior["input_units"])

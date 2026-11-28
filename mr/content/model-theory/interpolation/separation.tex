@@ -49,14 +49,14 @@ $\Gamma$, $\Delta$ आणि~$!C$ यांच्या प्रतिमान
 \begin{lem}\ollabel{lem:sep1}
 समजा $\Lang{L}_0$ या भाषेत $\Gamma$ आणि~$\Delta$ या \emph{दोन्हींमध्ये}
 आढळणारे प्रत्येक !!{constant}, !!{function} आणि !!{predicate} ($\doteq$
-खेरीज) येते; आणि प्रत्येक $n \ge 0$ साठी अनंत नवीन !!{constant}s
+खेरीज) येते; आणि $n \ge 0$ अशा निर्देशांकांनी दिलेले अनंत नवीन !!{constant}s
 $\Obj c_n$ जोडून $\Lang{L}'_0$ मिळवली आहे. मग $\Gamma$ आणि~$\Delta$ हे
 $\Lang{L}_0$ मध्ये अविलगनीय असतील, तर ते $\Lang{L}'_0$ मध्येही अविलगनीय
 असतात.
 \end{lem}
 
 \begin{proof}
-विरोधाभास पद्धतीने सिद्ध करू: विरुद्धार्थी असे समजा की $\Gamma$ आणि
+व्याघाताच्या साहाय्याने सिद्ध करू: विरुद्ध असे समजा की $\Gamma$ आणि
 $\Delta$ हे $\Lang{L}'_0$ मध्ये विलगनीय आहेत. मग एखाद्या $!C \in
 \Lang{L}_0$ साठी $\Gamma \Entails \Subst{!C}{c}{x}$ आणि $\Delta
 \Entails \lnot \Subst{!C}{c}{x}$ असते (येथे $c$ हे नवीन !!{constant}
@@ -64,15 +64,15 @@ $\Delta$ हे $\Lang{L}'_0$ मध्ये विलगनीय आहेत
 आहे). संहततेनुसार, $\Gamma$ चा \emph{सांत} उपसंच~$\Gamma_0$ आणि
 $\Delta$ चा सांत उपसंच~$\Delta_0$ असे आहेत की $\Gamma_0 \Entails
 \Subst{!C}{c}{x}$ आणि $\Delta_0 \Entails \lnot \Subst{!C}{c}{x}$.
-$\Gamma_0$ मधील सर्व !!{formula}s चा संयोग~$!G$ आणि $\Delta_0$ मधील सर्व
-!!{formula}s चा संयोग~$!H$ असू द्या. मग
+$\Gamma_0$ मधील सर्व !!{formula}s चा संधियोग~$!G$ आणि $\Delta_0$ मधील सर्व
+!!{formula}s चा संधियोग~$!H$ असू द्या. मग
 \begin{align*}
   !G & \Entails \Subst{!C}{c}{x}, & !H  \Entails \lnot \Subst{!C}{c}{x}.
 \end{align*}
-पहिल्या विधानावर सामान्यीकरण लावल्यास $!G \Entails \lforall[x][!C]$
+पहिल्या विधानावर व्यापकीकरण लावल्यास $!G \Entails \lforall[x][!C]$
 मिळते; आणि दुसऱ्यावर प्रतिपरिवर्तन लावल्यास $\Subst{!C}{c}{x}
 \Entails \lnot !H$ मिळते, म्हणून $\lforall[x][!C] \Entails \lnot !H$.
-%READERNOTE{OLFOL-041 — गोठवलेल्या इंग्रजीतील या निष्पन्नतेच्या उजव्या बाजूस आधी परिभाषित केलेल्या H ऐवजी असंबद्ध ग्रीक डेल्टा छापले आहे. पुढील वाक्यातील प्रतिपरिवर्तनासाठी आणि संपूर्ण युक्तिवादासाठी येथे H चाच निषेध आवश्यक आहे; मराठी सूत्रात H पुनःस्थापित केला आहे.}
+%READERNOTE{OLFOL-041:}
 पुन्हा प्रतिपरिवर्तन केल्यास $!H \Entails \lnot \lforall[x][!C]$
 मिळते. एकस्वनिकतेनुसार,
 \begin{align*}
@@ -91,9 +91,9 @@ $\Gamma_0$ मधील सर्व !!{formula}s चा संयोग~$!G$ �
 \end{lem}
 
 \begin{proof}
-विरोधाभासासाठी असे समजा की $!C$ हे $\Gamma \cup \{ \lexists[x][!S],
+व्याघातासाठी असे समजा की $!C$ हे $\Gamma \cup \{ \lexists[x][!S],
 \Subst{!S}{c}{x}\}$ आणि~$\Delta$ यांना विलग करते, पण त्याच वेळी
-$\Gamma \cup \{\lexists[x]{!S} \}$ आणि~$\Delta$ हे अविलगनीय आहेत. दोन
+$\Gamma \cup \{\lexists[x][!S] \}$ आणि~$\Delta$ हे अविलगनीय आहेत. दोन
 प्रकरणे वेगळी करू:
 \begin{enumerate}
 \item $!C$ मध्ये $c$ आढळत नाही: या प्रकरणात $\Gamma \cup
@@ -107,13 +107,13 @@ $\Gamma \cup \{\lexists[x]{!S} \}$ आणि~$\Delta$ हे अविलगन�
   \[
   \Gamma \cup \{ \lexists[x][!S], \Subst{!S}{c}{x}\} \Entails \Subst{!C}{c}{x},
   \]
-  असे असते. यावरून निगमन प्रमेय आणि सामान्यीकरण यांच्या साहाय्याने
+  असे असते. यावरून निगमन प्रमेय आणि व्यापकीकरण यांच्या साहाय्याने
   $\Gamma, \lexists[x][!S] \Entails \lforall[x][(!S \lif !C)]$ आणि
   अखेरीस $\Gamma \cup \{ \lexists[x][!S] \} \Entails
   \lexists[x][!C]$ मिळते. दुसरीकडे, $\Delta \Entails \lnot
-  \Subst{!C}{c}{x}$; म्हणून सामान्यीकरणाने $\Delta \Entails \lnot
+  \Subst{!C}{c}{x}$; म्हणून व्यापकीकरणाने $\Delta \Entails \lnot
   \lexists[x][!C]$. त्यामुळे $\Gamma \cup \{\lexists[x][!S] \}$
-  आणि~$\Delta$ हे विलगनीय ठरतात, आणि हा विरोधाभास आहे.
+  आणि~$\Delta$ हे विलगनीय ठरतात, आणि हा व्याघात आहे.
 \end{enumerate}
 \end{proof}
 

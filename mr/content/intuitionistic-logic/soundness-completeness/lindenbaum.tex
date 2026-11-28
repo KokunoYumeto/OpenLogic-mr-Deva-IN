@@ -1,7 +1,7 @@
 % part: intuitionistic-logic
 % chapter: soundness-completeness
 % section: lindenbaum
-%READERNOTE{SOL6-A200: शून्य ते एक ही विगमन-पायरी स्पष्ट केली. सांत proof support रिकामा असल्यास शून्य टप्पा घेतला; नवीन सूत्र न मिळवता स्थिर राहणारी शाखा जपली. आधीचे fairness argument बदलले नाही.}
+%READERNOTE{SOL6-A200:}
 
 \documentclass[../../../include/open-logic-section]{subfiles}
 
@@ -69,7 +69,7 @@ $\Gamma^* \Proves !A \lor \lnot !A$.
   !!{formula}s चे एक प्रगणन
   $!B_1 \lor !C_1$, $!B_2 \lor !C_2$, \dots,
   असू द्या. !!{formula}s च्या संचांची
-  वाढती श्रेणी~$\Gamma_n$ परिभाषित करू;
+  वाढती क्रमिका~$\Gamma_n$ परिभाषित करू;
   प्रत्येक $\Gamma_{n+1}$ हा $\Gamma_n$
   मध्ये जास्तीतजास्त एक नवे !!{formula} मिळवून
   परिभाषित केला जाईल.
@@ -126,7 +126,7 @@ $\Gamma^* \Proves !A \lor \lnot !A$.
   म्हणून $i(n)$ परिभाषित आहे असे
   समजा. सोयीसाठी $i = i(n)$ असे लिहू.
 
-  दाव्याचे व्यत्यस्त रूप सिद्ध करू.
+  दाव्याचे प्रतिपरिवर्तित रूप सिद्ध करू.
   $\Gamma_{n+1} \Proves !A$ असे समजा.
   रचनेनुसार $\Gamma_n \cup
   \{!B_i\} \Proves/ !A$ असेल, तर
@@ -149,7 +149,7 @@ $\Gamma^* \Proves !A \lor \lnot !A$.
 
   $\Gamma^* \Proves !A$ असेल, तर
   $\Gamma' \subseteq \Gamma^*$
-  असा काही परिमित उपसंच असेल की
+  असा काही सांत उपसंच असेल की
   $\Gamma' \Proves !A$.
   प्रत्येक $!D \in \Gamma'$ कोणत्या
   तरी~$i$ साठी $\Gamma_i$ मध्ये असले
@@ -159,7 +159,7 @@ $\Gamma^* \Proves !A \lor \lnot !A$.
   म्हणून $\Gamma' \subseteq \Gamma_n$.
   पण मग $\Gamma_n \Proves !A$,
   आणि वर सिद्ध केलेल्या
-  $\Gamma_n \Proves/ !A$ शी हा विरोधाभास.
+  $\Gamma_n \Proves/ !A$ शी हा व्याघात.
 
   शेवटी $\Gamma^*$ अभाज्य आहे,
   म्हणजे \olref{defn:prime} मधील
@@ -197,7 +197,7 @@ $\Gamma^* \Proves !A \lor \lnot !A$.
   $!B_j \notin \Gamma_n$ आणि
   $!C_j \notin \Gamma_n$.
   त्या निर्देशांकापेक्षा आधीचे निर्देशांक
-  परिमित संख्येने आहेत. हा विकल्पयोग
+  सांत संख्येने आहेत. हा विकल्पयोग
   निवडला जात नाही तोवर अटी पूर्ण करत
   राहतो; तोवर निवडलेला विकल्पयोग
   $!B_i \lor !C_i$ त्याच्या आधीचाच असतो.
@@ -226,7 +226,7 @@ $\Gamma^* \Proves !A \lor \lnot !A$.
 $\Gamma \Proves/ \bot$ असेल, तर
 अभिजात तर्कशास्त्रात $\Gamma$ सुसंगत
 असतो, म्हणजे~$\Gamma$ मधील सर्व सूत्रांना
-सत्य करणारे मूल्यांकन अस्तित्वात असते,
+सत्य करणारे सत्य-मूल्यांकन अस्तित्वात असते,
 हे दाखवा.
 \end{prob}
 

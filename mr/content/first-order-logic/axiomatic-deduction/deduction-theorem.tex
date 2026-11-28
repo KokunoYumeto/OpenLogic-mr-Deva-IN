@@ -68,7 +68,7 @@ $\in \Gamma \cup \{!A\}$ असते किंवा स्वयंसिद�
 असेल किंवा ते स्वयंसिद्धक असेल, तर $\Gamma \Proves !B$. तसेच
 \olref[prp]{ax:lif1} वरून $\Gamma \Proves !B \lif (!A \lif !B)$, आणि
 \olref{prop:mp} वरून $\Gamma \Proves !A \lif !B$. $!B \in \{ !A\}$
-असेल, तर $\Gamma \Proves !A \lif !B$, कारण शेवटचे !!{sentence}~$!A
+असेल, तर $\Gamma \Proves !A \lif !B$, कारण शेवटचे !!{formula}~$!A
 \lif !B$ हे $!A \lif !A$ सारखेच आहे आणि ते आपण
 \olref[pro]{ex:identity} मध्ये !!{derive}d केले आहे.
 
@@ -91,7 +91,7 @@ $!C \lif !B$ आणि $!C$ असतात; म्हणजे $\Gamma \cup \{!
 \Gamma \Proves (!A \lif (!C \lif !B)) \lif
 ((!A\lif !C)  \lif (!A \lif !B)),
 \]
-आणि \olref{prop:mp} चे दोन उपयोग केल्यावर आवश्यकतेनुसार
+आणि \olref{prop:mp} ची दोन उपयोजने केल्यावर आवश्यकतेनुसार
 $\Gamma \Proves !A \lif !B$ मिळते.
 \end{proof}
 
@@ -105,12 +105,12 @@ $\Gamma \Proves !A \lif !B$ मिळते.
 \begin{enumerate}
 \item $\Proves (!A \lif !B) \lif ((!B \lif !C)
   \lif (!A \lif !C))$; \ollabel{derivfacts:a}
-%READERNOTE{OLAXD-001: गोठवलेल्या इंग्रजी सूत्रात सर्वांत बाहेरचा उजवा कंस सुटला आहे. मराठी सूत्रात तो कंस जोडला असून गोठवलेले इंग्रजी बाइट्स बदललेले नाहीत.}
+%READERNOTE{OLAXD-001:}
 \item $\Gamma \cup \{ \lnot !A\}
   \Proves \lnot !B$ असेल, तर $\Gamma \cup \{ !B\} \Proves
   !A$ (प्रतिपरिवर्तन); \ollabel{derivfacts:b}
 \item  $\{ !A, \lnot!A\} \Proves
-    !B$ (Ex Falso Quodlibet, म्हणजे असत्यापासून काहीही; स्फोट); \ollabel{derivfacts:c}
+    !B$ (Ex Falso Quodlibet, म्हणजे असत्यापासून काहीही; स्फोटाचे तत्त्व); \ollabel{derivfacts:c}
 \item  $\{ \lnot\lnot!A\} \Proves
   !A$ (द्विनकरण विलोपन);\ollabel{derivfacts:d}
 \item $\Gamma \Proves \lnot\lnot!A$ असेल, तर $\Gamma \Proves

@@ -1,4 +1,5 @@
 """Assemble one full Marathi diagnostic reader from reviewed modular sources."""
+from reader_terms import read_edition_text
 import hashlib
 import json
 import re
@@ -11,11 +12,13 @@ from complete_wrapper_notes import preserve_notes
 from marathi_reader_source import read_source
 from complete_reader_notes import project_note, verify_reader_notes
 from reader_note_separation import separate_notes
+from reader_headings import project_source_headings
+from reader_labels import resolve_reader_references
 
 ROOT = Path(__file__).resolve().parents[1]
 BUILD = ROOT / "build/full"
 BUILD.mkdir(parents=True, exist_ok=True)
-edition = tomllib.loads((ROOT / "olp-edition.toml").read_text(encoding="utf-8"))
+edition = tomllib.loads(read_edition_text(ROOT / "olp-edition.toml", encoding="utf-8"))
 upstream_revision = edition["pins"]["olp"]["commit"]
 
 
@@ -25,10 +28,9 @@ with redirect_stdout(StringIO()):
     core_ns = runpy.run_path(str(ROOT / "tools/prepare_core642.py"))
     proof_ns = runpy.run_path(str(ROOT / "tools/prepare_proof713.py"))
 helpers = core_ns["helpers"]
-core = (ROOT / "build/core/openlogic-mr-core.tex").read_text(encoding="utf-8")
-proof = (ROOT / "build/proof/openlogic-mr-proof.tex").read_text(encoding="utf-8")
-manifest = [json.loads(line) for line in (ROOT / "provenance/SOURCE_MANIFEST.jsonl")
-            .read_text(encoding="utf-8").splitlines() if line.strip()]
+core = read_edition_text(ROOT / "build/core/openlogic-mr-core.tex", encoding="utf-8")
+proof = read_edition_text(ROOT / "build/proof/openlogic-mr-proof.tex", encoding="utf-8")
+manifest = [json.loads(line) for line in read_edition_text(ROOT / "provenance/SOURCE_MANIFEST.jsonl", encoding="utf-8").splitlines() if line.strip()]
 by_unit = {row["unit_id"]: row for row in manifest}
 assert len(by_unit) == 722
 
@@ -37,7 +39,7 @@ proof_preamble, split_proof, proof_body = proof.partition(r"\begin{document}")
 assert split and split_proof
 if r"\olmrsourcecitation{" in core_body:
     citation_file = ROOT / "courses/sets-logic-computation/config/slc-source-citations.tex"
-    citation_definitions = citation_file.read_text(encoding="utf-8")
+    citation_definitions = read_edition_text(citation_file, encoding="utf-8")
     core_preamble += "\n" + citation_definitions + "\n"
 
 proof_body, proof_end, proof_tail = proof_body.rpartition(r"\end{document}")
@@ -46,10 +48,13 @@ core_body, core_end, core_tail = core_body.rpartition(r"\end{document}")
 assert core_end and not core_tail.strip()
 
 extra_preamble = [
+    # Include the actual loaded package versions in the delivered TeX log.
+    r"\listfiles",
     r"\usepackage{longtable}",
     r"\usepackage{cleveref}",
     r"\usepackage{xurl}",
     r"\usepackage{adjustbox}",
+    r"\usepackage{float}",
     r"\newenvironment{maxwidth}{\begin{center}\begin{adjustbox}{max width=\textwidth}}"
     r"{\end{adjustbox}\end{center}}",
     r"\tikzset{initial text=सुरुवात}",
@@ -86,7 +91,7 @@ for command in extra_preamble:
         core_preamble += command + "\n"
 core_preamble = re.sub(
     r"\\hypersetup\{pdftitle=\{[^\n]*?\},pdfauthor=\{[^\n]*?\}\}",
-    lambda _: r"\hypersetup{pdftitle={मुक्त तर्कशास्त्र: संपूर्ण मराठी आवृत्ती},pdfauthor={Open Logic Project; OpenAI Codex: GPT-5.6 Sol, GPT-6 Sol; corrections GPT-6.1 Sol and GPT-6 Astra; Ultra effort}}",
+    lambda _: r"\hypersetup{pdftitle={मुक्त तर्कशास्त्र: संपूर्ण मराठी आवृत्ती},pdfauthor={Open Logic Project; Marathi V2 revision: GPT-6 Astra Pro; effort setting unavailable}}",
     core_preamble,
     count=1,
 )
@@ -100,12 +105,14 @@ titlepage = r"""\begin{titlepage}
 मूळ इंग्रजी मजकूर: Open Logic Project.\par
 सर्व 722 स्रोत-एककांचे भाषांतर केले आहे. मुख्य अध्यायांबरोबर
 पर्यायी आणि मूळ मार्गाबाहेरील विभाग पुढील पूरक भागात दिले आहेत.\par
-यंत्रानुवाद, दुरुस्ती आणि तपासणी: OpenAI Codex —
+प्राप्त आवृत्तीचे यंत्रानुवाद, दुरुस्ती आणि तपासणी: OpenAI Codex —
 GPT-5.6 Sol आणि GPT-6 Sol, दोन्ही Ultra effort.\par
 दुरुस्ती-पुनरावलोकन: GPT-6.1 Sol; मूळ मजकुराशी जुळवून केलेल्या
 दुरुस्त्या: GPT-6 Astra. दोन्हींसाठी Ultra तर्कप्रयत्न.\par
 या यंत्रानुवादाचे स्वतंत्र मानवी भाषिक पुनरावलोकन झालेले नाही.
-काही तांत्रिक संज्ञांचे पर्याय अद्याप खुले आहेत.\par
+V2 पुनरावलोकन: GPT-6 Astra Pro; या रनमध्ये तर्कप्रयत्नाचे
+स्तर-संयोजन उपलब्ध नाही. संज्ञावलीचे निर्णय आणि दुरुस्त्यांच्या
+नोंदी पुनरावलोकन-संग्रहात दिल्या आहेत.\par
 मूळ मजकूर आणि हे रूपांतर: Creative Commons Attribution 4.0.
 मूळ घटकांचे स्वतंत्र परवाने लागू राहतात.\par
 \href{https://github.com/OpenLogicProject/OpenLogic/tree/OPENLOGICREVISION}{मूळ इंग्रजी ग्रंथ}\par
@@ -126,7 +133,7 @@ about = read_source(ROOT / "mr/content/open-logic-about.tex")
 assert about.count(r"\chapter*") == 1
 core_body = core_body.replace(r"\tableofcontents", about + "\n" + r"\tableofcontents", 1)
 
-complete_part = (ROOT / "mr/content/sets-functions-relations/sets-functions-relations-complete.tex").read_text(encoding="utf-8")
+complete_part = read_edition_text(ROOT / "mr/content/sets-functions-relations/sets-functions-relations-complete.tex", encoding="utf-8")
 part_note = re.search(r"\\begin\{editorial\}.*?\\end\{editorial\}", complete_part, re.S)
 assert part_note
 first_chapter = r"\chapter{संच}"
@@ -137,7 +144,7 @@ core_body = core_body.replace(
     1,
 )
 
-proof_part_driver = (ROOT / "mr/content/proof-theory/proof-theory.tex").read_text(encoding="utf-8")
+proof_part_driver = read_edition_text(ROOT / "mr/content/proof-theory/proof-theory.tex", encoding="utf-8")
 proof_note = re.search(r"\\begin\{editorial\}.*?\\end\{editorial\}", proof_part_driver, re.S)
 assert proof_note
 proof_part = (r"\part{सिद्धता उपपत्ती}\label{pt:part}" + "\n"
@@ -258,7 +265,7 @@ fragment_units = ["OLP-0660", "OLP-0705", "OLP-0708", "OLP-0709", "OLP-0710"]
 for unit in fragment_units:
     path = ROOT / "mr" / by_unit[unit]["source_path"]
     if unit == "OLP-0660":
-        fragment = proof_ns["expand_tokens"](path.read_text(encoding="utf-8"))
+        fragment = proof_ns["expand_tokens"](read_edition_text(path, encoding="utf-8"))
         fragment = fragment.replace(
             r"\olref[seq][inv]{prop:G3c-cont-adm}",
             r"\ref{pt:seq:inv:prop:G3c-cont-adm}",
@@ -268,9 +275,14 @@ for unit in fragment_units:
     else:
         stem = path.stem
         fragment = proof_ns["table_content"](path, "pt:seq:supp")
-        supplement.append(r"\section{पूरक " + stem + " नियमसारणी}" + "\n" + fragment)
+        # A stand-alone recovered rule table must follow its own heading.
+        # Nonfloating placement also keeps an immediately following source
+        # footnote on the table's page, rather than several sections later.
+        assert fragment.count(r"\begin{table}") == 1, unit
+        fragment = fragment.replace(r"\begin{table}", r"\begin{table}[H]", 1)
+        supplement.append(r"\clearpage\section{पूरक " + stem + " नियमसारणी}" + "\n" + fragment + "\n" + r"\clearpage")
 
-raw_root = (ROOT / "mr/content/content.tex").read_text(encoding="utf-8")
+raw_root = read_edition_text(ROOT / "mr/content/content.tex", encoding="utf-8")
 root_note = re.search(r"\\begin\{editorial\}.*?\\end\{editorial\}", raw_root, re.S)
 assert root_note
 supplement.append(r"\section{मूळ संपूर्ण-सामग्री चालकाची संपादकीय नोंद}")
@@ -290,15 +302,14 @@ def project(old, new, expected):
     out = out.replace(old, new)
 
 
-# SOL6-A132 now fixes OLINC-126 in the aligned source itself. Require its
-# exact reviewed display instead of applying the obsolete reader projection.
-factorial_source = r"""\begin{align*}
-  B &\ident \lambd[m][\fn{IsZero}\,m\,\num{1}
-       (\fn{Mult}\,m\,(\fn{Fac}(\fn{Pred}\,m)))]\\
-  \fn{Fac} &\ident \lambd[n][\fn{IsZero}\,n\,\num{1}
-       (\fn{Mult}\,n\,(B(\fn{Pred}\,n)))]
-\end{align*}"""
-assert out.count(factorial_source) == 1
+# The V2 source review retracts OLINC-126 under the supplied class-c verdict:
+# lambd emits no closing delimiter, so an optional-argument boundary before
+# an alignment break does not terminate the mathematical lambda scope.
+# Preserve the exact current source display, never the old helper equations.
+factorial_unit = ROOT / "mr/content/lambda-calculus/lambda-definability/fixpoints.tex"
+factorial_source = re.search(r"\\begin\{align\*\}.*?\\end\{align\*\}", factorial_unit.read_text(encoding="utf-8"), re.S).group(0)
+compact = lambda value: re.sub(r"\s+", "", value)
+assert compact(out).count(compact(factorial_source)) == 1
 assert factorial_source.count(r"\fn{Fac}") == 2
 # An unnumbered bibliography must not inherit the preceding section's marks.
 project(r"\chapter*{संदर्भ}" + "\n\n" + r"\addcontentsline{toc}{chapter}{संदर्भ}",
@@ -341,6 +352,11 @@ project("    विगमन गृहीतकाने\n    $\\Gamma_1 \\Seque
         "    \\begingroup\\sloppy\n    विगमन गृहीतकाने\n    $\\Gamma_1 \\Sequent", 1)
 project("    घेता येते. पहिल्या प्रसंगात:\n    \\[",
         "    घेता येते. पहिल्या प्रसंगात:\\par\\endgroup\n    \\[", 1)
+# The strengthened finite-axiomatizability argument contains one long inline
+# formula (the explanatory Marathi predicate is unbreakable inside math text).
+# Give that unchanged formula its own display; no words or symbols are removed.
+separation_absolute = r"\Th{T} \Proves \forall X(X\text{ संक्रमक व उपसंच-समावेशक आहे} \lif \sigma^X)"
+project('$'+separation_absolute+'$', r'\['+separation_absolute+r'\]', 1)
 out, wrapper_note_qa = preserve_notes(ROOT, by_unit, out, helpers["selected"],
                                      helpers["replace_tokens"], core_ns["prior"]["reader_symbol_projections"])
 out, reader_note_qa, historical_appendix = separate_notes(ROOT, by_unit, out)
@@ -365,6 +381,10 @@ for old_key, actual_key, expected in (
     if actual_key not in labels or out.count(old_ref) != expected:
         raise ValueError(f"Check the axiomatic-deduction reference {old_key}")
     out = out.replace(old_ref, r"\ref{" + actual_key + "}")
+out, heading_qa = project_source_headings(ROOT, by_unit, out)
+out, forward_reference_qa = resolve_reader_references(out)
+(BUILD / "FORWARD_REFERENCE_QA.json").write_text(json.dumps(forward_reference_qa, ensure_ascii=False, indent=2)+"\n", encoding="utf-8")
+(BUILD / "HEADING_SOURCE_QA.json").write_text(json.dumps(heading_qa, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 # The upstream style gives !A a special mathcode. The standalone reader uses
 # Latin formula metavariables instead, so project that source shorthand here.
 out = re.sub(r"(\\[A-Za-z]+)!([A-Z])", r"\1 \2", out)
@@ -384,13 +404,13 @@ tex.write_text(out, encoding="utf-8", newline="\n")
     "reader_sha256": hashlib.sha256(out.encode("utf-8")).hexdigest(),
     "factorial": {
         "issue_id": "OLINC-126", "unit_id": "OLP-0379", "occurrences": 1,
-        "source_correction_id": "SOL6-A132",
-        "aligned_source_correction_applied": True,
+        "source_review": "V2 OLP-0379; OLINC-126 retracted under class-c",
+        "historical_helper_equations_retired": True,
         "reader_projection_applied": False,
         "display_sha256": hashlib.sha256(factorial_source.encode("utf-8")).hexdigest(),
         "current_target_sha256": hashlib.sha256((ROOT / "mr/content/lambda-calculus/lambda-definability/fixpoints.tex").read_bytes()).hexdigest(),
         "recursive_fac_retained": True,
-        "reason_mr": "SOL6-A132 ने aligned target मध्येच IsZero च्या दोन्ही शाखांची बाह्य लॅम्डा व्याप्ती दुरुस्त केली. दोन छोट्या helper equations मधील स्वसंदर्भ जपला. जुन्या reader-only projection ऐवजी या नेमक्या दुरुस्त source display ची पडताळणी केली.",
+        "reason_mr": "V2 पुनर्तपासणीत OLINC-126 ही सूचना चुकीची ठरली: मूळ lambd मॅक्रो बंद सीमाचिन्ह छापत नाही. म्हणून पुढील ओळीतील शाखा बाह्य लॅम्डाच्या व्याप्तीतच राहते. पुनर्स्थापित स्रोत-प्रदर्शन जसे आहे तसे जपले आणि त्याची पडताळणी केली.",
     },
     "bibliography": {"heading_mr": "संदर्भ", "running_marks_reset": True},
 }, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
@@ -399,8 +419,8 @@ wrapper_note_qa["reader_sha256"] = hashlib.sha256(out.encode("utf-8")).hexdigest
 reader_note_qa["reader_sha256"] = hashlib.sha256(out.encode("utf-8")).hexdigest()
 verify_reader_notes(ROOT, by_unit, out, reader_note_qa)
 (BUILD / "READER_NOTE_QA.json").write_text(json.dumps(reader_note_qa, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-core_inputs = json.loads((ROOT / "build/core/INPUTS.json").read_text(encoding="utf-8"))
-proof_inputs = json.loads((ROOT / "build/proof/INPUTS.json").read_text(encoding="utf-8"))
+core_inputs = json.loads(read_edition_text(ROOT / "build/core/INPUTS.json", encoding="utf-8"))
+proof_inputs = json.loads(read_edition_text(ROOT / "build/proof/INPUTS.json", encoding="utf-8"))
 manifest_by_target = {"mr/" + row["source_path"]: row["unit_id"] for row in manifest}
 core_ids = {row["unit_id"] for row in core_inputs["input_units"]}
 proof_ids = {manifest_by_target[path] for path in proof_inputs["paths"] if path in manifest_by_target}
@@ -418,7 +438,8 @@ input_units = []
 for row in manifest:
     uid, source_path = row["unit_id"], row["source_path"]
     current = current_units[uid]
-    source_name, target_name = "upstream/" + source_path, "mr/" + source_path
+    source_name = str(Path(edition["paths"]["source_content"]) / source_path.removeprefix("content/"))
+    target_name = "mr/" + source_path
     source_hash = hashlib.sha256((ROOT / source_name).read_bytes()).hexdigest()
     target_hash = hashlib.sha256((ROOT / target_name).read_bytes()).hexdigest()
     if (current["path"], current["src_sha256"], current["tr_sha256"]) != (source_path, source_hash, target_hash):

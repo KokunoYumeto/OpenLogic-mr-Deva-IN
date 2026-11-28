@@ -1,7 +1,7 @@
 % Part: normal-modal-logic
 % Chapter: completeness
 % Section: complete-consistent-sets
-%READERNOTE{SOL6-A163: Complete consistent sets मधील disjunction आणि joint scope. Disjunction membership च्या iff proof मध्ये मूळाने फक्त forward direction दिली होती. दोन्ही classical introduction tautologies व deductive closure ने reverse direction जोडली. Biconditional च्या reverse proof मधील दोन्ही नसतील या Marathi wording मुळे not-both आणि both-not यांची गल्लत होत होती; दोन्ही statements एकत्र true असण्याच्या प्रत्येक शक्यतेचा निषेध स्पष्ट केला. आधीचे negation आणि biconditional-antecedent repairs जपले.}
+%READERNOTE{SOL6-A163:}
 
 \documentclass[../../../include/open-logic-section]{subfiles}
 
@@ -23,7 +23,7 @@ $\Sigma$ पासून~$!A_1 \lif (!A_2 \lif \cdots (!A_n \lif
 जग विशिष्ट प्रकारचा $\Sigma$-सुसंगत संच
 असेल. तो केवळ $\Sigma$-सुसंगत नसून
 महत्तम अर्थाने तसा असेल: प्रत्येक मोडल
-!!{formula} चे सत्यत्व तो ठरवेल.
+!!{formula} चे सत्यतामूल्य तो ठरवेल.
 प्रत्येक $!A$ साठी $!A
 \in \Gamma$ किंवा $\lnot !A \in \Gamma$:
 
@@ -36,13 +36,13 @@ $\Sigma$ पासून~$!A_1 \lif (!A_2 \lif \cdots (!A_n \lif
 \end{defn}
 
 संपूर्ण $\Sigma$-सुसंगत संच~$\Gamma$ चे अनेक
-उपयुक्त गुणधर्म आहेत. प्रथम, ते निगामीदृष्ट्या
+उपयुक्त गुणधर्म आहेत. प्रथम, ते निगमनतः
 बंद असतात: $\Gamma
 \Proves[\Sigma] !A$ असेल, तर $!A \in \Gamma$.
 विशेषतः, !!a{formula}~$!A \in \Sigma$ चा प्रत्येक
 दृष्टांतही $\in
 \Gamma$ असतो. शिवाय $\Gamma$ मधील सदस्यत्व
-विधानीय संयोगकांच्या सत्यत्व-अटींशी जुळते.
+विधानीय संयोजकांच्या सत्यतेच्या अटींशी जुळते.
 आपण ``कॅनॉनिकल प्रतिमान'' परिभाषित करू तेव्हा
 हे महत्त्वाचे ठरेल.
 
@@ -52,7 +52,7 @@ $\Sigma$ पासून~$!A_1 \lif (!A_2 \lif \cdots (!A_n \lif
   \begin{enumerate}
   \item \ollabel{prop:ccs-closed}%
     $\Gamma$ हा~$\Sigma$ च्या सापेक्ष
-    निगामीदृष्ट्या बंद आहे.
+    निगमनतः बंद आहे.
   \item \ollabel{prop:ccs-sigma}%
     $\Sigma \subseteq \Gamma$.
   \tagitem{prvFalse}{\ollabel{prop:ccs-lfalse}%
@@ -91,7 +91,7 @@ $\Sigma$ पासून~$!A_1 \lif (!A_2 \lif \cdots (!A_n \lif
 
   \item $!A \in \Sigma$ असेल, तर
     $\Gamma \Proves[\Sigma] !A$; आणि
-    निगामी बंदतेवरून, म्हणजे
+    निगमनतः बंद असल्यामुळे, म्हणजे
     \olref{prop:ccs-closed} वरून, $!A
     \in \Gamma$.
 
@@ -101,7 +101,7 @@ $\Sigma$ पासून~$!A_1 \lif (!A_2 \lif \cdots (!A_n \lif
     ठरेल.}{}
 
   \tagitem{prvTrue}{$\Gamma \Proves[\Sigma] \ltrue$;
-    म्हणून निगामी बंदतेवरून, म्हणजे
+    म्हणून निगमनतः बंद असल्यामुळे, म्हणजे
     \olref{prop:ccs-closed} वरून,
     $\ltrue \in \Gamma$.}{}
 
@@ -113,15 +113,14 @@ $\Sigma$ पासून~$!A_1 \lif (!A_2 \lif \cdots (!A_n \lif
 
   \tagitem{prvAnd}{\iftag{probAnd}{सराव.}{$!A \land !B \in
       \Gamma$ असे समजा. $(!A \land !B) \lif !A$
-      हा सर्वतः-सत्य दृष्टांत असल्याने,
-      निगामी बंदतेवरून, म्हणजे
+      हा सर्वतः सत्य दृष्टांत असल्याने,
+      निगमनतः बंद असल्यामुळे, म्हणजे
       \olref{prop:ccs-closed} वरून, $!A \in \Gamma$.
       $!B \in \Gamma$ साठीही तसेच. उलट
       $!A \in \Gamma$ आणि $!B \in
-      \Gamma$ दोन्ही असतील, तर निगामी
-      बंदतेवरून $(!A \land !B) \in
+      \Gamma$ दोन्ही असतील, तर निगमनतः बंद असल्यामुळे $(!A \land !B) \in
       \Gamma$; कारण $!A \lif (!B \lif (!A \land !B))$
-      हा सर्वतः-सत्य दृष्टांत आहे.}}{}
+      हा सर्वतः सत्य दृष्टांत आहे.}}{}
 
   \tagitem{prvOr}{\iftag{probOr}{सराव.}{$!A \lor !B \in
       \Gamma$, पण $!A \notin \Gamma$ आणि
@@ -131,27 +130,26 @@ $\Sigma$ पासून~$!A_1 \lif (!A_2 \lif \cdots (!A_n \lif
       $\lnot !B \in \Gamma$. मग
       $\lnot(!A \lor !B) \in \Gamma$;
       कारण $\lnot !A \lif (\lnot !B \lif \lnot (!A \lor !B))$
-      हा सर्वतः-सत्य दृष्टांत आहे. त्यामुळे
+      हा सर्वतः सत्य दृष्टांत आहे. त्यामुळे
       $\Gamma$ हा $\Sigma$-विसंगत ठरेल,
       हा व्याघात आहे. उलट $!A \in \Gamma$ असेल,
-      तर $!A \lif (!A \lor !B)$ हा सर्वतः-सत्य दृष्टांत
-      आणि निगामी बंदता यांवरून $!A \lor !B \in \Gamma$.
+      तर $!A \lif (!A \lor !B)$ हा सर्वतः सत्य दृष्टांत
+      आणि संच निगमनतः बंद असल्यामुळे $!A \lor !B \in \Gamma$.
       तसेच $!B \in \Gamma$ असेल, तर
       $!B \lif (!A \lor !B)$ वापरून तोच निष्कर्ष मिळतो.}}{}
 
   \tagitem{prvIf}{\iftag{probIf}{सराव.}{$!A \lif !B \in
       \Gamma$ आणि $!A \in \Gamma$ असे समजा.
       मग $\Gamma \Proves[\Sigma] !B$;
-      त्यामुळे निगामी बंदतेवरून $!B \in \Gamma$.
+      त्यामुळे निगमनतः बंद असल्यामुळे $!B \in \Gamma$.
       उलट $!A
       \lif !B \notin \Gamma$ असेल, तर
       $\Gamma$ संपूर्ण $\Sigma$-सुसंगत
       असल्याने $\lnot (!A \lif !B) \in \Gamma$.
       $\lnot(!A \lif !B) \lif !A$ हा
-      सर्वतः-सत्य दृष्टांत असल्याने निगामी
-      बंदतेवरून $!A \in
+      सर्वतः सत्य दृष्टांत असल्याने निगमनतः बंद असल्यामुळे $!A \in
       \Gamma$. तसेच $\lnot(!A \lif !B) \lif
-      \lnot !B$ हा सर्वतः-सत्य दृष्टांत असल्याने
+      \lnot !B$ हा सर्वतः सत्य दृष्टांत असल्याने
       $\lnot !B \in
       \Gamma$. $\Gamma$ हा $\Sigma$-सुसंगत
       असल्यामुळे $!B \notin \Gamma$.}}{}
@@ -160,7 +158,7 @@ $\Sigma$ पासून~$!A_1 \lif (!A_2 \lif \cdots (!A_n \lif
       \Gamma$ असे समजा. $!A \in \Gamma$
       असेल, तर $!B \in \Gamma$; कारण $(!A
       \liff !B) \lif (!A \lif !B)$ हा
-      सर्वतः-सत्य दृष्टांत आहे. तसेच
+      सर्वतः सत्य दृष्टांत आहे. तसेच
       $!B \in \Gamma$ असेल, तर $!A \in \Gamma$.
       म्हणून $!A \in \Gamma$ आणि $!B \in \Gamma$
       दोन्ही असतील, किंवा $!A \in \Gamma$
@@ -171,7 +169,7 @@ $\Sigma$ पासून~$!A_1 \lif (!A_2 \lif \cdots (!A_n \lif
       $\Sigma$-सुसंगत असल्याने
       $\lnot (!A \liff !B) \in
       \Gamma$. $\lnot(!A \liff !B) \lif (!A \lif \lnot !B)$
-      हा सर्वतः-सत्य दृष्टांत असल्याने
+      हा सर्वतः सत्य दृष्टांत असल्याने
       $!A \in \Gamma$ असेल, तर
       $\lnot !B \in
       \Gamma$; आणि $\Gamma$ हा
@@ -181,7 +179,10 @@ $\Sigma$ पासून~$!A_1 \lif (!A_2 \lif \cdots (!A_n \lif
       म्हणून $!A \in \Gamma$ आणि $!B \in \Gamma$
       ही दोन्ही विधाने एकत्र खरी असण्याची शक्यता नाही;
       तसेच $!A \notin \Gamma$ आणि $!B \notin \Gamma$
-      ही दोन्ही विधाने एकत्र खरी असण्याचीही शक्यता नाही.}}{}
+      ही दोन्ही विधाने एकत्र खरी असण्याचीही शक्यता नाही: दोन्ही नकरणे
+      संचात असल्यास, त्यांवरून द्विसशर्त निष्पन्न करणारा सर्वतः सत्य
+      दृष्टांत आणि संचाची निगमनतः बंदता वापरल्याने तो द्विसशर्तही
+      संचात आला असता.}}{}
   \end{enumerate}
 \end{proof}
 

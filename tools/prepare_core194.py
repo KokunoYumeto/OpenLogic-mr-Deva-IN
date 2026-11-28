@@ -1,4 +1,5 @@
 """Prepare the twenty-chapter reader through OLP-0197 without launching TeX."""
+from reader_terms import read_edition_text
 
 import hashlib
 import json
@@ -12,8 +13,8 @@ from complete_reader_context_layout import project_complete_context_layout
 P = Path(__file__).resolve().parents[1]
 B = P / "build" / "core"
 ns = runpy.run_path(str(P / "tools" / "prepare_core108.py"))
-base = (B / "openlogic-mr-core.tex").read_text(encoding="utf-8")
-prior_inputs = json.loads((B / "INPUTS.json").read_text(encoding="utf-8"))
+base = read_edition_text(B / "openlogic-mr-core.tex", encoding="utf-8")
+prior_inputs = json.loads(read_edition_text(B / "INPUTS.json", encoding="utf-8"))
 
 old_scope = (
     "संच, संबंध, फलने, संचांचे आकारमान, अंकगणितीकरण, अनंत संच, "
@@ -423,13 +424,13 @@ file_texts = {}
 prefixes = {}
 for chapter in chapters:
     available.add(chapter["label"])
-    driver = selected((chapter["directory"] / chapter["driver"]).read_text(encoding="utf-8"))
+    driver = selected(read_edition_text(chapter["directory"] / chapter["driver"], encoding="utf-8"))
     imports = re.findall(r"\\olimport\{([^}]+)\}", driver)
     assert imports == chapter["imports"], (chapter["key"], imports)
     for name in imports:
         path = chapter["directory"] / f"{name}.tex"
         try:
-            text = selected(path.read_text(encoding="utf-8"))
+            text = selected(read_edition_text(path, encoding="utf-8"))
         except Exception as error:
             raise AssertionError(f"tag selection failed for {path}") from error
         file_id = re.search(r"\\olfileid\{([^}]+)\}\{([^}]+)\}\{([^}]+)\}", text)
@@ -464,7 +465,7 @@ chunks = []
 processed_prefixes = []
 for chapter in chapters:
     chunks.append(r"\chapter{" + chapter["title"] + r"}\label{" + chapter["label"] + "}")
-    driver = selected((chapter["directory"] / chapter["driver"]).read_text(encoding="utf-8"))
+    driver = selected(read_edition_text(chapter["directory"] / chapter["driver"], encoding="utf-8"))
     editorial = re.search(r"\\begin\{editorial\}.*?\\end\{editorial\}", driver, re.S)
     if editorial:
         chunks.append(replace_reader_tokens(editorial.group()))
@@ -598,13 +599,10 @@ $\Gamma^* \Proves
 $t_{i-1}$, $t_{i+1}$, \dots,~$t_n$ यांच्यासाठी."""
 out = out.replace(old_predicate_congruence, new_predicate_congruence, 1)
 
-old_partial_iso_function = r"""\item प्रत्येक $n$-स्थानी फलन $f$ साठी: $a_1$, \dots, $a_n$
-    हे $p$ च्या प्रांतात असतील, तर $p(\Assign f M (a_1, \dots,a_n))
+old_partial_iso_function = r"""$p(\Assign f M (a_1, \dots,a_n))
     = \Assign f N (p(a_1), \dots, p(a_n))$."""
 assert out.count(old_partial_iso_function) == 1
-new_partial_iso_function = r"""\item प्रत्येक $n$-स्थानी फलन $f$ साठी: $a_1$, \dots, $a_n$
-    हे $p$ च्या प्रांतात असतील, तर
-    \begin{multline*}
+new_partial_iso_function = r"""\begin{multline*}
     p(\Assign f M (a_1, \dots,a_n))\\
     = \Assign f N (p(a_1), \dots, p(a_n)).
     \end{multline*}"""
@@ -613,7 +611,7 @@ out = "\n".join(line.rstrip() for line in out.splitlines()) + "\n"
 
 manifest = [
     json.loads(line)
-    for line in (P / "provenance/SOURCE_MANIFEST.jsonl").read_text(encoding="utf-8").splitlines()
+    for line in read_edition_text(P / "provenance/SOURCE_MANIFEST.jsonl", encoding="utf-8").splitlines()
     if line.strip()
 ]
 inputs = []

@@ -1,9 +1,10 @@
 """Prepare the cumulative sets-and-relations reader. Never launches TeX."""
+from reader_terms import read_edition_text
 import ast,re,json,hashlib
 from pathlib import Path
 from marathi_reader_source import read_source
 P=Path(__file__).resolve().parents[1];B=P/'build/foundations';B.mkdir(parents=True,exist_ok=True)
-recipe=ast.parse((P/'tools/prepare_sets.py').read_text(encoding='utf-8'))
+recipe=ast.parse(read_edition_text(P/'tools/prepare_sets.py', encoding='utf-8'))
 preamble=next(ast.literal_eval(n.value) for n in recipe.body if isinstance(n,ast.Assign) and any(isinstance(t,ast.Name) and t.id=='preamble' for t in n.targets))
 preamble=preamble.replace('मुक्त तर्कशास्त्र: संच','मुक्त तर्कशास्त्र: संच आणि संबंध').replace('{\\LARGE संच\\par}','{\\LARGE संच आणि संबंध\\par}').replace('संपूर्ण संच प्रकरण','दोन संपूर्ण प्रकरणे').replace('हे प्रकाशन संच प्रकरणापुरते आहे: मूळ 722 विभागांपैकी OLP-0004 ते OLP-0010.','हे प्रकाशन संच आणि संबंध या प्रकरणांचे आहे: मूळ 722 विभागांपैकी OLP-0004 ते OLP-0019, एकूण 16 विभाग. उर्वरित 706 विभागांचे काम अपूर्ण आहे.')
 extra=r'''\newenvironment{intro}{}{}
