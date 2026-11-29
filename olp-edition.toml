@@ -29,7 +29,7 @@ source_content = "upstream/content"
 
 [conversion]
 source_manifest = "provenance/SOURCE_MANIFEST.jsonl"
-source_manifest_sha256 = "07155ccb6e10463c2a886e578cfe5b415025ca9a78b0e393c1974e2407825338"
+source_manifest_sha256 = "7da26606824712597caa6ef60d4d91decd3f2628f42b2407e4220f8c5345440e"
 attribution_policy = "preserve-recorded-else-unresolved"
 
 [pins.olp]
