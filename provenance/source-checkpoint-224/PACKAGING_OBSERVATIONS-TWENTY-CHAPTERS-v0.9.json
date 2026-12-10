@@ -4,7 +4,6 @@
   "release": {
     "tag": "twenty-chapters-v0.9",
     "github_url": "https://github.com/KokunoYumeto/OpenLogic-mr-Deva-IN/releases/tag/twenty-chapters-v0.9",
-    "zenodo_record": "https://zenodo.org/records/22864626",
     "doi": "10.5281/zenodo.22864626",
     "content_commit": "2ff809139ccac13e35504a18fe45d4654e83b9ab",
     "publication_record_commit": "18fb0f64035e48001d9199be03cb90a7f8e8b12c"

@@ -23,12 +23,8 @@
     "readback_receipt_sha256": "a1cc2e71853484889cae6a72ec3f445af90c900e76740cfdbff0e2b12510dea4"
   },
   "zenodo": {
-    "record": "https://zenodo.org/records/22730309",
     "doi": "10.5281/zenodo.22730309",
     "conceptdoi": "10.5281/zenodo.22307960",
-    "source_record": "https://zenodo.org/records/22681530",
-    "epub": "https://zenodo.org/api/records/22730309/files/openlogic-mr-eleven-chapters.epub/content",
-    "pdf_preview": "https://zenodo.org/records/22730309/preview/openlogic-mr-eleven-chapters.pdf",
     "assets": 8,
     "anonymous_readback": "passed",
     "transaction_receipt": "ZENODO_TRANSACTION-EPUB-v0.8.1.json (durable task-state receipt)",

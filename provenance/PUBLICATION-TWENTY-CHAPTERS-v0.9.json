@@ -23,12 +23,8 @@
     "readback_receipt_sha256": "c098cf82bae31e30d4e0a3492bf8f57b893b2f10bec5ce1dd0cebc5fe7143e38"
   },
   "zenodo": {
-    "record": "https://zenodo.org/records/22864626",
     "doi": "10.5281/zenodo.22864626",
     "conceptdoi": "10.5281/zenodo.22307960",
-    "source_record": "https://zenodo.org/records/22730309",
-    "epub": "https://zenodo.org/api/records/22864626/files/openlogic-mr-twenty-chapters.epub/content",
-    "pdf_preview": "https://zenodo.org/records/22864626/preview/openlogic-mr-twenty-chapters.pdf",
     "assets": 8,
     "anonymous_readback": "passed",
     "transaction_receipt": "ZENODO_TRANSACTION-194.json (durable task-state receipt)",

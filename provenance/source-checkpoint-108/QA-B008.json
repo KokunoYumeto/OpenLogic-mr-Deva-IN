@@ -853,7 +853,6 @@
     "github_commit": "52570d081ef18f33f6599f13ddea7cfa15407d15",
     "github_public_readback": "PUBLIC_READBACK-TEN-CHAPTERS-v0.7.json",
     "github_public_readback_sha256": "06c200d9661bb51bde50447f91e73b75992272705c915583ef4321dd695e6e55",
-    "zenodo_record": "https://zenodo.org/records/22651653",
     "zenodo_doi": "10.5281/zenodo.22651653",
     "zenodo_conceptdoi": "10.5281/zenodo.22307960",
     "zenodo_public_readback": "ZENODO_PUBLIC_READBACK-94.json",
@@ -864,49 +863,42 @@
         "filename": "openlogic-mr-ten-chapters.pdf",
         "bytes": 607662,
         "sha256": "78901ead14277d7b4b2b4f28e429ba95764b748b9bac781a3a820adfba1ca616",
-        "public_url": "https://zenodo.org/api/records/22651653/files/openlogic-mr-ten-chapters.pdf/content",
         "verified_anonymously": true
       },
       {
         "filename": "openlogic-mr-ten-chapters.tex",
         "bytes": 747575,
         "sha256": "ce45a807b76e2d4d679d4cc9506ed4f56ff11a00b9a4b1cf3a072aecc121808c",
-        "public_url": "https://zenodo.org/api/records/22651653/files/openlogic-mr-ten-chapters.tex/content",
         "verified_anonymously": true
       },
       {
         "filename": "openlogic-mr-ten-chapters-html.zip",
         "bytes": 1436933,
         "sha256": "f91a38c9f7a1a94d078305d7f7ee2acc9becc95371ec62f5109f9e907fdce66e",
-        "public_url": "https://zenodo.org/api/records/22651653/files/openlogic-mr-ten-chapters-html.zip/content",
         "verified_anonymously": true
       },
       {
         "filename": "openlogic-mr-ten-chapters-review.zip",
         "bytes": 6393390,
         "sha256": "bfd5b8fdc1786061b6faa8b1de1cf02910db7d526614808e47aeda89ec982c35",
-        "public_url": "https://zenodo.org/api/records/22651653/files/openlogic-mr-ten-chapters-review.zip/content",
         "verified_anonymously": true
       },
       {
         "filename": "openlogic-mr-ten-chapters-editable-sources.zip",
         "bytes": 20654640,
         "sha256": "b044188627393a913555f5b30acaa13929953a195ac039c74ab5dc5a8884c7c0",
-        "public_url": "https://zenodo.org/api/records/22651653/files/openlogic-mr-ten-chapters-editable-sources.zip/content",
         "verified_anonymously": true
       },
       {
         "filename": "RELEASE_MANIFEST.json",
         "bytes": 2340,
         "sha256": "9cc0bb6f8219363c0306bcc2653bd10785ca6bd165219c6956fc72c98b639100",
-        "public_url": "https://zenodo.org/api/records/22651653/files/RELEASE_MANIFEST.json/content",
         "verified_anonymously": true
       },
       {
         "filename": "SHA256SUMS.txt",
         "bytes": 597,
         "sha256": "6f64047251afb29d9c350417017ac096d100825c6050455bd151c248f0d244fa",
-        "public_url": "https://zenodo.org/api/records/22651653/files/SHA256SUMS.txt/content",
         "verified_anonymously": true
       }
     ]
@@ -915,7 +907,6 @@
     "schema": "openlogic-zenodo-publication/1",
     "recorded_utc": "2026-09-08T01:11:05.822400+00:00",
     "record_id": 22651653,
-    "record_url": "https://zenodo.org/records/22651653",
     "doi": "10.5281/zenodo.22651653",
     "conceptdoi": "10.5281/zenodo.22307960",
     "source_version_record_id": 22551657,
@@ -934,55 +925,47 @@
         "filename": "openlogic-mr-ten-chapters.pdf",
         "bytes": 607662,
         "sha256": "78901ead14277d7b4b2b4f28e429ba95764b748b9bac781a3a820adfba1ca616",
-        "public_url": "https://zenodo.org/api/records/22651653/files/openlogic-mr-ten-chapters.pdf/content",
         "verified_anonymously": true
       },
       {
         "filename": "openlogic-mr-ten-chapters.tex",
         "bytes": 747575,
         "sha256": "ce45a807b76e2d4d679d4cc9506ed4f56ff11a00b9a4b1cf3a072aecc121808c",
-        "public_url": "https://zenodo.org/api/records/22651653/files/openlogic-mr-ten-chapters.tex/content",
         "verified_anonymously": true
       },
       {
         "filename": "openlogic-mr-ten-chapters-html.zip",
         "bytes": 1436933,
         "sha256": "f91a38c9f7a1a94d078305d7f7ee2acc9becc95371ec62f5109f9e907fdce66e",
-        "public_url": "https://zenodo.org/api/records/22651653/files/openlogic-mr-ten-chapters-html.zip/content",
         "verified_anonymously": true
       },
       {
         "filename": "openlogic-mr-ten-chapters-review.zip",
         "bytes": 6393390,
         "sha256": "bfd5b8fdc1786061b6faa8b1de1cf02910db7d526614808e47aeda89ec982c35",
-        "public_url": "https://zenodo.org/api/records/22651653/files/openlogic-mr-ten-chapters-review.zip/content",
         "verified_anonymously": true
       },
       {
         "filename": "openlogic-mr-ten-chapters-editable-sources.zip",
         "bytes": 20654640,
         "sha256": "b044188627393a913555f5b30acaa13929953a195ac039c74ab5dc5a8884c7c0",
-        "public_url": "https://zenodo.org/api/records/22651653/files/openlogic-mr-ten-chapters-editable-sources.zip/content",
         "verified_anonymously": true
       },
       {
         "filename": "RELEASE_MANIFEST.json",
         "bytes": 2340,
         "sha256": "9cc0bb6f8219363c0306bcc2653bd10785ca6bd165219c6956fc72c98b639100",
-        "public_url": "https://zenodo.org/api/records/22651653/files/RELEASE_MANIFEST.json/content",
         "verified_anonymously": true
       },
       {
         "filename": "SHA256SUMS.txt",
         "bytes": 597,
         "sha256": "6f64047251afb29d9c350417017ac096d100825c6050455bd151c248f0d244fa",
-        "public_url": "https://zenodo.org/api/records/22651653/files/SHA256SUMS.txt/content",
         "verified_anonymously": true
       }
     ],
     "pdf_preview": {
       "filename": "openlogic-mr-ten-chapters.pdf",
-      "url": "https://zenodo.org/records/22651653/preview/openlogic-mr-ten-chapters.pdf",
       "public_pdfjs_preview_verified": true,
       "uploaded_first_in_transaction": true
     },
@@ -1020,7 +1003,6 @@
     "zenodo_updated": true,
     "latest_public_reader": "ten-chapters-v0.7",
     "zenodo_concept_doi": "10.5281/zenodo.22307960",
-    "zenodo": "https://zenodo.org/records/22651653",
     "zenodo_doi": "10.5281/zenodo.22651653",
     "next_working_unit_excluded_from_release": "OLP-0098",
     "status": "published-and-anonymously-verified"
@@ -1041,7 +1023,6 @@
     "github_commit": "52570d081ef18f33f6599f13ddea7cfa15407d15",
     "github_public_readback": "PUBLIC_READBACK-TEN-CHAPTERS-v0.7.json",
     "github_public_readback_sha256": "06c200d9661bb51bde50447f91e73b75992272705c915583ef4321dd695e6e55",
-    "zenodo_record": "https://zenodo.org/records/22651653",
     "zenodo_doi": "10.5281/zenodo.22651653",
     "zenodo_conceptdoi": "10.5281/zenodo.22307960",
     "zenodo_public_readback": "ZENODO_PUBLIC_READBACK-94.json",
@@ -1052,49 +1033,42 @@
         "filename": "openlogic-mr-ten-chapters.pdf",
         "bytes": 607662,
         "sha256": "78901ead14277d7b4b2b4f28e429ba95764b748b9bac781a3a820adfba1ca616",
-        "public_url": "https://zenodo.org/api/records/22651653/files/openlogic-mr-ten-chapters.pdf/content",
         "verified_anonymously": true
       },
       {
         "filename": "openlogic-mr-ten-chapters.tex",
         "bytes": 747575,
         "sha256": "ce45a807b76e2d4d679d4cc9506ed4f56ff11a00b9a4b1cf3a072aecc121808c",
-        "public_url": "https://zenodo.org/api/records/22651653/files/openlogic-mr-ten-chapters.tex/content",
         "verified_anonymously": true
       },
       {
         "filename": "openlogic-mr-ten-chapters-html.zip",
         "bytes": 1436933,
         "sha256": "f91a38c9f7a1a94d078305d7f7ee2acc9becc95371ec62f5109f9e907fdce66e",
-        "public_url": "https://zenodo.org/api/records/22651653/files/openlogic-mr-ten-chapters-html.zip/content",
         "verified_anonymously": true
       },
       {
         "filename": "openlogic-mr-ten-chapters-review.zip",
         "bytes": 6393390,
         "sha256": "bfd5b8fdc1786061b6faa8b1de1cf02910db7d526614808e47aeda89ec982c35",
-        "public_url": "https://zenodo.org/api/records/22651653/files/openlogic-mr-ten-chapters-review.zip/content",
         "verified_anonymously": true
       },
       {
         "filename": "openlogic-mr-ten-chapters-editable-sources.zip",
         "bytes": 20654640,
         "sha256": "b044188627393a913555f5b30acaa13929953a195ac039c74ab5dc5a8884c7c0",
-        "public_url": "https://zenodo.org/api/records/22651653/files/openlogic-mr-ten-chapters-editable-sources.zip/content",
         "verified_anonymously": true
       },
       {
         "filename": "RELEASE_MANIFEST.json",
         "bytes": 2340,
         "sha256": "9cc0bb6f8219363c0306bcc2653bd10785ca6bd165219c6956fc72c98b639100",
-        "public_url": "https://zenodo.org/api/records/22651653/files/RELEASE_MANIFEST.json/content",
         "verified_anonymously": true
       },
       {
         "filename": "SHA256SUMS.txt",
         "bytes": 597,
         "sha256": "6f64047251afb29d9c350417017ac096d100825c6050455bd151c248f0d244fa",
-        "public_url": "https://zenodo.org/api/records/22651653/files/SHA256SUMS.txt/content",
         "verified_anonymously": true
       }
     ]
