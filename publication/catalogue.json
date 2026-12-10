@@ -26,8 +26,6 @@
     "repository": "https://github.com/KokunoYumeto/OpenLogic-mr-Deva-IN",
     "release": "https://github.com/KokunoYumeto/OpenLogic-mr-Deva-IN/releases/tag/complete-2026-11-17",
     "release_tag": "complete-2026-11-17",
-    "concept_doi": "10.5281/zenodo.22307960",
-    "version_doi": "10.5281/zenodo.23044506",
     "license": "CC-BY-4.0; inherited component and font exceptions retained",
     "source_units_translated": 722,
     "standalone_reader_units": 722,
@@ -93,7 +91,6 @@
     "epub_coverage_note": "EPUB मधील ९७ वाचनभागांत ३९,९८५ MathML अभिव्यक्ती आहेत. गणिताचे प्रदर्शन वाचन-प्रणालीनुसार बदलू शकते.",
     "previous_v081_publication_snapshot": {
       "release": "https://github.com/KokunoYumeto/OpenLogic-mr-Deva-IN/releases/tag/eleven-chapters-v0.8.1",
-      "version_doi": "10.5281/zenodo.22730309",
       "source_units_translated": 187,
       "standalone_reader_units": 108,
       "source_progress": {
@@ -221,14 +218,12 @@
       "repository": "प्रकल्प",
       "evidence": "पडताळणी आणि मर्यादा",
       "details": "व्याप्ती आणि मर्यादा",
-      "doi": "पूर्वीच्या आवृत्तीचा DOI",
       "downloads": "डाउनलोड"
     },
     "related_editions": [],
     "pdf_reader_units": 722,
     "html_reader_units": 722,
     "epub_reader_units": 722,
-    "zenodo_reader_units": 722,
     "epub_status": "complete722-published-historical194-preserved",
     "supplementary_downloads": [
       {
@@ -1466,7 +1461,6 @@
     "epub_coverage_note": "EPUB मधील ९७ वाचनभागांत ३९,९८५ MathML अभिव्यक्ती आहेत. गणिताचे प्रदर्शन वाचन-प्रणालीनुसार बदलू शकते.",
     "coverage_basis": "७२२ स्रोत-एकके, ७९ प्रकरणे आणि ६१३ विभाग. संपूर्ण ग्रंथ PDF, संचयी LaTeX, प्रकरणनिहाय स्रोत, ऑफलाइन HTML आणि EPUB या स्वरूपांत उपलब्ध आहे.",
     "readme_note": "७२२ एकके. ९२०-पानांचा PDF, संचयी LaTeX, संपादनयोग्य स्रोत, ऑफलाइन HTML आणि EPUB.",
-    "historical_doi_label": "पूर्वीच्या आवृत्तीचा DOI",
     "evidence": {
       "release_manifest": "https://github.com/KokunoYumeto/OpenLogic-mr-Deva-IN/releases/download/complete-2026-11-17/release.json",
       "release_manifest_sha256": "9daca751723174543a648b517743b9765cf33e3df5c4c00eaf2a9018a7bb74ef",

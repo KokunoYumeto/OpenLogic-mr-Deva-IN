@@ -10,7 +10,6 @@ Authorities below are only those actually consulted. A missing authority is stat
 
 Occurrence-level review surfaces add exact source/target lines and the current coherent-reader page range: [readable full occurrence index](EXPERT_REVIEW_OCCURRENCES.md), [priority view](EXPERT_REVIEW_PRIORITY.md), [one-row-per-occurrence CSV](EXPERT_REVIEW_OCCURRENCES.csv), and [machine JSONL](EXPERT_REVIEW_OCCURRENCES.jsonl).
 
-The current public DOI record `10.5281/zenodo.22864626` predates this development ledger. The next substantive, nonduplicative release will include it under the existing concept DOI `10.5281/zenodo.22307960`; no ledger-only release is created.
 
 ## T001 — set
 

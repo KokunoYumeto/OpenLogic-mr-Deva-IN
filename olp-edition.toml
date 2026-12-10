@@ -21,7 +21,7 @@ license = "मूळ मजकूर व मराठी रूपांतर C
 
 [public.catalogue]
 path = "publication/catalogue.json"
-sha256 = "126fdc2938ea3ab33bb599b26836189cd8b604b4227b5e62d37bc74f262e95d7"
+sha256 = "f205750e7202db75402841cce17c9fd33fd22fa3b5a818918b4396b3262518ff"
 
 [paths]
 content = "mr/content"
