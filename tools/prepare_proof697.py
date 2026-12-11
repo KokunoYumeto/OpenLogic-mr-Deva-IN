@@ -27,7 +27,7 @@ base = base.replace(
     1,
 )
 
-folder = ROOT / "mr/content/proof-theory/propositions-as-types"
+folder = ROOT / "content/proof-theory/propositions-as-types"
 driver_path = folder / "propositions-as-types.tex"
 driver = helpers["selected"](read_edition_text(driver_path, encoding="utf-8"))
 assert r"\olchapter{int}{pty}{" in driver

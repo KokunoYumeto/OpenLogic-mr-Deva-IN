@@ -1,0 +1,227 @@
+% Active locale adapter for upstream drivers. Original edition definitions retain CC BY 4.0.
+% Marathi text tokens. The OLP token and variant keys are stable.
+% Marathi does not distinguish upper and lower case or use an indefinite article.
+\newcommand*{\mrsettexttoken}[3]{%
+  \settexttoken{#1}{#2}{#3}[#2][#3]%
+  \definetoken{a}{#1}{}%
+  \definetoken{A}{#1}{}}
+\newcommand*{\mrsettokenoblique}[3]{%
+  \definetoken{oblique}{#1}{#2}%
+  \definetoken{oblique plural}{#1}{#3}}
+
+\mrsettexttoken{language}{भाषा}{भाषा}
+\mrsettexttoken{formula}{सूत्र}{सूत्रे}
+\mrsettexttoken{subformula}{उपसूत्र}{उपसूत्रे}
+\mrsettexttoken{sentence}{वाक्य}{वाक्ये}
+\mrsettexttoken{variable}{चर}{चरे}
+\mrsettexttoken{propositional variable}{विधानीय चर}{विधानीय चरे}
+\mrsettexttoken{constant}{स्थिरांक}{स्थिरांक}
+\mrsettexttoken{predicate}{विधेय}{विधेये}
+\mrsettexttoken{function}{फलनचिन्ह}{फलनचिन्हे}
+\mrsettexttoken{operator}{संकारक}{संकारक}
+\mrsettexttoken{main operator}{मुख्य संकारक}{मुख्य संकारक}
+\mrsettexttoken{free for}{आदेशनासाठी मुक्त}{आदेशनासाठी मुक्त}
+\mrsettexttoken{identity}{एकरूपता}{एकरूपता}
+\mrsettexttoken{conditional}{सशर्त}{सशर्त सूत्रे}
+\mrsettexttoken{biconditional}{द्विसशर्त}{द्विसशर्त सूत्रे}
+\mrsettexttoken{falsity}{असत्यता}{असत्यता}
+\mrsettexttoken{truth}{सत्यता}{सत्यता}
+\mrsettexttoken{structure}{रचना}{रचना}
+\mrsettexttoken{valuation}{सत्य-मूल्यांकन}{सत्य-मूल्यांकने}
+\mrsettexttoken{domain}{प्रांत}{प्रांत}
+\mrsettexttoken{value}{मूल्य}{मूल्ये}
+\mrsettexttoken{relational model}{संबंधी प्रतिमान}{संबंधी प्रतिमाने}
+\mrsettexttoken{derivation}{निष्पत्ती}{निष्पत्त्या}
+\mrsettexttoken{derive}{निष्पन्न}{निष्पन्न}
+\mrsettexttoken{derivable}{निष्पन्न करता येण्याजोगे}{निष्पन्न करता येण्याजोगी}
+\mrsettexttoken{derivability}{निष्पन्नता}{निष्पन्नता}
+\mrsettexttoken{nonderivability}{अनिष्पन्नता}{अनिष्पन्नता}
+\mrsettexttoken{proof}{निष्पत्ती}{निष्पत्त्या}
+\mrsettexttoken{prove}{निष्पन्न}{निष्पन्न}
+\mrsettexttoken{proving}{निष्पन्न करणे}{निष्पन्न करणे}
+\mrsettexttoken{provable}{निष्पन्न करता येण्याजोगे}{निष्पन्न करता येण्याजोगी}
+\mrsettexttoken{provability}{निष्पन्नता}{निष्पन्नता}
+\mrsettexttoken{nonprovability}{अनिष्पन्नता}{अनिष्पन्नता}
+\mrsettexttoken{introduction}{प्रवेशन}{प्रवेशन}
+\mrsettexttoken{elimination}{विलोपन}{विलोपन}
+\mrsettexttoken{tableau}{टॅब्लो}{टॅब्लो}
+\mrsettexttoken{signed formula}{चिन्हांकित सूत्र}{चिन्हांकित सूत्रे}
+\mrsettexttoken{complete}{संपूर्ण}{संपूर्ण}
+\mrsettexttoken{axiomatizable}{निर्णेय स्वयंसिद्धकसंचाने निरूपणयोग्य}{निर्णेय स्वयंसिद्धकसंचाने निरूपणयोग्य}
+\mrsettexttoken{axiomatized}{स्वयंसिद्धकांद्वारे निरूपित}{स्वयंसिद्धकांद्वारे निरूपित}
+\mrsettexttoken{axiomatizability}{निर्णेय स्वयंसिद्धकसंचाने निरूपणयोग्यता}{निर्णेय स्वयंसिद्धकसंचाने निरूपणयोग्यता}
+\mrsettexttoken{represents}{निरूपण}{निरूपण}
+\mrsettexttoken{representable}{निरूपणीय}{निरूपणीय}
+\mrsettexttoken{discharge}{मुक्त}{मुक्त}
+\mrsettexttoken{discharged}{मुक्त केलेले}{मुक्त केलेली}
+\mrsettexttoken{undischarged}{मुक्त न केलेले}{मुक्त न केलेली}
+\mrsettexttoken{enumerable}{गणनीय}{गणनीय}
+\mrsettexttoken{nonenumerable}{अगणनीय}{अगणनीय}
+\mrsettexttoken{denumerable}{गणनीय अनंत}{गणनीय अनंत}
+\mrsettexttoken{element}{घटक}{घटक}
+\mrsettexttoken{injective}{एकास-एक}{एकास-एक}
+\mrsettexttoken{injection}{एकास-एक फलन}{एकास-एक फलने}
+\mrsettexttoken{surjective}{आच्छादक}{आच्छादक}
+\mrsettexttoken{surjection}{आच्छादन}{आच्छादने}
+\mrsettexttoken{bijective}{एकास-एक व आच्छादक}{एकास-एक व आच्छादक}
+\mrsettexttoken{bijection}{एकास-एक आच्छादन}{एकास-एक आच्छादने}
+\mrsettexttoken{decidable}{निर्णेय}{निर्णेय}
+\mrsettexttoken{computably enumerable}{संगणनक्षमपणे प्रगणनीय}{संगणनक्षमपणे प्रगणनीय}
+\mrsettexttoken{c.e.}{संगणनक्षमपणे प्रगणनीय}{संगणनक्षमपणे प्रगणनीय}
+\mrsettexttoken{argument}{फलसाधक}{फलसाधक}
+\mrsettexttoken{parameter}{प्राचल}{प्राचले}
+\mrsettexttoken{lambda define}{लॅम्डा-परिभाषित}{लॅम्डा-परिभाषित}
+\mrsettexttoken{lambda defined}{लॅम्डा-परिभाषित}{लॅम्डा-परिभाषित}
+\mrsettexttoken{lambda definable}{लॅम्डा-परिभाष्य}{लॅम्डा-परिभाष्य}
+\mrsettexttoken{height}{उंची}{उंची}
+\mrsettexttoken{hp}{उंची}{उंची}
+\mrsettexttoken{depth}{खोली}{खोली}
+\mrsettexttoken{colorC}{लाल}{लाल}
+\mrsettexttoken{colorD}{निळा}{निळे}
+\mrsettexttoken{colorE}{हिरवा}{हिरवे}
+
+% Cases selected explicitly by modules where a postposition needs an oblique stem.
+\mrsettokenoblique{language}{भाषे}{भाषां}
+\mrsettokenoblique{formula}{सूत्रा}{सूत्रां}
+\mrsettokenoblique{subformula}{उपसूत्रा}{उपसूत्रां}
+\mrsettokenoblique{sentence}{वाक्या}{वाक्यां}
+\mrsettokenoblique{variable}{चरा}{चरां}
+\mrsettokenoblique{propositional variable}{विधानीय चरा}{विधानीय चरां}
+\mrsettokenoblique{constant}{स्थिरांका}{स्थिरांकां}
+\mrsettokenoblique{predicate}{विधेया}{विधेयां}
+\mrsettokenoblique{function}{फलनचिन्हा}{फलनचिन्हां}
+\mrsettokenoblique{operator}{संकारका}{संकारकां}
+\mrsettokenoblique{main operator}{मुख्य संकारका}{मुख्य संकारकां}
+\mrsettokenoblique{structure}{रचने}{रचनां}
+\mrsettokenoblique{valuation}{सत्य-मूल्यांकना}{सत्य-मूल्यांकनां}
+\mrsettokenoblique{domain}{प्रांता}{प्रांतां}
+\mrsettokenoblique{value}{मूल्या}{मूल्यां}
+\mrsettokenoblique{derivation}{निष्पत्ती}{निष्पत्त्यां}
+\mrsettokenoblique{proof}{निष्पत्ती}{निष्पत्त्यां}
+\mrsettokenoblique{element}{घटका}{घटकां}
+\mrsettokenoblique{tableau}{टॅब्लो}{टॅब्लों}
+\mrsettokenoblique{signed formula}{चिन्हांकित सूत्रा}{चिन्हांकित सूत्रां}
+\mrsettokenoblique{injection}{एकास-एक फलना}{एकास-एक फलनां}
+\mrsettokenoblique{surjection}{आच्छादना}{आच्छादनां}
+\mrsettokenoblique{bijection}{एकास-एक आच्छादना}{एकास-एक आच्छादनां}
+\mrsettokenoblique{argument}{फलसाधका}{फलसाधकां}
+\mrsettokenoblique{parameter}{प्राचला}{प्राचलां}
+
+\mrsettokenoblique{conditional}{सशर्त सूत्रा}{सशर्त सूत्रां}
+\mrsettokenoblique{biconditional}{द्विसशर्त सूत्रा}{द्विसशर्त सूत्रां}
+\mrsettokenoblique{relational model}{संबंधी प्रतिमाना}{संबंधी प्रतिमानां}
+
+% Historical English past-verb forms are represented by d/D.
+\definetoken{d}{derive}{निष्पन्न}
+\definetoken{D}{derive}{निष्पन्न}
+\definetoken{d}{prove}{निष्पन्न}
+\definetoken{D}{prove}{निष्पन्न}
+\definetoken{d}{lambda define}{लॅम्डा-परिभाषित}
+\definetoken{D}{lambda define}{लॅम्डा-परिभाषित}
+
+\renewcommand*{\article}[1]{}
+\renewcommand*{\Article}[1]{}
+% Keep the two OLP switches, and leave whitespace or a Marathi suffix to the module.
+\expandafter\RenewDocumentCommand\csname @printtoken\endcsname{t^ ta m !ts !td}{%
+  \IfBooleanTF{#5}
+    {\IfBooleanTF{#1}{\printtoken{D}{#3}}{\printtoken{d}{#3}}}
+    {\IfBooleanTF{#1}
+       {\IfBooleanTF{#4}{\printtoken{P}{#3}}{\printtoken{S}{#3}}}
+       {\IfBooleanTF{#4}{\printtoken{p}{#3}}{\printtoken{s}{#3}}}}}
+
+% Text labels in proof diagrams. The operators and optional indices stay in math.
+\RenewDocumentCommand \Intro { m o }{%
+  \ensuremath{{#1}\,\text{प्र.}\IfNoValueF{#2}{_{#2}}}}
+\RenewDocumentCommand \Elim { m o }{%
+  \ensuremath{{#1}\,\text{वि.}\IfNoValueF{#2}{_{#2}}}}
+\RenewDocumentCommand \LeftR { m }{\ensuremath{{#1}\,\text{डा.}}}
+\RenewDocumentCommand \RightR { m }{\ensuremath{{#1}\,\text{उ.}}}
+\DeclareDocumentMacro \Weakening {\ensuremath{\text{दु.}}}
+\DeclareDocumentMacro \Contraction {\ensuremath{\text{आ.}}}
+\DeclareDocumentMacro \Exchange {\ensuremath{\text{अ.}}}
+\DeclareDocumentMacro \Cut {\ensuremath{\text{कट}}}
+\DeclareDocumentMacro \Hyp {\ensuremath{\text{गृहीतक}}}
+\DeclareDocumentMacro \TAss {\text{गृहीतक}}
+
+\RenewDocumentCommand \indcase { s t{!} m m +m }{%
+  \DeclareDocumentMacro \indfrm {#3}%
+  \DeclareDocumentMacro \indfrmp {#3}%
+  \DeclareDocumentMacro \indcomplex {#4}%
+  \IfBooleanTF{#1}{$#3$ हे अणुसूत्र आहे. }{$#3 \ident #4$: }%
+  \IfBooleanTF{#2}{हा भाग सरावासाठी.}{#5}}
+
+\tikzset{initial text=प्रारंभ}
+
+% Exact macro counterpart of tools/marathi_layout_projection.py.
+\providecommand\olmrdefinitionlayout[1]{}
+\providecommand\olmrdisplaybreak[1]{ }
+\providecommand\olmrproofreasonbreak[1]{ }
+\def\OLMRQuantParse\lforall[#1]\lforall[#2]\OLMRStop#3#4#5{\lforall[#1][\lforall #2][(#3 \lif (#4 \lor #5))]}
+\newcommand\olmrimplicationdisplay[4]{\OLMRQuantParse#1\OLMRStop{#2}{#3}{#4}}
+
+\providecommand*{\olmrsourcecitation}[1]{%
+  \ifcsname olmrsourcecitation@#1\endcsname
+    \csname olmrsourcecitation@#1\endcsname
+  \else
+    \PackageError{slc-mr}{Unknown scholarly citation #1}{}%
+  \fi
+}
+\expandafter\newcommand\csname olmrsourcecitation@cantor-treatment\endcsname{\footnote{ऑलिव्हर डाइझर, \emph{Einführung in die Mengenlehre}, पृ.~218, आणि लिओपोल्डिनाचे \href{https://www.leopoldina.org/en/members/member-list/detail/georg-cantor}{कँटर यांचे सदस्यचरित्र} पाहा.}}
+\expandafter\newcommand\csname olmrsourcecitation@gentzen-publication\endcsname{\footnote{गेंटझेन यांच्या लेखांच्या \href{https://doi.org/10.1007/BF01201353}{पहिल्या} आणि \href{https://doi.org/10.1007/BF01201363}{दुसऱ्या} भागांच्या प्रकाशकनोंदी पाहा.}}
+\expandafter\newcommand\csname olmrsourcecitation@godel-degree\endcsname{\footnote{व्हिएन्ना विद्यापीठाचे \href{https://geschichte.univie.ac.at/de/artikel/von-der-berechenbarkeit-zum-modernen-computer}{इतिहासवर्णन} आणि इन्स्टिट्यूट फॉर ॲडव्हान्स्ड स्टडीची \href{https://www.ias.edu/scholars/godel}{गोडेल यांची नोंद} पाहा.}}
+\expandafter\newcommand\csname olmrsourcecitation@russell-prison-and-pacifism\endcsname{\footnote{तुरुंगवास आणि सुटकेच्या दिनांकासाठी मॅकमास्टर विद्यापीठाचा \href{https://russell-letters.mcmaster.ca/chronology}{कालक्रम} पाहा. बलप्रयोगावरील रसेल यांची भूमिका त्यांच्या \href{https://bracers.mcmaster.ca/30909}{पत्रात} स्पष्ट होते.}}
+\expandafter\newcommand\csname olmrsourcecitation@turing-bombe\endcsname{\footnote{बॉम्ब यंत्राविषयी राष्ट्रीय संगणन संग्रहालयाची \href{https://www.tnmoc.org/bombe}{नोंद} पाहा.}}
+\expandafter\newcommand\csname olmrsourcecitation@turing-clarke\endcsname{\footnote{क्लार्क यांच्यावरील जीसीएचक्यूचे \href{https://www.gchq.gov.uk/information/joan-clarke}{चरित्र} पाहा.}}
+\expandafter\newcommand\csname olmrsourcecitation@zermelo-appointments\endcsname{\footnote{झर्मेलो यांच्या प्राध्यापकपदाचा कालक्रम आणि राजीनाम्याची पार्श्वभूमी फ्रायबुर्ग विद्यापीठाच्या \href{https://uni-freiburg.de/math/geschichte-i/}{विभागाच्या इतिहासात} आणि \href{https://home.mathematik.uni-freiburg.de/mildenberger/freiburg2014/zermelo.html}{झर्मेलो यांच्या चरित्रात} दिली आहे.}}
+\expandafter\newcommand\csname olmrsourcecitation@avigad-logic-and-computation\endcsname{या अध्यायाची ओपन लॉजिक प्रकल्पातील मांडणी जेरेमी अविगॅड यांच्या \href{https://www.andrew.cmu.edu/user/avigad/Teaching/landc_notes.pdf\#page=105}{\emph{Logic and Computation}} या व्याख्यानांच्या टिपणांतील प्रकरण ८ वर आधारित आहे (जानेवारी २००२, पृ.~९९ पुढे).}
+
+% Shared layout adjustment, applied to all drivers.
+\setlength{\emergencystretch}{3em}
+\ifdefined\setpnumwidth\setpnumwidth{3em}\setrmarg{4em}\fi
+
+% === MR SYSTEMIC DEVANAGARI TYPOGRAPHY & SCRIPT POLISH ===
+% 1. Global definition of 'sentences' token (used in sol/syn/lan; covers Complete, Debug, Standalone)
+\mrsettexttoken{sentences}{वाक्ये}{वाक्ये}
+\mrsettokenoblique{sentences}{वाक्यां}{वाक्यां}
+
+% 2. Ensure \TAss stays translated in Marathi after all package hooks
+\AddToHook{begindocument/end}[olp-mr-tass]{%
+  \DeclareDocumentMacro\TAss{\text{गृहीतक}}%
+}
+
+% 3. Devanagari-aware \text{...} in math mode (ensures Devanagari shaping + subtle breathing space)
+\ExplSyntaxOn
+\regex_const:Nn \c_olp_mr_deva_regex { [\x{0900}-\x{097F}] }
+\AddToHook{begindocument/end}[olp-mr-deva-math-text]{%
+  \NewCommandCopy{\OLPMrOrigText}{\text}%
+  \DeclareRobustCommand{\text}[1]{{\ifmmode
+      \regex_match:NnTF \c_olp_mr_deva_regex { #1 }
+        {\mkern2mu\OLPMrOrigText{\foreignlanguage{marathi}{\setlength{\mathsurround}{1pt}#1}}\mkern2mu}%
+        {\OLPMrOrigText{#1}}%
+    \else
+      \regex_match:NnTF \c_olp_mr_deva_regex { #1 }
+        {\mbox{\foreignlanguage{marathi}{\setlength{\mathsurround}{1pt}#1}}}%
+        {\mbox{#1}}%
+    \fi
+  }}%
+  \pdfstringdefDisableCommands{\def\text#1{#1}}%
+}
+\ExplSyntaxOff
+
+% 4. Breathing space around inline math, gentle tabular padding, ToC section numwidth,
+%    item cross-ref formatting, photo-credit orphan guard, and English Pagella bibliography
+\RequirePackage{needspace}
+\AddToHook{begindocument/end}[olp-mr-typography]{%
+  \setlength{\mathsurround}{1pt}%
+  \ifdefined\extrarowheight\setlength{\extrarowheight}{1.5pt}\fi
+  \ifdefined\cftsectionnumwidth\setlength{\cftsectionnumwidth}{3.3em}\fi
+  \crefformat{enumi}{#2(#1)#3}%
+  \crefformat{enumii}{#2(#1)#3}%
+  \Crefformat{enumi}{#2(#1)#3}%
+  \Crefformat{enumii}{#2(#1)#3}%
+  \ifdefined\bibfont\renewcommand{\bibfont}{\selectlanguage{english}\rmfamily}\fi
+  \ifdefined\bibcleanup\renewcommand{\bibcleanup}{\vskip-\lastskip\selectlanguage{marathi}}\fi
+}
+\AddToHook{cmd/photocredits/before}[olp-mr-photocredits-guard]{%
+  \Needspace{8\baselineskip}%
+}

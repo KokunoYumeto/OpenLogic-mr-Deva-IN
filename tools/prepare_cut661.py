@@ -18,7 +18,7 @@ base = read_edition_text(ROOT / "build/core/openlogic-mr-core.tex", encoding="ut
 preamble, marker, _ = base.partition(r"\begin{document}")
 assert marker and r"\newcommand{\fn}" in preamble
 
-folder = ROOT / "mr/content/proof-theory/cut-elimination"
+folder = ROOT / "content/proof-theory/cut-elimination"
 driver = helpers["selected"](read_edition_text(folder / "cut-elimination.tex", encoding="utf-8"))
 assert r"\olchapter{pt}{cut}{" in driver
 imports = re.findall(r"\\olimport\{([^}]+)\}", driver)

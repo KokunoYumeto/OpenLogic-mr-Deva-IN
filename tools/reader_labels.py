@@ -5,6 +5,22 @@ reader includes those chapters, so conditional text must consult the complete
 source inventory. Stable source IDs are preserved; this does not infer section
 membership from a chapter driver's ID.
 """
+
+def _olp_live_path(base, *parts):
+    """Resolve edition-relative inputs after the audited locale migration."""
+    import json as _olp_json
+    from pathlib import Path as _olp_Path
+    relative = _olp_Path(*parts).as_posix()
+    mapping = _olp_json.loads((base / 'LIVE_PATH_MAP.json').read_text(encoding='utf-8'))
+    destination = mapping['relative_files'].get(relative)
+    if destination is None:
+        destination = relative
+        for old, new in sorted(mapping['relative_directories'].items(), key=lambda item: len(item[0]), reverse=True):
+            if relative == old or relative.startswith(old + '/'):
+                destination = new + relative[len(old):]
+                break
+    return base / destination
+
 from pathlib import Path
 import json,re
 from reader_headings import argument
@@ -23,7 +39,7 @@ def complete_label_keys(root):
     manifest=[json.loads(s) for s in (root/'provenance/SOURCE_MANIFEST.jsonl').read_text().splitlines() if s]
     keys=set()
     for row in manifest:
-        text=(root/'mr'/row['source_path']).read_text(encoding='utf-8')
+        text=(_olp_live_path(root, row['source_path'])).read_text(encoding='utf-8')
         text=re.sub(r'(?<!\\)%[^\n]*','',text)
         fid=re.search(r'\\olfileid(?:\[mr\])?\{([^{}]+)\}\{([^{}]+)\}\{([^{}]+)\}',text)
         if fid:

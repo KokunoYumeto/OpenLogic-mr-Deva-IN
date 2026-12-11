@@ -1,4 +1,20 @@
 """Assemble 32 complete Marathi chapters through OLP-0329 without TeX."""
+
+def _olp_live_path(base, *parts):
+    """Resolve edition-relative inputs after the audited locale migration."""
+    import json as _olp_json
+    from pathlib import Path as _olp_Path
+    relative = _olp_Path(*parts).as_posix()
+    mapping = _olp_json.loads((base / 'LIVE_PATH_MAP.json').read_text(encoding='utf-8'))
+    destination = mapping['relative_files'].get(relative)
+    if destination is None:
+        destination = relative
+        for old, new in sorted(mapping['relative_directories'].items(), key=lambda item: len(item[0]), reverse=True):
+            if relative == old or relative.startswith(old + '/'):
+                destination = new + relative[len(old):]
+                break
+    return base / destination
+
 from reader_terms import read_edition_text
 
 import hashlib
@@ -52,12 +68,12 @@ external = prior_namespace["external"]
 convert_section = prior_namespace["convert_section"]
 
 part = selected(
-    read_edition_text(ROOT / "mr/content/second-order-logic/second-order-logic.tex", encoding="utf-8")
+    read_edition_text(ROOT / "content/second-order-logic/second-order-logic.tex", encoding="utf-8")
 )
 assert r"\olpart{sol}{" in part
 part_note = re.search(r"\\begin\{editorial\}.*?\\end\{editorial\}", part, re.S)
 assert part_note
-folder = ROOT / "mr/content/second-order-logic/syntax-and-semantics"
+folder = ROOT / "content/second-order-logic/syntax-and-semantics"
 driver = selected(read_edition_text(folder / "syntax-and-semantics.tex", encoding="utf-8"))
 assert r"\olchapter{sol}{syn}{" in driver
 chapter_note = re.search(r"\\begin\{editorial\}.*?\\end\{editorial\}", driver, re.S)
@@ -175,7 +191,7 @@ manifest = [
 ]
 inputs = list(prior["input_units"])
 for row in manifest[321:329]:
-    path = ROOT / "mr" / row["source_path"]
+    path = _olp_live_path(ROOT, row["source_path"])
     inputs.append(
         {
             "unit_id": row["unit_id"],

@@ -1,0 +1,13 @@
+\PassOptionsToPackage{provide=*}{babel}
+\usepackage[no-math]{fontspec}
+\setmainfont{TeX Gyre Pagella}
+\setsansfont{TeX Gyre Heros}
+\setmonofont{TeX Gyre Cursor}
+\AddToHook{package/babel/after}{\babelprovide[import,onchar=ids fonts]{english}\babelfont[english]{rm}{TeX Gyre Pagella}\babelfont[english]{sf}{TeX Gyre Heros}\babelfont[english]{tt}{TeX Gyre Cursor}}
+\AddToHook{package/babel/after}{%
+\babelprovide[import,onchar=ids fonts]{marathi}
+\babelfont[marathi]{rm}[Path=\olpath/locale/\ollangid/fonts/,Script=Devanagari,BoldFont=OLMarathiSerif-Bold.ttf,ItalicFont=OLMarathiSerif-Regular.ttf,ItalicFeatures={FakeSlant=.15},BoldItalicFont=OLMarathiSerif-Bold.ttf,BoldItalicFeatures={FakeSlant=.15}]{OLMarathiSerif-Regular.ttf}
+\babelfont[marathi]{sf}[Path=\olpath/locale/\ollangid/fonts/,Script=Devanagari,BoldFont=OLMarathiSerif-Bold.ttf,ItalicFont=OLMarathiSerif-Regular.ttf,ItalicFeatures={FakeSlant=.15},BoldItalicFont=OLMarathiSerif-Bold.ttf,BoldItalicFeatures={FakeSlant=.15}]{OLMarathiSerif-Regular.ttf}
+\babelfont[marathi]{tt}[Path=\olpath/locale/\ollangid/fonts/,Script=Devanagari,BoldFont=OLMarathiSerif-Bold.ttf,ItalicFont=OLMarathiSerif-Regular.ttf,ItalicFeatures={FakeSlant=.15},BoldItalicFont=OLMarathiSerif-Bold.ttf,BoldItalicFeatures={FakeSlant=.15}]{OLMarathiSerif-Regular.ttf}
+}
+\ifdefined\XeTeXgenerateactualtext\XeTeXgenerateactualtext=1\fi

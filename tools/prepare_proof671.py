@@ -21,7 +21,7 @@ new_title = r"\hypersetup{pdftitle={मुक्त तर्कशास्त�
 assert base.count(old_title) == 1
 base = base.replace(old_title, new_title, 1)
 
-folder = ROOT / "mr/content/proof-theory/natural-deduction"
+folder = ROOT / "content/proof-theory/natural-deduction"
 driver = helpers["selected"](read_edition_text(folder / "natural-deduction.tex", encoding="utf-8"))
 assert r"\olchapter{pt}{nat}{" in driver
 imports = re.findall(r"\\olimport\{([^}]+)\}", driver)

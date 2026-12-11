@@ -1,4 +1,20 @@
 """Prepare the guarded reader through the completed tableaux chapter."""
+
+def _olp_live_path(base, *parts):
+    """Resolve edition-relative inputs after the audited locale migration."""
+    import json as _olp_json
+    from pathlib import Path as _olp_Path
+    relative = _olp_Path(*parts).as_posix()
+    mapping = _olp_json.loads((base / 'LIVE_PATH_MAP.json').read_text(encoding='utf-8'))
+    destination = mapping['relative_files'].get(relative)
+    if destination is None:
+        destination = relative
+        for old, new in sorted(mapping['relative_directories'].items(), key=lambda item: len(item[0]), reverse=True):
+            if relative == old or relative.startswith(old + '/'):
+                destination = new + relative[len(old):]
+                break
+    return base / destination
+
 from reader_terms import read_edition_text
 
 import hashlib
@@ -43,7 +59,7 @@ strip_wrapper = ns["strip_wrapper"]
 true_tags = ns["true_tags"]
 available = set(ns["available"])
 
-chapter_dir = P / "mr" / "content" / "first-order-logic" / "tableaux"
+chapter_dir = _olp_live_path(P, "content", "first-order-logic", "tableaux")
 driver = selected(read_source(chapter_dir / "tableaux.tex"))
 editorial = re.search(r"\\begin\{editorial\}.*?\\end\{editorial\}", driver, re.S)
 assert editorial
@@ -173,7 +189,7 @@ manifest = [
 ]
 inputs = []
 for row in manifest[3:111]:
-    path = P / "mr" / row["source_path"]
+    path = _olp_live_path(P, row["source_path"])
     inputs.append({"unit_id": row["unit_id"], "path": path.relative_to(P).as_posix(), "sha256": hashlib.sha256(path.read_bytes()).hexdigest()})
 assert len(inputs) == 108 and inputs[-1]["unit_id"] == "OLP-0111"
 assert out.count(r"\chapter{") == 11

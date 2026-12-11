@@ -1,4 +1,20 @@
 """Preserve editorial prose from every translated part and chapter driver."""
+
+def _olp_live_path(base, *parts):
+    """Resolve edition-relative inputs after the audited locale migration."""
+    import json as _olp_json
+    from pathlib import Path as _olp_Path
+    relative = _olp_Path(*parts).as_posix()
+    mapping = _olp_json.loads((base / 'LIVE_PATH_MAP.json').read_text(encoding='utf-8'))
+    destination = mapping['relative_files'].get(relative)
+    if destination is None:
+        destination = relative
+        for old, new in sorted(mapping['relative_directories'].items(), key=lambda item: len(item[0]), reverse=True):
+            if relative == old or relative.startswith(old + '/'):
+                destination = new + relative[len(old):]
+                break
+    return base / destination
+
 import hashlib
 import re
 from reader_terms import read_edition_text
@@ -24,7 +40,7 @@ def preserve_notes(root, manifest, reader, selected, replace_tokens, projections
     labels = set(re.findall(r"\\label\{([^}]+)\}", reader))
     missing, inventory, verified_notes = [], [], []
     for uid, unit in manifest.items():
-        path = root / "mr" / unit["source_path"]
+        path = _olp_live_path(root, unit["source_path"])
         raw = read_edition_text(path, encoding="utf-8")
         header = re.search(r"\\ol(part|chapter)\{", raw)
         if not header:

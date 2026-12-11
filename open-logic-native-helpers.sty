@@ -1,0 +1,14 @@
+% Native helper names; new adapter code MIT. Existing native words retain their source licence.
+\providecommand*\OLPNativeHelperNames{}
+\renewcommand*\OLPNativeHelperNames{%
+\renewcommand*\stageshier{\emph{टप्पे मूलभूत आहेत}}%
+\renewcommand*\stagesord{\emph{टप्पे क्रमित आहेत}}%
+\renewcommand*\stagesacc{\emph{टप्प्यांत संचय होतो}}%
+\renewcommand*\stagessucc{\emph{टप्पे पुढे चालू राहतात}}%
+\renewcommand*\stagesinf{\emph{टप्पे अनंततेपर्यंत पोहोचतात}}%
+\renewcommand*\limofsize{\emph{आकारमानाच्या मर्यादेचे तत्त्व}}%
+\renewcommand*\stagesinex{\emph{टप्पे संपवता येत नाहीत}}%
+\renewcommand*\stagescofin{\emph{संचाने निर्देशांकित प्रत्येक टप्पा-कुटुंबापुढे टप्पा असतो}}%
+}
+\AddToHook{begindocument/end}[olp-native-helper-names]{\OLPNativeHelperNames}
+\expandafter\addto\csname extrasmarathi\endcsname{\OLPNativeHelperNames}

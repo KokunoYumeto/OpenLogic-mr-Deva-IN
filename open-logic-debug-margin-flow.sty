@@ -1,0 +1,148 @@
+% Measured debug margin placement. New code MIT.
+% Source identifiers retain their characters, face, size and line wrapping.
+\makeatletter
+\@ifpackageloaded{marginnote}{}{\makeatother\endinput}
+\@ifundefined{OLPMarginPrepare}{}{\makeatother\endinput}
+\RequirePackage{zref-savepos}
+\RequirePackage{zref-abspage}
+\zref@addprops{savepos}{abspage}
+\newsavebox{\OLPMarginBox}
+\newcount\OLPMarginSerial
+\ExplSyntaxOn
+\seq_new:N \g_olp_margin_ids_seq
+\seq_new:N \g_olp_margin_groups_seq
+\prop_new_linked:N \g_olp_margin_height_prop
+\prop_new_linked:N \g_olp_margin_first_prop
+\prop_new_linked:N \g_olp_margin_side_prop
+\prop_new_linked:N \g_olp_margin_y_prop
+\prop_new_linked:N \g_olp_margin_top_prop
+\prop_new_linked:N \g_olp_margin_offset_prop
+\prop_new_linked:N \g_olp_margin_previous_offset_prop
+\tl_new:N \l_olp_margin_group_tl
+\tl_new:N \l_olp_margin_value_tl
+\int_new:N \l_olp_margin_top_int
+\int_new:N \l_olp_margin_bottom_int
+\int_new:N \l_olp_margin_cursor_int
+\int_new:N \l_olp_margin_candidate_int
+\int_new:N \l_olp_margin_height_int
+\int_const:Nn \c_olp_margin_gap_int {262144}
+% Earlier controls recorded the main-text anchor. A margin note placed by
+% vadjust can land on the following page. Ignore that historical metric and
+% record the actual note box's physical-page position plus applied offset.
+\cs_new_protected:Npn \OLPMarginMetric #1#2#3#4 {}
+\cs_new_protected:Npn \OLPMarginMetricVTwo #1#2#3#4#5 {
+ \seq_gput_right:Nn \g_olp_margin_ids_seq {#1}
+ \prop_gput:Nnn \g_olp_margin_first_prop {#1}{#2}
+ \prop_gput:Nnx \g_olp_margin_height_prop {#1}{\int_eval:n{#2+#3}}
+ \prop_gput:Nnn \g_olp_margin_side_prop {#1}{#4}
+ \prop_gput:Nnn \g_olp_margin_previous_offset_prop {#1}{#5}
+}
+\cs_new_protected:Npn \olp_margin_collect:n #1 {
+ \int_compare:nNnT {\zref@extractdefault{olpmargin-#1}{abspage}{0}}>0 {
+  \tl_set:Nx \l_olp_margin_group_tl
+   {\zref@extractdefault{olpmargin-#1}{abspage}{0}-\prop_item:Nn\g_olp_margin_side_prop{#1}}
+  \seq_if_exist:cF {g_olp_margin_\l_olp_margin_group_tl _seq} {
+   \seq_new:c {g_olp_margin_\l_olp_margin_group_tl _seq}
+   \seq_gput_right:NV \g_olp_margin_groups_seq \l_olp_margin_group_tl
+  }
+  \seq_gput_right:cn {g_olp_margin_\l_olp_margin_group_tl _seq}{#1}
+  \prop_gput:Nnx \g_olp_margin_y_prop {#1}
+   {\int_eval:n{\zposy{olpmargin-#1}+\prop_item:Nn\g_olp_margin_first_prop{#1}+\prop_item:Nn\g_olp_margin_previous_offset_prop{#1}}}
+ }
+}
+\cs_new_protected:Npn \olp_margin_group:n #1 {
+ \seq_sort:cn {g_olp_margin_#1_seq} {
+  \int_compare:nNnTF
+   {\prop_item:Nn\g_olp_margin_y_prop{##1}}<
+   {\prop_item:Nn\g_olp_margin_y_prop{##2}}
+   {\sort_return_swapped:}{\sort_return_same:}
+ }
+ \int_set_eq:NN \l_olp_margin_cursor_int \l_olp_margin_top_int
+ \seq_map_inline:cn {g_olp_margin_#1_seq} {
+  \int_set:Nn \l_olp_margin_candidate_int
+   {\int_min:nn{\prop_item:Nn\g_olp_margin_y_prop{##1}}{\l_olp_margin_cursor_int}}
+  \prop_gput:Nnx \g_olp_margin_top_prop {##1}{\int_use:N\l_olp_margin_candidate_int}
+  \int_set:Nn \l_olp_margin_cursor_int
+   {\l_olp_margin_candidate_int-\prop_item:Nn\g_olp_margin_height_prop{##1}-\c_olp_margin_gap_int}
+ }
+ % Backward packing moves only the crowded suffix up from the text bottom.
+ \seq_reverse:c {g_olp_margin_#1_seq}
+ \int_set_eq:NN \l_olp_margin_cursor_int \l_olp_margin_bottom_int
+ \seq_map_inline:cn {g_olp_margin_#1_seq} {
+  \int_set:Nn \l_olp_margin_height_int{\prop_item:Nn\g_olp_margin_height_prop{##1}}
+  \int_set:Nn \l_olp_margin_candidate_int
+   {\int_max:nn{\prop_item:Nn\g_olp_margin_top_prop{##1}}{\l_olp_margin_cursor_int+\l_olp_margin_height_int}}
+  \int_compare:nNnT{\l_olp_margin_candidate_int}>{\l_olp_margin_top_int}
+   {\PackageError{olp-margin-flow}{Margin~labels~exceed~the~text~height~on~page/side~#1}{Retain~this~failure;~the~label~set~requires~an~explicit~layout~decision.}}
+  \prop_gput:Nnx \g_olp_margin_offset_prop {##1}
+   {\int_eval:n{\prop_item:Nn\g_olp_margin_y_prop{##1}-\l_olp_margin_candidate_int}}
+  \int_set:Nn \l_olp_margin_cursor_int{\l_olp_margin_candidate_int+\c_olp_margin_gap_int}
+ }
+}
+\cs_new_protected:Npn \OLPMarginPrepare {
+ \int_set:Nn \l_olp_margin_top_int
+  {\dim_to_decimal_in_sp:n{\paperheight-1in-\voffset-\topmargin-\headheight-\headsep}}
+ \int_set:Nn \l_olp_margin_bottom_int
+  {\l_olp_margin_top_int-\dim_to_decimal_in_sp:n{\textheight}}
+ \seq_map_function:NN \g_olp_margin_ids_seq \olp_margin_collect:n
+ \seq_map_function:NN \g_olp_margin_groups_seq \olp_margin_group:n
+}
+\cs_new:Npn \OLPMarginOffset #1 {
+ \prop_if_in:NnTF \g_olp_margin_offset_prop {#1}
+  {\prop_item:Nn\g_olp_margin_offset_prop{#1}sp}{0pt}
+}
+\ExplSyntaxOff
+\RequirePackage{xpatch}
+\newcommand\OLPMarginPlacementDirection{%
+ \ifnum\bbl@thetextdir>\z@
+  \def\llap##1{\hb@xt@\z@{\babelsublr{\hss##1}}}%
+  \def\rlap##1{\hb@xt@\z@{\babelsublr{##1\hss}}}%
+ \fi
+ \bbl@bodydir\z@\bbl@pardir\z@\bbl@textdir\z@
+ \let\@mn@if@RTL\@secondoftwo
+ \@ifundefined{if@RTL}{}{\let\if@RTL\iffalse}
+}
+\NewCommandCopy\OLPMarginPlacement\@mn@@@marginnote
+\xpatchcmd\OLPMarginPlacement{\vbox to\z@}{\OLPMarginPlacementDirection\vbox to\z@}{}{\PackageError{olp-margin-control}{Placement patch did not match}{Stop.}}
+
+\newcommand\OLPMarginNote[3]{%
+ \begingroup
+ \global\advance\OLPMarginSerial by1
+ \edef\OLPMarginID{\number\OLPMarginSerial}%
+ \ifmmode
+  \let\OLPMarginLanguageGroupStart\begingroup
+  \let\OLPMarginLanguageGroupEnd\endgroup
+ \else
+  \let\OLPMarginLanguageGroupStart\relax
+  \let\OLPMarginLanguageGroupEnd\relax
+ \fi
+ \setbox\OLPMarginBox=\vtop{\OLPMarginLanguageGroupStart\@parboxrestore\@fileswfalse\selectlanguage{english}\linespread{1}\hsize\marginparwidth\tiny\raggedright
+  \setlength\parindent{0pt}%
+  \begingroup#2\def\\{ }\protected@edef\OLPDebugLabel{#3}%
+  \strut\expandafter\nolinkurl\expandafter{\OLPDebugLabel}\strut\par\endgroup\OLPMarginLanguageGroupEnd}%
+ \edef\OLPMarginKey{olpmargin-\OLPMarginID}%
+ \edef\OLPMarginShift{\expandafter\OLPMarginOffset\expandafter{\OLPMarginID}}%
+ \immediate\write\@auxout{\string\OLPMarginMetricVTwo{\OLPMarginID}{\number\ht\OLPMarginBox}{\number\dp\OLPMarginBox}{#1}{\number\dimexpr\OLPMarginShift\relax}}%
+ \let\@mn@@@marginnote\OLPMarginPlacement
+ \marginnote{\expandafter\zsavepos\expandafter{\OLPMarginKey}\copy\OLPMarginBox}[\OLPMarginShift]%
+ \endgroup
+}
+\gdef\OLPDeferredLongtableNotes{}
+\AddToHook{begindocument/end}{%
+ \OLPMarginPrepare
+ \RenewDocumentCommand\oldebugnote{s o m}{%
+  \ifdefstring{\@currenvir}{longtable}{%
+   \IfBooleanTF{#1}{%
+    \IfNoValueTF{#2}{\g@addto@macro\OLPDeferredLongtableNotes{\oldebugnote*{#3}}}{\g@addto@macro\OLPDeferredLongtableNotes{\oldebugnote*[#2]{#3}}}%
+   }{%
+    \IfNoValueTF{#2}{\g@addto@macro\OLPDeferredLongtableNotes{\oldebugnote{#3}}}{\g@addto@macro\OLPDeferredLongtableNotes{\oldebugnote[#2]{#3}}}%
+   }%
+  }{%
+   \IfBooleanT{#1}{\reversemarginpar}%
+   \OLPMarginNote{\IfBooleanTF{#1}{L}{R}}{\IfNoValueTF{#2}{}{\color{#2}}}{#3}%
+   \IfBooleanT{#1}{\normalmarginpar}%
+  }%
+ }%
+ \AfterEndEnvironment{longtable}{\OLPDeferredLongtableNotes\gdef\OLPDeferredLongtableNotes{}}%
+}
+\makeatother

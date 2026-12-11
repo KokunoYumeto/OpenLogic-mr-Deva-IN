@@ -1,0 +1,93 @@
+% open-logic-complete.tex
+% master file to produce a complete release version
+% without references, markup, etc.
+
+\documentclass[openany]{memoir}
+
+% we're compiling from main directory
+% \newcommand{\olpath}{.}
+
+% For a localization, put this file in `locale/<langid>/`
+% Comment out the line above, and uncomment the following line
+\newcommand*{\olpath}{../..}
+
+% For a localization, uncomment the following lines and replace
+% <langid> by the two-character language code and <language> by the
+% babel language name of your translation
+\newcommand*{\ollangid}{mr}
+\newcommand*{\ollanguage}{marathi}
+
+\usepackage{mathpazo}
+
+
+\linespread{1.05} % Palatino looks better with this
+
+\usepackage{gitinfo2}
+
+\newcommand*{\olreferencelanguage}{english}
+\input{\olpath/locale/\ollangid/open-logic-layout-preamble.tex}
+\providecommand*{\oljobname}{open-logic-complete}
+\input{\olpath/sty/open-logic.sty}
+\input{\olpath/locale/\ollangid/open-logic-page-layout.sty}
+\input{\olpath/locale/\ollangid/open-logic-inactive-space-item.sty}
+\input{\olpath/locale/\ollangid/open-logic-complete-disjunction-reserve.sty}
+\input{\olpath/locale/\ollangid/open-logic-complete-substitution-reserve.sty}
+
+\input{\olpath/sty/open-logic-defer.sty}
+
+\includeenv{editorial}
+
+\problemsperchapter
+
+\let\cleardoublepage\clearpage
+
+\pagestyle{plain}
+
+\input{open-logic-coverage.sty}
+
+\AtBeginDocument{\iftag{defIff}{\typeout{OLP-COMPLETE-TAG-defIff=TRUE}}{\typeout{OLP-COMPLETE-TAG-defIff=FALSE}}}
+
+\begin{document}
+
+\begin{titlingpage}
+\begin{raggedleft}
+\HUGE
+\selectfont\bfseries\sffamily
+\MakeUppercase{\OLTname}
+\vskip 3ex
+\normalfont\huge
+मराठी
+\ifdefined\ollangid
+  \quad (\texttt{\ollangid})
+\fi
+\vskip 4ex
+\textbf{\href{http://openlogicproject.org/}{\OLPname}}
+\vskip 4ex
+\Large
+\today
+
+\end{raggedleft}
+
+\vfill
+
+\ollicense
+
+\end{titlingpage}
+
+\pagestyle{headings}
+
+\OLCoverageAbout{OLP-0001}
+
+\tableofcontents*
+
+\olimport[content]{content}
+
+\OLCoverageRemaining
+
+\photocredits
+
+\bibliographystyle{\olpath/bib/natbib-oup}
+\bibliography{\olpath/bib/open-logic}
+
+\end{document}
+

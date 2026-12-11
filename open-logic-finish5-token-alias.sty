@@ -1,0 +1,17 @@
+% SPDX-License-Identifier: MIT
+\ProvidesFile{open-logic-finish5-token-alias.sty}
+\RequirePackage{etoolbox}
+\newcommand*\OLPMrFiveInstallTokenAlias{%
+  \let\OLPMrFiveOriginalPrintToken\printtoken
+  \def\printtoken##1##2{%
+    \ifdefstring{\theolpart}{sol}{%
+      \ifdefstring{\theolchapter}{syn}{%
+        \ifdefstring{\theolsection}{lan}{%
+          \ifstrequal{##1}{s}{%
+            \ifstrequal{##2}{sentences}{\OLPMrFiveOriginalPrintToken{p}{sentence}}{\OLPMrFiveOriginalPrintToken{##1}{##2}}%
+          }{\OLPMrFiveOriginalPrintToken{##1}{##2}}%
+        }{\OLPMrFiveOriginalPrintToken{##1}{##2}}%
+      }{\OLPMrFiveOriginalPrintToken{##1}{##2}}%
+    }{\OLPMrFiveOriginalPrintToken{##1}{##2}}}%
+}
+\AddToHook{begindocument/end}{\OLPMrFiveInstallTokenAlias}

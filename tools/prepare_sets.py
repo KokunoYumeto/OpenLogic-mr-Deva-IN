@@ -1,6 +1,22 @@
 """Prepare a complete chapter build from the aligned editable translation.
 No TeX process is launched here. All TeX must use build_guarded.ps1.
 """
+
+def _olp_live_path(base, *parts):
+    """Resolve edition-relative inputs after the audited locale migration."""
+    import json as _olp_json
+    from pathlib import Path as _olp_Path
+    relative = _olp_Path(*parts).as_posix()
+    mapping = _olp_json.loads((base / 'LIVE_PATH_MAP.json').read_text(encoding='utf-8'))
+    destination = mapping['relative_files'].get(relative)
+    if destination is None:
+        destination = relative
+        for old, new in sorted(mapping['relative_directories'].items(), key=lambda item: len(item[0]), reverse=True):
+            if relative == old or relative.startswith(old + '/'):
+                destination = new + relative[len(old):]
+                break
+    return base / destination
+
 import re,json,hashlib
 from pathlib import Path
 from marathi_reader_source import read_source
@@ -38,7 +54,7 @@ def remove_external_conditionals(t):
 sources=['basics','subsets','important-sets','unions-and-intersections','pairs-and-products','russells-paradox']
 chunks=[];receipts=[]
 for name in sources:
-    p=P/'mr'/'content'/'sets-functions-relations'/'sets'/(name+'.tex')
+    p=_olp_live_path(P, 'content', 'sets-functions-relations', 'sets', name+'.tex')
     t=read_source(p)
     receipts.append({'path':str(p.relative_to(P)),'sha256':hashlib.sha256(p.read_bytes()).hexdigest()})
     t=re.sub(r'(?m)^%.*$','',t)

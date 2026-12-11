@@ -1,4 +1,20 @@
 """Prepare the ten-chapter reader through OLP-0097 without launching TeX."""
+
+def _olp_live_path(base, *parts):
+    """Resolve edition-relative inputs after the audited locale migration."""
+    import json as _olp_json
+    from pathlib import Path as _olp_Path
+    relative = _olp_Path(*parts).as_posix()
+    mapping = _olp_json.loads((base / 'LIVE_PATH_MAP.json').read_text(encoding='utf-8'))
+    destination = mapping['relative_files'].get(relative)
+    if destination is None:
+        destination = relative
+        for old, new in sorted(mapping['relative_directories'].items(), key=lambda item: len(item[0]), reverse=True):
+            if relative == old or relative.startswith(old + '/'):
+                destination = new + relative[len(old):]
+                break
+    return base / destination
+
 from reader_terms import read_edition_text
 
 import hashlib
@@ -176,7 +192,7 @@ chapters = [
         "key": "seq",
         "title": "क्रमवर्ती कलन",
         "label": "fol:seq::chap",
-        "directory": P / "mr" / "content" / "first-order-logic" / "sequent-calculus",
+        "directory": _olp_live_path(P, "content", "first-order-logic", "sequent-calculus"),
         "driver": "sequent-calculus.tex",
         "imports": [
             "rules-and-proofs",
@@ -199,7 +215,7 @@ chapters = [
         "key": "ntd",
         "title": "नैसर्गिक निगमन",
         "label": "fol:ntd::chap",
-        "directory": P / "mr" / "content" / "first-order-logic" / "natural-deduction",
+        "directory": _olp_live_path(P, "content", "first-order-logic", "natural-deduction"),
         "driver": "natural-deduction.tex",
         "imports": [
             "rules-and-proofs",
@@ -396,7 +412,7 @@ manifest = [
 ]
 inputs = []
 for row in manifest[3:97]:
-    path = P / "mr" / row["source_path"]
+    path = _olp_live_path(P, row["source_path"])
     inputs.append(
         {
             "unit_id": row["unit_id"],

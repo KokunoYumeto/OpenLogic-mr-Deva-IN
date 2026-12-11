@@ -1,4 +1,20 @@
 """Assemble 67 complete Marathi chapters through OLP-0612 without TeX."""
+
+def _olp_live_path(base, *parts):
+    """Resolve edition-relative inputs after the audited locale migration."""
+    import json as _olp_json
+    from pathlib import Path as _olp_Path
+    relative = _olp_Path(*parts).as_posix()
+    mapping = _olp_json.loads((base / 'LIVE_PATH_MAP.json').read_text(encoding='utf-8'))
+    destination = mapping['relative_files'].get(relative)
+    if destination is None:
+        destination = relative
+        for old, new in sorted(mapping['relative_directories'].items(), key=lambda item: len(item[0]), reverse=True):
+            if relative == old or relative.startswith(old + '/'):
+                destination = new + relative[len(old):]
+                break
+    return base / destination
+
 from reader_terms import read_edition_text
 import hashlib
 import json
@@ -36,8 +52,8 @@ ns["bibliographic_names"].update({
     "Steinhart2018": ("स्टाइनहार्ट", "2018"), "Hutchings2003": ("हचिंग्ज", "2003"),
     "Cheng2004": ("चेंग", "2004"),
 })
-folder = ROOT / "mr/content/methods/proofs"
-part_driver = selected(read_edition_text(ROOT / "mr/content/methods/methods.tex", encoding="utf-8"))
+folder = ROOT / "content/methods/proofs"
+part_driver = selected(read_edition_text(ROOT / "content/methods/methods.tex", encoding="utf-8"))
 editorial = re.search(r"\\begin\{editorial\}.*?\\end\{editorial\}", part_driver, re.S)
 assert editorial
 driver = selected(read_edition_text(folder / "proofs.tex", encoding="utf-8"))
@@ -102,7 +118,7 @@ editorial_notes = (
 manifest = [json.loads(line) for line in read_edition_text(ROOT / "provenance/SOURCE_MANIFEST.jsonl", encoding="utf-8").splitlines() if line.strip()]
 inputs = list(prior["input_units"])
 for row in manifest[600:612]:
-    path = ROOT / "mr" / row["source_path"]
+    path = _olp_live_path(ROOT, row["source_path"])
     inputs.append({"unit_id": row["unit_id"], "path": path.relative_to(ROOT).as_posix(),
                    "sha256": hashlib.sha256(path.read_bytes()).hexdigest()})
 bibliography, bib_audit = render_bibliography(ROOT, inputs)

@@ -1,0 +1,189 @@
+% Thirty-eight exact MR reader boundaries; new code MIT.
+\ProvidesFile{open-logic-finish5-boundaries.sty}[2026/12/07 OLP finite MR boundaries]
+\makeatletter
+\newcommand*\OLPMrFiveBoundaryUnitTF[5]{%
+ \ifboolexpr{test {\ifdefstring{\theolpart}{#1}} and
+  test {\ifdefstring{\theolchapter}{#2}} and
+  test {\ifdefstring{\theolsection}{#3}}}{#4}{#5}}
+\newcommand*\OLPMrFiveBoundaryReserve[3]{%
+ \ifcsname OLPMrFiveBoundaryDone:#1\endcsname\else
+  \expandafter\gdef\csname OLPMrFiveBoundaryDone:#1\endcsname{1}%
+  \typeout{OLP-MR-F5-BOUNDARY #1 page=\thepage}%
+  \ifnum#3=1\relax
+   \vadjust pre{\Needspace{#2\baselineskip}}%
+  \else
+   \Needspace{#2\baselineskip}%
+  \fi
+ \fi}
+\newcommand*\OLPMrFiveBoundaryAt[7]{%
+ \OLPMrFiveBoundaryUnitTF{#1}{#2}{#3}{%
+  \ifnum\inputlineno=#4\relax
+   \OLPMrFiveBoundaryReserve{#5}{#6}{#7}%
+  \fi}{}%
+}
+\AddToHook{begindocument/end}[olp-mr-f5-boundaries]{%
+\AddToHook{cmd/subsection/before}[olp-mr-f5-subsection]{%
+ \ifdefstring{\OLPMrFiveBoundaryMode}{complete}{%
+  \OLPMrFiveBoundaryAt{fol}{ntd}{prl}{38}{F5-MR001}{24}{0}%
+ }{}%
+ \ifdefstring{\OLPMrFiveBoundaryMode}{complete}{%
+  \OLPMrFiveBoundaryAt{fol}{tab}{qrl}{34}{F5-MR003}{24}{0}%
+ }{}%
+ \ifdefstring{\OLPMrFiveBoundaryMode}{debug}{%
+  \OLPMrFiveBoundaryAt{fol}{tab}{prl}{61}{F5-MR-D007}{24}{0}%
+ }{}%
+}%
+\AddToHook{cmd/olsection/before}[olp-mr-f5-olsection]{%
+ \ifdefstring{\OLPMrFiveBoundaryMode}{complete}{%
+  \OLPMrFiveBoundaryAt{fol}{ntd}{ptn}{13}{F5-MR002}{18}{0}%
+ }{}%
+ \ifdefstring{\OLPMrFiveBoundaryMode}{complete}{%
+  \OLPMrFiveBoundaryAt{cmp}{thy}{cod}{10}{F5-MR005}{18}{0}%
+ }{}%
+ \ifdefstring{\OLPMrFiveBoundaryMode}{complete}{%
+  \OLPMrFiveBoundaryAt{inc}{req}{rel}{11}{F5-MR008}{18}{0}%
+ }{}%
+ \ifdefstring{\OLPMrFiveBoundaryMode}{complete}{%
+  \OLPMrFiveBoundaryAt{int}{tab}{prf}{11}{F5-MR013}{24}{0}%
+ }{}%
+ \ifdefstring{\OLPMrFiveBoundaryMode}{complete}{%
+  \OLPMrFiveBoundaryAt{sth}{replacement}{extrinsic}{6}{F5-MR014}{18}{0}%
+ }{}%
+ \ifdefstring{\OLPMrFiveBoundaryMode}{debug}{%
+  \OLPMrFiveBoundaryAt{mvl}{syn}{con}{11}{F5-MR-D013}{18}{0}%
+ }{}%
+}%
+\BeforeBeginEnvironment{thm}{%
+ \ifdefstring{\OLPMrFiveBoundaryMode}{complete}{%
+  \OLPMrFiveBoundaryAt{tur}{und}{uni}{76}{F5-MR006}{14}{0}%
+ }{}%
+}%
+\BeforeBeginEnvironment{defn}{%
+ \ifdefstring{\OLPMrFiveBoundaryMode}{complete}{%
+  \OLPMrFiveBoundaryAt{inc}{int}{def}{291}{F5-MR007}{18}{0}%
+ }{}%
+ \ifdefstring{\OLPMrFiveBoundaryMode}{complete}{%
+  \OLPMrFiveBoundaryAt{lam}{syn}{alp}{83}{F5-MR009}{18}{0}%
+ }{}%
+ \ifdefstring{\OLPMrFiveBoundaryMode}{complete}{%
+  \OLPMrFiveBoundaryAt{nml}{frd}{st}{29}{F5-MR011}{24}{0}%
+ }{}%
+ \ifdefstring{\OLPMrFiveBoundaryMode}{complete}{%
+  \OLPMrFiveBoundaryAt{mth}{ind}{idf}{17}{F5-MR019}{18}{0}%
+ }{}%
+ \ifdefstring{\OLPMrFiveBoundaryMode}{debug}{%
+  \OLPMrFiveBoundaryAt{fol}{syn}{frm}{40}{F5-MR-D001}{24}{0}%
+ }{}%
+ \ifdefstring{\OLPMrFiveBoundaryMode}{debug}{%
+  \OLPMrFiveBoundaryAt{con}{min}{sph}{139}{F5-MR-D017}{24}{0}%
+ }{}%
+}%
+\BeforeBeginEnvironment{ex}{%
+ \ifdefstring{\OLPMrFiveBoundaryMode}{complete}{%
+  \OLPMrFiveBoundaryAt{nml}{tab}{mru}{163}{F5-MR012}{24}{0}%
+ }{}%
+ \ifdefstring{\OLPMrFiveBoundaryMode}{debug}{%
+  \OLPMrFiveBoundaryAt{fol}{tab}{prq}{94}{F5-MR-D008}{24}{0}%
+ }{}%
+ \ifdefstring{\OLPMrFiveBoundaryMode}{debug}{%
+  \OLPMrFiveBoundaryAt{fol}{tab}{prq}{208}{F5-MR-D009}{24}{0}%
+ }{}%
+}%
+\BeforeBeginEnvironment{center}{%
+ \ifdefstring{\OLPMrFiveBoundaryMode}{complete}{%
+  \OLPMrFiveBoundaryAt{pt}{cut}{top}{139}{F5-MR016}{24}{0}%
+ }{}%
+}%
+\AddToHook{para/begin}[olp-mr-f5-paragraphs]{%
+ \ifdefstring{\OLPMrFiveBoundaryMode}{complete}{%
+  \OLPMrFiveBoundaryAt{mth}{prf}{rea}{39}{F5-MR018}{24}{1}%
+ }{}%
+ \ifdefstring{\OLPMrFiveBoundaryMode}{complete}{%
+  \OLPMrFiveBoundaryAt{his}{set}{hilbertcurve}{14}{F5-MR020}{24}{1}%
+ }{}%
+ \ifdefstring{\OLPMrFiveBoundaryMode}{complete}{%
+  \OLPMrFiveBoundaryAt{pt}{ps}{tab}{56}{F5-MR023}{24}{1}%
+ }{}%
+ \ifdefstring{\OLPMrFiveBoundaryMode}{complete}{%
+  \OLPMrFiveBoundaryAt{sfr}{ind}{int}{124}{F5-MR024}{24}{1}%
+ }{}%
+}%
+\AddToHook{cmd/item/before}[olp-mr-f5-item]{%
+ \ifdefstring{\OLPMrFiveBoundaryMode}{complete}{%
+  \OLPMrFiveBoundaryAt{fol}{axd}{prv}{65}{F5-MR021}{24}{0}%
+ }{}%
+ \ifdefstring{\OLPMrFiveBoundaryMode}{complete}{%
+  \ifnum\@enumdepth=1\relax
+   \ifnum\value{enumi}=1\relax
+  \OLPMrFiveBoundaryAt{fol}{axd}{prv}{317}{F5-MR022}{24}{0}%
+   \fi
+  \fi
+ }{}%
+ \ifdefstring{\OLPMrFiveBoundaryMode}{debug}{%
+  \OLPMrFiveBoundaryAt{fol}{seq}{ppr}{122}{F5-MR-D002}{24}{0}%
+ }{}%
+ \ifdefstring{\OLPMrFiveBoundaryMode}{debug}{%
+  \ifnum\@enumdepth=1\relax
+   \ifnum\value{enumi}=8\relax
+  \OLPMrFiveBoundaryAt{fol}{seq}{sou}{273}{F5-MR-D003}{24}{0}%
+   \fi
+  \fi
+ }{}%
+ \ifdefstring{\OLPMrFiveBoundaryMode}{debug}{%
+  \OLPMrFiveBoundaryAt{fol}{ntd}{sou}{109}{F5-MR-D005}{24}{0}%
+ }{}%
+ \ifdefstring{\OLPMrFiveBoundaryMode}{debug}{%
+  \ifnum\@enumdepth=1\relax
+   \ifnum\value{enumi}=1\relax
+  \OLPMrFiveBoundaryAt{fol}{tab}{qpr}{87}{F5-MR-D010}{24}{0}%
+   \fi
+  \fi
+ }{}%
+ \ifdefstring{\OLPMrFiveBoundaryMode}{debug}{%
+  \OLPMrFiveBoundaryAt{mvl}{thr}{mul}{192}{F5-MR-D014}{24}{0}%
+ }{}%
+ \ifdefstring{\OLPMrFiveBoundaryMode}{debug}{%
+  \OLPMrFiveBoundaryAt{nml}{prf}{prs}{48}{F5-MR-D016}{24}{0}%
+ }{}%
+}%
+\BeforeBeginEnvironment{prop}{%
+ \ifdefstring{\OLPMrFiveBoundaryMode}{debug}{%
+  \OLPMrFiveBoundaryAt{fol}{com}{hen}{161}{F5-MR-D011}{18}{0}%
+ }{}%
+}%
+\BeforeBeginEnvironment{prob}{%
+ \ifdefstring{\OLPMrFiveBoundaryMode}{debug}{%
+  \OLPMrFiveBoundaryAt{nml}{frd}{es5}{57}{F5-MR-D015}{24}{0}%
+ }{}%
+}%
+\BeforeBeginEnvironment{probd}{%
+ \ifdefstring{\OLPMrFiveBoundaryMode}{complete}{%
+  \OLPMrFiveBoundaryUnitTF{fol}{tab}{prq}{%
+   \ifnum\probch=21\relax
+    \ifnum\value{probd}=4\relax
+     \OLPMrFiveBoundaryReserve{F5-MR004}{18}{0}%
+    \fi
+   \fi}{}%
+ }{}%
+ \ifdefstring{\OLPMrFiveBoundaryMode}{complete}{%
+  \OLPMrFiveBoundaryUnitTF{mvl}{thr}{mul}{%
+   \ifnum\probch=46\relax
+    \ifnum\value{probd}=13\relax
+     \OLPMrFiveBoundaryReserve{F5-MR010}{18}{0}%
+    \fi
+   \fi}{}%
+ }{}%
+}%
+\NewCommandCopy\OLPMrFiveBoundaryOriginalChapter\olchapter
+\RenewDocumentCommand\olchapter{o m m m}{%
+ \ifdefstring{\OLPMrFiveBoundaryMode}{debug}{%
+  \ifboolexpr{test {\ifstrequal{#2}{fol}} and test {\ifstrequal{#3}{tab}}}%
+   {\OLPMrFiveBoundaryReserve{F5-MR-D006}{24}{0}}{}%
+ }{}%
+ \ifdefstring{\OLPMrFiveBoundaryMode}{debug}{%
+  \ifboolexpr{test {\ifstrequal{#2}{inc}} and test {\ifstrequal{#3}{tcp}}}%
+   {\OLPMrFiveBoundaryReserve{F5-MR-D012}{24}{0}}{}%
+ }{}%
+ \IfNoValueTF{#1}{\OLPMrFiveBoundaryOriginalChapter{#2}{#3}{#4}}{\OLPMrFiveBoundaryOriginalChapter[#1]{#2}{#3}{#4}}}%
+}%
+\makeatother

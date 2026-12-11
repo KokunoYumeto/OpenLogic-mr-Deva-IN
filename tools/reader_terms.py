@@ -9,7 +9,7 @@ from functools import lru_cache
 import re
 
 ROOT = Path(__file__).resolve().parents[1]
-CONTENT = (ROOT/'mr/content').resolve()
+CONTENT = (ROOT/'content').resolve()
 CONFIG = ROOT/'courses/sets-logic-computation/locale/open-logic-config.sty'
 DECL = re.compile(r'(?m)^\\mrsettexttoken\{([^{}]+)\}\{([^{}]+)\}\{([^{}]+)\}')
 OBLIQUE = re.compile(r'(?m)^\\mrsettokenoblique\{([^{}]+)\}\{([^{}]+)\}\{([^{}]+)\}')

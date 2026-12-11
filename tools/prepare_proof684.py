@@ -17,7 +17,7 @@ base = read_edition_text(BUILD / "openlogic-mr-proof.tex", encoding="utf-8")
 assert base.endswith("\\end{document}\n")
 base = base.removesuffix("\\end{document}\n")
 
-folder = ROOT / "mr/content/proof-theory/proof-search"
+folder = ROOT / "content/proof-theory/proof-search"
 driver_path = folder / "proof-search.tex"
 driver = helpers["selected"](read_edition_text(driver_path, encoding="utf-8"))
 assert r"\olchapter{pt}{ps}{" in driver

@@ -1,4 +1,20 @@
 """Preserve every explicit READERNOTE in the full reader and verify its binding."""
+
+def _olp_live_path(base, *parts):
+    """Resolve edition-relative inputs after the audited locale migration."""
+    import json as _olp_json
+    from pathlib import Path as _olp_Path
+    relative = _olp_Path(*parts).as_posix()
+    mapping = _olp_json.loads((base / 'LIVE_PATH_MAP.json').read_text(encoding='utf-8'))
+    destination = mapping['relative_files'].get(relative)
+    if destination is None:
+        destination = relative
+        for old, new in sorted(mapping['relative_directories'].items(), key=lambda item: len(item[0]), reverse=True):
+            if relative == old or relative.startswith(old + '/'):
+                destination = new + relative[len(old):]
+                break
+    return base / destination
+
 import hashlib
 import re
 
@@ -70,7 +86,7 @@ def legacy_variants(note):
 
 def source_notes(root, manifest):
     for uid,unit in manifest.items():
-        path = root/'mr'/unit['source_path']
+        path = _olp_live_path(root, unit['source_path'])
         raw = path.read_bytes()
         for index,match in enumerate(NOTE.finditer(raw.decode('utf-8').replace('\r\n','\n')),1):
             note = match[1]

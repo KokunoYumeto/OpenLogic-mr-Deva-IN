@@ -94,7 +94,7 @@ try:
     all_target_units = {
         row["unit_id"]
         for row in manifest
-        if editable.exists("mr/" + row["source_path"])
+        if editable.exists('' + row["source_path"])
     }
     segment_units = {row["unit_id"] for row in segments}
     occurrence_units = {row["unit_id"] for row in occurrences}

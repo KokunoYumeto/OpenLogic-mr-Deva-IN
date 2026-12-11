@@ -67,7 +67,7 @@ def source_members(root):
         raise ValueError("Incomplete unit inventory")
     targets = set()
     for row in ledger:
-        source_path, target_path = "upstream/" + row["path"], "mr/" + row["path"]
+        source_path, target_path = "upstream/" + row["path"], '' + row["path"]
         source, target = (root / source_path).read_bytes(), (root / target_path).read_bytes()
         if digest(source) != row["src_sha256"] or digest(target) != row["tr_sha256"]:
             raise ValueError("Source or translation hash changed for " + row["id"])

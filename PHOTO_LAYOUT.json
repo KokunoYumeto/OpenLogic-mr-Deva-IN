@@ -1,0 +1,15 @@
+{
+  "source": "upstream/sty/open-logic.sty",
+  "sha256": "b95737087a1335ea81cb737ee74926f9e0ae451ffc8a0578886208e609d34eef",
+  "exact_wrapper_spans": [
+    "\\begin{wrapfigure}{R}{1.2\\olphotowidth}",
+    "\\end{wrapfigure}"
+  ],
+  "replacement": [
+    "\\begin{figure}[H]\\centering",
+    "\\end{figure}"
+  ],
+  "other_changes": "The one leading hfil in this macro becomes relax. All image/width/caption/label/tag/credit argument tokens remain unchanged.",
+  "reason": "Observed wrapfigure overprints a following reading/list paragraph which resets parshape.",
+  "content_changes": 0
+}

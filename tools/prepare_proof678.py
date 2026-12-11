@@ -21,7 +21,7 @@ new_title = r"\hypersetup{pdftitle={मुक्त तर्कशास्त�
 assert base.count(old_title) == 1
 base = base.replace(old_title, new_title, 1)
 
-folder = ROOT / "mr/content/proof-theory/normalization"
+folder = ROOT / "content/proof-theory/normalization"
 driver_path = folder / "normalization.tex"
 driver = helpers["selected"](read_edition_text(driver_path, encoding="utf-8"))
 assert r"\olchapter{pt}{nor}{" in driver

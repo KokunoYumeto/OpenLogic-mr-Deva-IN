@@ -109,7 +109,7 @@ for row in segments:
     source_path = row["source_path"].replace("\\", "/")
     target_path = row["translation_path"].replace("\\", "/")
     assert source_path == unit["source_path"]
-    assert target_path == "mr/" + source_path
+    assert target_path == '' + source_path
     assert set(row["canon_passages_actually_consulted"]) <= passage_ids
     assert set(row["unit_term_decision_index"]) <= term_ids
     if row["unit_id"] not in checked_files:

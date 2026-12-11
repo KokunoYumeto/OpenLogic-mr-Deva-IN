@@ -1,4 +1,20 @@
 """Derive source-issue contexts while preserving history and localization gaps."""
+
+def _olp_live_path(base, *parts):
+    """Resolve edition-relative inputs after the audited locale migration."""
+    import json as _olp_json
+    from pathlib import Path as _olp_Path
+    relative = _olp_Path(*parts).as_posix()
+    mapping = _olp_json.loads((base / 'LIVE_PATH_MAP.json').read_text(encoding='utf-8'))
+    destination = mapping['relative_files'].get(relative)
+    if destination is None:
+        destination = relative
+        for old, new in sorted(mapping['relative_directories'].items(), key=lambda item: len(item[0]), reverse=True):
+            if relative == old or relative.startswith(old + '/'):
+                destination = new + relative[len(old):]
+                break
+    return base / destination
+
 import hashlib
 import json
 import re
@@ -38,7 +54,7 @@ def derive(root, prov, manifest, edition, reader_bindings, locator):
     localized = {row["issue_id"]: row for row in
                  map(json.loads, localized_path.read_text(encoding="utf-8").splitlines())} if localized_path.exists() else {}
     for uid, unit in manifest.items():
-        text = (root / "mr" / unit["source_path"]).read_text(encoding="utf-8")
+        text = (_olp_live_path(root, unit["source_path"])).read_text(encoding="utf-8")
         for note in re.findall(r"(?m)^\s*%READERNOTE\{(.*)\}\s*$", text):
             for iid in re.findall(r"[A-Z]+(?:-[A-Z]+)?-?\d{3}", note):
                 if iid in issues and iid not in localized:

@@ -139,7 +139,7 @@
   "current_canonical_marathi_units": {
     "repository": "https://github.com/KokunoYumeto/OpenLogic-mr-Deva-IN",
     "content_commit": "31fab387dba391b65cb43c49b466aa917ef95aff",
-    "path": "mr/content",
+    "path": "content",
     "git_tree": "78fd17cf4edeca278e898447bb16cb9112efe721",
     "course_units": 176,
     "imports_lock_sha256": "8c7df75ce4923af1e4626958c02a57485d976cdd98ff9134589973e43d9f8923"

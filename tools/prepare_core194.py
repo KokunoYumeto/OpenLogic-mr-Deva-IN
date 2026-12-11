@@ -1,4 +1,20 @@
 """Prepare the twenty-chapter reader through OLP-0197 without launching TeX."""
+
+def _olp_live_path(base, *parts):
+    """Resolve edition-relative inputs after the audited locale migration."""
+    import json as _olp_json
+    from pathlib import Path as _olp_Path
+    relative = _olp_Path(*parts).as_posix()
+    mapping = _olp_json.loads((base / 'LIVE_PATH_MAP.json').read_text(encoding='utf-8'))
+    destination = mapping['relative_files'].get(relative)
+    if destination is None:
+        destination = relative
+        for old, new in sorted(mapping['relative_directories'].items(), key=lambda item: len(item[0]), reverse=True):
+            if relative == old or relative.startswith(old + '/'):
+                destination = new + relative[len(old):]
+                break
+    return base / destination
+
 from reader_terms import read_edition_text
 
 import hashlib
@@ -366,55 +382,55 @@ def replace_reader_tokens(text):
 chapters = [
     {
         "key": "axd", "part": "fol", "title": "स्वयंसिद्धकीय निष्पत्ती",
-        "label": "fol:axd::chap", "directory": P / "mr/content/first-order-logic/axiomatic-deduction",
+        "label": "fol:axd::chap", "directory": P / "content/first-order-logic/axiomatic-deduction",
         "driver": "axiomatic-deduction.tex",
         "imports": ["rules-and-proofs", "axioms-rules-propositional", "axioms-rules-quantifiers", "proving-things", "proving-things-quant", "proof-theoretic-notions", "deduction-theorem", "deduction-theorem-quantifiers", "provability-consistency", "provability-propositional", "provability-quantifiers", "soundness", "identity"],
     },
     {
         "key": "com", "part": "fol", "title": "संपूर्णता प्रमेय",
-        "label": "fol:com::chap", "directory": P / "mr/content/first-order-logic/completeness",
+        "label": "fol:com::chap", "directory": P / "content/first-order-logic/completeness",
         "driver": "completeness.tex",
         "imports": ["introduction", "outline", "complete-consistent-sets", "henkin-expansions", "lindenbaums-lemma", "construction-of-model", "identity", "completeness-thm", "compactness", "compactness-direct", "downward-ls"],
     },
     {
         "key": "int", "part": "fol", "title": "प्रथम-क्रम तर्कशास्त्राचा परिचय",
-        "label": "fol:int::chap", "directory": P / "mr/content/first-order-logic/introduction",
+        "label": "fol:int::chap", "directory": P / "content/first-order-logic/introduction",
         "driver": "introduction.tex",
         "imports": ["first-order-logic", "syntax", "formulas", "satisfaction", "sentences", "semantic-notions", "substitution", "models-theories", "soundness-completeness"],
     },
     {
         "key": "syn", "part": "fol", "title": "प्रथम-क्रम तर्कशास्त्राची विन्यासमीमांसा",
-        "label": "fol:syn::chap", "directory": P / "mr/content/first-order-logic/syntax-and-semantics",
+        "label": "fol:syn::chap", "directory": P / "content/first-order-logic/syntax-and-semantics",
         "driver": "syntax.tex",
         "imports": ["intro-syntax", "first-order-languages", "terms-formulas", "unique-readability", "main-operator", "subformulas", "formation-sequences", "free-vars-sentences", "substitution"],
     },
     {
         "key": "sem", "file_key": "syn", "part": "fol", "title": "प्रथम-क्रम तर्कशास्त्राची चिन्हार्थमीमांसा",
-        "label": "fol:sem::chap", "directory": P / "mr/content/first-order-logic/syntax-and-semantics",
+        "label": "fol:sem::chap", "directory": P / "content/first-order-logic/syntax-and-semantics",
         "driver": "semantics.tex",
         "imports": ["intro-semantics", "structures", "covered-structures", "satisfaction", "assignments", "extensionality", "semantic-notions"],
     },
     {
         "key": "mat", "part": "fol", "title": "उपपत्ती आणि त्यांची प्रतिमाने",
-        "label": "fol:mat::chap", "directory": P / "mr/content/first-order-logic/models-theories",
+        "label": "fol:mat::chap", "directory": P / "content/first-order-logic/models-theories",
         "driver": "models-theories.tex",
         "imports": ["introduction", "expressing-props-of-structures", "theories", "expressing-relations", "set-theory", "size-of-structures"],
     },
     {
         "key": "byd", "part": "fol", "title": "प्रथम-क्रम तर्कशास्त्रापलीकडे",
-        "label": "fol:byd::chap", "directory": P / "mr/content/first-order-logic/beyond",
+        "label": "fol:byd::chap", "directory": P / "content/first-order-logic/beyond",
         "driver": "beyond.tex",
         "imports": ["introduction", "many-sorted-logic", "second-order-logic", "higher-order-logic", "intuitionistic-logic", "modal-logics", "other-logics"],
     },
     {
         "key": "bas", "part": "mod", "title": "प्रतिमान उपपत्तीची मूलतत्त्वे",
-        "label": "mod:bas::chap", "directory": P / "mr/content/model-theory/basics",
+        "label": "mod:bas::chap", "directory": P / "content/model-theory/basics",
         "driver": "basics.tex",
         "imports": ["reducts-and-expansions", "substructures", "overspill", "isomorphism", "theory-of-m", "partial-iso", "dlo"],
     },
     {
         "key": "mar", "part": "mod", "title": "अंकगणिताची प्रतिमाने",
-        "label": "mod:mar::chap", "directory": P / "mr/content/model-theory/models-of-arithmetic",
+        "label": "mod:mar::chap", "directory": P / "content/model-theory/models-of-arithmetic",
         "driver": "models-of-arithmetic.tex",
         "imports": ["introduction", "standard-models", "non-standard-models", "models-of-q", "models-of-pa", "computable-models"],
     },
@@ -616,7 +632,7 @@ manifest = [
 ]
 inputs = []
 for row in manifest[3:197]:
-    path = P / "mr" / row["source_path"]
+    path = _olp_live_path(P, row["source_path"])
     inputs.append(
         {
             "unit_id": row["unit_id"],

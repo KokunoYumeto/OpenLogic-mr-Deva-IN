@@ -1,4 +1,20 @@
 """Assemble one full Marathi diagnostic reader from reviewed modular sources."""
+
+def _olp_live_path(base, *parts):
+    """Resolve edition-relative inputs after the audited locale migration."""
+    import json as _olp_json
+    from pathlib import Path as _olp_Path
+    relative = _olp_Path(*parts).as_posix()
+    mapping = _olp_json.loads((base / 'LIVE_PATH_MAP.json').read_text(encoding='utf-8'))
+    destination = mapping['relative_files'].get(relative)
+    if destination is None:
+        destination = relative
+        for old, new in sorted(mapping['relative_directories'].items(), key=lambda item: len(item[0]), reverse=True):
+            if relative == old or relative.startswith(old + '/'):
+                destination = new + relative[len(old):]
+                break
+    return base / destination
+
 from reader_terms import read_edition_text
 import hashlib
 import json
@@ -129,11 +145,11 @@ core_body, title_count = re.subn(
     flags=re.S,
 )
 assert title_count == 1
-about = read_source(ROOT / "mr/content/open-logic-about.tex")
+about = read_source(ROOT / "content/open-logic-about.tex")
 assert about.count(r"\chapter*") == 1
 core_body = core_body.replace(r"\tableofcontents", about + "\n" + r"\tableofcontents", 1)
 
-complete_part = read_edition_text(ROOT / "mr/content/sets-functions-relations/sets-functions-relations-complete.tex", encoding="utf-8")
+complete_part = read_edition_text(ROOT / "content/sets-functions-relations/sets-functions-relations-complete.tex", encoding="utf-8")
 part_note = re.search(r"\\begin\{editorial\}.*?\\end\{editorial\}", complete_part, re.S)
 assert part_note
 first_chapter = r"\chapter{संच}"
@@ -144,7 +160,7 @@ core_body = core_body.replace(
     1,
 )
 
-proof_part_driver = read_edition_text(ROOT / "mr/content/proof-theory/proof-theory.tex", encoding="utf-8")
+proof_part_driver = read_edition_text(ROOT / "content/proof-theory/proof-theory.tex", encoding="utf-8")
 proof_note = re.search(r"\\begin\{editorial\}.*?\\end\{editorial\}", proof_part_driver, re.S)
 assert proof_note
 proof_part = (r"\part{सिद्धता उपपत्ती}\label{pt:part}" + "\n"
@@ -161,7 +177,7 @@ supplement_units = [
 ]
 available = set(re.findall(r"\\label\{([^}]+)\}", core_body))
 for unit in supplement_units:
-    raw = read_source(ROOT / "mr" / by_unit[unit]["source_path"])
+    raw = read_source(_olp_live_path(ROOT, by_unit[unit]["source_path"]))
     match = re.search(r"\\olfileid\{([^}]+)\}\{([^}]+)\}\{([^}]+)\}", raw)
     assert match, unit
     source_prefix = ":".join(match.groups())
@@ -175,7 +191,7 @@ def source_note(note):
 
 
 def convert_unit(unit):
-    raw = read_source(ROOT / "mr" / by_unit[unit]["source_path"])
+    raw = read_source(_olp_live_path(ROOT, by_unit[unit]["source_path"]))
     notes = re.findall(r"(?m)^[ \t]*%READERNOTE\{(.*)\}[ \t]*$", raw)
     selected = helpers["selected"](raw)
     content = helpers["ns"]["strip_wrapper"](selected)
@@ -263,7 +279,7 @@ for unit in supplement_units:
 
 fragment_units = ["OLP-0660", "OLP-0705", "OLP-0708", "OLP-0709", "OLP-0710"]
 for unit in fragment_units:
-    path = ROOT / "mr" / by_unit[unit]["source_path"]
+    path = _olp_live_path(ROOT, by_unit[unit]["source_path"])
     if unit == "OLP-0660":
         fragment = proof_ns["expand_tokens"](read_edition_text(path, encoding="utf-8"))
         fragment = fragment.replace(
@@ -282,7 +298,7 @@ for unit in fragment_units:
         fragment = fragment.replace(r"\begin{table}", r"\begin{table}[H]", 1)
         supplement.append(r"\clearpage\section{पूरक " + stem + " नियमसारणी}" + "\n" + fragment + "\n" + r"\clearpage")
 
-raw_root = read_edition_text(ROOT / "mr/content/content.tex", encoding="utf-8")
+raw_root = read_edition_text(ROOT / "content/content.tex", encoding="utf-8")
 root_note = re.search(r"\\begin\{editorial\}.*?\\end\{editorial\}", raw_root, re.S)
 assert root_note
 supplement.append(r"\section{मूळ संपूर्ण-सामग्री चालकाची संपादकीय नोंद}")
@@ -306,7 +322,7 @@ def project(old, new, expected):
 # lambd emits no closing delimiter, so an optional-argument boundary before
 # an alignment break does not terminate the mathematical lambda scope.
 # Preserve the exact current source display, never the old helper equations.
-factorial_unit = ROOT / "mr/content/lambda-calculus/lambda-definability/fixpoints.tex"
+factorial_unit = ROOT / "content/lambda-calculus/lambda-definability/fixpoints.tex"
 factorial_source = re.search(r"\\begin\{align\*\}.*?\\end\{align\*\}", factorial_unit.read_text(encoding="utf-8"), re.S).group(0)
 compact = lambda value: re.sub(r"\s+", "", value)
 assert compact(out).count(compact(factorial_source)) == 1
@@ -408,7 +424,7 @@ tex.write_text(out, encoding="utf-8", newline="\n")
         "historical_helper_equations_retired": True,
         "reader_projection_applied": False,
         "display_sha256": hashlib.sha256(factorial_source.encode("utf-8")).hexdigest(),
-        "current_target_sha256": hashlib.sha256((ROOT / "mr/content/lambda-calculus/lambda-definability/fixpoints.tex").read_bytes()).hexdigest(),
+        "current_target_sha256": hashlib.sha256((ROOT / "content/lambda-calculus/lambda-definability/fixpoints.tex").read_bytes()).hexdigest(),
         "recursive_fac_retained": True,
         "reason_mr": "V2 पुनर्तपासणीत OLINC-126 ही सूचना चुकीची ठरली: मूळ lambd मॅक्रो बंद सीमाचिन्ह छापत नाही. म्हणून पुढील ओळीतील शाखा बाह्य लॅम्डाच्या व्याप्तीतच राहते. पुनर्स्थापित स्रोत-प्रदर्शन जसे आहे तसे जपले आणि त्याची पडताळणी केली.",
     },
@@ -421,7 +437,7 @@ verify_reader_notes(ROOT, by_unit, out, reader_note_qa)
 (BUILD / "READER_NOTE_QA.json").write_text(json.dumps(reader_note_qa, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 core_inputs = json.loads(read_edition_text(ROOT / "build/core/INPUTS.json", encoding="utf-8"))
 proof_inputs = json.loads(read_edition_text(ROOT / "build/proof/INPUTS.json", encoding="utf-8"))
-manifest_by_target = {"mr/" + row["source_path"]: row["unit_id"] for row in manifest}
+manifest_by_target = {'' + row["source_path"]: row["unit_id"] for row in manifest}
 core_ids = {row["unit_id"] for row in core_inputs["input_units"]}
 proof_ids = {manifest_by_target[path] for path in proof_inputs["paths"] if path in manifest_by_target}
 supplement_ids = set(supplement_units + fragment_units)
@@ -439,7 +455,7 @@ for row in manifest:
     uid, source_path = row["unit_id"], row["source_path"]
     current = current_units[uid]
     source_name = str(Path(edition["paths"]["source_content"]) / source_path.removeprefix("content/"))
-    target_name = "mr/" + source_path
+    target_name = '' + source_path
     source_hash = hashlib.sha256((ROOT / source_name).read_bytes()).hexdigest()
     target_hash = hashlib.sha256((ROOT / target_name).read_bytes()).hexdigest()
     if (current["path"], current["src_sha256"], current["tr_sha256"]) != (source_path, source_hash, target_hash):

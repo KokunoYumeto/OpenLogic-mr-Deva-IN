@@ -147,8 +147,8 @@
     "open-logic/assets/photos/README.md": {
       "source": "photos",
       "source_path": "README.md",
-      "bytes": 1351,
-      "sha256": "8c24a313830fe66d4bf010c26f0e5e8fd149ace67d036bff0030e20de52393c1"
+      "bytes": 15377,
+      "sha256": "1efa492ec1d8b5fa04a006f5457aefa2bc979fccc94389664a4c174fc9aca303"
     },
     "open-logic/assets/photos/cantor-georg/cantor-georg-credit.tex": {
       "source": "photos",
@@ -315,14 +315,14 @@
     "open-logic/assets/portraits/LICENSE.md": {
       "source": "portraits",
       "source_path": "LICENSE.md",
-      "bytes": 591,
-      "sha256": "b81f750dff1e0e95f740a119dcae0f70bcb79b5888554c544f9956dcacf187f4"
+      "bytes": 17068,
+      "sha256": "bb5e0179a1e9bdb55634a4303784cf73c297a1dcee27b92cd546bf398075531c"
     },
     "open-logic/assets/portraits/README.md": {
       "source": "portraits",
       "source_path": "README.md",
-      "bytes": 1860,
-      "sha256": "519b9325566f44d69e40a2f580cefe707e044330aaa0f2835cf2ee62e7cf4aca"
+      "bytes": 15377,
+      "sha256": "1efa492ec1d8b5fa04a006f5457aefa2bc979fccc94389664a4c174fc9aca303"
     },
     "open-logic/assets/portraits/cantor-circle.pdf": {
       "source": "portraits",

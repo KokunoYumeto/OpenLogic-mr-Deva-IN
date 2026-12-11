@@ -1,0 +1,42 @@
+{
+  "edition": "mr",
+  "count_method": "Number of current content files containing the exact written rendering, after TeX line comments are removed. Token rows separately count exact token syntax, including its article/capital modifiers. No case folding, Unicode normalization or synonym expansion is performed.",
+  "registers": [
+    {
+      "path": "provenance/TERM_DECISIONS.jsonl",
+      "sha256": "b3d9009dca8a156b5d250e96fac3797997a7dc269887c7fe90a79e3b26e1602b",
+      "bytes": 684253,
+      "provenance": "fetched; records/FETCHED_TERM_REGISTERS.tsv",
+      "records": 638,
+      "term_records": 638,
+      "new_rows": 638,
+      "identifier_joins": 0,
+      "non_term_records": [],
+      "records_without_pair": []
+    },
+    {
+      "path": "provenance/complete-v1.0/TERMINOLOGY_MR.jsonl",
+      "sha256": "21614dfe6088d6e1726e4f47b3dbee670c7da086b0c8fb47d0fab3353ee480f4",
+      "bytes": 585713,
+      "provenance": "fetched; records/FETCHED_TERM_REGISTERS.tsv",
+      "records": 638,
+      "term_records": 638,
+      "new_rows": 0,
+      "identifier_joins": 638,
+      "non_term_records": [],
+      "records_without_pair": []
+    },
+    {
+      "path": "provenance/revision-v2-20261128/TERMS.tsv",
+      "sha256": "d70eb1028dfa95b74ed0baefbcd36608eacb5e9425b568ac1302cc5d26adffb9",
+      "bytes": 2814296,
+      "provenance": "fetched; records/FETCHED_TERM_REGISTERS.tsv",
+      "records": 1251,
+      "term_records": 1251,
+      "new_rows": 932,
+      "identifier_joins": 0,
+      "non_term_records": [],
+      "records_without_pair": []
+    }
+  ]
+}

@@ -1,4 +1,20 @@
 """Prepare the seven-chapter reader through OLP-0062 without launching TeX."""
+
+def _olp_live_path(base, *parts):
+    """Resolve edition-relative inputs after the audited locale migration."""
+    import json as _olp_json
+    from pathlib import Path as _olp_Path
+    relative = _olp_Path(*parts).as_posix()
+    mapping = _olp_json.loads((base / 'LIVE_PATH_MAP.json').read_text(encoding='utf-8'))
+    destination = mapping['relative_files'].get(relative)
+    if destination is None:
+        destination = relative
+        for old, new in sorted(mapping['relative_directories'].items(), key=lambda item: len(item[0]), reverse=True):
+            if relative == old or relative.startswith(old + '/'):
+                destination = new + relative[len(old):]
+                break
+    return base / destination
+
 from reader_terms import read_edition_text
 
 import hashlib
@@ -206,7 +222,7 @@ def replace_tokens(text):
     return text
 
 
-directory = P / "mr" / "content" / "propositional-logic" / "syntax-and-semantics"
+directory = _olp_live_path(P, "content", "propositional-logic", "syntax-and-semantics")
 names = [
     "introduction", "formulas", "preliminaries", "formation-sequences",
     "valuations-sat", "semantic-notions",
@@ -236,7 +252,7 @@ def editorial(path):
 
 
 chunks = [r"\chapter{विधानीय तर्कशास्त्र: विन्यासमीमांसा आणि चिन्हार्थमीमांसा}\label{pl:syn::chap}"]
-chunks.append(editorial(P / "mr" / "content" / "propositional-logic" / "propositional-logic.tex"))
+chunks.append(editorial(_olp_live_path(P, "content", "propositional-logic", "propositional-logic.tex")))
 chunks.append(editorial(directory / "syntax-and-semantics.tex"))
 conditional_decisions = []
 for name, text in zip(names, raw):
@@ -308,7 +324,7 @@ manifest = [
 ]
 inputs = []
 for row in manifest[3:62]:
-    path = P / "mr" / row["source_path"]
+    path = _olp_live_path(P, row["source_path"])
     inputs.append(
         {
             "unit_id": row["unit_id"],

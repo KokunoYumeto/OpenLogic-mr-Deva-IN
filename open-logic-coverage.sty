@@ -1,0 +1,132 @@
+% Generated coverage interface. Original content files are opened directly.
+% MIT. Regenerate the map with python3 tools/update_coverage.py.
+\makeatletter
+\newif\ifolpcovextra
+\olpcovextrafalse
+\def\olpcovcurrent{ROOT}
+\newwrite\olpcovlog
+\immediate\openout\olpcovlog=\jobname.coverage.csv
+\immediate\write\olpcovlog{event,unit,path,page,context}
+\AtEndDocument{\immediate\closeout\olpcovlog}
+\newcommand\olpcovdefine[4]{%
+  \expandafter\gdef\csname olpcovpath@#1\endcsname{#2}%
+  \expandafter\gdef\csname olpcovdir@#1\endcsname{#3}%
+  \expandafter\gdef\csname olpcovname@#1\endcsname{#4}}
+\newcommand\olpcovmap[2]{\expandafter\gdef\csname olpcovmap@#1\endcsname{#2}}
+\newcommand\olpcovbefore[3]{\expandafter\gdef\csname olpcovbefore@#1|#2\endcsname{#3}}
+\newcommand\olpcovafter[2]{\expandafter\gdef\csname olpcovafter@#1\endcsname{#2}}
+\newcommand\olpcovevent[2]{%
+  \immediate\write\olpcovlog{#1,#2,\csname olpcovpath@#2\endcsname,\thepage,\ifolpcovextra added\else normal\fi}}
+% Keep the ordinary reader's label behavior. Only added material retains an
+% already-defined label, including cleveref metadata, and logs that choice.
+\newcommand\olpcovinstalllabels{%
+  \NewCommandCopy\olpcovoriginallabel\label
+  \RenewDocumentCommand\label{o m}{%
+    \ifolpcovextra
+      \ifcsname olpcovlabel@##2\endcsname
+        \immediate\write\olpcovlog{retained-label,\olpcovcurrent,##2,\thepage,added}%
+      \else
+        \expandafter\gdef\csname olpcovlabel@##2\endcsname{1}%
+        \IfNoValueTF{##1}{\olpcovoriginallabel{##2}}{\olpcovoriginallabel[##1]{##2}}%
+      \fi
+    \else
+      \expandafter\gdef\csname olpcovlabel@##2\endcsname{1}%
+      \IfNoValueTF{##1}{\olpcovoriginallabel{##2}}{\olpcovoriginallabel[##1]{##2}}%
+    \fi}}
+\AddToHook{begindocument/end}{\olpcovinstalllabels}
+\NewCommandCopy\olpcovoriginalsection\olsection
+\NewCommandCopy\olpcovoriginalchapter\olchapter
+\NewCommandCopy\olpcovoriginalpart\olpart
+\newif\ifolpcovmarker
+\newcommand\olpcovcheckmarker[1]{%
+  \olpcovmarkerfalse
+  \def\olpcovturkish{tr}\edef\olpcovlanguage{\ollangid}%
+  \def\olpcovcandidate{#1}%
+  \ifx\olpcovlanguage\olpcovturkish
+    \ifx\olpcovcandidate\olpcovturkish
+      \olpcovmarkertrue\olpcovevent{source-language-marker-as-metadata}{\olpcovcurrent}%
+    \fi
+  \fi}
+\RenewDocumentCommand\olsection{o m}{%
+  \IfNoValueTF{#1}{\olpcovoriginalsection{#2}}{\olpcovoriginalsection[#1]{#2}}%
+  \olpcovevent{heading}{\olpcovcurrent}}
+\RenewDocumentCommand\olchapter{o m m m}{%
+  \IfNoValueTF{#1}{\olpcovoriginalchapter{#2}{#3}{#4}}{%
+    \olpcovcheckmarker{#1}%
+    \ifolpcovmarker\olpcovoriginalchapter{#2}{#3}{#4}%
+    \else\olpcovoriginalchapter[#1]{#2}{#3}{#4}\fi}%
+  \olpcovevent{heading}{\olpcovcurrent}}
+\RenewDocumentCommand\olpart{o m m}{%
+  \IfNoValueTF{#1}{\olpcovoriginalpart{#2}{#3}}{%
+    \olpcovcheckmarker{#1}%
+    \ifolpcovmarker\olpcovoriginalpart{#2}{#3}%
+    \else\olpcovoriginalpart[#1]{#2}{#3}\fi}%
+  \olpcovevent{heading}{\olpcovcurrent}}
+\newcommand\olpcovinlineproblems{%
+  \ifdefined\probd
+    \let\prob\probd\let\endprob\endprobd
+    \renewenvironment{probtag}[1]{\begin{probd}}{\end{probd}}%
+    \renewcommand\theprobd{\thechapter.\arabic{probd}}%
+    \renewcommand\theHprobd{coverage.\thechapter.\arabic{probd}}%
+    \@addtoreset{probd}{chapter}%
+    \setcounter{probd}{0}%
+    \renewcommand\memendofchapterhook{}%
+    \renewcommand\OLEndChapterHook{}%
+  \fi}
+\NewCommandCopy\olpcovoriginalsubfile\subfile
+\newcommand\olpcovexecute[2]{%
+  \expandafter\gdef\csname olpcovseen@#1\endcsname{1}%
+  \def\olpcovcurrent{#1}%
+  \edef\olfilename{\csname olpcovname@#1\endcsname}%
+  \edef\olfilebase{\csname olpcovdir@#1\endcsname/}%
+  \def\olpcovinherit{inherit}\def\olpcovrequested{#2}%
+  \ifx\olpcovinherit\olpcovrequested\else\def\ol@sectioncs{#2}\fi
+  \olpcovevent{include}{#1}%
+  % Reset the import package's path for this root-relative source, then
+  % restore the exact previous path. Nested rule tables keep their context.
+  \edef\olpcovsavedimport{\import@path}%
+  \global\let\import@path\@empty
+  \edef\olpcovfilename{\csname olpcovpath@#1\endcsname}%
+  \expandafter\olpcovoriginalsubfile\expandafter{\olpcovfilename}%
+  \global\let\import@path\olpcovsavedimport
+  \ifcsname olpcovafter@#1\endcsname\csname olpcovafter@#1\endcsname\fi
+  \olpcovevent{complete}{#1}}
+\newcommand\olpcovload[2]{%
+  \begingroup
+  \ifolpcovextra
+    \ifcsname olpcovseen@#1\endcsname\olpcovevent{skip-visited}{#1}%
+    \else\olpcovexecute{#1}{#2}\fi
+  \else\olpcovexecute{#1}{#2}\fi
+  \endgroup}
+\newcommand\OLCoverageExtra[2]{%
+  \begingroup\olpcovextratrue\olpcovinlineproblems
+  \olpcovload{#1}{#2}\endgroup}
+\newcommand\olpcovdispatch[2]{%
+  \ifcsname olpcovmap@#1\endcsname
+    \edef\olpcovtarget{\csname olpcovmap@#1\endcsname}%
+    \ifcsname olpcovbefore@\olpcovcurrent|\olpcovtarget\endcsname
+      \csname olpcovbefore@\olpcovcurrent|\olpcovtarget\endcsname
+    \fi
+    \edef\olpcovnext{\noexpand\olpcovload{\olpcovtarget}{#2}}\olpcovnext
+  \else
+    \PackageError{olp-coverage}{Unregistered import #1}{Run python3 tools/update_coverage.py. No source was silently skipped.}%
+  \fi}
+\RenewDocumentCommand\olimport{s o m o}{%
+  \begingroup
+  \IfBooleanTF{#1}{\def\olpcovstar{1}}{\def\olpcovstar{0}}%
+  \IfNoValueTF{#2}{\def\olpcovdirectory{}}{\def\olpcovdirectory{#2}}%
+  \IfNoValueTF{#4}{\def\olpcovsection{section}}{\def\olpcovsection{#4}}%
+  \edef\olpcovkey{\olpcovcurrent|O|\olpcovstar|\olpcovdirectory|#3}%
+  \olpcovdispatch{\olpcovkey}{\olpcovsection}%
+  \endgroup}
+\RenewDocumentCommand\subfile{m}{%
+  \begingroup\edef\olpcovkey{\olpcovcurrent|S|#1}%
+  \olpcovdispatch{\olpcovkey}{inherit}\endgroup}
+\newcommand\OLCoverageAbout[1]{%
+  \clearpage\olpcovload{#1}{inherit}\clearpage}
+\newcommand\OLCoverageRemaining{%
+  \begingroup\olpcovextratrue\olpcovinlineproblems
+  \olpcovremaining
+  \endgroup}
+\input{open-logic-coverage-map.tex}
+\makeatother

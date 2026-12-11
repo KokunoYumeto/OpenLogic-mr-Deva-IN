@@ -1,4 +1,20 @@
 """Assemble 59 complete Marathi chapters through OLP-0546 without TeX."""
+
+def _olp_live_path(base, *parts):
+    """Resolve edition-relative inputs after the audited locale migration."""
+    import json as _olp_json
+    from pathlib import Path as _olp_Path
+    relative = _olp_Path(*parts).as_posix()
+    mapping = _olp_json.loads((base / 'LIVE_PATH_MAP.json').read_text(encoding='utf-8'))
+    destination = mapping['relative_files'].get(relative)
+    if destination is None:
+        destination = relative
+        for old, new in sorted(mapping['relative_directories'].items(), key=lambda item: len(item[0]), reverse=True):
+            if relative == old or relative.startswith(old + '/'):
+                destination = new + relative[len(old):]
+                break
+    return base / destination
+
 from reader_terms import read_edition_text
 import hashlib
 import json
@@ -35,7 +51,7 @@ tag_references = prior_ns["tag_references"]
 available = prior_ns["available"]
 external = prior_ns["external"]
 convert_section = prior_ns["convert_section"]
-folder = ROOT / "mr/content/set-theory/z"
+folder = ROOT / "content/set-theory/z"
 driver = selected(read_edition_text(folder / "z.tex", encoding="utf-8"))
 assert r"\olchapter{sth}{z}{" in driver
 imports = re.findall(r"\\olimport\{([^}]+)\}", driver)
@@ -120,7 +136,7 @@ manifest = [
 ]
 inputs = list(prior["input_units"])
 for row in manifest[536:546]:
-    path = ROOT / "mr" / row["source_path"]
+    path = _olp_live_path(ROOT, row["source_path"])
     inputs.append({
         "unit_id": row["unit_id"],
         "path": path.relative_to(ROOT).as_posix(),

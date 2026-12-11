@@ -1,0 +1,36 @@
+% Exact locale-marker heading adapter. New code MIT.
+\ProvidesFile{open-logic-heading-adapter.sty}[2026/12/01 OLP locale headings]
+\makeatletter
+\@for\OLPHeadingRegistered:=ar,ar-classical,bn,es,fa,gu,hi,id,jv,mr,pnb,ps,ta,te,tr,zh\do{%
+  \expandafter\let\csname OLPHeadingLocale@\OLPHeadingRegistered\endcsname\@empty}
+\newif\ifOLPHeadingMarker
+\newcommand\OLPHeadingIfMarkerTF[3]{%
+  \OLPHeadingMarkerfalse
+  \ifdefined\ollangid
+    \edef\OLPHeadingLanguage{\ollangid}%
+    \ifcsname OLPHeadingLocale@\OLPHeadingLanguage\endcsname
+      \def\OLPHeadingCandidate{#1}%
+      \ifx\OLPHeadingLanguage\OLPHeadingCandidate
+        \OLPHeadingMarkertrue
+      \fi
+    \fi
+  \fi
+  % Close every conditional before executing a heading or its lookahead.
+  \ifOLPHeadingMarker
+    \expandafter\@firstoftwo
+  \else
+    \expandafter\@secondoftwo
+  \fi{#2}{#3}}
+\NewCommandCopy\OLPHeadingOriginalPart\olpart
+\NewCommandCopy\OLPHeadingOriginalChapter\olchapter
+\RenewDocumentCommand\olpart{o m m}{%
+  \IfNoValueTF{#1}{\OLPHeadingOriginalPart{#2}{#3}}{%
+    \OLPHeadingIfMarkerTF{#1}
+      {\OLPHeadingOriginalPart{#2}{#3}}
+      {\OLPHeadingOriginalPart[#1]{#2}{#3}}}}
+\RenewDocumentCommand\olchapter{o m m m}{%
+  \IfNoValueTF{#1}{\OLPHeadingOriginalChapter{#2}{#3}{#4}}{%
+    \OLPHeadingIfMarkerTF{#1}
+      {\OLPHeadingOriginalChapter{#2}{#3}{#4}}
+      {\OLPHeadingOriginalChapter[#1]{#2}{#3}{#4}}}}
+\makeatother

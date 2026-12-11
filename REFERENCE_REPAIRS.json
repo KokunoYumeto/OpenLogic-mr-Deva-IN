@@ -1,0 +1,294 @@
+{
+  "schema": "olp-bounded-reference-repairs/1",
+  "language": "mr",
+  "files": [
+    {
+      "path": "content/first-order-logic/completeness/maximally-consistent-sets.tex",
+      "origin": "mr/content/first-order-logic/completeness/maximally-consistent-sets.tex",
+      "attached_sha256": "93fcca7455e314b1dcd687dd4f70d70453d1487ebfe58472cfe295cb45c47d00",
+      "sha256_before": "bc99cd3bffa24d3552d4dd6d8b22e7f4a3f322f550a18047c15b94b0c0ccbd0a",
+      "sha256_after": "1d47d3b229cdebda5d15546c80fcb704331bf5d71e07c064e0b2af88e3f6bc76",
+      "edits": [
+        {
+          "old": "\\tagrefs{prfSC/{fol:seq:prv:prop:provability-lor-left},prfND/{fol:ntd:prv:prop:provability-lor-left}}",
+          "new": "\\iftag{prfSC}{\\iftag{prfND}{\\cref{fol:seq:ppr:prop:provability-lor,fol:ntd:ppr:prop:provability-lor}}{\\cref{fol:seq:ppr:prop:provability-lor}}}{\\iftag{prfND}{\\cref{fol:ntd:ppr:prop:provability-lor}}{}}",
+          "occurrences": 1,
+          "source_lines": [
+            125
+          ],
+          "reason": "Cite the existing compound disjunction proposition with a valid tag-selected label list",
+          "statement_correspondence": "In this proof Gamma is maximally consistent, A and B are absent from Gamma. The already stated local mcs-either-or item supplies not-A and not-B in Gamma. Target item 1 proves inconsistency of {A-or-B, not-A, not-B}; all three premises belong to Gamma union {A-or-B}. Weakening embeds that displayed derivation into the exact context of the cited sentence. No general theorem alias is asserted. Tag selection is preserved explicitly: SC=0,ND=0 emits no citation; SC=1,ND=0 cites the SC proposition; SC=0,ND=1 cites the ND proposition; SC=1,ND=1 passes both labels, separated by one comma, to cref. This removes the empty key caused by the witnessed double-comma separator.",
+          "witnesses": [
+            "seq-disjunction",
+            "ntd-disjunction",
+            "mcs-context",
+            "english-disjunction-introduction",
+            "tagrefs-empty-separator"
+          ]
+        },
+        {
+          "old": "\\tagrefs{prfSC/{fol:seq:prv:prop:provability-lor-right},prfND/{fol:ntd:prv:prop:provability-lor-right}}",
+          "new": "\\iftag{prfSC}{\\iftag{prfND}{\\cref{fol:seq:ppr:prop:provability-lor,fol:ntd:ppr:prop:provability-lor}}{\\cref{fol:seq:ppr:prop:provability-lor}}}{\\iftag{prfND}{\\cref{fol:ntd:ppr:prop:provability-lor}}{}}",
+          "occurrences": 1,
+          "source_lines": [
+            131
+          ],
+          "reason": "Cite the existing compound disjunction proposition with a valid tag-selected label list",
+          "statement_correspondence": "Target item 2 displays both A proves A-or-B and B proves A-or-B. The local hypotheses supply Gamma proves A or Gamma proves B. Substitution of the corresponding Gamma derivation for the displayed assumption gives the cited Gamma proves A-or-B. The supplied English version uses this same target in this same paragraph. Tag selection is preserved explicitly: SC=0,ND=0 emits no citation; SC=1,ND=0 cites the SC proposition; SC=0,ND=1 cites the ND proposition; SC=1,ND=1 passes both labels, separated by one comma, to cref. This removes the empty key caused by the witnessed double-comma separator.",
+          "witnesses": [
+            "seq-disjunction",
+            "ntd-disjunction",
+            "mcs-context",
+            "english-disjunction-introduction",
+            "tagrefs-empty-separator"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "content/propositional-logic/syntax-and-semantics/completeness.tex",
+      "origin": "mr/content/propositional-logic/syntax-and-semantics/completeness.tex",
+      "attached_sha256": "dec9f9620beafe4f606d1ecb84cc2484dad6db6843fc1eabc816749afed81e48",
+      "sha256_before": "f6d94b0bb7034c361ba1e783a2c1d3bd302b1e11d66bc28afdf74050a8e2e2dd",
+      "sha256_after": "d63d89c1a97f8dd823365626056fa7f12487fbd6cbca3e2c80281adf043e50ab",
+      "edits": [
+        {
+          "old": "\\olref[axd]{prop:phi}",
+          "new": "\\olref[pl][axd][prv]{prop:provability-exhaustive}",
+          "occurrences": 2,
+          "source_lines": [
+            37,
+            83
+          ],
+          "reason": "Use the exact exhaustive-consistency proposition cited by the supplied English counterpart",
+          "statement_correspondence": "The target states that the two contradiction derivations from Gamma+A and Gamma+not-A compose to a contradiction derivation from Gamma. At the two cited proof steps Gamma (respectively Gamma_n) is consistent. Thus the two extensions cannot both have the contradiction derivations. The second application substitutes Gamma_n for Gamma and A_n for A.",
+          "witnesses": [
+            "exhaustive",
+            "english-completeness-citations"
+          ]
+        },
+        {
+          "old": "\\olref[axd]{prop:prov-incons}",
+          "new": "\\olref[pl][axd][prv]{prop:prov-incons}",
+          "occurrences": 1,
+          "source_lines": [
+            102
+          ],
+          "reason": "Fully qualify the provability-consistency proposition",
+          "statement_correspondence": "The target equates Gamma proves A with inconsistency of Gamma union {not-A}. The local premise is Gamma does not prove A; the cited use is the contrapositive of the right-to-left direction. Formula letters and the context Gamma are unchanged.",
+          "witnesses": [
+            "provability-consistency",
+            "english-completeness-citations"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "content/propositional-logic/syntax-and-semantics/soundness.tex",
+      "origin": "mr/content/propositional-logic/syntax-and-semantics/soundness.tex",
+      "attached_sha256": "8c9c500fd41d2fa227ddd5d0c1ec894ea3d88196eb34ba8392d938ef0d853128",
+      "sha256_before": "9362c7bd9005528aabe604c2d2648b8e3c2d905677e3768cdd3d54bc09a71b62",
+      "sha256_after": "141173432bf987bb22214e7197e3d801f5b0aa935379b82e0dd06585ab0065b6",
+      "edits": [
+        {
+          "old": "\\olref[sem]{prop:semanticalfacts}",
+          "new": "\\olref[pl][syn][sem]{prop:semanticalfacts}",
+          "occurrences": 1,
+          "source_lines": [
+            27
+          ],
+          "reason": "Use the actual semantic-notions namespace",
+          "statement_correspondence": "The cited target is item 2. Substitute C for its A and A for its B. Its two premises become exactly Gamma entails C and Gamma entails C-implies-A as displayed immediately before the citation, and its conclusion becomes Gamma entails A.",
+          "witnesses": [
+            "semantic-modus-ponens",
+            "soundness-instantiation"
+          ]
+        },
+        {
+          "old": "तिसऱ्या मुद्द्यावरून",
+          "new": "दुसऱ्या मुद्द्यावरून",
+          "occurrences": 1,
+          "source_lines": [
+            27
+          ],
+          "reason": "Correct the cited item ordinal from third to second, without changing the proof formulas",
+          "statement_correspondence": "The exact target enumeration has tautology as item 1 and semantic modus ponens as item 2. Its item 3 is satisfiability of finite subsets, which is not the displayed modus ponens step. The explicit substitution C/A and A/B above matches item 2.",
+          "witnesses": [
+            "semantic-modus-ponens",
+            "soundness-instantiation"
+          ]
+        }
+      ]
+    }
+  ],
+  "witnesses": {
+    "seq-disjunction": {
+      "path": "content/first-order-logic/sequent-calculus/provability-propositional.tex",
+      "origin": "mr/content/first-order-logic/sequent-calculus/provability-propositional.tex",
+      "sha256": "1ac38c334052fab445cf903c51affabfcb3603b881f33a21c632f5c7a7faf5c1",
+      "exact_spans": [
+        {
+          "line": 64,
+          "literal": "\\ollabel{prop:provability-lor}"
+        },
+        {
+          "line": 66,
+          "literal": "\\item $!A \\lor !B, \\lnot !A, \\lnot !B$ विसंगत आहे."
+        },
+        {
+          "line": 67,
+          "literal": "\\item $!A \\Proves !A \\lor !B$ आणि $!B \\Proves !A \\lor !B$ ही दोन्ही तथ्ये आहेत."
+        }
+      ]
+    },
+    "ntd-disjunction": {
+      "path": "content/first-order-logic/natural-deduction/provability-propositional.tex",
+      "origin": "mr/content/first-order-logic/natural-deduction/provability-propositional.tex",
+      "sha256": "cce0eda896b81879f03278fea2305671b25e6245e374a22238ec085ee4c84a7a",
+      "exact_spans": [
+        {
+          "line": 57,
+          "literal": "\\ollabel{prop:provability-lor}"
+        },
+        {
+          "line": 59,
+          "literal": "\\item $!A \\lor !B, \\lnot !A, \\lnot !B$ विसंगत आहे."
+        },
+        {
+          "line": 60,
+          "literal": "\\item $!A \\Proves !A \\lor !B$ आणि $!B \\Proves !A \\lor !B$ ही दोन्ही\n    तथ्ये सत्य आहेत."
+        }
+      ]
+    },
+    "mcs-context": {
+      "path": "content/first-order-logic/completeness/maximally-consistent-sets.tex",
+      "origin": "mr/content/first-order-logic/completeness/maximally-consistent-sets.tex",
+      "sha256": "bc99cd3bffa24d3552d4dd6d8b22e7f4a3f322f550a18047c15b94b0c0ccbd0a",
+      "exact_spans": [
+        {
+          "line": 58,
+          "literal": "\\item \\ollabel{prop:mcs-either-or} कोणत्याही $!A$ साठी $!A \\in\n  \\Gamma$ किंवा $\\lnot !A \\in \\Gamma$."
+        },
+        {
+          "line": 120,
+          "literal": "पुढील दिशेचे प्रतिपरिवर्तित रूप सिद्ध करण्यासाठी $!A \\notin \\Gamma$"
+        },
+        {
+          "line": 121,
+          "literal": "आणि $!B \\notin \\Gamma$ असे माना."
+        },
+        {
+          "line": 127,
+          "literal": "$(!A \\lor !B) \\notin \\Gamma$"
+        }
+      ]
+    },
+    "english-disjunction-introduction": {
+      "path": "content/first-order-logic/completeness/maximally-consistent-sets.tex",
+      "origin": "upstream/content/first-order-logic/completeness/maximally-consistent-sets.tex",
+      "sha256": "39bde08d3fce5c75b4a11e7f57660f2ef0d6886daac3b7078566c357f35d6cbb",
+      "exact_spans": [
+        {
+          "line": 133,
+          "literal": "\\tagrefs{prfSC/{fol:seq:ppr:prop:provability-lor},prfND/{fol:ntd:ppr:prop:provability-lor}}"
+        }
+      ]
+    },
+    "tagrefs-empty-separator": {
+      "path": "sty/open-logic-selective.sty",
+      "origin": "upstream/sty/open-logic-selective.sty",
+      "sha256": "85c9d7bfe98984922692681fbb16d784e99d33da6c1ead2e44b89a5048c93503",
+      "exact_spans": [
+        {
+          "line": 55,
+          "literal": "#2}\\def\\csvcomma{,,}}{}}"
+        },
+        {
+          "line": 61,
+          "literal": "\\docsvlist{#1}\\cref{\\taglist@result}"
+        }
+      ]
+    },
+    "exhaustive": {
+      "path": "content/first-order-logic/axiomatic-deduction/provability.tex",
+      "origin": "mr/content/first-order-logic/axiomatic-deduction/provability.tex",
+      "sha256": "89618913ecc327ca1ef180fc2ea9a91daf9cce79d4581b61d0af01b3649c4032",
+      "exact_spans": [
+        {
+          "line": 35,
+          "literal": "\\item \\ollabel{prop:provability-exhaustive} जर $\\Gamma \\cup \\{!A\\}\n\\Proves \\lfalse$ आणि $\\Gamma \\cup \\{\\lnot !A\\} \\Proves\n\\lfalse$ असेल, तर $\\Gamma \\Proves \\lfalse$."
+        }
+      ]
+    },
+    "provability-consistency": {
+      "path": "content/first-order-logic/axiomatic-deduction/provability-consistency.tex",
+      "origin": "mr/content/first-order-logic/axiomatic-deduction/provability-consistency.tex",
+      "sha256": "51a532b7b500aa2c80bb3a1a762ecfe1f6d22539cb94ee035163714b7a128a64",
+      "exact_spans": [
+        {
+          "line": 33,
+          "literal": "\\ollabel{prop:prov-incons}"
+        },
+        {
+          "line": 34,
+          "literal": "$\\Gamma \\Proves !A$ तेव्हा आणि केवळ तेव्हाच, जेव्हा $\\Gamma \\cup \\{\\lnot !A\\}$\nविसंगत असतो."
+        }
+      ]
+    },
+    "english-completeness-citations": {
+      "path": "content/propositional-logic/syntax-and-semantics/completeness.tex",
+      "origin": "upstream/content/propositional-logic/syntax-and-semantics/completeness.tex",
+      "sha256": "57291ed80da9637eb8fdeaacd3c68ef707dedf88dd784386e4f67b1a03256039",
+      "exact_spans": [
+        {
+          "line": 36,
+          "literal": "\\olref[pl][axd][prv]{prop:provability-exhaustive}"
+        },
+        {
+          "line": 101,
+          "literal": "\\olref[pl][axd][prv]{prop:prov-incons}"
+        }
+      ]
+    },
+    "semantic-modus-ponens": {
+      "path": "content/propositional-logic/syntax-and-semantics/semantic-notions.tex",
+      "origin": "mr/content/propositional-logic/syntax-and-semantics/semantic-notions.tex",
+      "sha256": "a5597cf52572ff0761c45018741315feb9803b2ee6af0a7e4fe9ce95bd5a1d84",
+      "exact_spans": [
+        {
+          "line": 9,
+          "literal": "\\olfileid[mr]{pl}{syn}{sem}"
+        },
+        {
+          "line": 47,
+          "literal": "\\ollabel{prop:semanticalfacts} \n\\begin{enumerate} \n\\item $!A$ हे सर्वतः सत्य सूत्र तेव्हा आणि केवळ तेव्हाच असते, जेव्हा\n  $\\emptyset \\Entails !A$; \n\\item $\\Gamma \\Entails !A$ आणि $\\Gamma \\Entails !A \\lif !B$ असल्यास\n  $\\Gamma \\Entails !B$;"
+        }
+      ]
+    },
+    "soundness-instantiation": {
+      "path": "content/propositional-logic/syntax-and-semantics/soundness.tex",
+      "origin": "mr/content/propositional-logic/syntax-and-semantics/soundness.tex",
+      "sha256": "9362c7bd9005528aabe604c2d2648b8e3c2d905677e3768cdd3d54bc09a71b62",
+      "exact_spans": [
+        {
+          "line": 16,
+          "literal": "$\\Gamma\\Proves!A$ असेल, तर"
+        },
+        {
+          "line": 17,
+          "literal": "$\\Gamma \\Entails !A$."
+        },
+        {
+          "line": 23,
+          "literal": "असेल, तर $\\Gamma \\Entails!A$. विगमनात्मक पायरीसाठी $!C$\nआणि $!C\\lif!A$ यांपासून \\emph{विध्यात्मक अनुमानाने} $!A$\nमिळाले असे माना. तसेच विगमनाच्या गृहीतकानुसार प्रमेय\n$!C\\lif !A$ आणि $!C$ यांसाठी खरे आहे असे माना."
+        },
+        {
+          "line": 27,
+          "literal": "\\olref[sem]{prop:semanticalfacts} मधील तिसऱ्या मुद्द्यावरून"
+        }
+      ]
+    }
+  },
+  "exact_source_spans_changed": 7,
+  "scope": "Statement-level finite source corrections. Actual AUX resolution and native reruns are separately recorded."
+}

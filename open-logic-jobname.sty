@@ -1,0 +1,8 @@
+% Locale output/config-name correspondence. Open Logic CC BY 4.0; additions MIT.
+\ifdefined\oljobname\else
+  \ExplSyntaxOn
+  \tl_set:Nx \l_tmpa_tl { \c_sys_jobname_str }
+  \regex_replace_once:nnN { -mr\Z } { } \l_tmpa_tl
+  \cs_gset:Npx \oljobname { \tl_use:N \l_tmpa_tl }
+  \ExplSyntaxOff
+\fi

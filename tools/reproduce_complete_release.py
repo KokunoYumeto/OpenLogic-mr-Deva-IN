@@ -71,7 +71,7 @@ with zipfile.ZipFile(source_zip) as archive:
     for name in names:
         assert (destination / name).read_bytes() == archive.read(name)
     report["extracted_files_verified"] = len(names)
-assert len(list((destination / "mr").rglob("*.tex"))) == 722
+assert len(list((destination).rglob("*.tex"))) == 722
 run([sys.executable, "-X", "utf8", "tools/prepare_complete.py"], destination)
 rebuilt = destination / "build/full"
 assert sha(rebuilt / "openlogic-mr-full.tex") == sha(tex)

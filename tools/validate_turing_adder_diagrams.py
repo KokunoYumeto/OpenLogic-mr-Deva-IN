@@ -1,4 +1,20 @@
 """Execute transitions extracted from the actual frozen and corrected diagrams."""
+
+def _olp_live_path(base, *parts):
+    """Resolve edition-relative inputs after the audited locale migration."""
+    import json as _olp_json
+    from pathlib import Path as _olp_Path
+    relative = _olp_Path(*parts).as_posix()
+    mapping = _olp_json.loads((base / 'LIVE_PATH_MAP.json').read_text(encoding='utf-8'))
+    destination = mapping['relative_files'].get(relative)
+    if destination is None:
+        destination = relative
+        for old, new in sorted(mapping['relative_directories'].items(), key=lambda item: len(item[0]), reverse=True):
+            if relative == old or relative.startswith(old + '/'):
+                destination = new + relative[len(old):]
+                break
+    return base / destination
+
 import hashlib
 import json
 from pathlib import Path
@@ -42,7 +58,7 @@ rows=[]
 for unit,name in [('OLP-0258','unary-numbers.tex'),('OLP-0260','disciplined-machines.tex')]:
     relative=Path('content/turing-machines/machines-computations')/name
     source,source_sha=extract(ROOT/'upstream'/relative)
-    target,target_sha=extract(ROOT/'mr'/relative)
+    target,target_sha=extract(_olp_live_path(ROOT, relative))
     assert set(source)==set(target)
     assert [(k,source[k],target[k]) for k in source if source[k]!=target[k]]==[(('A','1'),('B','1',1),('A','1',1))]
     source_failures=0;checks=0
@@ -63,7 +79,7 @@ combined=[]
 for index in range(3):
     relative=Path('content/turing-machines/machines-computations/combining-machines.tex')
     source,source_sha=extract(ROOT/'upstream'/relative,index)
-    target,target_sha=extract(ROOT/'mr'/relative,index)
+    target,target_sha=extract(_olp_live_path(ROOT, relative),index)
     assert set(source)==set(target)
     assert [(k,source[k],target[k]) for k in source if source[k]!=target[k]]==[(('A','1'),('B','1',1),('A','1',1))]
     failures=0;checks=0

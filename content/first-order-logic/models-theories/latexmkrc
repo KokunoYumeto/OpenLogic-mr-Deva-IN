@@ -1,0 +1,2 @@
+# Local output naming; the documented command selects the engine.
+$jobname = '%A-mr';

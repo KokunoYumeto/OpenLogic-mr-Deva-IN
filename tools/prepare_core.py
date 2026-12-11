@@ -1,4 +1,20 @@
 """Prepare the completed six-chapter reader through OLP-0054 without launching TeX."""
+
+def _olp_live_path(base, *parts):
+    """Resolve edition-relative inputs after the audited locale migration."""
+    import json as _olp_json
+    from pathlib import Path as _olp_Path
+    relative = _olp_Path(*parts).as_posix()
+    mapping = _olp_json.loads((base / 'LIVE_PATH_MAP.json').read_text(encoding='utf-8'))
+    destination = mapping['relative_files'].get(relative)
+    if destination is None:
+        destination = relative
+        for old, new in sorted(mapping['relative_directories'].items(), key=lambda item: len(item[0]), reverse=True):
+            if relative == old or relative.startswith(old + '/'):
+                destination = new + relative[len(old):]
+                break
+    return base / destination
+
 from reader_terms import read_edition_text
 import hashlib,json,re,subprocess,sys
 from pathlib import Path
@@ -41,18 +57,18 @@ def balanced(t,i):
         j+=1
     return t[i+1:j-1],j
 groups=[
-    ('फलने','sfr:fun::chap',P/'mr/content/sets-functions-relations/functions',[
+    ('फलने','sfr:fun::chap',P/'content/sets-functions-relations/functions',[
         'function-basics','function-kinds','functions-relations','inverses','composition','partial-functions'
     ],None),
-    ('संचांचे आकारमान','sfr:siz::chap',P/'mr/content/sets-functions-relations/size-of-sets',[
+    ('संचांचे आकारमान','sfr:siz::chap',P/'content/sets-functions-relations/size-of-sets',[
         'introduction','enumerability','zig-zag','pairing','pairing-alt','non-enumerability',
         'reduction','equinumerous-sets','comparing-size','schroder-bernstein',
         'enumerability-alt','non-enumerability-alt','reduction-alt'
     ],None),
-    ('अंकगणितीकरण','sfr:arith::chap',P/'mr/content/sets-functions-relations/arithmetization',[
+    ('अंकगणितीकरण','sfr:arith::chap',P/'content/sets-functions-relations/arithmetization',[
         'integers','rationals','reals','cuts','reflections','checking-details','cauchy'
     ],'arithmetization'),
-    ('अनंत संच','sfr:infinite::chap',P/'mr/content/sets-functions-relations/infinite',[
+    ('अनंत संच','sfr:infinite::chap',P/'content/sets-functions-relations/infinite',[
         'hilberts-hotel','dedekind-algebra','dedekind-induction','dedekinds-proof','card-sb'
     ],'infinite'),
 ]
@@ -190,6 +206,6 @@ assert 'एकूण 51 स्रोत-एकके आणि 45 वाचक-�
 manifest=[json.loads(x) for x in read_edition_text(P/'provenance/SOURCE_MANIFEST.jsonl', encoding='utf-8').splitlines()]
 inputs=[]
 for r in manifest[3:54]:
-    p=P/'mr'/r['source_path'];inputs.append({'unit_id':r['unit_id'],'path':p.relative_to(P).as_posix(),'sha256':hashlib.sha256(p.read_bytes()).hexdigest()})
+    p=_olp_live_path(P, r['source_path']);inputs.append({'unit_id':r['unit_id'],'path':p.relative_to(P).as_posix(),'sha256':hashlib.sha256(p.read_bytes()).hexdigest()})
 (B/'INPUTS.json').write_text(json.dumps({'input_units':inputs,'scope':'51 source units, 45 reader sections, six complete chapters','conditional_decisions':decisions,'source_issues':'Three Relations and five Functions notes; ten shared Size of Sets corrections and four Marathi-lane observations; twelve Arithmetization corrections or disclosures; three Infinite Sets observations or corrections; one manager false positive retracted before application; aligned English source is unchanged','notation':'Function, cardinal-comparison, arithmetization equivalence-relation and generated-closure macros copied from frozen upstream/open-logic-config.sty; composition applies first argument then second'},ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
 print(json.dumps({'prepared':'build/core/openlogic-mr-core.tex','units':len(inputs),'sections':45,'sha256':hashlib.sha256(out.encode()).hexdigest()}))

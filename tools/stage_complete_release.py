@@ -145,8 +145,8 @@ assert pdf_qa["pages"] == pdf_pages
 manifest_rows = [json.loads(line) for line in (ROOT / "provenance/SOURCE_MANIFEST.jsonl").read_text(encoding="utf-8").splitlines() if line]
 assert len(manifest_rows) == len({row["unit_id"] for row in manifest_rows}) == 722
 assert {row["unit_id"] for row in manifest_rows} == {f"OLP-{n:04d}" for n in range(1, 723)}
-target_paths = {"mr/" + row["source_path"] for row in manifest_rows}
-actual_targets = {path.relative_to(ROOT).as_posix() for path in (ROOT / "mr").rglob("*") if path.is_file()}
+target_paths = {'' + row["source_path"] for row in manifest_rows}
+actual_targets = {path.relative_to(ROOT).as_posix() for path in (ROOT).rglob("*") if path.is_file()}
 assert actual_targets == target_paths
 
 notes = RELEASE / "SOURCE_PACKAGE_README.md"

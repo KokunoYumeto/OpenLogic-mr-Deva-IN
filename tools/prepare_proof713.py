@@ -53,7 +53,7 @@ def table_content(path, prefix):
 
 # The prior five-chapter input has two natural-deduction tables that were
 # still represented as subfiles at the preceding diagnostic checkpoint.
-nat_folder = ROOT / "mr/content/proof-theory/natural-deduction"
+nat_folder = ROOT / "content/proof-theory/natural-deduction"
 nat_rules = {
     "rules-N1": (nat_folder / "rules-N1.tex", "pt:nat:rp"),
     "rules-N2": (nat_folder / "rules-N2.tex", "pt:nat:seq"),
@@ -63,7 +63,7 @@ for name, (path, prefix) in nat_rules.items():
     assert base.count(marker) == 1, name
     base = base.replace(marker, table_content(path, prefix), 1)
 
-folder = ROOT / "mr/content/proof-theory/sequent-calculus"
+folder = ROOT / "content/proof-theory/sequent-calculus"
 driver_path = folder / "sequent-calculus.tex"
 driver = helpers["selected"](read_edition_text(driver_path, encoding="utf-8"))
 assert r"\olchapter{pt}{seq}{" in driver
