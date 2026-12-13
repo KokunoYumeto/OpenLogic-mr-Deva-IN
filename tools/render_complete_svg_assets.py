@@ -9,7 +9,9 @@ ROOT=Path(__file__).resolve().parents[1];BUILD=ROOT/'build/full';OUT=BUILD/'diag
 def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
 receipt=BUILD/'HTML_DIAGRAM_RECEIPT.json';data=json.loads(receipt.read_text(encoding='utf-8'));rows=[]
 with sync_playwright() as play:
- browser=play.chromium.launch(executable_path='C:/Program Files/Google/Chrome/Application/chrome.exe',headless=True)
+ import os, shutil
+ chrome = os.environ.get("CHROME_PATH") or shutil.which("google-chrome") or shutil.which("chromium") or shutil.which("chrome")
+ browser=play.chromium.launch(executable_path=chrome,headless=True)
  context=browser.new_context(viewport={'width':1200,'height':1200},device_scale_factor=2)
  page=context.new_page()
  for row in data['assets']:

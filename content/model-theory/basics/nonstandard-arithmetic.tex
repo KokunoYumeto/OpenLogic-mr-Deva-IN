@@ -48,10 +48,10 @@ $\Lang{L_N}$ मध्ये नवा !!{constant}~$c$ घालून ति�
 ही उपपत्ती सांततः पूर्ततायोग्य आहे. त्यामुळे संहततेनुसार तिला
 $\Struct{M}$ हे प्रतिमान आहे; अधोगामी लोव्हेनहाइम--स्कोलेम
 प्रमेयानुसार ते !!{enumerable} घेता येते. $\Domain{M}$ हा
-$\Struct{M}$ चा प्रांत असताना, $\Lang{L_N}$ मधील अतार्किक
+$\Struct{M}$ चा प्रांत असताना, $\Lang{L}$ मधील अतार्किक
 चिन्हांचे $\Struct{M}$ मधील अर्थनिर्धारण असे लिहू:
 $\mathbf{z} = \Assign{\Obj{0}}{M} \in \Domain{M}$,
-${\prec} = \Assign{<}{M} \subseteq \Domain{M}^2$,
+${\prec} = \Assign{<}{M} \subseteq M^2$,
 $* = \Assign{\prime}{M} \colon \Domain{M} \to \Domain{M}$,
 आणि $\oplus = \Assign{+}{M}, \otimes =
 \Assign{\times}{M} \colon \Domain{M}^2 \to \Domain{M}$.
@@ -139,12 +139,12 @@ $\Theory{N}$ च्या अमानक !!{enumerable} प्रतिमा�
       y))]]}$ असल्यामुळे, $x^* \prec y$ किंवा
   $x^* = y$. दुसरी शक्यता $x \approx y$ सूचित
   करत असल्यामुळे अशक्य आहे; म्हणून
-  $x^* \prec y$. त्याचप्रमाणे $x \prec y$ आणि
+  $x \prec y$. त्याचप्रमाणे $x \prec y$ आणि
   $x \not\approx y$ असतील, तर $x \prec {^*y}$.
   म्हणून $x \prec y$ आणि $x \not\approx y$ असतील,
   तर प्रत्येक $w \approx x$ हा प्रत्येक $v \approx y$
   पेक्षा $\prec$-लहान असतो. त्यानुसार, प्रत्येक
-  अमानक खंड $[x]$ पुढील द्विदिश अनंत साखळी बनवतो:
+  खंड $[x]$ पुढील द्विदिश अनंत साखळी बनवतो:
   \[
   \cdots \prec  {^{**}x} \prec {^*}x \prec x \prec x^* \prec x^{**}
   \prec \cdots
@@ -154,7 +154,7 @@ $\Theory{N}$ च्या अमानक !!{enumerable} प्रतिमा�
   %READERNOTE{OLINC-336:}
   %READERNOTE{OLINC-337:}
 \item $\prec$ हा क्रम खंडांवरही नेऊ शकतो: $x \prec y$
-  आणि ते भिन्न खंडांत असतील, तर $x$ चा खंड
+  असेल, तर $x$ चा खंड
   $y$ च्या खंडापेक्षा लहान असतो. अमानक घटक असणारा
   खंड \emph{अमानक} असतो. मानक खंड हा लघुतम खंड आहे.
   %READERNOTE{OLINC-338:}
@@ -163,7 +163,7 @@ $\Theory{N}$ च्या अमानक !!{enumerable} प्रतिमा�
   पूर्ण करणारा अमानक $x$ असतो. सिद्धता: मानक
   प्रतिमान $\Struct{N}$ मध्ये प्रत्येक संख्येला दोनने
   भागल्यावर बाकी शून्य किंवा एक उरते; म्हणजे
-  $\Sat{N}{\lforall[y][\lexists[x][(y = x + x \lor y = x + x +
+  $\Sat{N}{\lforall[y][\lforall[x][(y = x + x \lor y = x + x +
         \Obj{0}')]]}$. प्राथमिक सममूल्यतेमुळे
   प्रत्येक $y \in \Domain{M}$ साठी असा
   $x \in \Domain{M}$ असतो की $x \oplus x = y$

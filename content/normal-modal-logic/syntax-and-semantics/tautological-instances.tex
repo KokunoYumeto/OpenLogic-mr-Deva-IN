@@ -77,7 +77,7 @@ $\Box p \lor \lnot \Box p$ वैध आहे का? येथे
         \Leftrightarrow {} &
         \mSat{M}{\SSubst{\lnot !B}{\subst{!D_1}{p_1}, \dots,
           \subst{!D_n}{p_n}}}[w]\\
-        &\qquad \text{मोडल पूर्तिच्या $\mSat{M}{}[w]$ व्याख्येवरून}.
+        &\qquad \text{$\pSat{v}{}$ च्या व्याख्येवरून}.
       \end{align*}}}{}
   \tagitem{prvAnd}{\indcase{!A}{(!B \land !C)}{%
       \begin{align*}
@@ -128,7 +128,7 @@ $\Box p \lor \lnot \Box p$ वैध आहे का? येथे
       \end{align*}}}{}
   \tagitem{prvIff}{\indcase{!A}{(!B \liff !C)}{%
       \begin{align*}
-        \pSat{v}{!B \liff !C} \Leftrightarrow {} &
+        \pSat{v}{!B \lif !C} \Leftrightarrow {} &
         \text{एकतर } \pSat{v}{!B} \text{ आणि } \pSat{v}{!C}\\
         & \text{किंवा } \pSat/{v}{!B} \text{ आणि } \pSat/{v}{!C}\\
         &\qquad \text{$\pSat{v}{}$ च्या व्याख्येवरून}\\

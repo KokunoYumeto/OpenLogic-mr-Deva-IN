@@ -73,17 +73,17 @@ $\Gamma \Proves !B$.}{}
 कारण $\Gamma_0 \subseteq \Gamma$ आणि $\Gamma_1 \subseteq \Gamma$,
 $\Gamma_0 \cup \Gamma_1 \subseteq \Gamma$; म्हणून $\Gamma \Proves \lfalse$.
 
-\item $\Gamma_0 \cup\{!A\} \Proves \lfalse$ असे गृहीत धरा.
+\item $\Gamma_0 \cup\{\lnot !A\} \Proves \lfalse$ असे गृहीत धरा.
 
 \begin{derivation}
-1. & $\Gamma_0 \cup\{!A\} \Proves \lfalse$ & गृहीत \\
-2. & $\Gamma_0 \Proves !A \lif \lfalse$ & निगमन प्रमेय\\
-3. & $\Gamma_0 \Proves (!A \lif \lfalse) \lif \lnot !A$ & Ax0\\
-4. & $\Gamma_0 \Proves \lnot !A$ & MP 2, 3 \\
+1. & $\Gamma_0 \cup\{\lnot !A\} \Proves \lfalse$ & गृहीत \\
+2. & $\Gamma_0 \Proves \lnot !A \lif \lfalse$ & निगमन प्रमेय\\
+3. & $\Gamma_0 \Proves (\lnot !A \lif \lfalse) \lif !A$ & Ax0\\
+4. & $\Gamma_0 \Proves !A$ & MP 2, 3 \\
 \end{derivation}
 %READERNOTE{OLINC-321:}
 
-\item $\Gamma_0 \cup \{ !A \} \Proves \lfalse$ आणि
+\item $\Gamma \cup \{ !A \} \Proves \lfalse$ आणि
 $\Gamma_1 \cup \{\lnot !A \} \Proves \lfalse$ असे गृहीत धरा.
 %READERNOTE{OLINC-326:}
 
@@ -123,7 +123,7 @@ $\Gamma_0 \Proves !A \land !B$ असे गृहीत धरा
 \begin{derivation}
 1. & $\Gamma_0 \Proves !A \land !B$ & गृहीत \\
 2. & $\Gamma_0 \Proves (!A\land !B) \lif !A $ & Ax0\\
-3. & $\Gamma_0 \Proves !A$ & MP 1, 2 \\
+3. & $\Gamma_0 \Proves !A \lor !B$ & MP 1, 2 \\
 \end{derivation}
 %READERNOTE{OLINC-322:}
 
@@ -142,7 +142,7 @@ $\Gamma \Proves !B$ हे दाखवते.}}
 3. & $\Gamma_0 \Proves !B$ & MP 1, 2\\
 \end{derivation}
 
-कारण $\Gamma_0 \subseteq \Gamma$, यावरून $\Gamma
+कारण $\Gamma_0 \cup \Gamma_1 \subseteq \Gamma$, यावरून $\Gamma
 \Proves !B$ मिळते.}}
 %READERNOTE{OLINC-323:}
 
@@ -200,7 +200,7 @@ $\Gamma \Proves \lforall[x][\Subst{!A}{x}{c}]$; आणि निष्पत्�
 $\Subst{!A_1}{x}{c},\ldots,\Subst{!A_n}{x}{c}.$ ही क्रमिका
 $\Gamma$ पासून $\Subst{!A}{x}{c}$ ची निष्पत्ती असते. खरेच, प्रत्येक
 $i=1,\ldots,n$ साठी: \begin{itemize}
-\item जर $!A_i$ स्वयंसिद्धक असेल, तर $\Subst{!A_i}{x}{c}$ हेसुद्धा स्वयंसिद्धक असते;
+\item जर $!A$ स्वयंसिद्धक असेल, तर $\Subst{!A_i}{x}{c}$ हेसुद्धा स्वयंसिद्धक असते;
 \item जर $!A_i \in \Gamma$ असेल, तर $c$ हा $\Gamma$ मध्ये नसल्यामुळे
 $\Subst{!A_i}{x}{c} = !A_i \in \Gamma$;
 \item जर $!A_i$ हे $!A_j$ आणि $!A_j \lif !A_i$ यांपासून मिळाले असेल,
@@ -232,7 +232,7 @@ $\Subst{!A}{x}{c}$ च्या !!{derivation} मध्ये येणाऱ�
 $y$ च्या जागी बसवण्यासाठी !!{free for} असतो.
 \end{lem}
 
-\begin{proof} जर $x$ हा $\Subst{!A}{y}{c}$ मध्ये $y$ च्या जागी
+\begin{proof} जर $x$ हा $\Subst{!A}{y}{x}$ मध्ये $y$ च्या जागी
 बसवण्यासाठी !!{free for} नसेल, तर $\Subst{!A}{y}{c}$ मधील $y$ ची एखादी
 मुक्त आस्थिती $\lforall[x]$ या संख्यापकाच्या व्याप्तीत येते. पण
 गृहीतकानुसार $y$ हा $!A$ मध्ये मुक्त नाही; म्हणून अशा सर्व आस्थिती

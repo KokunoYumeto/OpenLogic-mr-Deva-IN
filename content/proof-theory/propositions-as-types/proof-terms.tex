@@ -11,11 +11,10 @@
 
 \olsection{सिद्धता-पदे}
 
-या विभागात विधानीय भागापुरतेच नियम वापरतो.
 \Log{N1i} मध्ये गृहीतकांना मुक्तीच्या खुणा म्हणून चरांची
 चिन्हे देतो (उदा., $!A^x$). \Log{N2i} मध्ये प्रत्येक
 $\Gamma \Sequent !A$ क्रमवर्तीच्या डावीकडील संदर्भ~$\Gamma$
-हा सुसंगत चर–!!{formula} जोड्यांचा संच असतो. त्यामुळे
+ही चर–!!{formula} जोड्यांची यादी असते. त्यामुळे
 \Log{N2i} मधील !!a{proof} च्या प्रत्येक क्रमवर्तीवर
 आतापर्यंतच्या !!{proof} ने काय !!{prove} केले आहे
 (म्हणजे~$!A$) एवढीच नव्हे, तर त्या टप्प्यावर कोणती
@@ -47,7 +46,7 @@ $c^\land$ (दोन-स्थानी) आणि $d^\land_1$ (एक-स्थ
 \Axiom$\Gamma_1 \fCenter N: !A$
 \Axiom$\Gamma_2 \fCenter M: !B$
 \RightLabel{\Intro{\land}}
-\BinaryInf$\Gamma_1, \Gamma_2 \fCenter c^\land(N, M) : !A \land !B $
+\BinaryInf$\Gamma_1, \Gamma_2 \fCenter c^\land(N, m) : !A \land !B $
 \DisplayProof
 \quad
 \Axiom$\Gamma \fCenter N: !A \land !B$
@@ -87,7 +86,7 @@ $c^{\lif}([x:!A]N)$ असे लिहू. \Intro{\lor}
 \[
 \Axiom$\Gamma \fCenter N:!A$
 \RightLabel{\Intro{\lor}[1]}
-\UnaryInf$\Gamma \fCenter c^{\lor{!B}}_1(N):!A \lor !B$
+\UnaryInf$\Gamma \fCenter c^{\lor{!B}}_1:!A \lor !B$
 \DisplayProof
 \quad
 \Axiom$\Gamma \fCenter N:\lfalse$
@@ -125,7 +124,7 @@ $d^\land_i(N)$ ऐवजी~$\proj{i}{N}$ लिहू.
     हेही सिद्धता-पद आहे; येथे~$i$ हे~$1$ किंवा~$2$
     असते~(\Elim\land[i]).
   \item $N$ हे सिद्धता-पद आणि~$!A$ हे सूत्र असेल,
-    तर $\inj[!A]{i}{N}$ हे सिद्धता-पद आहे; येथे~$i$
+    तर $\inj[!A]{i}{!M}$ हे सिद्धता-पद आहे; येथे~$i$
     हे~$1$ किंवा~$2$ असते~(\Intro\lor[i]).
   \item $M$, $N_1$, $N_2$ ही सिद्धता-पदे आणि~$x_1$,
     $x_2$ ही चरे असतील, तर

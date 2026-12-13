@@ -13,8 +13,9 @@ sys.stdout.reconfigure(encoding="utf-8")
 ROOT = Path(__file__).resolve().parents[1]
 BUILD = ROOT / "build/full"
 HTML = BUILD / "html/index.html"
-CHROME = Path(r"C:\Program Files\Google\Chrome\Application\chrome.exe")
-assert CHROME.is_file()
+import os, shutil
+CHROME = os.environ.get("CHROME_PATH") or shutil.which("google-chrome") or shutil.which("chromium") or shutil.which("chrome")
+assert CHROME is None or Path(CHROME).is_file()
 
 report = {
     "schema": "openlogic-full-html-browser-qa/1",
@@ -23,7 +24,7 @@ report = {
     "viewports": [],
 }
 with sync_playwright() as playwright:
-    browser = playwright.chromium.launch(executable_path=str(CHROME), headless=True)
+    browser = playwright.chromium.launch(executable_path=CHROME, headless=True)
     report["browser"] = browser.version
     for label, width, height in (("desktop", 1280, 720), ("mobile", 390, 844)):
         context = browser.new_context(viewport={"width": width, "height": height}, locale="mr-IN")

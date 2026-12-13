@@ -107,7 +107,7 @@ for command in extra_preamble:
         core_preamble += command + "\n"
 core_preamble = re.sub(
     r"\\hypersetup\{pdftitle=\{[^\n]*?\},pdfauthor=\{[^\n]*?\}\}",
-    lambda _: r"\hypersetup{pdftitle={मुक्त तर्कशास्त्र: संपूर्ण मराठी आवृत्ती},pdfauthor={Open Logic Project; Marathi V2 revision: GPT-6 Astra Pro; effort setting unavailable}}",
+    lambda _: r"\hypersetup{pdftitle={मुक्त तर्कशास्त्र: संपूर्ण मराठी आवृत्ती},pdfauthor={Open Logic Project; Marathi V2 revision: GPT-6 Astra (ChatGPT Pro mode)}}",
     core_preamble,
     count=1,
 )
@@ -122,12 +122,11 @@ titlepage = r"""\begin{titlepage}
 सर्व 722 स्रोत-एककांचे भाषांतर केले आहे. मुख्य अध्यायांबरोबर
 पर्यायी आणि मूळ मार्गाबाहेरील विभाग पुढील पूरक भागात दिले आहेत.\par
 प्राप्त आवृत्तीचे यंत्रानुवाद, दुरुस्ती आणि तपासणी: OpenAI Codex —
-GPT-5.6 Sol आणि GPT-6 Sol, दोन्ही Ultra effort.\par
-दुरुस्ती-पुनरावलोकन: GPT-6.1 Sol; मूळ मजकुराशी जुळवून केलेल्या
-दुरुस्त्या: GPT-6 Astra. दोन्हींसाठी Ultra तर्कप्रयत्न.\par
+GPT-5.6 Sol (reasoning effort ultra) आणि GPT-6 Sol (reasoning effort ultra).\par
+दुरुस्ती-पुनरावलोकन: GPT-6.1 Sol (reasoning effort ultra). मूळ मजकुराशी जुळवून केलेल्या
+दुरुस्त्या: GPT-6 Astra (reasoning effort ultra).\par
 या यंत्रानुवादाचे स्वतंत्र मानवी भाषिक पुनरावलोकन झालेले नाही.
-V2 पुनरावलोकन: GPT-6 Astra Pro; या रनमध्ये तर्कप्रयत्नाचे
-स्तर-संयोजन उपलब्ध नाही. संज्ञावलीचे निर्णय आणि दुरुस्त्यांच्या
+V2 पुनरावलोकन: GPT-6 Astra (ChatGPT Pro mode). संज्ञावलीचे निर्णय आणि दुरुस्त्यांच्या
 नोंदी पुनरावलोकन-संग्रहात दिल्या आहेत.\par
 मूळ मजकूर आणि हे रूपांतर: Creative Commons Attribution 4.0.
 मूळ घटकांचे स्वतंत्र परवाने लागू राहतात.\par

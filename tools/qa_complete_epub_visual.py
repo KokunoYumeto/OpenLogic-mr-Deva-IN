@@ -10,7 +10,8 @@ from pathlib import Path, PurePosixPath
 from playwright.sync_api import sync_playwright
 
 ROOT=Path(__file__).resolve().parents[1]
-CHROME=Path('C:/Program Files/Google/Chrome/Application/chrome.exe')
+import os, shutil
+CHROME=os.environ.get("CHROME_PATH") or shutil.which("google-chrome") or shutil.which("chromium") or shutil.which("chrome")
 
 def sha(path):return hashlib.sha256(path.read_bytes()).hexdigest()
 def resolve(value):
@@ -46,9 +47,9 @@ sample_specs=[
     ('greek','OEBPS/content-092.xhtml',420,860,None),
 ]
 rows=[]
-assert CHROME.is_file()
+assert CHROME is None or Path(CHROME).is_file()
 with sync_playwright() as playwright:
-    browser=playwright.chromium.launch(executable_path=str(CHROME),headless=True)
+    browser=playwright.chromium.launch(executable_path=CHROME,headless=True)
     for label,name,width,height,selector in sample_specs:
         page=browser.new_page(viewport={'width':width,'height':height},locale='mr-IN')
         errors=[]

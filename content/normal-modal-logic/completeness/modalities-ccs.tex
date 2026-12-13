@@ -59,7 +59,7 @@ $!A \in \Delta$ हे सिद्ध करण्यासाठी हे व
   $!A$ आणि $\Delta'$ साठी $!A \in \Delta'$ असेल,
   तर $\Diamond!A \in \Delta$ असे ती सांगते.
   प्रत्येक $!A \in \Delta'$ साठी $\Diamond!A \in
-  \Delta$ असेल तेव्हा आणि तेव्हाच $R^\Sigma\Delta\Delta'$
+  \Delta$ असेल तेव्हा $R^\Sigma\Delta\Delta'$
   खरा ठरतो अशी अट ठेवल्यास हे खरे ठरते. या
   द्विसशर्ताच्या उजव्या बाजूची अट संक्षिप्तपणे
   $\Setabs{\Diamond!A}{!A \in \Delta'} \subseteq \Delta$
@@ -109,13 +109,10 @@ $\Box$ काढून टाकला जातो. ही व्याख्�
 \begin{proof}
   $\Gamma \Proves[\Sigma] !A$ असेल, तर
   $!B_1$, \dots, $!B_k \in \Gamma$ अशी सूत्रे
-  असतात. $k=0$ असेल, तर $\Sigma \Proves !A$;
-  \Nec{} ने $\Sigma \Proves \Box!A$ मिळते आणि
-  शून्य गृहीतकांच्या प्रकरणानुसार $\Box\Gamma \Proves[\Sigma] \Box!A$.
-  आता $k\geq1$ असे समजा. मग $\Sigma \Proves !B_1 \lif (!B_2 \lif \cdots
-  (!B_k \lif !A)\cdots)$. $\Sigma$ सामान्य असल्याने
+  असतात की $\Sigma \Proves !B_1 \lif (!B_2 \lif \cdots
+  (!B_n \lif !A)\cdots)$. $\Sigma$ सामान्य असल्याने
   \RK{} नियमानुसार $\Sigma \Proves \Box!B_1 \lif
-  (\Box!B_2 \lif \cdots (\Box!B_k \lif \Box!A)\cdots)$;
+  (\Box!B_2 \lif \cdots (\Box!B_n \lif \Box!A)\cdots)$;
   येथे अर्थातच $\Box!B_1$, \dots, $\Box!B_k \in
   \Box\Gamma$. म्हणून व्याख्येनुसार
   $\Box\Gamma \Proves[\Sigma] \Box !A$.
@@ -129,7 +126,7 @@ $\Box$ काढून टाकला जातो. ही व्याख्�
 \begin{proof}
   $\Box^{-1}\Gamma \Proves[\Sigma] !A$ असे
   समजा. मग \olref{lem:box1} नुसार
-  $\Box\Box^{-1}\Gamma \Proves[\Sigma] \Box!A$.
+  $\Box\Box^{-1}\Gamma \Proves \Box!A$.
   पण $\Box\Box^{-1}\Gamma \subseteq \Gamma$
   असल्याने एकस्वनिकतेनुसार
   $\Gamma \Proves[\Sigma] \Box!A$.

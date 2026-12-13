@@ -36,11 +36,8 @@ $\{\True,\False\}$ वर त्यांचे मर्यादन केल�
     जेव्हा $x, y \in \{\True, \False\}$.
   \end{enumerate}
   मग $V$ मध्ये जाणाऱ्या कोणत्याही सत्य-मूल्यांकन~$\pAssign v$
-  साठी, प्रत्येक विधानीय चरासाठी $\pAssign
-  v(p) \in \{\True,\False\}$ असल्यास,
-  या चार संयोजकांनी आणि विधानीय चरांनीच बनलेल्या प्रत्येक
-  सूत्रासाठी $\pValue v[\Log L](!A) = \pValue
-  v[\LogCL](!A)$.
+  साठी, $\pAssign v(p) \in \{\True,\False\}$ असल्यास,
+  $\pValue v[\Log L](!A) = \pValue v[\LogCL](!A)$.
 \end{prop}
 
 \begin{proof}
@@ -95,8 +92,9 @@ $!A \ident (!B \lor !C)$ आणि $!A \ident (!B \lif !C)$
   $\pValue v[\Log L](!A) = \True$ आणि
   $\pValue v[\Log L](!B) = \False$.
   $\True \in V^+$ आणि $\False \notin V^+$ असल्याने
-  $\pSat{v}{\Gamma}[\Log L]$ आणि
-  $\pSat/{v}{!B}[\Log L]$; म्हणजे
+  $\pAssign v
+  \Entails[\Log L] \Gamma$ आणि
+  $\pAssign v \Entails/[\Log L] !B$; म्हणजे
   $\Gamma \Entails/[\Log L] !B$.
 \end{proof}
 \end{document}

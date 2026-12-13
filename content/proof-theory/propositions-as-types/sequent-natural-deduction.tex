@@ -25,8 +25,8 @@ $\Gamma, !A_1, \dots, !A_n$ आणि $\Gamma \cup \Delta$
 नियम लावता येतो: अशी मुक्ती रिक्त असते. संदर्भ हा प्रत्यक्ष
 उघड्या गृहीतकांचा संच आहे; त्याला बहुसंच समजू नये.
 
-$\Gamma \Sequent !A \land !B$ असेल, म्हणजे~$\Gamma$
-ही !!{undischarged} गृहीतके आणि $!A \land !B$ हे
+$\Gamma \Sequent !A \land !A$ असेल, म्हणजे~$\Gamma$
+ही !!{undischarged} गृहीतके आणि $!A \land !A$ हे
 अंतिम !!{formula} असलेली !!a{derivation} असेल,
 तर तळाशी $\Elim{\land}$ लावून तीच
 !!{undischarged} गृहीतके आणि~$!A$ हा निष्कर्ष
@@ -131,11 +131,11 @@ $\Gamma \Sequent !A \lif !B$.
   \Axiom$!A \fCenter !A$
   \UnaryInf $!A \fCenter !A \lor (!A \lif \lfalse)$
   \Axiom $!B \fCenter !B$
-  \BinaryInf$!A, !B \fCenter \lfalse$
-  \UnaryInf$!B \fCenter !A \lif \lfalse$
-  \UnaryInf$!B \fCenter !A \lor (!A \lif \lfalse)$
-  \Axiom$!B \fCenter !B$
-  \BinaryInf$!B \fCenter \lfalse$
+  \BinaryInf$!A, !B\lif \fCenter \lfalse$
+  \UnaryInf$(!B \fCenter !A \lif \lfalse$
+  \UnaryInf$( !B \fCenter !A \lor (!A \lif \lfalse)$
+  \Axiom$(!B \fCenter !B$
+  \BinaryInf$(!B \fCenter \lfalse$
   \UnaryInf$\fCenter !B \lif \lfalse$
 \end{prooftree}
 येथे~$!B$ हे $(!A \lor (!A \lif \lfalse))\lif \lfalse$

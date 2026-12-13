@@ -121,12 +121,8 @@ $n \le m$. पुढील सूत्र पाहू:
 \[
 !B(x, Y) \ident Y(x) \land \lforall[y][(Y(y) \lif Y(y'))]
 \]
-संच $Y \subseteq \Nat$ कडून $!B(\num n, Y)$ ची
-पूर्ति झाल्यास $\Setabs{m}{n \le m} \subseteq Y$ असते.
-उलट, फक्त हा अंतर्भाव पुरेसा नाही; तो संच उत्तरवर्ती क्रियेखाली
-बंदही असावा लागतो. दिलेल्या संख्येपासून पुढच्या सर्व नैसर्गिक संख्यांचा
-संच स्वतः वरील सूत्राची पूर्ति करतो आणि अशा प्रत्येक संचात
-तो समाविष्ट असतो. म्हणून
+स्पष्टच, संच $Y \subseteq \Nat$ कडून $!B(\num n, Y)$ ची
+पूर्ति होते तर आणि तरच $\Setabs{m}{n \le m} \subseteq Y$ असते. म्हणून
 $!A_\le(x, y) \ident
 \lforall[Y][(!B(x, Y) \lif Y(y))]$ असे घेता येते.
 
@@ -136,8 +132,8 @@ $!A_\le(x, y) \ident
 या सममूल्यतेवरून $\Th{PA^{2\dagger}}$ मध्ये पुढील
 सूत्राद्वारे बेरीज परिभाषित करता येते:
 \[
-!A_+(x,y,z) \ident \lexists[u][(u(\Obj 0)=x \land \lforall[w][u(w')=u
- (w)'] \land u(y)=z)]
+!A_+(x,y,z) \ident \lexists[u][(u(\Obj 0)=x \land \lforall[w][u(x')=u
+ (x)'] \land u(y)=z)]
 \]
 स्पष्टच, $\Sat{N}{!A_+(\num k, \num l, \num m)}$
 तर आणि तरच $k+l=m$.

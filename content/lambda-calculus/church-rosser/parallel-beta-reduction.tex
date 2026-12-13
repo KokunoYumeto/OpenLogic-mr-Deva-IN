@@ -18,7 +18,7 @@
   विगमनाने परिभाषित केले जाते:
   \begin{enumerate}
     \item \ollabel{defn:bredpar1} $x \bredpar x$.
-    \item \ollabel{defn:bredpar2} $N \bredpar N'$ असेल, तर $\lambd[x][N] \bredpar
+    \item \ollabel{defn:bredpar2} $N \xrightarrow{\beta} N'$ असेल, तर $\lambd[x][N] \bredpar
       \lambd[x][N']$.
     \item \ollabel{defn:bredpar3} $P \bredpar P'$ आणि $Q \bredpar Q'$ असतील, तर $PQ \bredpar
       P'Q'$.
@@ -85,23 +85,6 @@ $(\lambd[f][fx])(\lambd[y][y])$ चा पूर्ण विकास तेच
 
 \begin{proof}
 %READERNOTE{SOL6-A125:}
-अमूर्तीकरणांची नावे आवश्यक त्या सर्व मुक्त चरांपासून
-आणि आदेशित चरांपासून वेगळी निवडू. पुढील आदेशनसूत्र वापरू:
-\[
-\Subst{\Subst{N}{Q}{x}}{R}{y}
-=\Subst{\Subst{N}{R}{y}}{\Subst{Q}{R}{y}}{x},
-\qquad x\ne y,\quad x\notin\FV{R}.
-\]
-हे सूत्र पदाच्या रचनेवरील विगमनाने सिद्ध होते. चराचे नाव
-$x$ असल्यास दोन्ही बाजू $\Subst{Q}{R}{y}$ होतात;
-नाव $y$ असल्यास दोन्ही बाजू $R$ होतात, कारण $R$ मध्ये
-$x$ मुक्त नाही. इतर चर तसेच राहतात. उपयोजनात दोन्ही
-उपपदांवर विगमन गृहीतक लागू होते. अमूर्तीकरणात त्याचे
-बद्ध नाव दोन्ही आदेशित पदांच्या मुक्त चरांपासून आणि
-$x,y$ पासून वेगळे निवडल्याने तेच गृहीतक देहाला लागू
-करता येते. याने वर्गपदांवरील सूत्र सिद्ध होते.
-या सिद्धतेतील बाह्य अमूर्तीकरणाचे नाव $x$ हे $y$ पासून
-आणि $R,R'$ यांच्या सर्व मुक्त चरांपासून वेगळे निवडू.
   $M \bredpar M'$ च्या !!{derivation}वर विगमन करू.
   \begin{enumerate}
     \item अखेरची पायरी \olref{defn:bredpar1} आहे: सरावासाठी.
@@ -111,7 +94,7 @@ $x,y$ पासून वेगळे निवडल्याने तेच �
       $\Subst{(\lambd[x][N])}{R}{y} \bredpar
       \Subst{(\lambd[x][N'])}{R'}{y}$, म्हणजे
       $\lambd[x][\Subst{N}{R}{y}] \bredpar
-      \lambd[x][\Subst{N'}{R'}{y}]$, हे सिद्ध करायचे आहे.
+      \lambd[x][\Subst{N'}{R}{y}]$, हे सिद्ध करायचे आहे.
       ते \olref{defn:bredpar2} आणि विगमन गृहीतकावरून
       लगेच मिळते.
     \item अखेरची पायरी \olref{defn:bredpar3} आहे: सरावासाठी.

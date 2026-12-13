@@ -37,7 +37,8 @@ The executable was installed, but the system TeX filename databases and prebuilt
 Local format command, executed in `tex-runtime/`:
 
 ```sh
-env TEXMF='{/etc/texmf,/usr/share/texmf,/usr/share/texlive/texmf-dist}' xetex -ini -etex -interaction=nonstopmode -halt-on-error -jobname=xelatex -progname=xelatex xelatex.ini
+# The three original machine paths are represented here by the configured TeX search trees.
+env TEXMF="$(kpsewhich -var-value=TEXMF)" xetex -ini -etex -interaction=nonstopmode -halt-on-error -jobname=xelatex -progname=xelatex xelatex.ini
 ```
 
 ## Reproducible assembly and compilation

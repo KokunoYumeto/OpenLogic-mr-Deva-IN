@@ -14,7 +14,8 @@ from segment_alignment import block_bounds, block_span
 
 
 ROOT = Path(__file__).resolve().parents[1]
-STATE = Path(r"C:\interlanguage-task-state\openlogic-mr-Deva-IN")
+import os
+STATE = Path(os.environ.get("OLP_MR_STATE", ROOT.parent / "openlogic-mr-Deva-IN"))
 OUT = ROOT / "build/full/release-provenance"
 OUT.mkdir(parents=True, exist_ok=True)
 NAMES = (

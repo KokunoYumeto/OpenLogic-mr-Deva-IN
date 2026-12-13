@@ -121,7 +121,7 @@ $!A \liff !B$ हे $(!A \lif !B) \land (!B \lif !A)$
 \item \Axiom$\Gamma, !A, !B \fCenter \Delta$
 \Axiom$\Gamma \fCenter \Delta, !A, !B$
 \RightLabel{\LeftR{\liff}}
-\BinaryInf$!A \liff !B, \Gamma \fCenter \Delta$
+\BinaryInf$\Gamma \fCenter \Delta, !A \liff !B$
 \DisplayProof
 \item
 \Axiom$!A, \Gamma \fCenter \Delta, !B$
@@ -150,11 +150,6 @@ $!A \liff !B$ हे $(!A \lif !B) \land (!B \lif !A)$
 राहतात. नव्या !!{proof} मध्ये हे !!{formula} सर्वत्र
 जोडलेले असते; तिची अंतिम क्रमवर्ती
 $\Gamma \Sequent \Delta, !A$ असते.
-यापूर्वी~$\pi$ चे आयगेन स्थिरांक~$!A$ मध्ये येणाऱ्या
-स्थिरांकांपासून वेगळे नवी नावे देऊन घ्यायचे. नावबदल
-अंतिम क्रमवर्ती आणि उंची जपतो; त्यानंतरच~$!A$ सर्व
-क्रमवर्तींमध्ये जोडायचे, जेणेकरून संख्यापक-नियमांची
-आयगेन-चर अट जपली जाते.
 
 तथापि, नियम~$\RightR{\Weakening}$ हा
 \Log{G3c} मध्ये व्युत्पाद्य नाही. समजा तो व्युत्पाद्य
@@ -235,8 +230,7 @@ $\LeftR{\Weakening}$ हे \Log{G3c} मध्ये
   $\pi'$ आहे, हे दाखवायचे आहे. $n$ वर विगमन करू.
   $n=0$ असेल तर~$\pi$ हे फक्त $\Gamma \Sequent
   \Delta$ स्वयंसिद्धक आहे (म्हणजे एखादे आण्विक~$!C$
-  हे~$\Gamma$ आणि~$\Delta$ दोन्हीत येते, किंवा
-  $\lfalse$ डावीकडे असते); म्हणून
+  हे~$\Gamma$ आणि~$\Delta$ दोन्हीत येते); म्हणून
   $\Gamma \Sequent \Delta, !A$ हेही स्वयंसिद्धक आहे.
   $n = \pheight{\pi} >0$ असेल तर !!{proof}~$\pi$
   मध्ये शेवटचे एक अनुमान असते. कोणता नियम वापरला यानुसार

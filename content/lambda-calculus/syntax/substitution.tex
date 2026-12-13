@@ -78,7 +78,7 @@ $\lambd[y][x]$ मध्ये $x$ च्या जागी $y$ चे आद�
     $\Subst{\lambd[y][P]}{N}{x}$ परिभाषित असल्यामुळे
     ते $\lambd[y][\Subst{P}{N}{x}]$ असते. म्हणून
     $\Subst{P}{N}{x}$ परिभाषित असते; शिवाय $x \neq y$
-    आणि $x \notin \FV{P}$. त्यामुळे:
+    आणि $x \notin \FV{Q}$. त्यामुळे:
     \begin{multline*}
       \FV{\Subst{\lambd[y][P]}{N}{x}} \\
     \begin{aligned}
@@ -107,7 +107,7 @@ $\lambd[y][x]$ मध्ये $x$ च्या जागी $y$ चे आद�
   $M$ च्या रचनेवर विगमन करू.
   \begin{enumerate}
   \item $M$ हा चर आहे: सरावासाठी.
-  \item $M$ हे $PQ$ या रूपाचे आहे: $\Subst{(PQ)}{N}{x}$
+  \item $M$ हे $PQ$ या रूपाचे आहे: $\Subst{(PQ)}{N}{y}$
     परिभाषित असल्यामुळे ते
     $(\Subst{P}{N}{x})(\Subst{Q}{N}{x})$ असते आणि दोन्ही
     आदेशने परिभाषित असतात. शिवाय $x \in \FV{PQ}$
@@ -117,18 +117,18 @@ $\lambd[y][x]$ मध्ये $x$ च्या जागी $y$ चे आद�
     $\Subst{\lambd[y][P]}{N}{x}$ परिभाषित असल्यामुळे
     ते $\lambd[y][\Subst{P}{N}{x}]$ असते;
     $\Subst{P}{N}{x}$ परिभाषित असते, $x \neq y$ आणि
-    $y \notin \FV{N}$. तसेच $x \in
-    \FV{\lambd[y][P]}$ असल्यामुळे $x \in \FV{P}$.
+    $y \notin \FV{N}$. तसेच $y \in
+    \FV{\lambd[x][P]}$ असल्यामुळे $y \in \FV{P}$.
     आता:
     \begin{multline*}
       \FV{\Subst{(\lambd[y][P])}{N}{x}} \\
       \begin{aligned}
       & = \FV{\lambd[y][\Subst{P}{N}{x}]} \\
       & = \FV{\Subst{P}{N}{x}} \setminus \{y\} \\
-      & = ((\FV{P} \setminus \{x\}) \cup \FV{N}) \setminus \{y\}
+      & = ((\FV{P} \setminus \{y\}) \cup (\FV{N} \setminus \{x\})
        && \text{विगमन गृहीतकानुसार} \\
       & = (\FV{P} \setminus \{x, y\}) \cup \FV{N}
-       && y \notin \FV{N} \\
+       && x \notin \FV{N} \\
       & = (\FV{\lambd[y][P]} \setminus \{x\}) \cup \FV{N}
       \end{aligned}
       \end{multline*}

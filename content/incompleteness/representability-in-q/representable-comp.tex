@@ -16,7 +16,7 @@ $\Th{Q}$ मध्ये निरूपणीय असलेले प्र�
 \begin{lem}\ollabel{lem:rep-q}
   $f(x_0,
   \dots, x_k)$ हे $\Th{Q}$ मध्ये निरूपणीय असेल, तर
-  असे !!a{formula}~$!A_f(x_0, \dots, x_k, y)$ असते की
+  असे !!a{formula}~$!A(x_0, \dots, x_k, y)$ असते की
   \[
   \Th{Q} \Proves !A_f(\num{n_0}, \dots, \num{n_k}, \num{m})
   \quad\text{तेव्हा आणि केवळ तेव्हाच}\quad m = f(n_0, \dots, n_k).
@@ -32,7 +32,7 @@ $l = f(n_0, \dots, n_k)$ असे धरू.
 \olref[int]{defn:representable-fn}\olref[int]{defn:rep:a} नुसार $\Th{Q}
 \Proves !A_f(\num{n_0}, \dots, \num{n_k}, \num{l})$.
 \olref[int]{defn:representable-fn}\olref[int]{defn:rep:b} नुसार
-$\Th{Q} \Proves \lforall[y][(!A_f(\num{n_0}, \dots, \num{n_k}, y) \lif \num{l} =
+$\lforall[y][(!A_f(\num{n_0}, \dots, \num{n_k}, y) \lif \num{l} =
 y)]$. तर्कशास्त्र वापरून आणि $\Th{Q} \Proves
 !A_f(\num{n_0}, \dots, \num{n_k}, \num{m})$ या गृहीतकावरून
 $\Th{Q} \Proves \eq[\num{l}][\num{m}]$ मिळते. दुसरीकडे,
@@ -104,8 +104,8 @@ R(n_0, \dots, n_k, s) \quad\text{तेव्हा आणि केवळ त�
 \]
 $R(n_0, \dots, n_k, s)$ खरा असणारा एखादा $s$ मिळाला,
 तर $(s)_0$ आणि $(s)_1$ ही संख्यांची जोडी मिळाली आहे:
-$(s)_0$ ही $!A_f(\num{n_0}, \dots,
-\num{n_k}, \num{(s)_1})$ च्या निष्पत्तीची गोडेल संख्या
+$(s)_0$ ही $A_f(\num{n_0}, \dots,
+\num{n_k}, (s)_1)$ च्या निष्पत्तीची गोडेल संख्या
 असते. म्हणून $s$ शोधणे म्हणजे अनौपचारिक सिद्धतेतील $d$ आणि
 $m$ ही जोडी शोधण्यासारखे आहे. असा $s$ ``शोधणारे'' संगणनक्षम
 फलन नियमित लघुतमीकरणाने परिभाषित करता येते. लक्षात घ्या,

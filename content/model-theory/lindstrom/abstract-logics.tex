@@ -56,7 +56,7 @@ $\tuple{L,\models_L}$ पुढील गुणधर्म पूर्ण क�
   $L(\Lang{L}) \subseteq L(\Lang{L'})$.
 \item (\emph{विस्तार गुणधर्म}) प्रत्येक $!E \in L(\Lang{L})$
   साठी $\Lang{L}$ चा असा \emph{सांत} उपसंच $\Lang{L'}$ असतो की
-  $!E \in L(\Lang{L'})$ आणि $\Struct{M} \models_L !E$ हा संबंध $\Struct{M}$ च्या
+  $\Struct{M} \models_L !E$ हा संबंध $\Struct{M}$ च्या
   $\Lang{L'}$-न्यूनीकृत रचनेवरच अवलंबून असतो; म्हणजे $\Struct{M}$ आणि
   $\Struct{N}$ यांची $\Lang{L'}$ वरील न्यूनीकृत रचना एकच असेल, तर
   $\Struct{M} \models_L !E$ तेव्हा आणि केवळ तेव्हाच, जेव्हा
@@ -71,7 +71,7 @@ $\tuple{L,\models_L}$ पुढील गुणधर्म पूर्ण क�
   !!{structure}~$\Struct{M}$ आणि !!{sentence}~$!E$ साठी,
   $\Struct{M} \models_L !E$ तेव्हा आणि केवळ तेव्हाच, जेव्हा
   $\Struct{M}' \models_L !E'$; येथे $\Struct{M}'$ ही $\Lang{L}'$-!!{structure}
-  असून ती $\Lang{L}$ मधील मूळ रचनेशी अनुरूप आहे, आणि $!E' \in
+  असून ती $\Lang{L}$शी अनुरूप आहे, आणि $!E' \in
   L(\Lang{L}')$.
   %READERNOTE{OLFOL-045:}
 \item (\emph{बूलीय गुणधर्म}) अमूर्त तर्कशास्त्र $\tuple{L,
@@ -83,7 +83,7 @@ $\tuple{L,\models_L}$ पुढील गुणधर्म पूर्ण क�
   \Mod(L){!F}$. आण्विक !!{formula}s आणि इतर संयोजकांसाठीही अशाच अटी
   असतात.
 \item (\emph{संख्यापक गुणधर्म}) $\Lang{L}$ मधील प्रत्येक स्थिरांक $c$
-  आणि $!E \in L(\Lang{L})$ साठी असा $!F \in L(\Lang{L'})$ असतो की
+  आणि $!E \in L(\Lang{L})$ साठी असा $!F \in L(\Lang{L})$ असतो की
   \[
   \Mod[L'](L){!F} = \Setabs{\Struct{M}}{\Expan{M}{a} \in
   \Mod[L](L){!E} \text{ अशा काही } a \in \Domain{M}\text{ साठी}},
@@ -96,15 +96,14 @@ $\tuple{L,\models_L}$ पुढील गुणधर्म पूर्ण क�
   नसलेली चिन्हे दिली असता, असे !!a{sentence}
   $!F \in L(\Lang{L} \cup \{R,c_1,\ldots,c_n\})$ असते की त्याला $!E$ चे
   $\Atom{R}{x, c_1, \dots c_n}$ पर्यंतचे \emph{सापेक्षीकरण} म्हणतात,
-  आणि खाली दिलेला $\Domain{N}$ रिक्तेतर असून त्यात मूळ भाषेतील सर्व
-  स्थिरांकांची अर्थनिर्धारणे समाविष्ट असतील अशा प्रत्येक !!{structure}~$\Struct{M}$ साठी:
+  आणि प्रत्येक !!{structure}~$\Struct{M}$ साठी:
   \[
   \Expan{M}{X, b_1, \ldots, b_n} \models_L !F \text{ तेव्हा आणि
     केवळ तेव्हाच, जेव्हा } \Struct{N} \models_L !E,
   \]
   येथे $\Struct{N}$ ही $\Struct{M}$ ची अशी उपरचना आहे की तिचा
-  !!{domain} $\Domain{N} = \Setabs{a\in \Domain{M}}{\tuple{a,
-  b_1, \dots, b_n} \in X}$ (पहा \olref[bas][sub]{rem:substructure}), आणि
+  !!{domain} $\Domain{N} = \Setabs{a\in \Domain{M}}{\Assign{R}{M}(a,
+  b_1, \dots, b_n)}$ (पहा \olref[bas][sub]{rem:substructure}), आणि
   $\Expan{M}{X, b_1, \ldots, b_n}$ ही $R$, $c_1$, \dots, $c_n$ यांना
   अनुक्रमे $X$, $b_1,$ \dots, $b_n$ अशी अर्थनिर्धारणे देणारी
   $\Struct{M}$ ची विस्तारित रचना आहे (येथे $X \subseteq M^{n+1}$).
@@ -133,11 +132,7 @@ $\Lang{L}$ आणि !!{sentence} $!E \in L_1(\Lang{L})$ साठी असे
   $\Atom{R}{x, c_1, \dots, c_n}$ पर्यंतचे सापेक्षीकरण प्रत्येक
   !!{subformula} $\lforall[x][!F]$ च्या जागी
   $\lforall[x][(\Atom{R}{x, c_1, \dots, c_n} \lif \ !F)]$ ठेवून
-  मिळते. अस्तित्ववाची संख्यापक स्वतंत्रपणे वापरले असतील, तर
-  प्रत्येक $\lexists[x][!F]$ च्या जागी
-  $\lexists[x][(\Atom{R}{x, c_1, \dots, c_n} \land !F)]$
-  ठेवावे; पर्यायाने आधी ते नकरण व वैश्विक संख्यापक यांच्या साहाय्याने
-  व्यक्त करावेत. एवढेच आपण नोंदवतो. शिवाय, $\tuple{L, \models_L}$ सामान्य
+  मिळते. एवढेच आपण नोंदवतो. शिवाय, $\tuple{L, \models_L}$ सामान्य
   असेल, तर $\tuple{F, \models} \leq \tuple{L, \models_{L}}$; हे
   प्रथम-क्रम !!{formula}s वरील विगमनाने दाखवता येते. म्हणून कोणतीही
   सामान्यता न गमावता प्रत्येक प्रथम-क्रम !!{sentence} प्रत्येक सामान्य

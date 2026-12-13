@@ -22,16 +22,16 @@ V_{\setrank{A}+4}$. म्हणून विभक्तीकरण वाप�
 \[
 	\alpha = \Setabs{\ordtype{B, R}}{\tuple{B, R} \in C}.
 \]
-\olref[ordinals][basic]{corordtransitiveord} नुसार $\alpha$ ही क्रमसूचक संख्या आहे, कारण तो क्रमसूचक संख्यांचा संक्रमक संच आहे. कारण $\gamma \in \beta \in \alpha$ असेल, तर एखाद्या संचासाठी $\beta = \ordtype{B, R}$, जेथे $B \subseteq A$, आणि मग \olref[ordinals][iso]{wellordinitialsegment} नुसार एखाद्या $b
+\olref[ordinals][basic]{corordtransitiveord} नुसार $\alpha$ ही क्रमसूचक संख्या आहे, कारण तो क्रमसूचक संख्यांचा संक्रमक संच आहे. कारण $\gamma \in \beta \in \alpha$ असेल, तर एखाद्या संचासाठी $\beta = \ordtype{B, R}$, जेथे $B \subseteq R$, आणि मग \olref[ordinals][iso]{wellordinitialsegment} नुसार एखाद्या $b
 \in B$ साठी $\gamma = \ordtype{B_b, R_b}$. त्यामुळे $\gamma \in \alpha$.
 
 
 व्याघाताने सिद्धता करण्यासाठी !!a{injection} $f \colon \alpha \to A$ अस्तित्वात आहे असे समजा. मग पुढील व्याख्या करा:
 \begin{align*}
 	B &= \ran{f}\\
-	R &= \Setabs{\tuple{f(\xi), f(\eta)} \in A \times A}{\xi \in \eta \land \xi \in \alpha \land \eta \in \alpha}.
+	R &= \Setabs{\tuple{f(\alpha), f(\beta)} \in A \times A}{\alpha \in \beta}.
 \end{align*}
-येथे अंतर्गत निर्देशांक फलनाच्या प्रांतात घेतले आहेत. स्पष्टच $\alpha = \ordtype{B, R}$ आणि $\tuple{B, R} \in C$. म्हणून $\alpha
+स्पष्टच $\alpha = \ordtype{B, R}$ आणि $\tuple{B, R} \in C$. म्हणून $\alpha
 \in \alpha$, हा व्याघात मिळतो.
 \end{proof}
 

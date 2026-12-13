@@ -64,7 +64,7 @@ $\Expan{M}{R'} \Entails \Sigma(P')$ हे दोन्ही खरे अस�
 $\Assign{P}{M'} = R$, आणि $\Expan{M}{R'}$ साठीही तसेच.
 
 \begin{thm}[बेथचे परिभाष्यता प्रमेय] $\Lang{L}
-  \cup\{P\}$-!!{sentence}s चा संच $\Sigma(P)$ हा $P$ ला अंतर्निहितपणे
+  \cup\{P\}$-!!{formula}s चा संच $\Sigma(P)$ हा $P$ ला अंतर्निहितपणे
   परिभाषित करतो, जर आणि केवळ जर $\Sigma(P)$ हा $P$ ला स्पष्टपणे परिभाषित करतो.
 %READERNOTE{OLFOL-043:}
 \end{thm}
@@ -94,10 +94,10 @@ $!D(P)$ हा अशा सर्व !!{sentence}s $!A(P)$ चा संधि�
 $!A(P) \in \Delta_0$ किंवा $!A(P') \in \Delta_1$; आणि $!D(P')$ हा अशा
 सर्व !!{sentence}s $!A(P')$ चा संधियोग समजू की एकतर $!A(P) \in \Delta_0$
 किंवा $!A(P') \in \Delta_1$. मग $!D(P) \land
-!D(P') \Entails \Atom{P}{c_1, \dots, c_n} \to \Atom{P'}{c_1, \dots, c_n}$.
+!D(P') \Entails \Atom{P}{c_1, \dots, c_n} \to P'c_1\dots c_n$.
 %READERNOTE{OLFOL-044:}
-$P$ हे फक्त $\Entails$ च्या डावीकडे आणि $P'$ हे फक्त उजवीकडे
-येईल अशा रीतीने याची पुनर्मांडणी करता येते:
+प्रत्येक !!{predicate} हा $\Entails$ च्या एकाच बाजूला येईल
+अशा रीतीने याची पुनर्मांडणी करता येते:
 \[
 !D(P) \land \Atom{P}{c_1, \dots, c_n} \Entails
 !D(P') \to \Atom{P'}{c_1, \dots, c_n}.

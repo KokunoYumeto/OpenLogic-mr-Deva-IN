@@ -23,15 +23,17 @@ latexmk -xelatex basics
 
 Use the corresponding filename for any part, chapter, or standalone section. The files in `include/` are templates loaded by content files.
 
-Send a pull request changing a file under `content/`. For a terminology correction, consult `TERMS.tsv`, identify the token and its `set_in` location, and open an issue saying “term X should be translated as Y”. `STATUS.tsv` records the source revision and hashes. This edition is synchronized to the accepted upstream English baseline `a699128f` (`722/722` units). This edition carries 370 proposed corrections to the English text that are still pending upstream review, listed in `PROPOSED_CORRECTIONS_CARRIED.tsv`.
+Send a pull request changing a file under `content/`. For a terminology correction, consult `TERMS.tsv`, identify the token and its `set_in` location, and open an issue saying “term X should be translated as Y”. `STATUS.tsv` records the source revision and hashes. This edition is synchronized to the accepted upstream English baseline `a699128f` (`722/722` units).
 
-The original credits and licenses remain in this repository. This Marathi edition is AI-translated by GPT-5.6 Sol, GPT-6 Sol, GPT-6.1 Sol, and GPT-6 Astra (OpenAI Codex), at reasoning effort ultra, from the upstream Open Logic Project English text, synchronized to commit `a699128f`; V2 revision, layout migration, and documentation by GPT-6 Astra (ChatGPT Pro mode); `a699128f` synchronization, typography fixes, and release packaging by Gemini 4 Neon (Google) at extra high effort; coordination and review by Claude Opus 5.5 (Anthropic) at effort max. No independent human or native-speaker review is claimed.
+The original credits and licenses remain in this repository. OpenAI Codex translated and checked the Marathi text using GPT-5.6 Sol at reasoning effort ultra and GPT-6 Sol at reasoning effort ultra. In OpenAI Codex, GPT-6.1 Sol at reasoning effort ultra reviewed corrections and typeset the HTML and EPUB editions. GPT-6 Astra in OpenAI Codex at reasoning effort ultra aligned changed passages with the English and worked on typesetting. GPT-6 Astra (ChatGPT Pro mode) revised the Marathi text, migrated the layout and added documentation. Claude Opus 5.5 (Anthropic) at effort max checked the earlier build and coordinated its release. Gemini 4 Neon (Google) at extra high effort prepared the update to a699128f, typography fixes and initial packaging. GPT-6 Astra (ChatGPT Pro mode) compared the text against that revision, restored omitted passages and prepared the local release package. No independent human or native-speaker review is claimed.
 
 ## Provenance and earlier instructions
 
 The supplied release instructions and credits are preserved byte for byte:
 
 - [README.md](edition/README.original.md)
+
+The `by` field in `units.jsonl` describes the November 2026 review against `2e19d095`. Its evidence paths belong to that review. Current English file hashes refer to the parent Open Logic checkout at `a699128f`. The bundled copy may differ in line endings. The cumulative LaTeX, HTML and EPUB instructions in `publication/` describe earlier products. The textbook under `courses/sets-logic-computation/` has its own release history. For this release use [BUILD.md](BUILD.md) and the PDF and ZIP rows of [EDITIONS.tsv](EDITIONS.tsv).
 
 The commands above use the current common layout. Historical release and packaging commands remain in those linked originals.
 

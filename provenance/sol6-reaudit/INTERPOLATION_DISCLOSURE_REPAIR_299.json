@@ -5,7 +5,7 @@
   "title": "Current supplemental wrapper and localized344 acknowledge the actual A296 variable-witness repair.",
   "before_tool_sha256": "7ec1ba77c5f72c1997e32b75c33f84f88cacc8341db87d854b97de8919a5d697",
   "after_tool_sha256": "f5f24fe6260dd031d3b3e5f731a4dc1433fb66bcb07a53d02fda120032ab3f3a",
-  "exact_before_tool": "C:\\interlanguage-task-state\\openlogic-mr-Deva-IN\\work\\sol6-audit\\BEFORE_TOOL_SOL6-A299.py",
+  "exact_before_tool": "work/sol6-audit/BEFORE_TOOL_SOL6-A299.py",
   "before_localized_index_sha256": "355c4b00604611406bd6d4bb11f646454a495df0a45a1f3acb5d2833ebbba02d",
   "after_localized_index_sha256": "01170946d6de03ca04c0c3dfedc36655a085df4ab8dc9aebc42eac6bfef29e02",
   "historical_localized_row": {

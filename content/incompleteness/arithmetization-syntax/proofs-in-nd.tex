@@ -68,7 +68,7 @@
     \UnaryInfC{$(!A \land !B) \lif !A$}
   \end{prooftree}
   गृहीतकापुरत्या निष्पत्तीची गोडेल संख्या $d_0 = \tuple{0,
-    \Gn{(!A \land !B)}, 1}$ असेल. $\Elim{\land}$ च्या निष्कर्षावर
+    \Gn{!A \land !B}, 1}$ असेल. $\Elim{\land}$ च्या निष्कर्षावर
   संपणाऱ्या निष्पत्तीची गोडेल संख्या $d_1 = \tuple{1,
      d_0, \Gn{!A}, 0, 2}$ असेल. येथे $1$ हे $\Elim{\land}$ ला एकच
   आधारविधान असल्यामुळे आले आहे; निष्कर्ष~$!A$ ची गोडेल संख्या पुढे
@@ -124,10 +124,10 @@ $\delta$ आणि $!A$ यांच्या गोडेल संख्या
     उपनिष्पत्तींच्या गोडेल संख्यांची क्रमिका देते
     ($d$ च्या या क्रमिकेत पुनरुक्तीही असू शकतात). म्हणून व्याख्या अशी करता येते:
     \[
-    \fn{Assum}(x, d, n) \defiff \bexists{i<\len{\fn{SubtreeSeq}(d)}}{(\fn{SubtreeSeq}(d))_i =
+    \fn{Assum}(x, d, n) \defiff \bexists{i<d}{(\fn{SubtreeSeq}(d))_i =
       \tuple{0, x, n}}.
     \]
-  \item $\fn{Discharge}(x, d, n)$ आदिम पुनरावर्ती आहे, हे दाखवू.
+  \item $\fn{Discharge}(x, d, n)$ विषयी आपल्याला असे दाखवायचे आहे की
     गोडेल संख्या~$d$ असलेल्या !!{derivation} मधील खूण~$n$
     असलेली सर्व गृहीतके गोडेल संख्या~$x$ असलेल्या सूत्राचीच असतील, तर हा संबंध खरा असतो. तो
     $\bforall{y<d}{(\fn{Assum}(y, d, n) \lif y
@@ -190,18 +190,16 @@ $\delta$ आणि $!A$ यांच्या गोडेल संख्या
   अधिक गुंतागुंतीचे उदाहरण म्हणून $\fn{FollowsBy}_{\Intro{\lif}}(d)$
   पाहू. $\delta$ चे अंतिम !!{formula} $(!A \lif !B)$ या रूपाचे,
   $\delta_1$ चे अंतिम !!{formula}~$!B$ असेल आणि $\delta$ मधील
-  शून्येतर खूण~$n$ असल्यास ती खूण असलेले प्रत्येक गृहीतक $!A$ या रूपाचे असेल,
+  खूण~$n$ असलेले प्रत्येक गृहीतक $!A$ या रूपाचे असेल,
   तर आणि तरच हा संबंध खरा असतो. हे आदिम पुनरावर्ती रीतीने
   पुढीलप्रमाणे व्यक्त करता येते:
   \begin{multline*}
     (d)_0 = 1 \land {}\\
-    \bexists{a<d}{((\fn{DischargeLabel}(d)=0 \lor \fn{Discharge}(a, (d)_1, \fn{DischargeLabel}(d))) \land {}}\\
+    \bexists{a<d}{(\fn{Discharge}(a, (d)_1, \fn{DischargeLabel}(d)) \land {}}\\
       \fn{EndFmla}(d) = (\Gn{(} \concat a \concat \Gn{\lif}
       \concat \fn{EndFmla}((d)_1) \concat \Gn{)}))
   \end{multline*}
   (येथे $a$ ही $!A$ ची गोडेल संख्या समजा.)
-मुक्तता-खूण शून्य असेल, तर कोणतेही गृहीतक मुक्त केले जात नाही;
-म्हणून त्या प्रकरणात गृहीतकांच्या रूपावर वरील निर्बंध लावायचा नाही.
 
   आणखी एका उदाहरणासाठी \Intro{\lexists} पाहू. $\delta$ मधील
   अखेरचे अनुमान योग्य असेल, तर आणि तरच !!a{formula}~$!A$,
@@ -218,26 +216,16 @@ $\delta$ आणि $!A$ यांच्या गोडेल संख्या
     \fn{EndFmla}(d) = (\Gn{\lexists} \concat x \concat a)).
   \end{multline*}
 
-गाठीचा नेमका आकार तपासण्यासाठी वैध क्रमिकासंकेतांकाची पुढील अट वापरा:
-\[
-\fn{Seq}(u) \defiff u=0 \lor u=\prod_{i<\len{u}}p_i^{(u)_i+1}.
-\]
-ती रिकाम्या क्रमिकेचे दोन्ही संकेतांक स्वीकारते.
-गृहीतकाला तीन घटक असतात; नियमगाठीला आधारविधानांच्या
-संख्येपेक्षा चार अधिक घटक असतात:
-\[
-\fn{NDNode}(d) \defiff \fn{Seq}(d) \land
-[((d)_0=0 \land \len{d}=3) \lor ((d)_0\le3 \land \len{d}=(d)_0+4)].
-\]
+गाठीचा 
   मग $\fn{Correct}(d)$ ची व्याख्या अशी करतो:
   \begin{multline*}
-    \fn{NDNode}(d) \land \fn{Sent}(\fn{EndFmla}(d)) \land {}\\
-    [(\fn{LastRule}(d) = 1 \land
+    \fn{Sent}(\fn{EndFmla}(d)) \land {}\\
+    (\fn{LastRule}(d) = 1 \land
     \fn{FollowsBy}_{\Intro\land}(d)) \lor \dots \lor {}\\
     (\fn{LastRule}(d) = 16 \land \fn{FollowsBy}_{\Elim\eq}(d)) \lor {}\\
-    \bexists{n<d}{\bexists{x<d}{(d = \tuple{0, x, n})}}].
+    \bexists{n<d}{\bexists{x<d}{(d = \tuple{0, x, n})}}.
   \end{multline*}
-  पहिली ओळ संकेतांकाचा नेमका गाठीचा आकार आणि $d$ चे अंतिम !!{formula} वाक्य आहे, याची खात्री
+  पहिली ओळ $d$ चे अंतिम !!{formula} वाक्य आहे, याची खात्री
   करते. शेवटची ओळ $d$ मध्ये फक्त गृहीतक असण्याचा प्रसंग हाताळते.
 \end{proof}
 
@@ -303,26 +291,21 @@ $\delta$ आणि $!A$ यांच्या गोडेल संख्या
 
   आदिम पुनरावर्ती फलन $\fn{SubtreeSeq}(d)$ हे $\delta$ च्या
   सर्व उपनिष्पत्तींच्या गोडेल संख्यांची क्रमिका देते.
-  $\delta$ च्या मूळापासून गृहीतकापर्यंतचा उपनिष्पत्तींचा मार्ग त्यातून
-  निवडता येतो. अशी उपक्रमिका ओळखणे हा आदिम पुनरावर्ती संबंध आहे:
+  $\delta$ च्या उपनिष्पत्तींच्या गोडेल संख्यांची कोणतीही क्रमिका तिची उपक्रमिका असते.
+  उपक्रमिका असणे हा आदिम पुनरावर्ती संबंध आहे:
   $\fn{Subseq}(s, s')$ खरे असते तेव्हा आणि केवळ तेव्हाच, जेव्हा
   $\bforall{i<\len{s}}{\lexists[j<\len{s'}][(s)_i = (s')_j]}$.
-  येथे दिलेली अट प्रत्येक घटकाचे सदस्यत्व तपासते; ती स्वतःहून
-  क्रम-संरक्षण व्यक्त करत नाही. तात्काळ उप-!!{derivation} असण्याचा
+  तात्काळ उप-!!{derivation} असण्याचा
   संबंधही आदिम पुनरावर्ती आहे: $\fn{Subderiv}(d, d')$ खरे असते तेव्हा आणि केवळ तेव्हाच, जेव्हा
-  $\bexists{j<(d')_0}{d = (d')_{j+1}}$. म्हणून
+  $\bexists{j<(d')_0}{d = (d')_j}$. म्हणून
   $\fn{OpenAssum}(z, d)$ ची व्याख्या अशी करता येते:
   \begin{multline*}
-    \bexists{s<1+\fn{sequenceBound}(d,d)}{(\fn{Seq}(s) \land \len{s}>0 \land {}\\
-      \fn{Subseq}(s, \fn{SubtreeSeq}(d))
+    \bexists{s<\fn{SubtreeSeq}(d)}{(\fn{Subseq}(s, \fn{SubtreeSeq}(d))
       \land (s)_0 = d \land {}} \\
     \bexists{n<d}{((s)_{\len{s} \tsub 1} = \tuple{0, z, n} \land {}}\\
       \bforall{i<(\len{s} \tsub 1)}{(\fn{Subderiv}((s)_{i+1}, (s)_i) \land {}}\\
-      (n=0 \lor \fn{DischargeLabel}((s)_i) \neq n)))).
+      \fn{DischargeLabel}((s)_i) \neq n))).
   \end{multline*}
-मार्गात प्रत्येक पुढचा गाठीचा संकेतांक आधीच्यापेक्षा लहान असतो.
-म्हणून वैध मार्गात जास्तीत जास्त $d$ गाठी आणि प्रत्येक संकेतांक
-जास्तीत जास्त $d$ असतो; वरची आदिम पुनरावर्ती मर्यादा पुरेशी आहे.
 %READERNOTE{SOL6-A066:}
 \end{proof}
 

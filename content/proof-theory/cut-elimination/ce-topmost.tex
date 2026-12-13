@@ -42,8 +42,8 @@ $\cutrank{\pi} = \depth{!A}$.
 \end{lem}
 
 \begin{proof}
-कट-कोटीवर बाह्य प्रबळ विगमन आणि त्याच कोटीवर कटच्या
-!!{height} वर अंतर्गत विगमन करून सिद्धता करू.
+कटची !!{height} आणि कोटी यांवरील
+दुहेरी विगमनाने सिद्धता करू.
 !!{proof}~$\pi$ चा शेवट असा आहे:
 \[
 \AxiomC{}
@@ -90,10 +90,7 @@ $< \cutrank{\pi}$ असेल.
 $\cheight{\pi} = 0$ चा प्रसंग
 (दोन्ही आधारविधाने स्वयंसिद्धके) A व~B
 मध्ये येतो. $\cheight{\pi} > 0$
-चे उर्वरित प्रसंग C--E मध्ये येतात.
-
-प्रथम ओळख-स्वयंसिद्धकांचे प्रसंग पाहू; असत्य-स्वयंसिद्धकांचा
-प्रसंग खालील पर्यायी मांडणीतील B मध्ये दिला आहे.
+चे उर्वरित प्रसंग C--D मध्ये येतात.
 
 \paragraph{प्रसंग A:}
 काही $!B$ हे $\Gamma$ आणि~$\Delta$
@@ -166,7 +163,7 @@ $\Delta = \Delta', !A$.
 (\olref[seq][inv]{prop:G3c-cont-adm})
 वापरून $\Gamma \Sequent \Delta$
 ची !!a{proof} मिळते.
-दुसऱ्या प्रसंगात $\pi_1$
+दुसऱ्या प्रसंगात $\pi_2$
 ही $\Gamma \Sequent \Delta', !A, !A$
 ची !!a{proof} असते;
 \RightR{\Contraction} ची अनुज्ञेयता
@@ -389,7 +386,7 @@ $\Gamma \Sequent \Delta$,
 \UnaryInf$!A, \lexists[x][!B(x)], \Gamma' \fCenter \Delta$
 \RightSubproofLabel{$\pi_2$}
 \RightLabel{\CutCS}
-\BinaryInf$\lexists[x][!B(x)], \Gamma' \fCenter \Delta$
+\BinaryInf$\Gamma' \fCenter \Delta$
 \DisplayProof
 \]
 पुन्हा पुढील निष्पत्तीला
@@ -463,7 +460,7 @@ $!A$ मुख्य नसतो हा प्रसंग
 \[
 \AxiomC{}
 \RightLabel{$\pi_1''$}
-\Deduce$\Gamma \fCenter \Delta', !B \land !C, !C, !A$
+\Deduce$\Gamma \fCenter \Delta, !B \land !C, !C, !A$
 \AxiomC{}
 \RightLabel{$\pi_4'$}
 \Deduce$!A, \Gamma \fCenter \Delta', !B \land !C, !C$
@@ -508,7 +505,7 @@ $\Gamma \Sequent \Delta',
 \RightLabel{$\pi_6$}
 \Deduce$\Gamma \fCenter \Delta', !B \land !C, !C$
 \RightLabel{\RightR{\land}}
-\BinaryInf$\Gamma \fCenter \Delta', !B \land !C, !B \land !C$
+\BinaryInf$\Gamma \fCenter \Delta, !B \land !C, !B \land !C$
 \DisplayProof
 \]
 $\Gamma \Sequent \Delta$,
@@ -666,17 +663,15 @@ $\Gamma \fCenter \Delta$
 \BinaryInf$\Gamma \fCenter \Delta$
 \DisplayProof
 \]
-$\pi_2''$ च्या पूर्वांगात $!B$ घालून मिळालेल्या
-निष्पत्तीला $\pi_2'''$ लिहू. आता दोन्ही आधारविधानांचा सामायिक
-संदर्भ $!B,\Gamma$ आहे. \CutCS{} ने संपणाऱ्या
+\CutCS{} ने संपणाऱ्या
 पुढील !!{proof} ची कट-कोटी $\pi$ पेक्षा कमी आहे:
 \[
 \AxiomC{}
 \RightLabel{$\pi_1'$}
 \Deduce$!B, \Gamma \fCenter \Delta, !C$
 \AxiomC{}
-\RightLabel{$\pi_2'''$}
-\Deduce$!C, !B, \Gamma \fCenter \Delta$
+\RightLabel{$\pi_2''$}
+\Deduce$!C, \Gamma \fCenter \Delta$
 \RightLabel{\CutCS}
 \BinaryInf$!B, \Gamma \fCenter \Delta$
 \DisplayProof
@@ -761,14 +756,9 @@ $\RightR{\lforall}$ अनुमानाचा
 वर येतो. म्हणजे तो फक्त~$\pi_1'$
 मध्ये येतो आणि $\pi_1'$ मधील
 कोणत्याही अनुमानाचा आयगेन चर
-नसतो. जर $x$ हा $!B(x)$ मध्ये मुक्त असेल, तर
-$t$ हे $!B(t)$ मध्ये दिसते. नियमिततेमुळे $\pi_1'$ मधील
-कोणताही आयगेन चर $\pi_2$ मध्ये येत नाही; म्हणून
-$t$ मध्येही तो येत नाही. तसेच $c$ हाही $t$ मध्ये येत नाही.
-जर $x$ हा $!B(x)$ मध्ये मुक्त नसेल, तर $!B(t)$ बदलत
-नसल्यामुळे दर्शविलेल्या डाव्या नियमात $t$ म्हणून सर्व
-आयगेन चरांपासून वेगळा नवा स्थिरांक घेता येतो. अशा
-रीतीने दोन्ही प्रसंगांत आदेशनाचे सर्व गृहीतक पूर्ण होतात.
+नसतो. $c$ हा $\pi_2$ मध्ये
+येत नसल्यामुळे $t$ मध्येही
+येत नाही.
 \olref[seq][qua]{lem:subst-regular}
 नुसार !!{proof}~$\Subst{\pi_1'}{t}{c}$
 ही $\Gamma \Sequent \Delta, !B(t)$
@@ -810,7 +800,7 @@ $\pi$ चे रूप काय, हे स्पष्ट
 
 \begin{prob}
 \olref{lem:cut-adm-G3c} च्या
-सिद्धतेतील प्रसंग~C चा
+सिद्धतेतील प्रसंग~D चा
 पुढील उपप्रसंग तपासा:
 $\pi_1$ चा शेवट
 $\LeftR{\lforall}$ ने होतो,
@@ -858,32 +848,29 @@ $!A \ident (!B \lif !C)$
 \RightLabel{$\pi_1'$}
 \Deduce$!B, \Gamma \fCenter \Delta, !C$
 \AxiomC{}
-\RightLabel{$\pi_2'''$}
-\Deduce$!C, !B, \Gamma \fCenter \Delta$
+\RightLabel{$\pi_2''$}
+\Deduce$!C, \Gamma \fCenter \Delta$
 \RightLabel{\CutCS}
 \BinaryInf$!B, \Gamma \fCenter \Delta$
 \RightSubproofLabel{$\pi_1''$}
 \RightLabel{\CutCS}
-\BinaryInf$\Gamma \fCenter \Delta$
+\BinaryInf$!B, \Gamma \fCenter \Delta$
 \DisplayProof
 \]
 वरचा \CutCS{}, जो
-$\pi_1'$ आणि $\pi_2'''$
+$\pi_1'$ आणि $\pi_2''$
 यांच्यामध्ये आहे, त्याची
 कट-कोटी आणि कटची !!{height}
 दोन्ही $\pi$ पेक्षा कमी आहेत.
 पण विगमन गृहीतक लावल्याने
-मिळालेल्या !!{proof}~$\pi_1''$ ची उंची वाढू शकते.
-त्यामुळे तिला आधारविधानाची निष्पत्ती म्हणून वापरणाऱ्या खालच्या
-कटची !!{height} मूळ कटपेक्षा कमी असण्याची गरज नाही. तरी खालच्या
+मिळालेली !!{proof}~$\pi_1''$
+हिची कटची !!{height} आता
+$\pi$ पेक्षा कमी असण्याची
+गरज नाही. तरी खालच्या
 \CutCS{} चे कटचे !!{formula}
 $!B$ असल्यामुळे त्याची
 \emph{कोटी} $\pi$ च्या
 कट-कोटीपेक्षा कमी आहे.
-येथे $\pi_2'''$ हे आधीप्रमाणे $\pi_2''$ चे
-दुर्बलीकरण आहे; त्यामुळे वरच्या कटाच्या दोन्ही आधारविधानांत
-$!B,\Gamma$ हा सामायिक संदर्भ आहे. खालचा कट $!B$
-काढतो; त्याचा निष्कर्ष $\Gamma\Sequent\Delta$ आहे.
 
 \olref{lem:cut-adm-G3c} नुसार
 !!a{proof} मधील एक सर्वोच्च

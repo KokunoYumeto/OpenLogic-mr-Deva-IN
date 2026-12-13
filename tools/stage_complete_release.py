@@ -67,7 +67,7 @@ def scan_private(entries):
             continue
         value = source.read_text(encoding="utf-8-sig")
         assert not re.search(r"[A-Za-z]:[\\/]+Users[\\/]", value, re.I), name
-        assert "C:/interlanguage-task-state" not in value and "C:\\interlanguage-task-state" not in value, name
+        assert not re.search(r"(?i)\b[a-z]:[\\/]+interlanguage-task-state\b", value), name
         assert not re.search(r"gh[pousr]_[A-Za-z0-9]{20,}|github_pat_[A-Za-z0-9_]+", value), name
 
 

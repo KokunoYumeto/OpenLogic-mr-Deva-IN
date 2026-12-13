@@ -123,7 +123,7 @@ $!A \lif !B$ निष्कर्ष
 योग्य आहे:
 \[
 \AxiomC{$\Discharge{!A}{y}$}
-\RightLabel{\Intro{\lif}}
+\DischargeRule{\Intro{\lif}}{x}
 \UnaryInfC{$!B \lif !A$}
 \DischargeRule{\Intro{\lif}}{y}
 \UnaryInfC{$!A \lif (!B \lif !A)$}
@@ -229,9 +229,9 @@ $\lexists[x][!A]$
 
 ~\Log{N1c} आणि~\Log{N1i}
 मधील !!^{proof}s म्हणजे
-नियम वापरून गृहीतकांपासून
+नियम वापरून स्वयंसिद्धकांपासून
 विगमनाने तयार होणारे
-सूत्रांचे सांत वृक्ष.
+क्रमवर्तींचे सांत वृक्ष.
 प्रत्येक पान हे मुक्तीच्या
 खुणेसह किंवा तिच्याविना
 असलेले गृहीतक असते;
@@ -303,7 +303,7 @@ $\lexists[x][!A]$
   \DeduceC{$!A_2$}
   \AxiomC{}
   \RightLabel{$\delta_3$}
-  \DeduceC{$!A_3$}
+  \DeduceC{$!A_2$}
   \RightLabel{$R$}
   \TrinaryInfC{$!A$}
   \DisplayProof
@@ -332,7 +332,7 @@ $\lexists[x][!A]$
   (किंवा $x\, y$)
   असेल, तर \Intro{\lif}
   आणि~\Intro{\lnot}
-  साठी, तसेच \Log{N1c} मधील \FalseCl{} साठी, $\delta_1$
+  साठी, $\delta_1$
   मधील खूण~$x$
   असलेली सर्व उघडी
   गृहीतके मुक्त होतात;
@@ -360,7 +360,7 @@ $\lexists[x][!A]$
 उप-!!{proof}s ना त्या
 अनुमानाच्या \emph{तात्काळ
 उप-!!{proof}s} म्हणतात.
-\Log{N1c} आणि \Log{N1i}
+\Log{N2c} आणि \Log{N2i}
 यांचे नियम
 \olref{tab:N1} मध्ये आहेत.
 
@@ -404,7 +404,6 @@ $\pheight{\delta}$
   \pheight{\delta_2},
   \pheight{\delta_3}) + 1$.
 \end{enumerate}
-उघडी गृहीतके आणि अंतिम सूत्र एकत्र दाखवणाऱ्या
 क्रमवर्ती~$S$ ची उंची
 $\le n$ असलेली
 !!a{proof} असेल,
@@ -449,8 +448,7 @@ $!A \land !B$ या
 $!A\land !B$ हे
 उघडे गृहीतक म्हणून येते.
 आपल्याला
-$\pheight{\delta_2} =
-\pheight{\delta_3} = 1$
+$\pheight{\delta_1} = \pheight{\delta_2} = 1$
 मिळते.
 
 ~\Intro{\land} नियमात

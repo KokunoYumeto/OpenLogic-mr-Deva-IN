@@ -68,11 +68,8 @@
   $\Domain{M'}$ हे
   $\{0, \dots, n\}$ घ्या;
   येथे $n$ ही संख्या
-  $k$ पेक्षा एकाने मोठी
-  संख्या आणि~$w$ च्या
-  लांबीपेक्षा एकाने मोठी
-  संख्या यांपैकी मोठी
-  आहे. तसेच
+  $k$ आणि~$w$ ची लांबी
+  यांपैकी मोठी आहे. तसेच
   \[
     \Assign{\prime}{M'}(x) = 
     \begin{cases}
@@ -147,13 +144,13 @@
   \begin{prob}
     $q_0$ ही एकच
     अवस्था आणि
-    $\delta(q_0,\TMblank) = \tuple{q_0,\TMblank,\TMstay}$
+    $\delta(q_0,\TMblank) = \tuple{q,\TMblank,\TMstay}$
     ही एकच सूचना
     असलेले ट्यूरिंग
     यंत्र~$M$ घ्या.
     $\Domain{M''} = \{0, 1, 2\}$,
     $\Assign{\prime}{M''}(0) =
-    \Assign{\prime}{M''}(1) = 1$
+    \Assign{\prime}{M'}(1) = 1$
     आणि $\Assign{\prime}{M''}(2) = 2$,
     तसेच $\Assign{<}{M''} =
     \{\tuple{0,1}, \tuple{1,1}, \tuple{2,2}\}$
@@ -229,7 +226,7 @@ $\delta(q_i, \sigma) =
 & \lforall[x][\lforall[y][
     ((\Obj Q_{q_i}(x', y) \land \Obj S_{\sigma}(x', y)) \lif {}]]\\
 & \qquad   (\Obj Q_{q_j}(x, y') \land \Obj S_{\sigma'}(x', y') \land
-!A(x', y) \land !B(y'))) \land {}\\
+!A(x, y))) \land {}\\
 & \lforall[y][((\Obj Q_{q_i}(\num{0}, y) \land \Obj S_{\sigma}(\num{0},
     y)) \lif {}]\\
 & \qquad (\Obj Q_{q_j}(\num{0}, y') \land \Obj S_{\sigma'}(\num{0},
@@ -310,7 +307,7 @@ $!T'(M, w)$ हा ट्यूरिंग
     \end{cases} \\
     \tuple{x,y} \in \Assign{<}{M'} &\text{$x < y$ किंवा $x = y = n$ असेल तेव्हा आणि केवळ तेव्हाच,}
   \end{align*}
-  येथे $n = \max(k+1,\len{w}+1)$
+  येथे $n = \max(k,\len{w})$
   आणि~$k$ ही अशी
   लघुतम संख्या आहे
   की आदान~$w$ वर
@@ -324,7 +321,7 @@ $!T'(M, w)$ हा ट्यूरिंग
 \end{proof}
 
 \begin{prob}
-  $\Sat{M'}{!T'(M,w) \land !E(M,w)}$
+  $\Sat{M'}{!T(M,w) \land E(M,w)}$
   हे सिद्ध करून
   \olref[tur][und][tra]{lem:halts-sat}
   ची सिद्धता पूर्ण करा.
@@ -347,7 +344,7 @@ $!T'(M, w)$ हा ट्यूरिंग
   ला प्रतिमानच नसेल,
   तर सिद्धता पूर्ण.
   म्हणून~$\Struct{M}$
-  हे~$!T'(M,w) \land !E(M, w)$
+  हे~$!T(M,w) \land !E(M, w)$
   चे प्रतिमान आहे
   असे समजा. ते
   सांत असू शकत
@@ -358,16 +355,14 @@ $!T'(M, w)$ हा ट्यूरिंग
   प्रमाणे, आदान~$w$
   वर सुरू केलेले~$M$
   हे~$n$ पायऱ्यांनंतर
-  थांबलेले नसेल आणि
-  किमान एक पायरी
-  झालेली असेल, तर
+  थांबलेले नसेल, तर
   $!T'(M,w)
   \Entails !C(M, w, n) \land !B(\num{n})$
   हे सिद्ध करता येते.
   आदान~$w$ वर
   सुरू झालेले~$M$
   थांबत नसल्यामुळे,
-  प्रत्येक धन
+  प्रत्येक
   $n \in \Nat$ साठी
   $!T'(M,w) \Entails !C(M, w, n) \land
   !B(\num{n})$.
@@ -398,9 +393,7 @@ $!T'(M, w)$ हा ट्यूरिंग
   आदान~$w$ वर
   सुरू केलेले~$M$
   हे~$n$ पायऱ्यांनंतर
-  थांबलेले नसेल आणि
-  किमान एक पायरी
-  झालेली असेल,
+  थांबलेले नसेल,
   तर $!T'(M,w) \Entails !B(\num{n})$
   हे सिद्ध करून
   \olref[tur][und][tra]{lem:sat-halts}

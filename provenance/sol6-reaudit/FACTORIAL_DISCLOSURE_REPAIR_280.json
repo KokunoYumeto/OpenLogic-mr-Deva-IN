@@ -6,7 +6,7 @@
   "repair": "Acknowledge A132 and the preserved Fac self-reference, use input count for arity, and reconcile the localized current index. Frozen source and historical issue ledger remain intact.",
   "before_tool_sha256": "71867d12d6d1db1ad9379aac65ba43bf4a33e585d7a0f4fa82b544dff1da0369",
   "after_tool_sha256": "ad2df940ae0e412d37beac84fca188c38b4f478a5b47eb30dd1de5384d48eafc",
-  "before_tool_witness": "C:\\interlanguage-task-state\\openlogic-mr-Deva-IN\\work\\sol6-audit\\BEFORE_TOOL_SOL6-A280.py",
+  "before_tool_witness": "work/sol6-audit/BEFORE_TOOL_SOL6-A280.py",
   "before_localized_index_sha256": "df3e7433573fe343c8c418189f9f5de2a39592910ec9997fb655ad514b848686",
   "after_localized_index_sha256": "956cd87e89fd0c56cc36f084e387b1f331a03087e7987bdf92b7ce5ca959ff18",
   "historical_localized_row": {

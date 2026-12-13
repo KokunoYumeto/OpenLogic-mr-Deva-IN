@@ -40,6 +40,25 @@
 
 \pagestyle{openlogic}
 
+% The first three negation rules fit on one diagnostic page if its
+% lower margin gives up 22pt. Keep the following rules on their page.
+\newif\ifOLPfirstneg
+\newif\ifOLPfinishneg
+\OLPfirstnegtrue
+\BeforeBeginEnvironment{defish}{%
+ \ifOLPfirstneg
+  \ifboolexpr{test {\ifdefstring{\theolpart}{mvl}} and
+   test {\ifdefstring{\theolchapter}{seq}} and
+   test {\ifdefstring{\theolsection}{prl}}}{%
+    \global\OLPfirstnegfalse\global\OLPfinishnegtrue
+    \typeout{OLP negation frame on folio \thepage}%
+    \enlargethispage{22pt}}{}%
+ \fi}
+\AfterEndEnvironment{defish}{%
+ \ifOLPfinishneg
+  \global\OLPfinishnegfalse\newpage\vspace*{13pt}%
+ \fi}
+
 \begin{document}
 
 \begin{titlingpage}

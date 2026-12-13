@@ -21,7 +21,7 @@
 \end{defn}
 
 \begin{defn}
-!!{enumerable} भाषेतील !!{sentence}s च्या प्रत्येक पूर्ततायोग्य संच~$\Gamma$ ला !!a{enumerable} प्रतिमान असेल, तर
+प्रत्येक पूर्ततायोग्य संच~$\Gamma$ ला !!a{enumerable} प्रतिमान असेल, तर
 $\tuple{L, \models_L}$ ला \emph{अधोगामी लोव्हेनहाइम--स्कोलेम गुणधर्म}
 असतो.
 \end{defn}
@@ -85,12 +85,12 @@ $\Domain{N}^{<\omega}$ यांमध्ये असा संबंध $I$ �
 $I(\mathbf{a}, \mathbf{b})$ तेव्हा आणि केवळ तेव्हाच खरे असते, जेव्हा
 $\mathbf{a}$ आणि $\mathbf{b}$ समरूपी असतात आणि
 \olref[bas][pis]{defn:partialisom} मधील पुढे-मागे अट पूर्ण करतात. आता
-$\Struct{A}$ ही अशी !!{structure} असू द्या की तिचा !!{domain} हा
+$\Struct{M}$ ही अशी !!{structure} असू द्या की तिचा !!{domain} हा
 $\Struct{M}^*$ आणि $\Struct{N}^*$ यांच्या !!{domain}s चा संयोग आहे,
-$\Struct{M}^*$ आणि $\Struct{N}^*$ या संबंधित भाषांवरील तिच्या न्यूनीकृत रचनांच्या उपरचना आहेत,
+$\Struct{M}^*$ आणि $\Struct{N}^*$ या तिच्या उपरचना आहेत,
 आणि तिच्या !!{language} मध्ये संबंध~$I$ ने अर्थनिर्धारित केलेले एक
 अतिरिक्त द्विस्थानी !!{predicate}~$R$ व !!{domain}s $\Domain{M}^*$ आणि
-$\Domain{N}^*$ दर्शवणारी !!{predicate}s आहेत.
+$\Domain{N}*$ दर्शवणारी !!{predicate}s आहेत.
 %READERNOTE{OLFOL-046:}
 
 \begin{figure}[h]
@@ -101,7 +101,7 @@ $\Domain{N}^*$ दर्शवणारी !!{predicate}s आहेत.
     \draw (2,2) circle (1.25cm);
     \draw (6,2) circle (0.5cm);
     \draw (6,2) circle (1.25cm);
-    \path node at (0.75,3.5) {\large $\Struct{A}$};
+    \path node at (0.75,3.5) {\large $\Struct{M}$};
     \path node at (2,2) {\large $\Struct{M}$};
     \path node at (6,2) {\large $\Struct{N}$};
     \path node at (3.5,1) {\large $\Struct{M}^*$};
@@ -110,18 +110,18 @@ $\Domain{N}^*$ दर्शवणारी !!{predicate}s आहेत.
     \node (Irng) at (5.2,2) {};
     \draw[<->, bend left] (Idom) to node {\large $I$} (Irng) ;
   \end{tikzpicture}
-  \caption{अंतर्गत आंशिक समरूपण असलेली !!{structure}~$\Struct{A}$.}
+  \caption{अंतर्गत आंशिक समरूपण असलेली !!{structure}~$\Struct{M}$.}
 \end{figure}
 
-निर्णायक निरीक्षण असे आहे की !!{structure}~$\Struct{A}$ च्या
-!!{language} मध्ये $\Struct{A}$ मध्ये सत्य असलेले असे
-\emph{अमूर्त-तर्कशास्त्रीय} !!{sentence} $!D_1$ असते की ते
+निर्णायक निरीक्षण असे आहे की !!{structure}~$\Struct{M}$ च्या
+!!{language} मध्ये $\Struct{M}$ मध्ये सत्य असलेले असे
+\emph{प्रथम-क्रम} !!{sentence} $!D_1$ असते की ते
 $\Struct{M} \models_L !E$ आणि $\Struct{N} \not\models_L !E$ असे
-सांगते (यासाठी सापेक्षीकरण गुणधर्म आवश्यक आहे); तसेच $\Struct{A}$ मध्ये
+सांगते (यासाठी सापेक्षीकरण गुणधर्म आवश्यक आहे); तसेच $\Struct{M}$ मध्ये
 सत्य असलेले असे \emph{प्रथम-क्रम} !!{sentence} $!D_2$ असते की ते
 $I$ या आंशिक समरूपणांच्या संबंधाद्वारे $\Struct{M} \simeq_p \Struct{N}$ असे
 सांगते. लोव्हेनहाइम--स्कोलेम गुणधर्मामुळे $!D_1$ आणि $!D_2$ ही दोन्ही
-एका !!a{enumerable} प्रतिमान $\Struct{A}_0$ मध्ये सत्य असतात; त्यात
+एका !!a{enumerable} प्रतिमान $\Struct{M}_0$ मध्ये सत्य असतात; त्यात
 आंशिकरीत्या समरूपी अशा उपरचना $\Struct{M}_0$ आणि $\Struct{N}_0$ असतात,
 ज्यांच्यासाठी $\Struct{M}_0 \models_L !E$ आणि $\Struct{N}_0
 \not\models_L !E$. पण !!{enumerable} आणि आंशिकरीत्या समरूपी

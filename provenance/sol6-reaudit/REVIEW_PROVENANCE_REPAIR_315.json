@@ -5,7 +5,7 @@
   "title": "Bind legacy page locators only to their recorded PDF and describe actual proof-search controls.",
   "before_tool_sha256": "9ef7b3be4b392327d51b145f7a4c34de95db71e6095ac6c8e9af35d399ce29f2",
   "after_tool_sha256": "e438f3dcf6b972f5c5c0f3583a4c489cc3802e32aacf15b5eafdad83c86cae6d",
-  "exact_before_tool": "C:\\interlanguage-task-state\\openlogic-mr-Deva-IN\\work\\sol6-audit\\BEFORE_TOOL_SOL6-A315.py",
+  "exact_before_tool": "work/sol6-audit/BEFORE_TOOL_SOL6-A315.py",
   "page_binding_cases_actually_checked": 4,
   "before_corrective_journal_sha256": "92622673dc86995bfc48e47637e09568ad3ad6693a33bfe40a1814d55d4cda84",
   "after_corrective_journal_sha256": "44f6ade0e1bfea63757f2d9ca8d67c3ecf525f83c3091c31beb337342c764470",

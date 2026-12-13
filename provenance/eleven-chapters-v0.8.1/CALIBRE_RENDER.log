@@ -1,6 +1,6 @@
 1% Converting input to HTML...
 InputFormatPlugin: EPUB Input running
-on C:\interlanguage-production\openlogic-mr-Deva-IN\repo\releases\eleven-chapters-v0.8\openlogic-mr-eleven-chapters.epub
+on releases/eleven-chapters-v0.8/openlogic-mr-eleven-chapters.epub
 Parsing all content...
 34% Running transforms on e-book...
 Merging user specified metadata...
@@ -32,5 +32,5 @@ Merged 2 instances of AAAAAA+OLMarathiSerif-Bold reducing size from 9.5 KB to 9.
 Merged 4 instances of BAAAAA+OLMarathiSerif-Regular reducing size from 33.3 KB to 23.5 KB
 Removed 41 duplicated Type3 glyphs
 100% Updated metadata in PDF
-PDF output written to C:\interlanguage-production\openlogic-mr-Deva-IN\repo\tmp\pdfs\openlogic-mr-eleven-chapters-epub-render.pdf
-Output saved to   C:\interlanguage-production\openlogic-mr-Deva-IN\repo\tmp\pdfs\openlogic-mr-eleven-chapters-epub-render.pdf
+PDF output written to tmp/pdfs/openlogic-mr-eleven-chapters-epub-render.pdf
+Output saved to   tmp/pdfs/openlogic-mr-eleven-chapters-epub-render.pdf

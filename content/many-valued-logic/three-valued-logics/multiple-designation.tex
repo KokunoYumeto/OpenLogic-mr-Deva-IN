@@ -23,8 +23,8 @@ $V^+ = \{\True, \Undef\}$ असे ठरवून तर्कशास्त�
 \emph{विरोधापत्तीचे तर्कशास्त्र}~$\LogLP$ पुढील मॅट्रिक्सने
 परिभाषित होते:
 \begin{enumerate}
-  \item मानक विधानीय भाषा $\Lang L_0$ चा केवळ
-  $\lnot$, $\land$, $\lor$, $\lif$ हे संयोजक असलेला खंड.
+  \item $\lnot$, $\land$, $\lor$, $\lif$ हे संयोजक असलेली
+  मानक विधानीय भाषा $\Lang L_0$.
   \item सत्यतामूल्यांचा संच $V = \{\True, \Undef, \False\}$.
   \item $\True$ आणि $\Undef$ निर्दिष्ट आहेत, म्हणजे $V^+ = \{\True, \Undef\}$.
   \item सत्यता-फलने प्रबळ क्लिनी तर्कशास्त्रातील फलनांसारखीच आहेत.
@@ -35,9 +35,8 @@ $V^+ = \{\True, \Undef\}$ असे ठरवून तर्कशास्त�
 Halld\'en यांचे \emph{निरर्थकतेचे तर्कशास्त्र}~$\LogHal$
 पुढील मॅट्रिक्सने परिभाषित होते:
 \begin{enumerate}
-  \item मानक विधानीय भाषा $\Lang L_0$ च्या
-  $\lnot$, $\land$, $\lor$, $\lif$ या संयोजकांच्या खंडाचा
-  $1$-स्थानी संयोजक~$+$ जोडून केलेला विस्तार.
+  \item $\lnot$, $\land$, $\lor$, $\lif$ आणि $1$-स्थानी संयोजक~$+$
+  असलेली मानक विधानीय भाषा $\Lang L_0$.
   \item सत्यतामूल्यांचा संच $V = \{\True, \Undef, \False\}$.
   \item $\True$ आणि $\Undef$ निर्दिष्ट आहेत, म्हणजे $V^+ = \{\True, \Undef\}$.
   \item सत्यता-फलने दुर्बल क्लिनी तर्कशास्त्रातील फलनांसारखीच
@@ -118,14 +117,14 @@ Halld\'en यांचे \emph{निरर्थकतेचे तर्क�
       \item $\pValue v(!B \land !C)[\LogKs] = \False$ असे समजा.
       $\tf{\land}[\LogKs]$ च्या व्याख्येनुसार
       $\pValue v(!B)[\LogKs]  = \False$ किंवा
-      $\pValue v(!C)[\LogKs]  = \False$. विगमन गृहीतकातील
+      $\pValue v(!B)[\LogKs]  = \False$. विगमन गृहीतकातील
       प्रकरण~(a) नुसार $\pValue {v'}(!B)[\LogCL]  = \False$
       किंवा $\pValue {v'}(!C)[\LogCL]  = \False$;
       म्हणून $\pValue {v'}(!B \land !C)[\LogCL] = \False$.
       \item $\pValue v(!B \land !C)[\LogKs] = \True$ असे समजा.
       $\tf{\land}[\LogKs]$ च्या व्याख्येनुसार
       $\pValue v(!B)[\LogKs]  = \True$ आणि
-      $\pValue v(!C)[\LogKs]  = \True$. विगमन गृहीतकातील
+      $\pValue v(!B)[\LogKs]  = \True$. विगमन गृहीतकातील
       प्रकरण~(b) नुसार $\pValue {v'}(!B)[\LogCL]  = \True$
       आणि $\pValue {v'}(!C)[\LogCL]  = \True$;
       म्हणून $\pValue {v'}(!B \land !C)[\LogCL] = \True$.
@@ -179,35 +178,16 @@ $\lnot !A, !A \Entails !B$ हे स्फोटाचे तत्त्व �
 
 $\LogLuk[3]$ मध्ये $\Undef$ हे मूल्यही निर्दिष्ट मानल्यास
 काय होईल?
-केवळ निर्दिष्ट मूल्यांचा हा बदल केल्याने पुढील R-Mingle
-मॅट्रिक्स मिळत नाही; त्यासाठी सशर्त विधानाचे सत्यता-फलनही बदलते.
 
 \begin{defn}
-  \emph{त्रिमूल्य R-Mingle}~$\LogRM[3]$ चा असत्यता-स्थिरांकासह
-  विस्तार पुढील मॅट्रिक्सने परिभाषित होतो:
+  \emph{त्रिमूल्य R-Mingle}~$\LogRM[3]$ हे तर्कशास्त्र पुढील मॅट्रिक्सने परिभाषित होते:
   \begin{enumerate}
     \item $\lfalse$, $\lnot$, $\land$, $\lor$, $\lif$ असलेली मानक विधानीय भाषा $\Lang L_0$.
     \item सत्यतामूल्यांचा संच $V = \{\True, \Undef, \False\}$.
     \item $\True$ आणि $\Undef$ निर्दिष्ट आहेत, म्हणजे $V^+ = \{\True, \Undef\}$.
-    \item $\tf{\lfalse}=\False$. $\lnot$, $\land$ आणि $\lor$
-    यांची सत्यता-फलने \L ukasiewicz तर्कशास्त्र~$\LogLuk[3]$
-    मधील फलनांसारखीच आहेत. सशर्त विधानाचे सत्यताकोष्टक असे आहे:
-    \begin{center}
-      \begin{tabular}{c|ccc}
-        $\tf{\lif}[\LogRM[3]]$ & $\True$ & $\Undef$ & $\False$ \\
-        \hline
-        $\True$ & $\True$ & $\False$ & $\False$ \\
-        $\Undef$ & $\True$ & $\Undef$ & $\False$ \\
-        $\False$ & $\True$ & $\True$ & $\True$
-      \end{tabular}
-    \end{center}
+    \item सत्यता-फलने \L ukasiewicz तर्कशास्त्र~$\LogLuk[3]$
+    मधील फलनांसारखीच आहेत.
   \end{enumerate}
-  येथे $\Undef$ हे मधले मूल्य सत्य आणि असत्य दोन्ही असल्याचे
-  दर्शवते. सशर्त विधानाचे कोष्टक \L ukasiewicz यांच्या कोष्टकापेक्षा
-  वेगळे आहे.\footnote{Barteld Kooi आणि Allard Tamminga,
-  ``Completeness via Correspondence for Extensions of the Logic of
-  Paradox,'' (2012), प्रथम ऑनलाइन आवृत्ती पृ. 10, विभाग 4;
-  \url{https://doi.org/10.1017/S1755020312000196}.}
 \end{defn}
 
 \begin{prob}

@@ -97,21 +97,13 @@ $\pi$ ही $\Log{LK}$ मधील !!a{derivation} असेल, तर $\Gn{\
 क्रिया करता येतात आणि त्यांचे आवश्यक गुणधर्म व संबंध तसेच व्यक्त करता
 येतात, हेही दाखवावे लागेल. काही क्रिया सोप्या आहेत. उदाहरणार्थ,
 निष्पत्तीची गोडेल संख्या~$p$ दिली असता,
-$\fn{EndSequent}(p) = (p)_{(p)_0+1}$ हे तिच्या अंतिम क्रमवर्तीची
+$\fn{EndSeq}(p) = (p)_{(p)_0+1}$ हे तिच्या अंतिम क्रमवर्तीची
 गोडेल संख्या देते आणि $\fn{LastRule}(p) = (p)_{(p)_0+2}$ हे तिच्या
 अखेरच्या नियमाचा संकेतांक देते.
-क्रमिकेच्या संकेतांकाची वैधता तपासण्यासाठी पुढील आदिम पुनरावर्ती अट घ्या:
-\[
-\fn{Seq}(u) \defiff u=0 \lor u=\prod_{i<\len{u}}p_i^{(u)_i+1}.
-\]
-ती रिकाम्या क्रमिकेचे दोन्ही संकेतांक स्वीकारते आणि अतिरिक्त अविभाज्य
-घटक असलेले अवैध संकेतांक वगळते.
+
 $\fn{Sequent}(s)$ गुणधर्म
 \[
-  \begin{gathered}
-  s=\tuple{(s)_0,(s)_1} \land \fn{Seq}((s)_0) \land \fn{Seq}((s)_1)\\
-  {}\land \bforall{i<\len{(s)_0} + \len{(s)_1}}{\fn{Sent}(((s)_0 \concat (s)_1)_i)}
-  \end{gathered}
+  \len{s} = 2 \land \bforall{i<\len{(s)_0} + \len{(s)_1}}{\fn{Sent}(((s)_0 \concat (s)_1)_i)}
 \]
 $s$ साठी खरा असतो, तर आणि तरच $s$ ही !!{sentence}s असलेल्या
 क्रमवर्तीची गोडेल संख्या असते. काही इतर क्रिया अधिक कठीण आहेत; त्या कशा कराव्यात याची
@@ -132,20 +124,16 @@ $s$ साठी खरा असतो, तर आणि तरच $s$ ही !
   $\Gamma \Sequent \Delta$ म्हणजे $!A \Sequent !A$ असते;
   किंवा एखादे बंद पद~$t$ असे असते की
   $\Gamma \Sequent \Delta$ म्हणजे $\emptyset \Sequent \eq[t][t]$ असते.
-  गोडेल संख्यांच्या भाषेत, मूलभूत आरंभीच्या क्रमवर्तींसाठी
-  $\fn{InitialSeq}(s)$ पुढील अट पूर्ण झाली तर आणि तरच खरे असते;
-  चिन्हांकित आवृत्त्यांत खाली दिलेल्या अटीही जोडायच्या आहेत:
+  गोडेल संख्यांच्या भाषेत,
+  $\fn{InitSeq}(s)$ पुढील अट पूर्ण झाली तर आणि तरच खरे असते:
   \begin{align*}
   \bexists{x < s}{} (\fn{Sent}(x) & \land
   s = \tuple{\tuple{x},\tuple{x}})
   \lor {}\\
-  \bexists{t<s}{} (\fn{ClTerm}(t) & \land
+  \bexists{t<s}{} (\fn{Term}(t) & \land
   s = \tuple{0, \tuple{\Gn{{\eq}(} \concat t \concat \Gn{,} \concat t \concat \Gn{)}}}).
   \end{align*}
-  \iftag{prvTrue}{या चिन्हांकित आवृत्तीत $s=\tuple{0,\tuple{\Gn{\ltrue}}}$
-  हीदेखील आरंभीची क्रमवर्ती आहे.}{}
-  \iftag{prvFalse}{या चिन्हांकित आवृत्तीत $s=\tuple{\tuple{\Gn{\lfalse}},0}$
-  हीदेखील आरंभीची क्रमवर्ती आहे.}{}
+
 
   प्रत्येक निगमन नियम~$R$ साठी $\fn{FollowsBy}_R(p)$ हा संबंधही
   आदिम पुनरावर्ती आहे, हे दाखवावे लागेल. $p$ ही !!{derivation}~$\pi$
@@ -179,7 +167,6 @@ $s$ साठी खरा असतो, तर आणि तरच $s$ ही !
   तर आणि तरच खरे असते:
 \begin{align*}
 & \bexists{g < p}{\bexists{d < p}{\bexists{a < p}{\bexists{b < p}{\quad}}}} \\
-& \qquad \fn{Sequent}(\tuple{g,d}) \land \fn{Sent}(a) \land \fn{Sent}(b) \land {}\\
 & \qquad \fn{EndSequent}(p) =
   \tuple{g, d \concat
     \tuple{\Gn{(} \concat a \concat \Gn{\land} \concat b \concat \Gn{)}}} \land {} \\
@@ -198,15 +185,13 @@ $\RightR\land$ आहे.
 
 $\pi$ मधील अखेरचे अनुमान $\RightR\lexists$ चा योग्य वापर असेल,
 तर आणि तरच $\Gamma$ व $\Delta$ या क्रमिका, $!A$ हे !!a{formula},
-$x$ हा चर आणि $t$ हे बंद पद अशी असतात की $\pi$ ची अंतिम क्रमवर्ती
+$x$ हा चर आणि $t$ हे पद अशी असतात की $\pi$ ची अंतिम क्रमवर्ती
 $\Gamma \Sequent \Delta, \lexists[x][!A]$ आणि $\pi_1$ ची अंतिम
 क्रमवर्ती $\Gamma \Sequent \Delta, \Subst{!A}{t}{x}$ असते.
 म्हणून गोडेल संख्यांत $\fn{FollowsBy}_{\RightR\lexists}(p)$ पुढील
 अट पूर्ण झाली तर आणि तरच खरे असते:
 \begin{align*}
   & \bexists{g<p}{\bexists{d<p}{\bexists{a<p}{\bexists{x<p}{\bexists{t<p}{\quad}}}}}\\
-  & \qquad \fn{Sequent}(\tuple{g,d}) \land \fn{Frm}(a) \land \fn{Var}(x) \land {}\\
-  & \qquad \fn{ClTerm}(t) \land {}\\
   & \qquad \fn{EndSequent}(p) =
   \tuple{
     g,
@@ -219,22 +204,15 @@ $\Gamma \Sequent \Delta, \lexists[x][!A]$ आणि $\pi_1$ ची अंति�
   } \land {}\\
   & \qquad (p)_0 = 1 \land \fn{LastRule}(p) = 18.
 \end{align*}
-प्रस्तावित निष्पत्तीगाठीचा संकेतांक नेमक्या पुढीलपैकी एका रूपात असावा:
-\begin{align*}
-\fn{ProofNode}(p) \defiff {}& p=\tuple{0,\fn{EndSequent}(p)} \lor {}\\
-& p=\tuple{1,(p)_1,\fn{EndSequent}(p),\fn{LastRule}(p)} \lor {}\\
-& p=\tuple{2,(p)_1,(p)_2,\fn{EndSequent}(p),\fn{LastRule}(p)}.
-\end{align*}
-ही अट अनावश्यक अतिरिक्त घटक किंवा चुकीची गाठीची स्थानसंख्या वगळते.
 मग $\fn{Correct}(p)$ ची व्याख्या अशी करतो:
 \begin{multline*}
-  \fn{ProofNode}(p) \land \fn{Sequent}(\fn{EndSequent}(p)) \land {}\\
-  [(\fn{LastRule}(p) = 1 \land
+  \fn{Sequent}(\fn{EndSequent}(p)) \land {}\\ 
+  [(\fn{LastRule}(p) = 1 \land 
   \fn{FollowsBy}_{\LeftR\Weakening}(p)) \lor \dots \lor {}\\
   (\fn{LastRule}(p) = 20 \land \fn{FollowsBy}_{\eq}(p)) \lor {}\\
-  (p)_0 = 0 \land \fn{InitialSeq}(\fn{EndSequent}(p))]
+  (p)_0 = 0 \land \fn{InitSeq}(\fn{EndSequent}(p))]
 \end{multline*}
-पहिली ओळ गाठीच्या संकेतांकाचे नेमके रूप तपासते आणि $p$ ची अंतिम क्रमवर्ती खरोखर वाक्यांचीच
+पहिली ओळ $d$ ची अंतिम क्रमवर्ती खरोखर वाक्यांचीच
 क्रमवर्ती आहे, याची खात्री करते. शेवटची ओळ $p$ मध्ये फक्त आरंभीची
 क्रमवर्ती असण्याचा प्रसंग हाताळते.
 %READERNOTE{SOL6-A065:}
@@ -266,7 +244,7 @@ $\Gamma \Sequent \Delta, \lexists[x][!A]$ आणि $\pi_1$ ची अंति�
   !!^a{derivation}~$\pi$ मधील प्रत्येक अनुमान एखाद्या नियमाचा योग्य
   वापर असेल, म्हणजेच तिच्या प्रत्येक उपनिष्पत्तीचा शेवट
   योग्य अनुमानाने होत असेल, तर ती योग्य असते. म्हणून
-  $\fn{Deriv}(p)$ खरे असते तेव्हा आणि केवळ तेव्हाच, जेव्हा
+  $\fn{Deriv}(d)$ खरे असते तेव्हा आणि केवळ तेव्हाच, जेव्हा
   \[
   \bforall{i<\len{\fn{SubtreeSeq}(p)}}{\fn{Correct}((\fn{SubtreeSeq}(p))_i)}.
   \]
@@ -295,7 +273,7 @@ $\fn{Deriv}(x)$ गुणधर्म आदिम पुनरावर्त�
 $(\fn{EndSequent}(x))_1$ हा उजव्या बाजूचा संकेतांक आहे. त्यामुळे
 ``$\pi$ च्या अंतिम क्रमवर्तीची उजवी बाजू $!A$ आहे'' हे
 $\len{(\fn{EndSequent}(x))_1} = 1 \land ((\fn{EndSequent}(x))_1)_0 =
-y$ असे व्यक्त करता येते. $\pi$ च्या अंतिम क्रमवर्तीची डावी बाजू
+x$ असे व्यक्त करता येते. $\pi$ च्या अंतिम क्रमवर्तीची डावी बाजू
 अर्थातच सांत असते; तिच्यातील प्रत्येक वाक्य $\Gamma$ मध्ये आहे,
 हे व्यक्त करणे उरते. म्हणून $\Prf[\Gamma](x, y)$ ची व्याख्या अशी करता येते:
 \begin{align*}

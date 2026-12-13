@@ -21,7 +21,7 @@ $\cardexpo{(\cardexpo{\cardfont{a}}{\cardfont{b}})}{\cardfont{c}} =
 (\cardfont{b}\disjointsum\cardfont{c}) \to \cardfont{a}$ हे फलन पाहा. प्रत्येक
 $\beta \in \cardfont{b}$ साठी $f_\cardfont{b}(\beta) = f(\beta, 0)$ आणि प्रत्येक
 $\gamma \in \cardfont{c}$ साठी $f_\cardfont{c}(\gamma) = f(\gamma, 1)$ ठरवून त्याचे दोन भाग करा. मग $f \mapsto
-\tuple{f_{\cardfont{b}}, f_{\cardfont{c}}}$ हे
+(f_{\cardfont{b}} \times f_\cardfont{c})$ हे
 $\funfromto{\cardfont{b} \disjointsum \cardfont{c}}{\cardfont{a}} \to
 (\funfromto{\cardfont{b}}{\cardfont{a}} \times
 \funfromto{\cardfont{c}}{\cardfont{a}})$ यांतील !!a{bijection} आहे.
@@ -32,7 +32,7 @@ $\funfromto{\cardfont{b} \disjointsum \cardfont{c}}{\cardfont{a}} \to
 \cardfont{a}$ हे फलन मिळते. आता प्रत्येक $\tuple{\beta, \gamma} \in \cardfont{b} \times \cardfont{c}$ साठी $f^*(\beta, \gamma) = (f(\gamma))(\beta)$ ठरवा.
 मग $f \mapsto f^*$ हे
 $\funfromto{\cardfont{c}}{(\funfromto{\cardfont{b}}{\cardfont{a}})}
-\to \funfromto{\cardfont{b} \times \cardfont{c}}{\cardfont{a}}$ यांतील !!a{bijection} आहे. येथे प्रांत प्रत्यक्ष कार्तीय गुणाकार आहे; त्या प्रांताच्या संचांकानेच संचांक गुणाकार परिभाषित होतो.
+\to \funfromto{\cardfont{b} \cardtimes \cardfont{c}}{\cardfont{a}}$ यांतील !!a{bijection} आहे.
 \end{proof}
 
 अनंत संचांकांच्या बाबतीत $\cardexpo{\cardfont{a}}{\cardfont{b}}$ सहज मोजता यावा, असे आपल्याला \emph{हवे} आहे. या दिशेने पुढील पाऊल उपयोगी आहे:
@@ -53,18 +53,13 @@ $2 \leq \cardfont{a} \leq \cardfont{b}$ आणि $\cardfont{b}$ अनंत �
   &= \cardexpo{2}{\cardfont{b}}
   \text{, \olref[simp]{cardplustimesmax} नुसार}
 \end{align*}
-शेवटच्या समतेसाठी, पहिला संचांक सांत असतानाही
-$\cardfont{b} \leq \cardfont{a} \cardtimes \cardfont{b} \leq
-\cardfont{b} \cardtimes \cardfont{b} = \cardfont{b}$ हे लागू होते.
-पहिली असमता शून्येतर पहिल्या संचांकातील एक घटक निश्चित केल्याने मिळते;
-दुसरी समावेशाने मिळते. त्यामुळे उद्धृत प्रमेय फक्त अनंत संचांकांच्या जोडीला लावले आहे.
 \end{proof}
 
 यापुढे आणखी सुलभीकरण मिळेल अशी फारशी अपेक्षा ठेवू नये: \olref[card-arithmetic][opps]{cantorcor} नुसार $\cardfont{b} < \cardexpo{2}{\cardfont{b}}$. पण $\cardfont{b} <
 \cardfont{a}$ असेल, तर $\cardexpo{\cardfont{a}}{\cardfont{b}}$ बद्दल काय सांगावे, हे यावरून ठरत नाही. अर्थात $\cardfont{b}$ \emph{सांत} असेल, तर काय करायचे ते माहीत आहे.
 
 \begin{prop}
-$\cardfont{a}$ अनंत असेल आणि $n \in \omega$ शून्येतर असेल, तर
+$\cardfont{a}$ अनंत असेल आणि $n \in \omega$ असेल, तर
 $\cardexpo{\cardfont{a}}{n} = \cardfont{a}$.
 \end{prop}
 
