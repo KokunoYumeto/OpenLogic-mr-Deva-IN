@@ -1,0 +1,374 @@
+\begin{thebibliography}{63}
+\expandafter\ifx\csname natexlab\endcsname\relax\def\natexlab#1{#1}\fi
+\expandafter\ifx\csname url\endcsname\relax
+  \def\url#1{\texttt{#1}}\fi
+\expandafter\ifx\csname urlprefix\endcsname\relax\def\urlprefix{URL }\fi
+
+\bibitem[{Aspray(1984)}]{Aspray1984}
+Aspray, William. 1984.
+\newblock The {P}rinceton mathematics community in the 1930s: {A}lonzo
+  {C}hurch.
+\newblock
+  \urlprefix\url{http://www.princeton.edu/mudd/finding_aids/mathoral/pmc05.htm}.
+\newblock Interview.
+
+\bibitem[{Baaz et~al.(2011)Baaz, Papadimitriou, Putnam, Scott, and
+  Harper~Jr.}]{Baaz2011}
+Baaz, Matthias, Christos~H. Papadimitriou, Hilary~W. Putnam, Dana~S. Scott, and
+  Charles~L. Harper~Jr. 2011.
+\newblock \emph{Kurt {G}\"odel and the Foundations of Mathematics: Horizons of
+  Truth}.
+\newblock Cambridge: Cambridge University Press.
+
+\bibitem[{Cantor(1892)}]{Cantor1892}
+Cantor, Georg. 1892.
+\newblock {\"Uber} eine elementare {Frage} der {Mannigfaltigkeitslehre}.
+\newblock \emph{Jahresbericht der deutschen Mathematiker-Vereinigung} 1: 75--8.
+
+\bibitem[{Cheng(2004)}]{Cheng2004}
+Cheng, Eugenia. 2004.
+\newblock How to write proofs: A quick guide.
+\newblock
+  \urlprefix\url{https://eugeniacheng.com/wp-content/uploads/2017/02/cheng-proofguide.pdf}.
+
+\bibitem[{Church(1936{\natexlab{a}})}]{Church1936}
+Church, Alonzo. 1936{\natexlab{a}}.
+\newblock A note on the {E}ntscheidungsproblem.
+\newblock \emph{The Journal of Symbolic Logic} 1: 40--41.
+
+\bibitem[{Church(1936{\natexlab{b}})}]{Church1936a}
+Church, Alonzo. 1936{\natexlab{b}}.
+\newblock An unsolvable problem of elementary number theory.
+\newblock \emph{American Journal of Mathematics} 58: 345--363.
+
+\bibitem[{Corcoran(1983)}]{Tarski1983}
+Corcoran, John. 1983.
+\newblock \emph{Logic, Semantics, Metamathematics}.
+\newblock Indianapolis: Hackett, 2nd ed.
+
+\bibitem[{Dauben(1990)}]{Dauben1990}
+Dauben, Joseph. 1990.
+\newblock \emph{{G}eorg {C}antor: {H}is {M}athematics and {P}hilosophy of the
+  {I}nfinite}.
+\newblock Princeton: Princeton University Press.
+
+\bibitem[{Dick(1981)}]{Dick1981}
+Dick, Auguste. 1981.
+\newblock \emph{Emmy {N}oether 1882--1935}.
+\newblock Boston: Birkh\"auser.
+
+\bibitem[{du~Sautoy(2014)}]{Sautoy2014}
+du~Sautoy, Marcus. 2014.
+\newblock {A} brief history of mathematics: {G}eorg {C}antor.
+\newblock \urlprefix\url{http://www.bbc.co.uk/programmes/b00ss1j0}.
+\newblock Audio Recording.
+
+\bibitem[{Duncan(2015)}]{Duncan2015}
+Duncan, Arlene. 2015.
+\newblock The {B}ertrand {R}ussell {R}esearch {C}entre.
+\newblock \urlprefix\url{http://russell.mcmaster.ca/}.
+
+\bibitem[{Ebbinghaus(2015)}]{Ebbinghaus2015}
+Ebbinghaus, Heinz-Dieter. 2015.
+\newblock \emph{Ernst {Z}ermelo: {A}n {A}pproach to his {L}ife and {W}ork}.
+\newblock Berlin: Springer-Verlag.
+
+\bibitem[{Ebbinghaus et~al.(2010)Ebbinghaus, Fraser, and
+  Kanamori}]{Ebbinghaus2010}
+Ebbinghaus, Heinz-Dieter, Craig~G. Fraser, and Akihiro Kanamori. 2010.
+\newblock \emph{Ernst Zermelo. Collected Works}, vol.~1.
+\newblock Berlin: Springer-Verlag.
+
+\bibitem[{Ebbinghaus and Kanamori(2013)}]{Ebbinghaus2013}
+Ebbinghaus, Heinz-Dieter and Akihiro Kanamori. 2013.
+\newblock \emph{Ernst Zermelo: Collected Works}, vol.~2.
+\newblock Berlin: Springer-Verlag.
+
+\bibitem[{Enderton(2019)}]{EndertonND}
+Enderton, Herbert~B. 2019.
+\newblock {A}lonzo {C}hurch: {L}ife and {W}ork.
+\newblock In \emph{The Collected Works of {A}lonzo {C}hurch}, eds. Tyler Burge
+  and Herbert~B. Enderton. Cambridge, MA: MIT Press.
+
+\bibitem[{Feferman and Feferman(2004)}]{Feferman2004}
+Feferman, Anita and Solomon Feferman. 2004.
+\newblock \emph{Alfred Tarski: Life and Logic}.
+\newblock Cambridge: Cambridge University Press.
+
+\bibitem[{Feferman et~al.(1986)Feferman, Dawson~Jr., Kleene, Moore, Solovay,
+  and van Heijenoort}]{Godel1986}
+Feferman, Solomon, John~W. Dawson~Jr., Stephen~C. Kleene, Gregory~H. Moore,
+  Robert~M. Solovay, and Jean van Heijenoort. 1986.
+\newblock \emph{Kurt G\"odel: Collected Works. Vol. 1: Publications
+  1929--1936}.
+\newblock Oxford: Oxford University Press.
+
+\bibitem[{Feferman et~al.(1990)Feferman, Dawson~Jr., Kleene, Moore, Solovay,
+  and van Heijenoort}]{Godel1990}
+Feferman, Solomon, John~W. Dawson~Jr., Stephen~C. Kleene, Gregory~H. Moore,
+  Robert~M. Solovay, and Jean van Heijenoort. 1990.
+\newblock \emph{Kurt G\"odel: Collected Works. Vol. 2: Publications
+  1938--1974}.
+\newblock Oxford: Oxford University Press.
+
+\bibitem[{Frege(1884)}]{Frege1884}
+Frege, Gottlob. 1884.
+\newblock \emph{Die {Grundlagen} der {Arithmetik}: Eine logisch mathematische
+  {Untersuchung} \"{u}ber den {Begriff} der {Zahl}}.
+\newblock Breslau: Wilhelm Koebner.
+\newblock Translation in \cite{Frege1953}.
+
+\bibitem[{Frege(1953)}]{Frege1953}
+Frege, Gottlob. 1953.
+\newblock \emph{Foundations of Arithmetic}, ed. J.~L. Austin.
+\newblock Oxford: Basil Blackwell \& Mott, 2nd ed.
+
+\bibitem[{Frey and Wilson(2015)}]{Frey2015}
+Frey, Holly and Tracy~V. Wilson. 2015.
+\newblock Stuff you missed in history class: {E}mmy {N}oether, mathematics
+  trailblazer.
+\newblock
+  \urlprefix\url{https://www.iheart.com/podcast/stuff-you-missed-in-history-cl-21124503/episode/emmy-noether-mathematics-trailblazer-30207491/}.
+\newblock Podcast audio.
+
+\bibitem[{Gentzen(1935{\natexlab{a}})}]{Gentzen1935a}
+Gentzen, Gerhard. 1935{\natexlab{a}}.
+\newblock Untersuchungen \"uber das logische {S}chlie\ss en {I}.
+\newblock \emph{Mathe\-mati\-sche Zeit\-schrift} 39: 176--210.
+\newblock {E}nglish translation in \cite{Gentzen1969}, pp.~68--131.
+
+\bibitem[{Gentzen(1935{\natexlab{b}})}]{Gentzen1935b}
+Gentzen, Gerhard. 1935{\natexlab{b}}.
+\newblock Untersuchungen \"uber das logische {S}chlie\ss en {II}.
+\newblock \emph{Mathe\-mati\-sche Zeit\-schrift} 39: 176--210, 405--431.
+\newblock {E}nglish translation in \cite{Gentzen1969}, pp.~68--131.
+
+\bibitem[{G\"odel(1929)}]{Godel1929}
+G\"odel, Kurt. 1929.
+\newblock {\"U}ber die {V}ollst\"andigkeit des {L}ogikkalk\"uls [{O}n the
+  completeness of the calculus of logic].
+\newblock Dissertation, Universit{\"{a}}t Wien.
+\newblock Reprinted and translated in \cite{Godel1986}, pp.~60--101.
+
+\bibitem[{G{\"{o}}del(1931)}]{Godel1931}
+G{\"{o}}del, Kurt. 1931.
+\newblock \"uber formal unentscheidbare {S}\"atze der \emph{{P}rincipia
+  {M}athematica} und verwandter {S}ysteme {I} [{O}n formally undecidable
+  propositions of \emph{{P}rincipia {M}athematica} and related systems~{I}].
+\newblock \emph{Monatshefte f\"ur Mathematik und Physik} 38: 173--198.
+\newblock Reprinted and translated in \cite{Godel1986}, pp.~144--195.
+
+\bibitem[{Grattan-Guinness(1971)}]{Grattan-Guinness1971}
+Grattan-Guinness, Ivor. 1971.
+\newblock Towards a biography of {G}eorg {C}antor.
+\newblock \emph{Annals of Science} 27(4): 345--391.
+
+\bibitem[{Hammack(2013)}]{Hammack2013}
+Hammack, Richard. 2013.
+\newblock \emph{Book of Proof}.
+\newblock Richmond, VA: Virginia Commonwealth University.
+\newblock
+  \urlprefix\url{http://www.people.vcu.edu/~rhammack/BookOfProof/BookOfProof.pdf}.
+
+\bibitem[{Hodges(2014)}]{Hodges2014}
+Hodges, Andrew. 2014.
+\newblock \emph{Alan Turing: The Enigma}.
+\newblock London: Vintage.
+
+\bibitem[{Hutchings(2003)}]{Hutchings2003}
+Hutchings, Michael. 2003.
+\newblock Introduction to mathematical arguments.
+\newblock \urlprefix\url{https://math.berkeley.edu/~hutching/teach/proofs.pdf}.
+
+\bibitem[{Institute(2015)}]{Perimeter2015}
+Institute, Perimeter. 2015.
+\newblock Emmy {N}oether: Her life, work, and influence.
+\newblock \urlprefix\url{https://www.youtube.com/watch?v=tNNyAyMRsgE}.
+\newblock Video Lecture.
+
+\bibitem[{Irvine(2015)}]{Irvine2015}
+Irvine, Andrew~David. 2015.
+\newblock Sound clips of {B}ertrand {R}ussell speaking.
+\newblock
+  \urlprefix\url{http://plato.stanford.edu/entries/russell/russell-soundclips.html}.
+
+\bibitem[{Jacobson(1983)}]{Noether1983}
+Jacobson, Nathan. 1983.
+\newblock \emph{Emmy {N}oether: {G}esammelte {A}bhandlungen---{C}ollected
+  {P}apers}.
+\newblock Berlin: Springer-Verlag.
+
+\bibitem[{John~Dawson(1997)}]{Dawson1997}
+John~Dawson, Jr. 1997.
+\newblock \emph{Logical Dilemmas: The Life and Work of Kurt {G}\"odel}.
+\newblock Boca Raton: CRC Press.
+
+\bibitem[{LibriVox(n.d.)}]{LibriVoxND}
+LibriVox. n.d.
+\newblock Bertrand {R}ussell.
+\newblock
+  \urlprefix\url{https://librivox.org/author/1508?primary_key=1508&search_category=author&search_page=1&search_form=get_results}.
+\newblock Collection of public domain audiobooks.
+
+\bibitem[{Linsenmayer(2014)}]{Linsenmayer2014}
+Linsenmayer, Mark. 2014.
+\newblock The partially examined life: {G}\"odel on math.
+\newblock
+  \urlprefix\url{http://www.partiallyexaminedlife.com/2014/06/16/ep95-godel/}.
+\newblock Podcast audio.
+
+\bibitem[{MacFarlane(2015)}]{MacFarlane2015}
+MacFarlane, John. 2015.
+\newblock Alonzo {C}hurch's {JSL} reviews.
+\newblock \urlprefix\url{http://johnmacfarlane.net/church.html}.
+
+\bibitem[{Magnus et~al.(2021)Magnus, Button, Loftis, {Thomas-Bolduc}, Trueman,
+  and Zach}]{Magnus2021}
+Magnus, P.~D., Tim Button, J.~Robert Loftis, Aaron {Thomas-Bolduc}, Robert
+  Trueman, and Richard Zach. 2021.
+\newblock \emph{Forall {\emph{x}}: {{Calgary}}. {{An}} Introduction to Formal
+  Logic}.
+\newblock {Calgary}: {Open Logic Project}, f21 ed.
+\newblock \urlprefix\url{https://forallx.openlogicproject.org/}.
+
+\bibitem[{Menzler-Trott(2007)}]{Menzler-Trott2007}
+Menzler-Trott, Eckart. 2007.
+\newblock \emph{Logic's Lost Genius: The Life of {G}erhard {G}entzen}.
+\newblock Providence: American Mathematical Society.
+
+\bibitem[{Potter(2004)}]{Potter2004}
+Potter, Michael. 2004.
+\newblock \emph{Set Theory and its Philosophy}.
+\newblock Oxford: Oxford University Press.
+
+\bibitem[{Radiolab(2012)}]{Radiolab2012}
+Radiolab. 2012.
+\newblock The {T}uring problem.
+\newblock \urlprefix\url{http://www.radiolab.org/story/193037-turing-problem/}.
+\newblock Podcast audio.
+
+\bibitem[{Rose(2012)}]{Rose2012}
+Rose, Daniel. 2012.
+\newblock A song about {G}eorg {C}antor.
+\newblock \urlprefix\url{https://www.youtube.com/watch?v=QUP5Z4Fb5k4}.
+\newblock Audio Recording.
+
+\bibitem[{Russell(1905)}]{Russell1905}
+Russell, Bertrand. 1905.
+\newblock On denoting.
+\newblock \emph{Mind} 14: 479--493.
+
+\bibitem[{Russell(1967)}]{Russell1967}
+Russell, Bertrand. 1967.
+\newblock \emph{The Autobiography of Bertrand Russell}, vol.~1.
+\newblock London: Allen and Unwin.
+
+\bibitem[{Russell(1968)}]{Russell1968}
+Russell, Bertrand. 1968.
+\newblock \emph{The Autobiography of Bertrand Russell}, vol.~2.
+\newblock London: Allen and Unwin.
+
+\bibitem[{Russell(1969)}]{Russell1969}
+Russell, Bertrand. 1969.
+\newblock \emph{The Autobiography of Bertrand Russell}, vol.~3.
+\newblock London: Allen and Unwin.
+
+\bibitem[{Russell(n.d.)}]{RussellND}
+Russell, Bertrand. n.d.
+\newblock {B}ertrand {R}ussell on smoking.
+\newblock \urlprefix\url{https://www.youtube.com/watch?v=80oLTiVW_lc}.
+\newblock Video Interview.
+
+\bibitem[{Segal(2014)}]{Segal2014}
+Segal, Sanford~L. 2014.
+\newblock \emph{Mathematicians under the Nazis}.
+\newblock Princeton: Princeton University Press.
+
+\bibitem[{Sigmund et~al.(2007)Sigmund, Dawson, M\"uhlberger, Enzensberger, and
+  Kennedy}]{Sigmund2007}
+Sigmund, Karl, John Dawson, Kurt M\"uhlberger, Hans~Magnus Enzensberger, and
+  Juliette Kennedy. 2007.
+\newblock Kurt {G}\"odel: {D}as {A}lbum--{T}he {A}lbum.
+\newblock \emph{The Mathematical Intelligencer} 29(3): 73--76.
+
+\bibitem[{Smith(2013)}]{Smith2013}
+Smith, Peter. 2013.
+\newblock \emph{An Introduction to G\"odel's Theorems}.
+\newblock Cambridge: Cambridge University Press.
+
+\bibitem[{Solow(2013)}]{Solow2013}
+Solow, Daniel. 2013.
+\newblock \emph{How to Read and Do Proofs}.
+\newblock Hoboken, NJ: Wiley.
+
+\bibitem[{Steinhart(2018)}]{Steinhart2018}
+Steinhart, Eric. 2018.
+\newblock \emph{More Precisely: The Math You Need to Do Philosophy}.
+\newblock Peterborough, ON: Broadview, 2nd ed.
+
+\bibitem[{Sundstrom(2013)}]{Sandstrum2019}
+Sundstrom, Ted. 2013.
+\newblock \emph{Mathematical Reasoning: Writing and Proof}.
+\newblock Allendale, MI: Grand Valley State University.
+\newblock \urlprefix\url{https://scholarworks.gvsu.edu/books/7/}.
+
+\bibitem[{Sykes(1992)}]{Sykes1992}
+Sykes, Christopher. 1992.
+\newblock {BBC} {H}orizon: The strange life and death of {D}r.~{T}uring.
+\newblock \urlprefix\url{https://www.youtube.com/watch?v=gyusnGbBSHE}.
+
+\bibitem[{Szabo(1969)}]{Gentzen1969}
+Szabo, Manfred~E. 1969.
+\newblock \emph{The Collected Papers of {G}erhard {G}entzen}.
+\newblock Amsterdam: North-Holland.
+
+\bibitem[{Takeuti et~al.(2003)Takeuti, Passell, and Yasugi}]{Takeuti2003}
+Takeuti, Gaisi, Nicholas Passell, and Mariko Yasugi. 2003.
+\newblock \emph{Memoirs of a Proof Theorist: G\"odel and Other Logicians}.
+\newblock Singapore: World Scientific.
+
+\bibitem[{Tarski(1986)}]{Tarski1981}
+Tarski, Alfred. 1986.
+\newblock \emph{Collected Papers}, vol. I--IV.
+\newblock Basel: Birkh\"{a}user.
+
+\bibitem[{Theelen(2012)}]{Theelen2012}
+Theelen, Andre. 2012.
+\newblock Lego turing machine.
+\newblock \urlprefix\url{https://www.youtube.com/watch?v=FTSAiF9AHN4}.
+
+\bibitem[{Turing(1937)}]{Turing1937}
+Turing, Alan~M. 1937.
+\newblock On computable numbers, with an application to the
+  ``{E}ntscheidungsproblem''.
+\newblock \emph{Proceedings of the London Mathematical Society, 2nd Series} 42:
+  230--265.
+
+\bibitem[{Tyldum(2014)}]{Imitation2014}
+Tyldum, Morten. 2014.
+\newblock The imitation game.
+\newblock Motion picture.
+
+\bibitem[{Velleman(2019)}]{Velleman2019}
+Velleman, Daniel~J. 2019.
+\newblock \emph{How to Prove It: A Structured Approach}.
+\newblock Cambridge: Cambridge University Press, 3rd ed.
+
+\bibitem[{Wang(1990)}]{Wang1990}
+Wang, Hao. 1990.
+\newblock \emph{Reflections on Kurt G{\"{o}}del}.
+\newblock Cambridge: MIT Press.
+
+\bibitem[{Zermelo(1904)}]{Zermelo1904}
+Zermelo, Ernst. 1904.
+\newblock Beweis, da{\ss} jede {M}enge wohlgeordnet werden kann.
+\newblock \emph{Mathe\-ma\-tische An\-nalen} 59: 514--516.
+\newblock {E}nglish translation in \cite[pp.~115--119]{Ebbinghaus2010}.
+
+\bibitem[{Zermelo(1908)}]{Zermelo1908}
+Zermelo, Ernst. 1908.
+\newblock Untersuchungen {\"u}ber die {G}rundlagen der {M}engenlehre~{I}.
+\newblock \emph{Mathematische Annalen} 65(2): 261--281.
+\newblock {E}nglish translation in \cite[pp.~189-229]{Ebbinghaus2010}.
+
+\end{thebibliography}

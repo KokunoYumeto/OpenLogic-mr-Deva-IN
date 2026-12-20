@@ -1,0 +1,28 @@
+{
+  "assembly_sha256": "098c0568a9218eec52b33582f806baac738dd21aacc09635a193692aade3f0c8",
+  "configuration_evidence": {
+    "native_receipt_sha256": "60d31e0e85585eaea7f2b37d9046276d4a0050a81f576af42d77e9e3988fe03a"
+  },
+  "driver_sha256": "7b537515e17986057cce7f8681091f4524aed79b58b9d8f0601ef0f401eed7c6",
+  "figures": [
+    {
+      "asset": "figure-001.svg",
+      "char_end": 436395,
+      "char_start": 435505,
+      "environment": "oltableau",
+      "height": "111.12",
+      "index": 1,
+      "line": 10803,
+      "source_file": "figure-001.tex",
+      "source_sha256": "6c7d3965e0d48a76eef13f11a18ed7653decc4d962b62a03ce2c7a79a710a69d",
+      "svg_bytes": 27754,
+      "svg_sha256": "a5d31024109c530bff8edfe9f61eea63fc7415d11cf1b2e089b8164f89b0d71b",
+      "viewBox": "0 0 302.86 111.12",
+      "width": "302.86"
+    }
+  ],
+  "preamble_sha256": "9e75447e1614c70e25edf60b7aa314849b5de5ddb09a93e3b9fe673436d9dcee",
+  "schema": "olpkit.native-figures.v1",
+  "source_sha256": "837e0fc79f56a4bd7f89d8050cdb02cfe007566478388f1b5dc0ea0bcadd418a",
+  "status": "vectors_exported_pending_visual_and_semantic_checks"
+}

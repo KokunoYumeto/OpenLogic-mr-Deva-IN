@@ -1,75 +1,29 @@
-# Open Logic — मराठी
+# संच, तर्कशास्त्र, संगणन
 
-<!-- olp-release:begin -->
-## वर्तमान आवृत्ती / Current release: [`complete-v2.0.0-olp-a699128f`](https://github.com/KokunoYumeto/OpenLogic-mr-Deva-IN/releases/tag/complete-v2.0.0-olp-a699128f)
+**[Richard Zach · Sets, Logic, Computation](https://github.com/rzach/sets-logic-computation/tree/6178f32f61645f3b62ef621b4c5a88f8e67778ad)** · Marathi · [Open Logic Project](https://github.com/OpenLogicProject/OpenLogic/tree/a699128f273f258ed289b7219c29db3a037c4877)
 
-- `01-open-logic-mr-complete-a699128f.pdf` — संपूर्ण मराठी मजकूर / complete text (`latexmk open-logic-complete` → `open-logic-complete-mr.pdf`)
-- `02-open-logic-mr-source-a699128f.zip` — या आवृत्तीची संपूर्ण रिपॉझिटरी / this release's complete repository
-- `SHA256SUMS.txt` — SHA-256
+## मराठीत वाचा
 
-पूर्वीच्या [`complete-2026-11-17`](https://github.com/KokunoYumeto/OpenLogic-mr-Deva-IN/releases/tag/complete-2026-11-17) आवृत्तीतील फायली (संचयी LaTeX, ऑफलाइन HTML आणि EPUB सह) त्या आवृत्तीत उपलब्ध राहतात. The files of the earlier release [`complete-2026-11-17`](https://github.com/KokunoYumeto/OpenLogic-mr-Deva-IN/releases/tag/complete-2026-11-17), including its cumulative LaTeX, offline HTML, and EPUB, remain available in that release.
-<!-- olp-release:end -->
+**[पडद्यावर वाचण्यासाठी PDF](https://raw.githubusercontent.com/KokunoYumeto/OpenLogic-mr-Deva-IN/refs/heads/textbooks/slc-a699128f/downloads/slc-screen-mr.pdf)** · [ई-पुस्तक](https://raw.githubusercontent.com/KokunoYumeto/OpenLogic-mr-Deva-IN/refs/heads/textbooks/slc-a699128f/downloads/slc-screen-mr.epub) · [ऑफलाइन HTML](https://raw.githubusercontent.com/KokunoYumeto/OpenLogic-mr-Deva-IN/refs/heads/textbooks/slc-a699128f/downloads/slc-screen-mr-html.zip)
 
+पहिल्या भागात संच, संबंध आणि फलने, दुसऱ्या भागात प्रथम-क्रम तर्कशास्त्र आणि तिसऱ्या भागात ट्यूरिंग यंत्रे यांचा अभ्यास करता येतो. पुस्तकात १४४ सरावप्रश्न, प्रकरणांचे सारांश आणि संज्ञासूची आहेत.
 
-## संकलन आणि दुरुस्ती
+इंटरनेटशिवाय वाचण्यासाठी HTML ची ZIP फाइल उलगडा. `reader.html` आणि `assets` एकाच फोल्डरमध्ये ठेवा आणि `reader.html` उघडा. आकृतीजवळील दुव्यावर तिचे वर्णन मिळेल. सूत्रांचे मराठी वाचन MathML मध्ये दिले आहे. छपाईसाठी पुस्तकाचा आतील भाग आणि मुखपृष्ठ एकाच आवृत्तीचे वापरा.
 
-ही मराठी आवृत्ती अपस्ट्रीम Open Logic Project च्या इंग्रजी मजकुरातून (`a699128f`, `722/722` एकके) कृत्रिम बुद्धिमत्तेने (AI) भाषांतरित केली आहे; स्वतंत्र मानवी किंवा मातृभाषिक पुनरावलोकनाचा दावा नाही.
+[छपाईसाठी PDF](https://raw.githubusercontent.com/KokunoYumeto/OpenLogic-mr-Deva-IN/refs/heads/textbooks/slc-a699128f/downloads/slc-print-mr.pdf) · [मुखपृष्ठ](https://raw.githubusercontent.com/KokunoYumeto/OpenLogic-mr-Deva-IN/refs/heads/textbooks/slc-a699128f/downloads/slc-print-cover-mr.pdf) · [संपादनयोग्य स्रोत](https://raw.githubusercontent.com/KokunoYumeto/OpenLogic-mr-Deva-IN/refs/heads/textbooks/slc-a699128f/downloads/slc-mr-source.zip) · [पुस्तक तयार करण्याच्या सूचना](editable/README.md)
 
-मराठी यंत्रानुवाद आणि तपासणी OpenAI Codex मधील GPT-5.6 Sol (reasoning effort ultra) आणि GPT-6 Sol (reasoning effort ultra) यांनी केली. OpenAI Codex मधील GPT-6.1 Sol (reasoning effort ultra) यांनी दुरुस्त्यांचे पुनरावलोकन आणि HTML व EPUB आवृत्त्यांची अक्षरजुळणी केली. OpenAI Codex मधील GPT-6 Astra (reasoning effort ultra) यांनी बदललेल्या इंग्रजी मजकुराशी मराठी उतारे जुळवले आणि अक्षरजुळणीचे काम केले. GPT-6 Astra (ChatGPT Pro mode) यांनी मराठी मजकुराचे पुनरावलोकन, मांडणीचे स्थलांतर आणि दस्तऐवजीकरण केले. Claude Opus 5.5 (Anthropic) at effort max यांनी आधीचे संकलन तपासले आणि प्रकाशनाचा समन्वय केला. Gemini 4 Neon (Google) at extra high effort यांनी a699128f आवृत्तीशी जुळवणी, अक्षरजुळणीतील दुरुस्त्या आणि प्रकाशनाची प्राथमिक तयारी केली. GPT-6 Astra (ChatGPT Pro mode) यांनी या आवृत्तीशी तुलना करून गाळलेले उतारे समाविष्ट केले आणि प्रकाशनासाठी संच तयार केला.
+लेखन व संकलन Richard Zach. मूळ मजकूर Open Logic Project चे लेखक आणि योगदानकर्ते यांचा आहे. मराठी मजकूर कृत्रिम बुद्धिमत्तेने अनुवादित केला आहे. मूळ मजकूर व अनुवाद CC BY 4.0 अंतर्गत आहेत. व्यक्तिचित्रे, छायाचित्रे आणि मुद्राक्षरे यांचे परवाने स्वतंत्र आहेत.
 
-ही रिपॉझिटरी OpenLogic मध्ये locale/mr म्हणून क्लोन करा. खालील आदेश संपूर्ण मजकूर, डीबग आवृत्ती आणि एक प्रकरण तयार करतात. content/ मधील फायलींच्या दुरुस्तीसाठी पुल विनंती पाठवा. संज्ञांसाठी TERMS.tsv पाहा आणि “X या संज्ञेचे भाषांतर Y असावे” अशी सूचना नोंदवा.
+## Course downloads
 
-```sh
-latexmk open-logic-complete
-latexmk open-logic-debug
-cd content/sets-functions-relations/sets
-latexmk -xelatex sets
-latexmk -xelatex basics
-```
+[Read the Marathi PDF](https://raw.githubusercontent.com/KokunoYumeto/OpenLogic-mr-Deva-IN/refs/heads/textbooks/slc-a699128f/downloads/slc-screen-mr.pdf) · [EPUB](https://raw.githubusercontent.com/KokunoYumeto/OpenLogic-mr-Deva-IN/refs/heads/textbooks/slc-a699128f/downloads/slc-screen-mr.epub) · [Offline HTML](https://raw.githubusercontent.com/KokunoYumeto/OpenLogic-mr-Deva-IN/refs/heads/textbooks/slc-a699128f/downloads/slc-screen-mr-html.zip) · [Print interior](https://raw.githubusercontent.com/KokunoYumeto/OpenLogic-mr-Deva-IN/refs/heads/textbooks/slc-a699128f/downloads/slc-print-mr.pdf) · [Cover](https://raw.githubusercontent.com/KokunoYumeto/OpenLogic-mr-Deva-IN/refs/heads/textbooks/slc-a699128f/downloads/slc-print-cover-mr.pdf) · [Editable sources](https://raw.githubusercontent.com/KokunoYumeto/OpenLogic-mr-Deva-IN/refs/heads/textbooks/slc-a699128f/downloads/slc-mr-source.zip)
 
+Richard Zach’s course draws on *The Open Logic Text*. It includes 176 sections, 144 exercises, 12 chapter summaries and a glossary of 79 terms. To use the offline HTML, extract the ZIP and open `reader.html` beside its `assets` folder. The EPUB and HTML include MathML, written readings of formulas and links to diagram descriptions. The readings are AI-produced. They have not been tested with a live screen reader.
 
-# Open Logic — Marathi
+The [course sources](editable/source/locale/mr/textbooks/sets-logic-computation), [chapter files](editable/source/locale/mr/content) and [build instructions](editable/README.md) are included in the editable ZIP. The two build commands use Python 3.13. The PDF build requires XeLaTeX. For printing use the matching interior and cover, and check a physical proof. [File checksums](downloads/SHA256SUMS)
 
-Clone upstream OpenLogic, then clone this repository as `OpenLogic/locale/mr`. Start the following commands in `locale/mr`. The root `latexmkrc` selects xelatex; a command started in a content subdirectory names its engine explicitly. Install TeX Live with the packages and fonts in BUILD.md.
+## Authors, translation and images
 
-```sh
-latexmk open-logic-complete
-latexmk open-logic-debug
-cd content/sets-functions-relations/sets
-latexmk -xelatex sets
-latexmk -xelatex basics
-```
+*Sets, Logic, Computation* was written and compiled by Richard Zach using material from the authors and contributors of the [Open Logic Project](https://github.com/OpenLogicProject/OpenLogic/tree/a699128f273f258ed289b7219c29db3a037c4877). The front matter identifies the contributors. The [translated text](https://github.com/KokunoYumeto/OpenLogic-mr-Deva-IN/tree/bdd5b1d1c6e96ee65befc1ef926c7de5c57978b4) and [localized course material](https://github.com/KokunoYumeto/OpenLogic-mr-Deva-IN/tree/f44ad98896a725ecf2157cadc86bb6943f93807d) are AI-translated. The book and [source guide](editable/README.md) credit the original translation and typesetting. Course editing, typesetting and adaptation of the reading tools for this edition were AI-produced by OpenAI Codex (GPT-6.3 Astra). No human proofreading is claimed.
 
-Use the corresponding filename for any part, chapter, or standalone section. The files in `include/` are templates loaded by content files.
-
-Send a pull request changing a file under `content/`. For a terminology correction, consult `TERMS.tsv`, identify the token and its `set_in` location, and open an issue saying “term X should be translated as Y”. `STATUS.tsv` records the source revision and hashes. This edition is synchronized to the accepted upstream English baseline `a699128f` (`722/722` units).
-
-The original credits and licenses remain in this repository. OpenAI Codex translated and checked the Marathi text using GPT-5.6 Sol at reasoning effort ultra and GPT-6 Sol at reasoning effort ultra. In OpenAI Codex, GPT-6.1 Sol at reasoning effort ultra reviewed corrections and typeset the HTML and EPUB editions. GPT-6 Astra in OpenAI Codex at reasoning effort ultra aligned changed passages with the English and worked on typesetting. GPT-6 Astra (ChatGPT Pro mode) revised the Marathi text, migrated the layout and added documentation. Claude Opus 5.5 (Anthropic) at effort max checked the earlier build and coordinated its release. Gemini 4 Neon (Google) at extra high effort prepared the update to a699128f, typography fixes and initial packaging. GPT-6 Astra (ChatGPT Pro mode) compared the text against that revision, restored omitted passages and prepared the local release package. No independent human or native-speaker review is claimed.
-
-## Provenance and earlier instructions
-
-The supplied release instructions and credits are preserved byte for byte:
-
-- [README.md](edition/README.original.md)
-
-The `by` field in `units.jsonl` describes the November 2026 review against `2e19d095`. Its evidence paths belong to that review. Current English file hashes refer to the parent Open Logic checkout at `a699128f`. The bundled copy may differ in line endings. The cumulative LaTeX, HTML and EPUB instructions in `publication/` describe earlier products. The textbook under `courses/sets-logic-computation/` has its own release history. For this release use [BUILD.md](BUILD.md) and the PDF and ZIP rows of [EDITIONS.tsv](EDITIONS.tsv).
-
-The commands above use the current common layout. Historical release and packaging commands remain in those linked originals.
-
-[Contribution guide](CONTRIBUTING.md) · [Terminology](TERMS.tsv) · [Source status](STATUS.tsv) · [Exact migration record](README_MIGRATION.json)
-
-[Published editions](EDITIONS.tsv)
-
-[LICENSE.md](LICENSE.md)
-
-[Earlier migrated README, preserved exactly](edition/README.before-instruction-migration.md)
-
-New documentation: CC BY 4.0.
-
-
-## निर्गम फायली / Output filenames (26.12)
-
-- `open-logic-complete-mr.pdf`
-- `open-logic-debug-mr.pdf`
-
-The source filenames stay unchanged. `latexmk` writes `<source>-mr.pdf`, including commands run in `content/`. The matching auxiliary files use the same suffix. Each driver supplies its original basename as `\oljobname`, so the complete-text tags are loaded.
+The [text licence](editable/source/LICENSE.md) is CC BY 4.0. [Portraits](https://github.com/OpenLogicProject/portraits/tree/1a92d54a0bf964d35b5300f45f1830749c462544) © 2016 Matthew Leadbeater, [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/). [Biographical photographs](https://github.com/OpenLogicProject/photos/tree/81c1990df896568410b452fea68b81cbb6ce46fa) have individual [credits and terms](editable/source/assets/photos). See the [localized credits](editable/source/locale/mr/photocredits) and the image notices in the book. Use the illustrated edition for noncommercial teaching and observe the conditions on each image. Fonts, software and institutional marks have separate terms.

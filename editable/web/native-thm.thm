@@ -1,0 +1,661 @@
+\contentsline {defn}{{व्याख्या}{१.१}{विस्तारात्मकता}}{2}{defn*.11}%
+\contentsline {ex}{{उदाहरण}{१.२}{}}{3}{ex*.13}%
+\contentsline {ex}{{उदाहरण}{१.३}{}}{3}{ex*.15}%
+\contentsline {ex}{{उदाहरण}{१.४}{}}{3}{ex*.17}%
+\contentsline {defn}{{व्याख्या}{१.५}{उपसंच}}{4}{defn*.20}%
+\contentsline {ex}{{उदाहरण}{१.६}{}}{4}{ex*.22}%
+\contentsline {ex}{{उदाहरण}{१.७}{}}{4}{ex*.24}%
+\contentsline {prop}{{विधान}{१.८}{}}{4}{prop*.26}%
+\contentsline {defn}{{व्याख्या}{१.९}{}}{5}{defn*.28}%
+\contentsline {defn}{{व्याख्या}{१.१०}{घातसंच}}{5}{defn*.30}%
+\contentsline {ex}{{उदाहरण}{१.११}{}}{5}{ex*.32}%
+\contentsline {ex}{{उदाहरण}{१.१२}{}}{5}{ex*.35}%
+\contentsline {ex}{{उदाहरण}{१.१३}{चिन्हमाला}}{6}{ex*.37}%
+\contentsline {ex}{{उदाहरण}{१.१४}{अनंत क्रमिका}}{6}{ex*.39}%
+\contentsline {defn}{{व्याख्या}{१.१५}{संयोग}}{7}{defn*.44}%
+\contentsline {ex}{{उदाहरण}{१.१६}{}}{7}{ex*.46}%
+\contentsline {defn}{{व्याख्या}{१.१७}{छेद}}{8}{defn*.50}%
+\contentsline {ex}{{उदाहरण}{१.१८}{}}{8}{ex*.52}%
+\contentsline {defn}{{व्याख्या}{१.१९}{}}{9}{defn*.54}%
+\contentsline {defn}{{व्याख्या}{१.२०}{}}{9}{defn*.56}%
+\contentsline {ex}{{उदाहरण}{१.२१}{}}{9}{ex*.58}%
+\contentsline {defn}{{व्याख्या}{१.२२}{फरक}}{10}{defn*.62}%
+\contentsline {defn}{{व्याख्या}{१.२३}{क्रमित जोडी}}{10}{defn*.65}%
+\contentsline {defn}{{व्याख्या}{१.२४}{कार्तीय गुणाकार}}{11}{defn*.67}%
+\contentsline {ex}{{उदाहरण}{१.२५}{}}{11}{ex*.69}%
+\contentsline {ex}{{उदाहरण}{१.२६}{}}{11}{ex*.71}%
+\contentsline {prop}{{विधान}{१.२७}{}}{11}{prop*.73}%
+\contentsline {proof}{{\proofname }{1}{}}{11}{proof*.74}%
+\contentsline {ex}{{उदाहरण}{१.२८}{}}{12}{ex*.76}%
+\contentsline {thm}{{प्रमेय}{१.२९}{रसेलची विरोधापत्ती}}{13}{thm*.79}%
+\contentsline {proof}{{\proofname }{2}{}}{13}{proof*.80}%
+\contentsline {probd}{{सराव}{१.१}{}}{14}{probd*.84}%
+\contentsline {probd}{{सराव}{१.२}{}}{14}{probd*.86}%
+\contentsline {probd}{{सराव}{१.३}{}}{14}{probd*.88}%
+\contentsline {probd}{{सराव}{१.४}{}}{14}{probd*.90}%
+\contentsline {probd}{{सराव}{१.५}{}}{14}{probd*.92}%
+\contentsline {probd}{{सराव}{१.६}{}}{14}{probd*.94}%
+\contentsline {probd}{{सराव}{१.७}{}}{14}{probd*.96}%
+\contentsline {probd}{{सराव}{१.८}{}}{15}{probd*.98}%
+\contentsline {probd}{{सराव}{१.९}{}}{15}{probd*.100}%
+\contentsline {probd}{{सराव}{१.१०}{}}{15}{probd*.102}%
+\contentsline {defn}{{व्याख्या}{२.१}{द्विपदी संबंध}}{17}{defn*.106}%
+\contentsline {ex}{{उदाहरण}{२.२}{}}{17}{ex*.108}%
+\contentsline {defn}{{व्याख्या}{२.३}{परावर्तिता}}{18}{defn*.111}%
+\contentsline {defn}{{व्याख्या}{२.४}{संक्रमकता}}{18}{defn*.113}%
+\contentsline {defn}{{व्याख्या}{२.५}{सममिती}}{18}{defn*.115}%
+\contentsline {defn}{{व्याख्या}{२.६}{प्रतिसममिती}}{19}{defn*.117}%
+\contentsline {defn}{{व्याख्या}{२.७}{संयोजितता}}{19}{defn*.119}%
+\contentsline {defn}{{व्याख्या}{२.८}{अपरावर्तिता}}{19}{defn*.121}%
+\contentsline {defn}{{व्याख्या}{२.९}{असममिती}}{19}{defn*.123}%
+\contentsline {defn}{{व्याख्या}{२.१०}{तुल्यता संबंध}}{20}{defn*.126}%
+\contentsline {defn}{{व्याख्या}{२.११}{}}{20}{defn*.128}%
+\contentsline {prop}{{विधान}{२.१२}{}}{20}{prop*.130}%
+\contentsline {proof}{{\proofname }{3}{}}{20}{proof*.131}%
+\contentsline {ex}{{उदाहरण}{२.१३}{}}{20}{ex*.133}%
+\contentsline {defn}{{व्याख्या}{२.१४}{पूर्वक्रम}}{21}{defn*.136}%
+\contentsline {defn}{{व्याख्या}{२.१५}{अंशतः क्रम}}{21}{defn*.138}%
+\contentsline {defn}{{व्याख्या}{२.१६}{रेषीय क्रम}}{21}{defn*.140}%
+\contentsline {ex}{{उदाहरण}{२.१७}{}}{21}{ex*.142}%
+\contentsline {ex}{{उदाहरण}{२.१८}{}}{21}{ex*.144}%
+\contentsline {ex}{{उदाहरण}{२.१९}{}}{21}{ex*.146}%
+\contentsline {ex}{{उदाहरण}{२.२०}{}}{22}{ex*.148}%
+\contentsline {ex}{{उदाहरण}{२.२१}{}}{22}{ex*.150}%
+\contentsline {defn}{{व्याख्या}{२.२२}{काटेकोर क्रम}}{22}{defn*.152}%
+\contentsline {defn}{{व्याख्या}{२.२३}{काटेकोर रेषीय क्रम}}{22}{defn*.154}%
+\contentsline {ex}{{उदाहरण}{२.२४}{}}{22}{ex*.156}%
+\contentsline {prop}{{विधान}{२.२५}{}}{22}{prop*.158}%
+\contentsline {proof}{{\proofname }{4}{}}{23}{proof*.159}%
+\contentsline {prop}{{विधान}{२.२६}{}}{23}{prop*.161}%
+\contentsline {proof}{{\proofname }{5}{}}{23}{proof*.162}%
+\contentsline {prop}{{विधान}{२.२७}{}}{23}{prop*.164}%
+\contentsline {proof}{{\proofname }{6}{}}{23}{proof*.165}%
+\contentsline {defn}{{व्याख्या}{२.२८}{दिशित आलेख}}{24}{defn*.168}%
+\contentsline {ex}{{उदाहरण}{२.२९}{}}{24}{ex*.170}%
+\contentsline {defn}{{व्याख्या}{२.३०}{वृक्ष}}{26}{defn*.173}%
+\contentsline {defn}{{व्याख्या}{२.३१}{उत्तरवर्ती}}{26}{defn*.175}%
+\contentsline {prop}{{विधान}{२.३२}{}}{26}{prop*.177}%
+\contentsline {proof}{{\proofname }{7}{}}{26}{proof*.178}%
+\contentsline {defn}{{व्याख्या}{२.३३}{}}{26}{defn*.180}%
+\contentsline {defn}{{व्याख्या}{२.३४}{शाखा}}{27}{defn*.182}%
+\contentsline {ex}{{उदाहरण}{२.३५}{}}{27}{ex*.184}%
+\contentsline {ex}{{उदाहरण}{२.३६}{}}{27}{ex*.186}%
+\contentsline {prop}{{विधान}{२.३७}{K\H {o}nig यांचे पूर्वप्रमेय}}{27}{prop*.188}%
+\contentsline {defn}{{व्याख्या}{२.३८}{}}{28}{defn*.191}%
+\contentsline {ex}{{उदाहरण}{२.३९}{}}{28}{ex*.193}%
+\contentsline {defn}{{व्याख्या}{२.४०}{संक्रमक संवरण}}{28}{defn*.195}%
+\contentsline {ex}{{उदाहरण}{२.४१}{}}{28}{ex*.197}%
+\contentsline {probd}{{सराव}{२.१}{}}{29}{probd*.201}%
+\contentsline {probd}{{सराव}{२.२}{}}{29}{probd*.203}%
+\contentsline {probd}{{सराव}{२.३}{}}{29}{probd*.205}%
+\contentsline {probd}{{सराव}{२.४}{}}{29}{probd*.207}%
+\contentsline {probd}{{सराव}{२.५}{}}{29}{probd*.209}%
+\contentsline {probd}{{सराव}{२.६}{}}{29}{probd*.211}%
+\contentsline {defn}{{व्याख्या}{३.१}{फलन}}{30}{defn*.215}%
+\contentsline {ex}{{उदाहरण}{३.२}{}}{31}{ex*.219}%
+\contentsline {ex}{{उदाहरण}{३.३}{}}{31}{ex*.221}%
+\contentsline {ex}{{उदाहरण}{३.४}{}}{31}{ex*.223}%
+\contentsline {ex}{{उदाहरण}{३.५}{}}{31}{ex*.225}%
+\contentsline {ex}{{उदाहरण}{३.६}{}}{32}{ex*.227}%
+\contentsline {ex}{{उदाहरण}{३.७}{}}{32}{ex*.229}%
+\contentsline {defn}{{व्याख्या}{३.८}{!!^{surjective} फलन}}{33}{defn*.234}%
+\contentsline {defn}{{व्याख्या}{३.९}{!!^{injective} फलन}}{33}{defn*.238}%
+\contentsline {ex}{{उदाहरण}{३.१०}{}}{34}{ex*.240}%
+\contentsline {defn}{{व्याख्या}{३.११}{!!^{bijection}}}{34}{defn*.244}%
+\contentsline {defn}{{व्याख्या}{३.१२}{फलनाचा आलेख}}{35}{defn*.247}%
+\contentsline {prop}{{विधान}{३.१३}{}}{35}{prop*.249}%
+\contentsline {proof}{{\proofname }{8}{}}{36}{proof*.252}%
+\contentsline {defn}{{व्याख्या}{३.१४}{}}{36}{defn*.254}%
+\contentsline {defn}{{व्याख्या}{३.१५}{}}{37}{defn*.257}%
+\contentsline {prop}{{विधान}{३.१६}{}}{38}{prop*.259}%
+\contentsline {proof}{{\proofname }{9}{}}{38}{proof*.260}%
+\contentsline {prop}{{विधान}{३.१७}{}}{38}{prop*.262}%
+\contentsline {proof}{{\proofname }{10}{}}{38}{proof*.263}%
+\contentsline {prop}{{विधान}{३.१८}{}}{39}{prop*.266}%
+\contentsline {proof}{{\proofname }{11}{}}{39}{proof*.267}%
+\contentsline {prop}{{विधान}{३.१९}{}}{39}{prop*.269}%
+\contentsline {proof}{{\proofname }{12}{}}{39}{proof*.270}%
+\contentsline {prop}{{विधान}{३.२०}{}}{39}{prop*.272}%
+\contentsline {proof}{{\proofname }{13}{}}{39}{proof*.273}%
+\contentsline {defn}{{व्याख्या}{३.२१}{संयोजन}}{40}{defn*.278}%
+\contentsline {ex}{{उदाहरण}{३.२२}{}}{40}{ex*.280}%
+\contentsline {defn}{{व्याख्या}{३.२३}{}}{41}{defn*.283}%
+\contentsline {ex}{{उदाहरण}{३.२४}{}}{41}{ex*.285}%
+\contentsline {ex}{{उदाहरण}{३.२५}{}}{41}{ex*.287}%
+\contentsline {defn}{{व्याख्या}{३.२६}{आंशिक फलनाचा आलेख}}{41}{defn*.289}%
+\contentsline {prop}{{विधान}{३.२७}{}}{41}{prop*.291}%
+\contentsline {proof}{{\proofname }{14}{}}{41}{proof*.292}%
+\contentsline {probd}{{सराव}{३.१}{}}{42}{probd*.296}%
+\contentsline {probd}{{सराव}{३.२}{}}{42}{probd*.298}%
+\contentsline {probd}{{सराव}{३.३}{}}{42}{probd*.300}%
+\contentsline {probd}{{सराव}{३.४}{}}{42}{probd*.302}%
+\contentsline {probd}{{सराव}{३.५}{}}{43}{probd*.304}%
+\contentsline {probd}{{सराव}{३.६}{}}{43}{probd*.306}%
+\contentsline {probd}{{सराव}{३.७}{}}{43}{probd*.308}%
+\contentsline {probd}{{सराव}{३.८}{}}{43}{probd*.310}%
+\contentsline {defn}{{व्याख्या}{४.१}{प्रगणनाची अनौपचारिक व्याख्या}}{44}{defn*.315}%
+\contentsline {prop}{{विधान}{४.२}{}}{46}{prop*.324}%
+\contentsline {proof}{{\proofname }{15}{}}{46}{proof*.325}%
+\contentsline {defn}{{व्याख्या}{४.३}{प्रगणनाची आकारिक व्याख्या}}{46}{defn*.327}%
+\contentsline {defn}{{व्याख्या}{४.४}{}}{46}{defn*.329}%
+\contentsline {ex}{{उदाहरण}{४.५}{}}{46}{ex*.331}%
+\contentsline {ex}{{उदाहरण}{४.६}{}}{47}{ex*.333}%
+\contentsline {ex}{{उदाहरण}{४.७}{}}{47}{ex*.335}%
+\contentsline {prop}{{विधान}{४.८}{}}{47}{prop*.337}%
+\contentsline {proof}{{\proofname }{16}{}}{48}{proof*.338}%
+\contentsline {cor}{{अनुप्रमेय}{४.९}{}}{48}{cor*.340}%
+\contentsline {prop}{{विधान}{४.१०}{}}{48}{prop*.342}%
+\contentsline {proof}{{\proofname }{17}{}}{48}{proof*.343}%
+\contentsline {cor}{{अनुप्रमेय}{४.११}{}}{49}{cor*.345}%
+\contentsline {proof}{{\proofname }{18}{}}{49}{proof*.346}%
+\contentsline {prop}{{विधान}{४.१२}{}}{50}{prop*.349}%
+\contentsline {proof}{{\proofname }{19}{}}{50}{proof*.350}%
+\contentsline {prop}{{विधान}{४.१३}{}}{51}{prop*.352}%
+\contentsline {defn}{{व्याख्या}{४.१४}{जोडीकरण फलन}}{52}{defn*.355}%
+\contentsline {ex}{{उदाहरण}{४.१५}{}}{54}{ex*.358}%
+\contentsline {ex}{{उदाहरण}{४.१६}{}}{54}{ex*.360}%
+\contentsline {thm}{{प्रमेय}{४.१७}{}}{55}{thm*.363}%
+\contentsline {proof}{{\proofname }{20}{}}{55}{proof*.364}%
+\contentsline {thm}{{प्रमेय}{४.१८}{}}{57}{thm*.366}%
+\contentsline {proof}{{\proofname }{21}{}}{57}{proof*.367}%
+\contentsline {proof}{{न्यूनीकरणाने {\olref [nen]{thm:nonenum-pownat}} ची सिद्धता}{22}{}}{58}{proof*.369}%
+\contentsline {defn}{{व्याख्या}{४.१९}{}}{60}{defn*.372}%
+\contentsline {prop}{{विधान}{४.२०}{}}{60}{prop*.374}%
+\contentsline {proof}{{\proofname }{23}{}}{60}{proof*.375}%
+\contentsline {prop}{{विधान}{४.२१}{}}{60}{prop*.377}%
+\contentsline {proof}{{\proofname }{24}{}}{60}{proof*.378}%
+\contentsline {defn}{{व्याख्या}{४.२२}{}}{61}{defn*.381}%
+\contentsline {defn}{{व्याख्या}{४.२३}{}}{61}{defn*.383}%
+\contentsline {thm}{{प्रमेय}{४.२४}{कँटर}}{61}{thm*.385}%
+\contentsline {proof}{{\proofname }{25}{}}{61}{proof*.386}%
+\contentsline {thm}{{प्रमेय}{४.२५}{श्रेडर--बर्नस्टाइन}}{63}{thm*.389}%
+\contentsline {probd}{{सराव}{४.१}{}}{64}{probd*.394}%
+\contentsline {probd}{{सराव}{४.२}{}}{64}{probd*.396}%
+\contentsline {probd}{{सराव}{४.३}{}}{64}{probd*.398}%
+\contentsline {probd}{{सराव}{४.४}{}}{64}{probd*.400}%
+\contentsline {probd}{{सराव}{४.५}{}}{64}{probd*.402}%
+\contentsline {probd}{{सराव}{४.६}{}}{65}{probd*.404}%
+\contentsline {probd}{{सराव}{४.७}{}}{65}{probd*.406}%
+\contentsline {probd}{{सराव}{४.८}{}}{65}{probd*.408}%
+\contentsline {probd}{{सराव}{४.९}{}}{65}{probd*.410}%
+\contentsline {probd}{{सराव}{४.१०}{}}{65}{probd*.412}%
+\contentsline {probd}{{सराव}{४.११}{}}{65}{probd*.414}%
+\contentsline {probd}{{सराव}{४.१२}{}}{65}{probd*.416}%
+\contentsline {probd}{{सराव}{४.१३}{}}{65}{probd*.418}%
+\contentsline {probd}{{सराव}{४.१४}{}}{65}{probd*.420}%
+\contentsline {probd}{{सराव}{४.१५}{}}{65}{probd*.422}%
+\contentsline {probd}{{सराव}{४.१६}{}}{65}{probd*.424}%
+\contentsline {probd}{{सराव}{४.१७}{}}{66}{probd*.426}%
+\contentsline {probd}{{सराव}{४.१८}{}}{66}{probd*.428}%
+\contentsline {probd}{{सराव}{४.१९}{}}{66}{probd*.430}%
+\contentsline {probd}{{सराव}{४.२०}{}}{66}{probd*.432}%
+\contentsline {probd}{{सराव}{४.२१}{}}{66}{probd*.434}%
+\contentsline {probd}{{सराव}{४.२२}{}}{66}{probd*.436}%
+\contentsline {probd}{{सराव}{४.२३}{}}{66}{probd*.438}%
+\contentsline {probd}{{सराव}{४.२४}{}}{66}{probd*.440}%
+\contentsline {probd}{{सराव}{४.२५}{}}{66}{probd*.442}%
+\contentsline {probd}{{सराव}{४.२६}{}}{66}{probd*.444}%
+\contentsline {probd}{{सराव}{४.२७}{}}{66}{probd*.446}%
+\contentsline {probd}{{सराव}{४.२८}{}}{67}{probd*.448}%
+\contentsline {defn}{{व्याख्या}{५.१}{}}{73}{defn*.456}%
+\contentsline {ex}{{उदाहरण}{६.१}{}}{83}{ex*.494}%
+\contentsline {ex}{{उदाहरण}{६.२}{}}{84}{ex*.496}%
+\contentsline {ex}{{उदाहरण}{६.३}{}}{84}{ex*.498}%
+\contentsline {defn}{{व्याख्या}{६.४}{पदे}}{85}{defn*.501}%
+\contentsline {defn}{{व्याख्या}{६.५}{सूत्रे}}{85}{defn*.507}%
+\contentsline {defn}{{व्याख्या}{६.६}{}}{86}{defn*.519}%
+\contentsline {defn}{{व्याख्या}{६.७}{विन्यासात्मक अनन्यता}}{87}{defn*.523}%
+\contentsline {lem}{{पूर्वप्रमेय}{६.८}{\emph {पदांवरील विगमनाचे तत्त्व}}}{87}{lem*.525}%
+\contentsline {lem}{{पूर्वप्रमेय}{६.९}{\emph {\printtoken {oblique plural}{formula}वरील विगमनाचे तत्त्व}}}{88}{lem*.530}%
+\contentsline {lem}{{पूर्वप्रमेय}{६.१०}{}}{89}{lem*.541}%
+\contentsline {proof}{{\proofname }{26}{}}{89}{proof*.542}%
+\contentsline {defn}{{व्याख्या}{६.११}{उचित पूर्वखंड}}{90}{defn*.551}%
+\contentsline {lem}{{पूर्वप्रमेय}{६.१२}{}}{90}{lem*.553}%
+\contentsline {proof}{{\proofname }{27}{}}{90}{proof*.554}%
+\contentsline {prop}{{विधान}{६.१३}{}}{90}{prop*.556}%
+\contentsline {proof}{{\proofname }{28}{}}{90}{proof*.560}%
+\contentsline {prop}{{विधान}{६.१४}{एकमेव वाचनीयता}}{90}{prop*.562}%
+\contentsline {proof}{{\proofname }{29}{}}{91}{proof*.570}%
+\contentsline {defn}{{व्याख्या}{६.१५}{!!^{main operator}}}{91}{defn*.573}%
+\contentsline {defn}{{व्याख्या}{६.१६}{तात्काळ !!^{subformula}}}{93}{defn*.585}%
+\contentsline {defn}{{व्याख्या}{६.१७}{उचित !!^{subformula}}}{93}{defn*.592}%
+\contentsline {defn}{{व्याख्या}{६.१८}{!!^{subformula}}}{94}{defn*.599}%
+\contentsline {prop}{{विधान}{६.१९}{}}{94}{prop*.601}%
+\contentsline {prop}{{विधान}{६.२०}{}}{94}{prop*.603}%
+\contentsline {defn}{{व्याख्या}{६.२१}{चिन्हमाला}}{95}{defn*.606}%
+\contentsline {ex}{{उदाहरण}{६.२२}{}}{95}{ex*.608}%
+\contentsline {defn}{{व्याख्या}{६.२३}{पदांसाठी रचनाक्रमिका}}{95}{defn*.610}%
+\contentsline {ex}{{उदाहरण}{६.२४}{}}{95}{ex*.612}%
+\contentsline {defn}{{व्याख्या}{६.२५}{सूत्रांसाठी रचनाक्रमिका}}{96}{defn*.614}%
+\contentsline {ex}{{उदाहरण}{६.२६}{}}{96}{ex*.622}%
+\contentsline {prop}{{विधान}{६.२७}{}}{96}{prop*.624}%
+\contentsline {proof}{{\proofname }{30}{}}{96}{proof*.625}%
+\contentsline {lem}{{पूर्वप्रमेय}{६.२८}{}}{97}{lem*.633}%
+\contentsline {proof}{{\proofname }{31}{}}{97}{proof*.634}%
+\contentsline {thm}{{प्रमेय}{६.२९}{}}{97}{thm*.636}%
+\contentsline {proof}{{\proofname }{32}{}}{97}{proof*.637}%
+\contentsline {prop}{{विधान}{६.३०}{}}{98}{prop*.645}%
+\contentsline {proof}{{\proofname }{33}{}}{98}{proof*.646}%
+\contentsline {defn}{{व्याख्या}{६.३१}{न्यूनतम रचनाक्रमिका}}{98}{defn*.648}%
+\contentsline {prop}{{विधान}{६.३२}{}}{99}{prop*.650}%
+\contentsline {proof}{{\proofname }{34}{}}{99}{proof*.654}%
+\contentsline {defn}{{व्याख्या}{६.३३}{\printtoken {oblique}{variable}च्या मुक्त आस्थिती}}{99}{defn*.657}%
+\contentsline {defn}{{व्याख्या}{६.३४}{बद्ध चरे}}{99}{defn*.664}%
+\contentsline {defn}{{व्याख्या}{६.३५}{व्याप्ती}}{100}{defn*.666}%
+\contentsline {ex}{{उदाहरण}{६.३६}{}}{100}{ex*.668}%
+\contentsline {defn}{{व्याख्या}{६.३७}{वाक्य}}{100}{defn*.670}%
+\contentsline {defn}{{व्याख्या}{६.३८}{पदातील आदेशन}}{101}{defn*.673}%
+\contentsline {defn}{{व्याख्या}{६.३९}{}}{101}{defn*.679}%
+\contentsline {ex}{{उदाहरण}{६.४०}{}}{101}{ex*.681}%
+\contentsline {defn}{{व्याख्या}{६.४१}{\printtoken {oblique}{formula}मधील आदेशन}}{101}{defn*.685}%
+\contentsline {probd}{{सराव}{६.१}{}}{103}{probd*.698}%
+\contentsline {probd}{{सराव}{६.२}{}}{103}{probd*.700}%
+\contentsline {probd}{{सराव}{६.३}{}}{103}{probd*.702}%
+\contentsline {probd}{{सराव}{६.४}{}}{103}{probd*.704}%
+\contentsline {probd}{{सराव}{६.५}{}}{103}{probd*.706}%
+\contentsline {probd}{{सराव}{६.६}{}}{103}{probd*.708}%
+\contentsline {probd}{{सराव}{६.७}{}}{103}{probd*.710}%
+\contentsline {probd}{{सराव}{६.८}{}}{103}{probd*.712}%
+\contentsline {probd}{{सराव}{६.९}{}}{103}{probd*.714}%
+\contentsline {probd}{{सराव}{६.१०}{}}{103}{probd*.716}%
+\contentsline {defn}{{व्याख्या}{७.१}{!!^{structure}s}}{105}{defn*.721}%
+\contentsline {ex}{{उदाहरण}{७.२}{}}{106}{ex*.727}%
+\contentsline {ex}{{उदाहरण}{७.३}{}}{106}{ex*.735}%
+\contentsline {defn}{{व्याख्या}{७.४}{बंद पदांचे !!^{value}}}{107}{defn*.740}%
+\contentsline {defn}{{व्याख्या}{७.५}{आच्छादित !!{structure}}}{107}{defn*.744}%
+\contentsline {ex}{{उदाहरण}{७.६}{}}{107}{ex*.746}%
+\contentsline {defn}{{व्याख्या}{७.७}{चर-मूल्यांकन}}{109}{defn*.749}%
+\contentsline {defn}{{व्याख्या}{७.८}{पदांचे !!^{value}}}{109}{defn*.751}%
+\contentsline {defn}{{व्याख्या}{७.९}{$x$-पर्याय}}{109}{defn*.756}%
+\contentsline {defn}{{व्याख्या}{७.१०}{}}{110}{defn*.758}%
+\contentsline {defn}{{व्याख्या}{७.११}{पूर्ति}}{110}{defn*.760}%
+\contentsline {ex}{{उदाहरण}{७.१२}{}}{111}{ex*.771}%
+\contentsline {prop}{{विधान}{७.१३}{}}{115}{prop*.779}%
+\contentsline {proof}{{\proofname }{35}{}}{115}{proof*.780}%
+\contentsline {prop}{{विधान}{७.१४}{}}{115}{prop*.782}%
+\contentsline {proof}{{\proofname }{36}{}}{115}{proof*.783}%
+\contentsline {cor}{{अनुप्रमेय}{७.१५}{}}{117}{cor*.794}%
+\contentsline {proof}{{\proofname }{37}{}}{117}{proof*.795}%
+\contentsline {defn}{{व्याख्या}{७.१६}{}}{117}{defn*.797}%
+\contentsline {defn}{{व्याख्या}{७.१७}{}}{118}{defn*.799}%
+\contentsline {prop}{{विधान}{७.१८}{}}{118}{prop*.801}%
+\contentsline {proof}{{\proofname }{38}{}}{118}{proof*.802}%
+\contentsline {prop}{{विधान}{७.१९}{}}{118}{prop*.804}%
+\contentsline {proof}{{\proofname }{39}{}}{118}{proof*.807}%
+\contentsline {prop}{{विधान}{७.२०}{विस्तारात्मकता}}{119}{prop*.810}%
+\contentsline {proof}{{\proofname }{40}{}}{119}{proof*.811}%
+\contentsline {cor}{{अनुप्रमेय}{७.२१}{\printtoken {oblique plural}{sentence}साठी विस्तारात्मकता}}{119}{cor*.813}%
+\contentsline {proof}{{\proofname }{41}{}}{119}{proof*.814}%
+\contentsline {prop}{{विधान}{७.२२}{}}{119}{prop*.816}%
+\contentsline {proof}{{\proofname }{42}{}}{119}{proof*.817}%
+\contentsline {prop}{{विधान}{७.२३}{}}{120}{prop*.823}%
+\contentsline {proof}{{\proofname }{43}{}}{120}{proof*.824}%
+\contentsline {defn}{{व्याख्या}{७.२४}{वैधता}}{121}{defn*.827}%
+\contentsline {defn}{{व्याख्या}{७.२५}{तार्किक निष्पन्नता}}{121}{defn*.829}%
+\contentsline {defn}{{व्याख्या}{७.२६}{पूर्ततायोग्यता}}{121}{defn*.831}%
+\contentsline {prop}{{विधान}{७.२७}{}}{121}{prop*.833}%
+\contentsline {proof}{{\proofname }{44}{}}{121}{proof*.834}%
+\contentsline {prop}{{विधान}{७.२८}{}}{121}{prop*.836}%
+\contentsline {proof}{{\proofname }{45}{}}{122}{proof*.837}%
+\contentsline {prop}{{विधान}{७.२९}{}}{122}{prop*.839}%
+\contentsline {proof}{{\proofname }{46}{}}{122}{proof*.840}%
+\contentsline {thm}{{प्रमेय}{७.३०}{चिन्हार्थविषयक निगमन प्रमेय}}{122}{thm*.842}%
+\contentsline {proof}{{\proofname }{47}{}}{122}{proof*.843}%
+\contentsline {prop}{{विधान}{७.३१}{}}{122}{prop*.845}%
+\contentsline {proof}{{\proofname }{48}{}}{122}{proof*.848}%
+\contentsline {probd}{{सराव}{७.१}{}}{123}{probd*.854}%
+\contentsline {probd}{{सराव}{७.२}{}}{123}{probd*.856}%
+\contentsline {probd}{{सराव}{७.३}{}}{124}{probd*.862}%
+\contentsline {probd}{{सराव}{७.४}{}}{124}{probd*.864}%
+\contentsline {probd}{{सराव}{७.५}{}}{124}{probd*.866}%
+\contentsline {probd}{{सराव}{७.६}{}}{124}{probd*.868}%
+\contentsline {probd}{{सराव}{७.७}{}}{125}{probd*.879}%
+\contentsline {probd}{{सराव}{७.८}{}}{125}{probd*.881}%
+\contentsline {probd}{{सराव}{७.९}{}}{125}{probd*.883}%
+\contentsline {probd}{{सराव}{७.१०}{}}{125}{probd*.885}%
+\contentsline {probd}{{सराव}{७.११}{}}{125}{probd*.890}%
+\contentsline {defn}{{व्याख्या}{८.१}{}}{126}{defn*.894}%
+\contentsline {defn}{{व्याख्या}{८.२}{संचाचे प्रतिमान}}{129}{defn*.903}%
+\contentsline {ex}{{उदाहरण}{८.३}{}}{129}{ex*.905}%
+\contentsline {ex}{{उदाहरण}{८.४}{}}{129}{ex*.908}%
+\contentsline {ex}{{उदाहरण}{८.५}{}}{130}{ex*.910}%
+\contentsline {ex}{{उदाहरण}{८.६}{}}{130}{ex*.912}%
+\contentsline {ex}{{उदाहरण}{८.७}{}}{130}{ex*.914}%
+\contentsline {ex}{{उदाहरण}{८.८}{}}{131}{ex*.916}%
+\contentsline {defn}{{व्याख्या}{८.९}{}}{133}{defn*.919}%
+\contentsline {ex}{{उदाहरण}{८.१०}{}}{133}{ex*.921}%
+\contentsline {prop}{{विधान}{८.११}{}}{137}{prop*.925}%
+\contentsline {prop}{{विधान}{८.१२}{}}{138}{prop*.927}%
+\contentsline {prop}{{विधान}{८.१३}{}}{138}{prop*.929}%
+\contentsline {probd}{{सराव}{८.१}{}}{139}{probd*.933}%
+\contentsline {probd}{{सराव}{८.२}{}}{139}{probd*.938}%
+\contentsline {probd}{{सराव}{८.३}{}}{140}{probd*.942}%
+\contentsline {probd}{{सराव}{८.४}{}}{140}{probd*.950}%
+\contentsline {defn}{{व्याख्या}{१०.१}{क्रमवर्ती}}{150}{defn*.965}%
+\contentsline {defn}{{व्याख्या}{१०.२}{आरंभीची क्रमवर्ती}}{151}{defn*.967}%
+\contentsline {defn}{{व्याख्या}{१०.३}{$\Log {LK}$ !!{derivation}}}{154}{defn*.985}%
+\contentsline {ex}{{उदाहरण}{१०.४}{}}{155}{ex*.990}%
+\contentsline {ex}{{उदाहरण}{१०.५}{}}{156}{ex*.993}%
+\contentsline {ex}{{उदाहरण}{१०.६}{}}{157}{ex*.995}%
+\contentsline {ex}{{उदाहरण}{१०.७}{}}{158}{ex*.997}%
+\contentsline {ex}{{उदाहरण}{१०.८}{}}{160}{ex*.999}%
+\contentsline {ex}{{उदाहरण}{१०.९}{}}{161}{ex*.1002}%
+\contentsline {defn}{{व्याख्या}{१०.१०}{प्रमेये}}{162}{defn*.1005}%
+\contentsline {defn}{{व्याख्या}{१०.११}{!!^{derivability}}}{162}{defn*.1007}%
+\contentsline {defn}{{व्याख्या}{१०.१२}{सुसंगतता}}{163}{defn*.1009}%
+\contentsline {prop}{{विधान}{१०.१३}{परावर्तिता}}{163}{prop*.1011}%
+\contentsline {proof}{{\proofname }{49}{}}{163}{proof*.1012}%
+\contentsline {prop}{{विधान}{१०.१४}{एकस्वनिकता}}{163}{prop*.1014}%
+\contentsline {proof}{{\proofname }{50}{}}{163}{proof*.1015}%
+\contentsline {prop}{{विधान}{१०.१५}{संक्रमकता}}{164}{prop*.1017}%
+\contentsline {proof}{{\proofname }{51}{}}{164}{proof*.1018}%
+\contentsline {prop}{{विधान}{१०.१६}{}}{164}{prop*.1020}%
+\contentsline {proof}{{\proofname }{52}{}}{164}{proof*.1021}%
+\contentsline {prop}{{विधान}{१०.१७}{संहतता}}{164}{prop*.1023}%
+\contentsline {proof}{{\proofname }{53}{}}{164}{proof*.1026}%
+\contentsline {prop}{{विधान}{१०.१८}{}}{165}{prop*.1031}%
+\contentsline {proof}{{\proofname }{54}{}}{165}{proof*.1032}%
+\contentsline {prop}{{विधान}{१०.१९}{}}{165}{prop*.1034}%
+\contentsline {proof}{{\proofname }{55}{}}{165}{proof*.1035}%
+\contentsline {prop}{{विधान}{१०.२०}{}}{166}{prop*.1037}%
+\contentsline {proof}{{\proofname }{56}{}}{166}{proof*.1038}%
+\contentsline {prop}{{विधान}{१०.२१}{}}{166}{prop*.1040}%
+\contentsline {proof}{{\proofname }{57}{}}{166}{proof*.1041}%
+\contentsline {prop}{{विधान}{१०.२२}{}}{167}{prop*.1044}%
+\contentsline {proof}{{\proofname }{58}{}}{167}{proof*.1047}%
+\contentsline {prop}{{विधान}{१०.२३}{}}{167}{prop*.1051}%
+\contentsline {proof}{{\proofname }{59}{}}{167}{proof*.1054}%
+\contentsline {prop}{{विधान}{१०.२४}{}}{168}{prop*.1058}%
+\contentsline {proof}{{\proofname }{60}{}}{168}{proof*.1061}%
+\contentsline {thm}{{प्रमेय}{१०.२५}{}}{168}{thm*.1066}%
+\contentsline {proof}{{\proofname }{61}{}}{168}{proof*.1067}%
+\contentsline {prop}{{विधान}{१०.२६}{}}{169}{prop*.1069}%
+\contentsline {proof}{{\proofname }{62}{}}{169}{proof*.1072}%
+\contentsline {defn}{{व्याख्या}{१०.२७}{}}{170}{defn*.1080}%
+\contentsline {thm}{{प्रमेय}{१०.२८}{निर्दोषता}}{170}{thm*.1082}%
+\contentsline {proof}{{\proofname }{63}{}}{170}{proof*.1083}%
+\contentsline {cor}{{अनुप्रमेय}{१०.२९}{}}{175}{cor*.1099}%
+\contentsline {cor}{{अनुप्रमेय}{१०.३०}{}}{175}{cor*.1101}%
+\contentsline {proof}{{\proofname }{64}{}}{175}{proof*.1102}%
+\contentsline {cor}{{अनुप्रमेय}{१०.३१}{}}{176}{cor*.1104}%
+\contentsline {proof}{{\proofname }{65}{}}{176}{proof*.1105}%
+\contentsline {defn}{{व्याख्या}{१०.३२}{$\eq $ साठी आरंभीच्या क्रमवर्ती}}{176}{defn*.1108}%
+\contentsline {ex}{{उदाहरण}{१०.३३}{}}{176}{ex*.1110}%
+\contentsline {prop}{{विधान}{१०.३४}{}}{177}{prop*.1113}%
+\contentsline {proof}{{\proofname }{66}{}}{177}{proof*.1114}%
+\contentsline {probd}{{सराव}{१०.१}{}}{178}{probd*.1118}%
+\contentsline {probd}{{सराव}{१०.२}{}}{178}{probd*.1124}%
+\contentsline {probd}{{सराव}{१०.३}{}}{179}{probd*.1138}%
+\contentsline {probd}{{सराव}{१०.४}{}}{179}{probd*.1148}%
+\contentsline {probd}{{सराव}{१०.५}{}}{180}{probd*.1156}%
+\contentsline {probd}{{सराव}{१०.६}{}}{180}{probd*.1161}%
+\contentsline {probd}{{सराव}{१०.७}{}}{180}{probd*.1163}%
+\contentsline {probd}{{सराव}{१०.८}{}}{180}{probd*.1165}%
+\contentsline {probd}{{सराव}{१०.९}{}}{180}{probd*.1167}%
+\contentsline {defn}{{व्याख्या}{११.१}{गृहीतक}}{181}{defn*.1173}%
+\contentsline {defn}{{व्याख्या}{११.२}{!!^{derivation}}}{185}{defn*.1186}%
+\contentsline {ex}{{उदाहरण}{११.३}{}}{185}{ex*.1191}%
+\contentsline {ex}{{उदाहरण}{११.४}{}}{186}{ex*.1194}%
+\contentsline {ex}{{उदाहरण}{११.५}{}}{187}{ex*.1196}%
+\contentsline {ex}{{उदाहरण}{११.६}{}}{189}{ex*.1198}%
+\contentsline {ex}{{उदाहरण}{११.७}{}}{190}{ex*.1201}%
+\contentsline {ex}{{उदाहरण}{११.८}{}}{192}{ex*.1203}%
+\contentsline {ex}{{उदाहरण}{११.९}{}}{194}{ex*.1205}%
+\contentsline {defn}{{व्याख्या}{११.१०}{प्रमेये}}{195}{defn*.1208}%
+\contentsline {defn}{{व्याख्या}{११.११}{!!^{derivability}}}{195}{defn*.1210}%
+\contentsline {defn}{{व्याख्या}{११.१२}{सुसंगतता}}{195}{defn*.1212}%
+\contentsline {prop}{{विधान}{११.१३}{परावर्तिता}}{195}{prop*.1214}%
+\contentsline {proof}{{\proofname }{67}{}}{195}{proof*.1215}%
+\contentsline {prop}{{विधान}{११.१४}{एकस्वनिकता}}{195}{prop*.1217}%
+\contentsline {proof}{{\proofname }{68}{}}{195}{proof*.1218}%
+\contentsline {prop}{{विधान}{११.१५}{संक्रमकता}}{196}{prop*.1220}%
+\contentsline {proof}{{\proofname }{69}{}}{196}{proof*.1221}%
+\contentsline {prop}{{विधान}{११.१६}{}}{196}{prop*.1223}%
+\contentsline {proof}{{\proofname }{70}{}}{196}{proof*.1227}%
+\contentsline {prop}{{विधान}{११.१७}{संहतता}}{197}{prop*.1229}%
+\contentsline {proof}{{\proofname }{71}{}}{197}{proof*.1232}%
+\contentsline {prop}{{विधान}{११.१८}{}}{197}{prop*.1237}%
+\contentsline {proof}{{\proofname }{72}{}}{197}{proof*.1238}%
+\contentsline {prop}{{विधान}{११.१९}{}}{198}{prop*.1240}%
+\contentsline {proof}{{\proofname }{73}{}}{198}{proof*.1241}%
+\contentsline {prop}{{विधान}{११.२०}{}}{198}{prop*.1243}%
+\contentsline {proof}{{\proofname }{74}{}}{198}{proof*.1244}%
+\contentsline {prop}{{विधान}{११.२१}{}}{199}{prop*.1246}%
+\contentsline {proof}{{\proofname }{75}{}}{199}{proof*.1247}%
+\contentsline {prop}{{विधान}{११.२२}{}}{199}{prop*.1250}%
+\contentsline {proof}{{\proofname }{76}{}}{199}{proof*.1253}%
+\contentsline {prop}{{विधान}{११.२३}{}}{200}{prop*.1257}%
+\contentsline {proof}{{\proofname }{77}{}}{200}{proof*.1260}%
+\contentsline {prop}{{विधान}{११.२४}{}}{200}{prop*.1264}%
+\contentsline {proof}{{\proofname }{78}{}}{200}{proof*.1267}%
+\contentsline {thm}{{प्रमेय}{११.२५}{}}{201}{thm*.1272}%
+\contentsline {proof}{{\proofname }{79}{}}{201}{proof*.1273}%
+\contentsline {prop}{{विधान}{११.२६}{}}{201}{prop*.1275}%
+\contentsline {proof}{{\proofname }{80}{}}{201}{proof*.1278}%
+\contentsline {thm}{{प्रमेय}{११.२७}{निर्दोषता}}{202}{thm*.1286}%
+\contentsline {proof}{{\proofname }{81}{}}{202}{proof*.1287}%
+\contentsline {cor}{{अनुप्रमेय}{११.२८}{}}{206}{cor*.1303}%
+\contentsline {cor}{{अनुप्रमेय}{११.२९}{}}{206}{cor*.1305}%
+\contentsline {proof}{{\proofname }{82}{}}{206}{proof*.1306}%
+\contentsline {ex}{{उदाहरण}{११.३०}{}}{207}{ex*.1309}%
+\contentsline {ex}{{उदाहरण}{११.३१}{}}{207}{ex*.1311}%
+\contentsline {prop}{{विधान}{११.३२}{}}{208}{prop*.1314}%
+\contentsline {proof}{{\proofname }{83}{}}{208}{proof*.1315}%
+\contentsline {probd}{{सराव}{११.१}{}}{210}{probd*.1319}%
+\contentsline {probd}{{सराव}{११.२}{}}{210}{probd*.1325}%
+\contentsline {probd}{{सराव}{११.३}{}}{211}{probd*.1339}%
+\contentsline {probd}{{सराव}{११.४}{}}{211}{probd*.1349}%
+\contentsline {probd}{{सराव}{११.५}{}}{211}{probd*.1357}%
+\contentsline {probd}{{सराव}{११.६}{}}{212}{probd*.1362}%
+\contentsline {probd}{{सराव}{११.७}{}}{212}{probd*.1364}%
+\contentsline {probd}{{सराव}{११.८}{}}{212}{probd*.1366}%
+\contentsline {probd}{{सराव}{११.९}{}}{212}{probd*.1368}%
+\contentsline {probd}{{सराव}{११.१०}{}}{212}{probd*.1370}%
+\contentsline {defn}{{व्याख्या}{१२.१}{संपूर्ण संच}}{217}{defn*.1378}%
+\contentsline {prop}{{विधान}{१२.२}{}}{218}{prop*.1380}%
+\contentsline {proof}{{\proofname }{84}{}}{218}{proof*.1385}%
+\contentsline {prop}{{विधान}{१२.३}{}}{219}{prop*.1392}%
+\contentsline {defn}{{व्याख्या}{१२.४}{संतृप्त संच}}{219}{defn*.1394}%
+\contentsline {defn}{{व्याख्या}{१२.५}{}}{219}{defn*.1396}%
+\contentsline {lem}{{पूर्वप्रमेय}{१२.६}{}}{219}{lem*.1398}%
+\contentsline {proof}{{\proofname }{85}{}}{219}{proof*.1399}%
+\contentsline {prop}{{विधान}{१२.७}{}}{220}{prop*.1401}%
+\contentsline {proof}{{\proofname }{86}{}}{221}{proof*.1404}%
+\contentsline {lem}{{पूर्वप्रमेय}{१२.८}{लिंडेनबाउमचे पूर्वप्रमेय}}{221}{lem*.1409}%
+\contentsline {proof}{{\proofname }{87}{}}{221}{proof*.1410}%
+\contentsline {defn}{{व्याख्या}{१२.९}{पद-प्रतिमान}}{223}{defn*.1413}%
+\contentsline {lem}{{पूर्वप्रमेय}{१२.१०}{}}{223}{lem*.1419}%
+\contentsline {proof}{{\proofname }{88}{}}{223}{proof*.1420}%
+\contentsline {prop}{{विधान}{१२.११}{}}{224}{prop*.1422}%
+\contentsline {proof}{{\proofname }{89}{}}{224}{proof*.1425}%
+\contentsline {lem}{{पूर्वप्रमेय}{१२.१२}{सत्यता पूर्वप्रमेय}}{224}{lem*.1429}%
+\contentsline {proof}{{\proofname }{90}{}}{224}{proof*.1430}%
+\contentsline {defn}{{व्याख्या}{१२.१३}{}}{226}{defn*.1441}%
+\contentsline {prop}{{विधान}{१२.१४}{}}{226}{prop*.1443}%
+\contentsline {proof}{{\proofname }{91}{}}{226}{proof*.1449}%
+\contentsline {defn}{{व्याख्या}{१२.१५}{}}{227}{defn*.1456}%
+\contentsline {defn}{{व्याख्या}{१२.१६}{}}{227}{defn*.1458}%
+\contentsline {prop}{{विधान}{१२.१७}{}}{228}{prop*.1464}%
+\contentsline {proof}{{\proofname }{92}{}}{228}{proof*.1467}%
+\contentsline {lem}{{पूर्वप्रमेय}{१२.१८}{}}{228}{lem*.1469}%
+\contentsline {proof}{{\proofname }{93}{}}{228}{proof*.1470}%
+\contentsline {lem}{{पूर्वप्रमेय}{१२.१९}{}}{228}{lem*.1472}%
+\contentsline {proof}{{\proofname }{94}{}}{228}{proof*.1473}%
+\contentsline {thm}{{प्रमेय}{१२.२०}{संपूर्णता प्रमेय}}{229}{thm*.1476}%
+\contentsline {proof}{{\proofname }{95}{}}{229}{proof*.1477}%
+\contentsline {cor}{{अनुप्रमेय}{१२.२१}{संपूर्णता प्रमेय, दुसरी आवृत्ती}}{229}{cor*.1479}%
+\contentsline {proof}{{\proofname }{96}{}}{229}{proof*.1480}%
+\contentsline {defn}{{व्याख्या}{१२.२२}{}}{230}{defn*.1483}%
+\contentsline {thm}{{प्रमेय}{१२.२३}{संहतता प्रमेय}}{230}{thm*.1485}%
+\contentsline {proof}{{\proofname }{97}{}}{230}{proof*.1488}%
+\contentsline {ex}{{उदाहरण}{१२.२४}{}}{230}{ex*.1490}%
+\contentsline {ex}{{उदाहरण}{१२.२५}{}}{231}{ex*.1492}%
+\contentsline {ex}{{उदाहरण}{१२.२६}{}}{231}{ex*.1494}%
+\contentsline {prop}{{विधान}{१२.२७}{}}{232}{prop*.1497}%
+\contentsline {lem}{{पूर्वप्रमेय}{१२.२८}{}}{233}{lem*.1502}%
+\contentsline {prop}{{विधान}{१२.२९}{}}{233}{prop*.1504}%
+\contentsline {lem}{{पूर्वप्रमेय}{१२.३०}{}}{233}{lem*.1508}%
+\contentsline {thm}{{प्रमेय}{१२.३१}{संहतता}}{233}{thm*.1510}%
+\contentsline {proof}{{\proofname }{98}{}}{233}{proof*.1511}%
+\contentsline {thm}{{प्रमेय}{१२.३२}{}}{234}{thm*.1514}%
+\contentsline {proof}{{\proofname }{99}{}}{234}{proof*.1515}%
+\contentsline {thm}{{प्रमेय}{१२.३३}{}}{234}{thm*.1517}%
+\contentsline {proof}{{\proofname }{100}{}}{234}{proof*.1518}%
+\contentsline {ex}{{उदाहरण}{१२.३४}{स्कोलेमची विरोधापत्ती}}{234}{ex*.1520}%
+\contentsline {probd}{{सराव}{१२.१}{}}{235}{probd*.1524}%
+\contentsline {probd}{{सराव}{१२.२}{}}{235}{probd*.1526}%
+\contentsline {probd}{{सराव}{१२.३}{}}{236}{probd*.1528}%
+\contentsline {probd}{{सराव}{१२.४}{}}{236}{probd*.1530}%
+\contentsline {probd}{{सराव}{१२.५}{}}{236}{probd*.1532}%
+\contentsline {probd}{{सराव}{१२.६}{}}{236}{probd*.1534}%
+\contentsline {probd}{{सराव}{१२.७}{}}{236}{probd*.1536}%
+\contentsline {probd}{{सराव}{१२.८}{}}{236}{probd*.1538}%
+\contentsline {probd}{{सराव}{१२.९}{}}{236}{probd*.1540}%
+\contentsline {probd}{{सराव}{१२.१०}{}}{236}{probd*.1542}%
+\contentsline {probd}{{सराव}{१२.११}{}}{236}{probd*.1544}%
+\contentsline {probd}{{सराव}{१२.१२}{}}{236}{probd*.1546}%
+\contentsline {probd}{{सराव}{१२.१३}{}}{236}{probd*.1548}%
+\contentsline {probd}{{सराव}{१२.१४}{}}{236}{probd*.1550}%
+\contentsline {thm}{{प्रमेय}{१३.१}{}}{247}{thm*.1580}%
+\contentsline {proof}{{\proofname }{101}{}}{247}{proof*.1581}%
+\contentsline {thm}{{प्रमेय}{१३.२}{}}{249}{thm*.1583}%
+\contentsline {thm}{{प्रमेय}{१३.३}{}}{250}{thm*.1588}%
+\contentsline {thm}{{प्रमेय}{१३.४}{}}{250}{thm*.1592}%
+\contentsline {ex}{{उदाहरण}{१४.१}{}}{261}{ex*.1613}%
+\contentsline {ex}{{उदाहरण}{१४.२}{}}{263}{ex*.1615}%
+\contentsline {ex}{{उदाहरण}{१४.३}{}}{263}{ex*.1617}%
+\contentsline {ex}{{उदाहरण}{१४.४}{}}{263}{ex*.1619}%
+\contentsline {defn}{{व्याख्या}{१४.५}{ट्यूरिंग यंत्र}}{265}{defn*.1624}%
+\contentsline {ex}{{उदाहरण}{१४.६}{}}{265}{ex*.1630}%
+\contentsline {defn}{{व्याख्या}{१४.७}{स्थितिवर्णन}}{266}{defn*.1633}%
+\contentsline {defn}{{व्याख्या}{१४.८}{प्रारंभिक स्थितिवर्णन}}{267}{defn*.1638}%
+\contentsline {defn}{{व्याख्या}{१४.९}{}}{267}{defn*.1640}%
+\contentsline {defn}{{व्याख्या}{१४.१०}{}}{267}{defn*.1651}%
+\contentsline {defn}{{व्याख्या}{१४.११}{संगणन}}{268}{defn*.1654}%
+\contentsline {ex}{{उदाहरण}{१४.१२}{}}{268}{ex*.1656}%
+\contentsline {ex}{{उदाहरण}{१४.१३}{}}{269}{ex*.1660}%
+\contentsline {ex}{{उदाहरण}{१४.१४}{}}{269}{ex*.1664}%
+\contentsline {defn}{{व्याख्या}{१४.१५}{}}{270}{defn*.1668}%
+\contentsline {ex}{{उदाहरण}{१४.१६}{}}{271}{ex*.1673}%
+\contentsline {defn}{{व्याख्या}{१४.१७}{}}{273}{defn*.1676}%
+\contentsline {ex}{{उदाहरण}{१४.१८}{}}{273}{ex*.1682}%
+\contentsline {prop}{{विधान}{१४.१९}{}}{273}{prop*.1686}%
+\contentsline {ex}{{उदाहरण}{१४.२०}{}}{275}{ex*.1694}%
+\contentsline {prop}{{विधान}{१४.२१}{}}{276}{prop*.1698}%
+\contentsline {proof}{{\proofname }{102}{}}{276}{proof*.1699}%
+\contentsline {defn}{{व्याख्या}{१४.२२}{चर्च--ट्यूरिंग प्रबंध}}{279}{defn*.1704}%
+\contentsline {probd}{{सराव}{१४.१}{}}{280}{probd*.1708}%
+\contentsline {probd}{{सराव}{१४.२}{}}{280}{probd*.1710}%
+\contentsline {probd}{{सराव}{१४.३}{}}{281}{probd*.1712}%
+\contentsline {probd}{{सराव}{१४.४}{}}{281}{probd*.1714}%
+\contentsline {probd}{{सराव}{१४.५}{}}{281}{probd*.1716}%
+\contentsline {probd}{{सराव}{१४.६}{}}{281}{probd*.1718}%
+\contentsline {probd}{{सराव}{१४.७}{}}{281}{probd*.1720}%
+\contentsline {probd}{{सराव}{१४.८}{}}{281}{probd*.1722}%
+\contentsline {probd}{{सराव}{१४.९}{}}{281}{probd*.1724}%
+\contentsline {probd}{{सराव}{१४.१०}{}}{282}{probd*.1726}%
+\contentsline {probd}{{सराव}{१४.११}{}}{282}{probd*.1728}%
+\contentsline {probd}{{सराव}{१४.१२}{}}{282}{probd*.1730}%
+\contentsline {probd}{{सराव}{१४.१३}{}}{282}{probd*.1732}%
+\contentsline {probd}{{सराव}{१४.१४}{}}{282}{probd*.1734}%
+\contentsline {thm}{{प्रमेय}{१५.१}{}}{287}{thm*.1744}%
+\contentsline {proof}{{\proofname }{103}{}}{287}{proof*.1745}%
+\contentsline {defn}{{व्याख्या}{१५.२}{}}{288}{defn*.1748}%
+\contentsline {thm}{{प्रमेय}{१५.३}{}}{289}{thm*.1750}%
+\contentsline {proof}{{\proofname }{104}{}}{289}{proof*.1753}%
+\contentsline {defn}{{व्याख्या}{१५.४}{थांबण्याचे फलन}}{291}{defn*.1764}%
+\contentsline {defn}{{व्याख्या}{१५.५}{थांबण्याची समस्या}}{291}{defn*.1766}%
+\contentsline {defn}{{व्याख्या}{१५.६}{}}{291}{defn*.1768}%
+\contentsline {lem}{{पूर्वप्रमेय}{१५.७}{}}{291}{lem*.1770}%
+\contentsline {proof}{{\proofname }{105}{}}{291}{proof*.1771}%
+\contentsline {thm}{{प्रमेय}{१५.८}{थांबण्याच्या समस्येची असमाधेयता}}{292}{thm*.1775}%
+\contentsline {proof}{{\proofname }{106}{}}{292}{proof*.1776}%
+\contentsline {defn}{{व्याख्या}{१५.९}{}}{294}{defn*.1780}%
+\contentsline {prop}{{विधान}{१५.१०}{}}{297}{prop*.1798}%
+\contentsline {proof}{{\proofname }{107}{}}{297}{proof*.1799}%
+\contentsline {defn}{{व्याख्या}{१५.११}{}}{298}{defn*.1802}%
+\contentsline {lem}{{पूर्वप्रमेय}{१५.१२}{}}{298}{lem*.1804}%
+\contentsline {proof}{{\proofname }{108}{}}{298}{proof*.1805}%
+\contentsline {lem}{{पूर्वप्रमेय}{१५.१३}{}}{299}{lem*.1809}%
+\contentsline {proof}{{\proofname }{109}{}}{299}{proof*.1810}%
+\contentsline {lem}{{पूर्वप्रमेय}{१५.१४}{}}{302}{lem*.1818}%
+\contentsline {proof}{{\proofname }{110}{}}{302}{proof*.1819}%
+\contentsline {lem}{{पूर्वप्रमेय}{१५.१५}{}}{303}{lem*.1821}%
+\contentsline {proof}{{\proofname }{111}{}}{303}{proof*.1822}%
+\contentsline {thm}{{प्रमेय}{१५.१६}{}}{303}{thm*.1825}%
+\contentsline {proof}{{\proofname }{112}{}}{303}{proof*.1826}%
+\contentsline {cor}{{अनुप्रमेय}{१५.१७}{}}{304}{cor*.1828}%
+\contentsline {proof}{{\proofname }{113}{}}{304}{proof*.1829}%
+\contentsline {thm}{{प्रमेय}{१५.१८}{}}{304}{thm*.1831}%
+\contentsline {proof}{{\proofname }{114}{}}{304}{proof*.1832}%
+\contentsline {lem}{{पूर्वप्रमेय}{१५.१९}{}}{307}{lem*.1841}%
+\contentsline {proof}{{\proofname }{115}{}}{307}{proof*.1842}%
+\contentsline {lem}{{पूर्वप्रमेय}{१५.२०}{}}{307}{lem*.1844}%
+\contentsline {proof}{{\proofname }{116}{}}{307}{proof*.1845}%
+\contentsline {thm}{{प्रमेय}{१५.२१}{ट्राख्टेनब्रोटचे प्रमेय}}{308}{thm*.1847}%
+\contentsline {proof}{{\proofname }{117}{}}{308}{proof*.1848}%
+\contentsline {cor}{{अनुप्रमेय}{१५.२२}{}}{308}{cor*.1850}%
+\contentsline {proof}{{\proofname }{118}{}}{308}{proof*.1851}%
+\contentsline {probd}{{सराव}{१५.१}{}}{309}{probd*.1855}%
+\contentsline {probd}{{सराव}{१५.२}{}}{309}{probd*.1857}%
+\contentsline {probd}{{सराव}{१५.३}{}}{309}{probd*.1859}%
+\contentsline {probd}{{सराव}{१५.४}{}}{309}{probd*.1861}%
+\contentsline {probd}{{सराव}{१५.५}{}}{310}{probd*.1863}%
+\contentsline {probd}{{सराव}{१५.६}{}}{310}{probd*.1865}%
+\contentsline {probd}{{सराव}{१५.७}{}}{310}{probd*.1867}%
+\contentsline {probd}{{सराव}{१५.८}{}}{310}{probd*.1869}%
+\contentsline {probd}{{सराव}{१५.९}{}}{310}{probd*.1871}%
+\contentsline {probd}{{सराव}{१५.१०}{}}{310}{probd*.1873}%
+\contentsline {probd}{{सराव}{१५.११}{}}{310}{probd*.1875}%
+\contentsline {probd}{{सराव}{१५.१२}{}}{310}{probd*.1877}%
+\contentsline {probd}{{सराव}{१५.१३}{}}{311}{probd*.1879}%
+\contentsline {prop}{{विधान}{A.१}{}}{315}{prop*.1885}%
+\contentsline {defn}{{व्याख्या}{A.२}{}}{315}{defn*.1887}%
+\contentsline {prop}{{विधान}{A.३}{}}{316}{prop*.1890}%
+\contentsline {prop}{{विधान}{A.४}{}}{320}{prop*.1898}%
+\contentsline {proof}{{\proofname }{119}{}}{320}{proof*.1899}%
+\contentsline {prop}{{विधान}{A.५}{}}{321}{prop*.1902}%
+\contentsline {proof}{{\proofname }{120}{}}{321}{proof*.1903}%
+\contentsline {prop}{{विधान}{A.६}{}}{322}{prop*.1907}%
+\contentsline {proof}{{\proofname }{121}{}}{322}{proof*.1908}%
+\contentsline {prop}{{विधान}{A.७}{}}{323}{prop*.1911}%
+\contentsline {proof}{{\proofname }{122}{}}{323}{proof*.1912}%
+\contentsline {prop}{{विधान}{A.८}{}}{324}{prop*.1915}%
+\contentsline {proof}{{\proofname }{123}{}}{324}{proof*.1916}%
+\contentsline {prop}{{विधान}{A.९}{}}{328}{prop*.1919}%
+\contentsline {proof}{{\proofname }{124}{}}{328}{proof*.1920}%
+\contentsline {prop}{{विधान}{A.१०}{}}{331}{prop*.1923}%
+\contentsline {proof}{{\proofname }{125}{}}{331}{proof*.1924}%
+\contentsline {prop}{{विधान}{A.११}{}}{332}{prop*.1926}%
+\contentsline {proof}{{\proofname }{126}{}}{332}{proof*.1927}%
+\contentsline {prop}{{विधान}{A.१२}{}}{333}{prop*.1929}%
+\contentsline {proof}{{\proofname }{127}{}}{333}{proof*.1930}%
+\contentsline {prop}{{विधान}{A.१३}{}}{334}{prop*.1932}%
+\contentsline {proof}{{\proofname }{128}{}}{334}{proof*.1933}%
+\contentsline {prop}{{विधान}{A.१४}{शोषणाचा नियम}}{335}{prop*.1936}%
+\contentsline {proof}{{\proofname }{129}{}}{335}{proof*.1937}%
+\contentsline {proof}{{\proofname }{130}{}}{336}{proof*.1938}%
+\contentsline {probd}{{सराव}{A.१}{}}{338}{probd*.1948}%
+\contentsline {probd}{{सराव}{A.२}{}}{338}{probd*.1950}%
+\contentsline {probd}{{सराव}{A.३}{}}{338}{probd*.1952}%
+\contentsline {proof}{{\proofname }{131}{}}{339}{proof*.1953}%
+\contentsline {thm}{{प्रमेय}{B.१}{}}{342}{thm*.1962}%
+\contentsline {proof}{{\proofname }{132}{}}{342}{proof*.1963}%
+\contentsline {prop}{{विधान}{B.२}{}}{343}{prop*.1967}%
+\contentsline {proof}{{\proofname }{133}{}}{343}{proof*.1968}%
+\contentsline {defn}{{व्याख्या}{B.३}{नीटस पदे}}{345}{defn*.1972}%
+\contentsline {prop}{{विधान}{B.४}{}}{346}{prop*.1977}%
+\contentsline {proof}{{\proofname }{134}{}}{346}{proof*.1978}%
+\contentsline {prop}{{विधान}{B.५}{}}{348}{prop*.1985}%
+\contentsline {proof}{{\proofname }{135}{}}{348}{proof*.1986}%
+\contentsline {prop}{{विधान}{B.६}{}}{349}{prop*.1990}%
+\contentsline {proof}{{\proofname }{136}{}}{349}{proof*.1991}%
+\contentsline {defn}{{व्याख्या}{B.७}{}}{350}{defn*.2001}%
+\contentsline {defn}{{व्याख्या}{B.८}{}}{350}{defn*.2005}%
+\contentsline {prop}{{विधान}{B.९}{}}{351}{prop*.2010}%
+\contentsline {proof}{{\proofname }{137}{}}{351}{proof*.2011}%
+\contentsline {defn}{{व्याख्या}{B.१०}{}}{352}{defn*.2013}%
+\contentsline {probd}{{सराव}{B.१}{}}{353}{probd*.2016}%
+\contentsline {probd}{{सराव}{B.२}{}}{353}{probd*.2022}%
+\contentsline {probd}{{सराव}{B.३}{}}{353}{probd*.2024}%
+\contentsline {probd}{{सराव}{B.४}{}}{353}{probd*.2026}%

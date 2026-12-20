@@ -1,0 +1,9 @@
+\renewcommand*{\olmrdefinitionlayout}[1]{\raggedright}
+\renewcommand*{\olmrdisplaybreak}[1]{ \\ & }
+\renewcommand*{\olmrproofreasonbreak}[1]{\\ & \qquad }
+\renewcommand*{\olmrimplicationdisplay}[4]{%
+  \begin{aligned}
+  #1\bigl(#2 &{}\lif{}\\
+   & (#3 \lor #4)\bigr)
+  \end{aligned}%
+}

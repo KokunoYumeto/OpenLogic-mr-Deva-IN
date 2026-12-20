@@ -1,0 +1,25 @@
+\usepackage[toc,style=index,nopostdot]{glossaries}
+\glsenablehyper
+\makeglossaries
+\newcommand*{\olpTerm}[2]{\glslink[format=olpReturn]{#1}{\emph{#2}}\glsunset{#1}}
+\newcommand*{\olpReturn}[1]{\hyperlink{slc.summary.#1}{\slcDisplayDigits{#1}}}
+\newcommand*{\olpFolioLinks}{%
+  \AddToHook{shipout/foreground}{\put(0,0){\hypertarget{slc.summary.\thepage}{}}}}
+\loadglsentries{include/glossary}
+\hypersetup{pdfencoding=unicode}
+
+\input{locale/mr/config/slc-metadata}
+\input{locale/mr/config/slc-cover}
+\input{locale/mr/config/slc-bibliography}
+\input{\olpath/sty/open-logic-defer.sty}
+\input{locale/mr/config/slc-navigation}
+\input{locale/mr/config/slc-source-citations}
+\definecolor{olpkitlink}{HTML}{533300}
+% The OLP class assigns allcolors in its begin-document hook. Apply the
+% declared reader colour after that hook without changing heading colours.
+\AddToHook{begindocument/end}{\hypersetup{colorlinks=true,allcolors=olpkitlink}}
+\makeatletter
+% Keep natbib's separator inside the existing citation link. Each key
+% retains its own destination, including citations with several keys.
+\renewcommand*\hyper@natlinkbreak[2]{#1}
+\makeatother

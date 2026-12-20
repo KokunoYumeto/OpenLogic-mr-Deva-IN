@@ -1,0 +1,36 @@
+locale = "mr"
+language_tag = "mr-Deva-IN"
+script = "Deva"
+babel = "marathi"
+engine = "xelatex"
+repository = "https://github.com/KokunoYumeto/OpenLogic-mr-Deva-IN"
+schema_version = 1
+products = ["slc-screen-pdf"]
+edition_commit = "bdd5b1d1c6e96ee65befc1ef926c7de5c57978b4"
+book_commit = "f44ad98896a725ecf2157cadc86bb6943f93807d"
+
+[paths]
+content = "source/locale/mr/content"
+course = "source/locale/mr/textbooks/sets-logic-computation"
+
+[pins.olp]
+repository = "https://github.com/OpenLogicProject/OpenLogic"
+commit = "a699128f273f258ed289b7219c29db3a037c4877"
+
+[pins.photos]
+repository = "https://github.com/OpenLogicProject/photos"
+commit = "81c1990df896568410b452fea68b81cbb6ce46fa"
+
+[pins.portraits]
+repository = "https://github.com/OpenLogicProject/portraits"
+commit = "1a92d54a0bf964d35b5300f45f1830749c462544"
+
+[pins.slc]
+repository = "https://github.com/rzach/sets-logic-computation"
+commit = "6178f32f61645f3b62ef621b4c5a88f8e67778ad"
+
+[public]
+title = "संच, तर्कशास्त्र, संगणन"
+description = "Richard Zach यांचे पाठ्यपुस्तक. Open Logic Project मधील १७६ विभाग, प्रकरणांचे सारांश आणि संज्ञासूची या आवृत्तीत आहेत."
+attribution = "मूळ ग्रंथाचे श्रेय Open Logic Project च्या लेखकांना व योगदानकर्त्यांना आणि संच, तर्कशास्त्र, संगणनचे श्रेय Richard Zach यांना. मराठी यंत्रानुवाद OpenAI Codex ने GPT-5.6 Sol आणि GPT-6 Sol वापरून केला. पाठ्यपुस्तकाच्या स्वतंत्र मजकुराचा यंत्रानुवाद, दुरुस्ती-पुनरावलोकन आणि अक्षरजुळणीसाठी GPT-6.1 Sol वापरले. सामायिक मराठी विभाग मूळ मजकुराशी जुळवण्याचे काम GPT-6 Astra याने केले. सर्व मॉडेलांसाठी Ultra तर्कप्रयत्न वापरला. Richard Zach wrote Sets, Logic, Computation. The book draws on the work of the Open Logic Project authors and contributors named in the front matter. The earlier translation credits above refer to the inherited text. AI-produced course editing, typesetting and adaptation of the reading tools by OpenAI Codex (GPT-6.3 Astra)."
+license = "मूळ मजकूर व मराठी रूपांतर CC BY 4.0 अंतर्गत आहेत. व्यक्तिचित्रे, छायाचित्रे आणि अक्षररूपांसाठी सोबतच्या स्वतंत्र परवाना व श्रेयनोंदी लागू आहेत."

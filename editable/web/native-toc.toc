@@ -1,0 +1,248 @@
+\babel@toc {marathi}{}\relax 
+\babel@toc {marathi}{}\relax 
+\contentsline {chapter}{प्रस्तावना}{xiii}{chapter*.3}%
+\contentsline {paragraph}{अध्यापकांसाठी सूचना}{xvii}{section*.5}%
+\contentsline {part}{\partnumberline {I}संच, संबंध, फलने}{1}{part*.7}%
+\contentsline {chapter}{\chapternumberline {१}संच}{2}{chapter*.8}%
+\contentsline {section}{\numberline {१.१}विस्तारात्मकता}{2}{section*.9}%
+\contentsline {section}{\numberline {१.२}उपसंच आणि घातसंच}{4}{section*.18}%
+\contentsline {section}{\numberline {१.३}काही महत्त्वाचे संच}{5}{section*.33}%
+\contentsline {section}{\numberline {१.४}संयोग आणि छेद}{6}{section*.40}%
+\contentsline {section}{\numberline {१.५}जोड्या, क्रमित घटकसमूह आणि कार्तीय गुणाकार}{10}{section*.63}%
+\contentsline {section}{\numberline {१.६}रसेलची विरोधापत्ती}{12}{section*.77}%
+\contentsline {section}{सारांश}{14}{section*.81}%
+\contentsline {section}{\bbl@ensure@marathi {सरावप्रश्न}}{14}{section*.82}%
+\contentsline {chapter}{\chapternumberline {२}संबंध}{16}{chapter*.103}%
+\contentsline {section}{\numberline {२.१}संच म्हणून संबंध}{16}{section*.104}%
+\contentsline {section}{\numberline {२.२}संबंधांचे विशेष गुणधर्म}{18}{section*.109}%
+\contentsline {section}{\numberline {२.३}तुल्यता संबंध}{19}{section*.124}%
+\contentsline {section}{\numberline {२.४}क्रम}{21}{section*.134}%
+\contentsline {section}{\numberline {२.५}आलेख}{24}{section*.166}%
+\contentsline {section}{\numberline {२.६}वृक्ष}{25}{section*.171}%
+\contentsline {section}{\numberline {२.७}संबंधांवरील क्रिया}{27}{section*.189}%
+\contentsline {section}{सारांश}{28}{section*.198}%
+\contentsline {section}{\bbl@ensure@marathi {सरावप्रश्न}}{29}{section*.199}%
+\contentsline {chapter}{\chapternumberline {३}फलने}{30}{chapter*.212}%
+\contentsline {section}{\numberline {३.१}मूलभूत संकल्पना}{30}{section*.213}%
+\contentsline {section}{\numberline {३.२}फलनांचे प्रकार}{32}{section*.230}%
+\contentsline {section}{\numberline {३.३}संबंध म्हणून फलने}{35}{section*.245}%
+\contentsline {section}{\numberline {३.४}फलनांचे व्युत्क्रम}{37}{section*.255}%
+\contentsline {section}{\numberline {३.५}फलनांचे संयोजन}{39}{section*.274}%
+\contentsline {section}{\numberline {३.६}आंशिक फलने}{40}{section*.281}%
+\contentsline {section}{सारांश}{42}{section*.293}%
+\contentsline {section}{\bbl@ensure@marathi {सरावप्रश्न}}{42}{section*.294}%
+\contentsline {chapter}{\chapternumberline {४}संचांचे आकारमान}{44}{chapter*.311}%
+\contentsline {section}{\numberline {४.१}परिचय}{44}{section*.312}%
+\contentsline {section}{\numberline {४.२}प्रगणने आणि गणनीय संच}{44}{section*.313}%
+\contentsline {section}{\numberline {४.३}कँटर यांची नागमोडी पद्धत}{49}{section*.347}%
+\contentsline {section}{\numberline {४.४}जोडीकरण फलने आणि संकेतांक}{51}{section*.353}%
+\contentsline {section}{\numberline {४.५}एक पर्यायी जोडीकरण फलन}{52}{section*.356}%
+\contentsline {section}{\numberline {४.६}अगणनीय संच}{54}{section*.361}%
+\contentsline {section}{\numberline {४.७}न्यूनीकरण}{58}{section*.368}%
+\contentsline {section}{\numberline {४.८}तुल्यबलता}{59}{section*.370}%
+\contentsline {section}{\numberline {४.९}वेगवेगळ्या आकारमानांचे संच आणि कँटर यांचे प्रमेय}{61}{section*.379}%
+\contentsline {section}{\numberline {४.१०}आकारमानाची कल्पना आणि श्रेडर--बर्नस्टाइन प्रमेय}{62}{section*.387}%
+\contentsline {section}{सारांश}{63}{section*.391}%
+\contentsline {section}{\bbl@ensure@marathi {सरावप्रश्न}}{64}{section*.392}%
+\contentsline {part}{\partnumberline {II}प्रथम-क्रम तर्कशास्त्र}{69}{part*.449}%
+\contentsline {chapter}{\chapternumberline {५}प्रथम-क्रम तर्कशास्त्राचा परिचय}{70}{chapter*.450}%
+\contentsline {section}{\numberline {५.१}प्रथम-क्रम तर्कशास्त्र}{70}{section*.451}%
+\contentsline {section}{\numberline {५.२}विन्यासमीमांसा}{72}{section*.453}%
+\contentsline {section}{\numberline {५.३}सूत्रे}{73}{section*.454}%
+\contentsline {section}{\numberline {५.४}पूर्ति}{74}{section*.462}%
+\contentsline {section}{\numberline {५.५}वाक्ये}{76}{section*.471}%
+\contentsline {section}{\numberline {५.६}चिन्हार्थविषयक संकल्पना}{77}{section*.476}%
+\contentsline {section}{\numberline {५.७}आदेशन}{78}{section*.477}%
+\contentsline {section}{\numberline {५.८}प्रतिमाने आणि उपपत्ती}{79}{section*.478}%
+\contentsline {section}{\numberline {५.९}निर्दोषता आणि संपूर्णता}{80}{section*.479}%
+\contentsline {chapter}{\chapternumberline {६}प्रथम-क्रम तर्कशास्त्राची विन्यासमीमांसा}{82}{chapter*.480}%
+\contentsline {section}{\numberline {६.१}परिचय}{82}{section*.481}%
+\contentsline {section}{\numberline {६.२}प्रथम-क्रम भाषा}{83}{section*.482}%
+\contentsline {section}{\numberline {६.३}पदे आणि सूत्रे}{85}{section*.499}%
+\contentsline {section}{\numberline {६.४}एकमेव वाचनीयता}{88}{section*.537}%
+\contentsline {section}{\numberline {६.५}सूत्राचा मुख्य संकारक}{91}{section*.571}%
+\contentsline {section}{\numberline {६.६}उपसूत्रे}{92}{section*.583}%
+\contentsline {section}{\numberline {६.७}रचनाक्रमिका}{94}{section*.604}%
+\contentsline {section}{\numberline {६.८}मुक्त चरे आणि वाक्ये}{99}{section*.655}%
+\contentsline {section}{\numberline {६.९}आदेशन}{100}{section*.671}%
+\contentsline {section}{सारांश}{102}{section*.695}%
+\contentsline {section}{\bbl@ensure@marathi {सरावप्रश्न}}{103}{section*.696}%
+\contentsline {chapter}{\chapternumberline {७}प्रथम-क्रम तर्कशास्त्राची चिन्हार्थमीमांसा}{104}{chapter*.717}%
+\contentsline {section}{\numberline {७.१}परिचय}{104}{section*.718}%
+\contentsline {section}{\numberline {७.२}प्रथम-क्रम भाषांसाठीच्या रचना}{105}{section*.719}%
+\contentsline {section}{\numberline {७.३}प्रथम-क्रम भाषांसाठी आच्छादित रचना}{107}{section*.738}%
+\contentsline {section}{\numberline {७.४}रचनेमधील सूत्राची पूर्ति}{108}{section*.747}%
+\contentsline {section}{\numberline {७.५}चर-मूल्यांकने}{114}{section*.777}%
+\contentsline {section}{\numberline {७.६}विस्तारात्मकता}{118}{section*.808}%
+\contentsline {section}{\numberline {७.७}चिन्हार्थविषयक संकल्पना}{120}{section*.825}%
+\contentsline {section}{सारांश}{123}{section*.851}%
+\contentsline {section}{\bbl@ensure@marathi {सरावप्रश्न}}{123}{section*.852}%
+\contentsline {chapter}{\chapternumberline {८}उपपत्ती आणि त्यांची प्रतिमाने}{126}{chapter*.891}%
+\contentsline {section}{\numberline {८.१}परिचय}{126}{section*.892}%
+\contentsline {section}{\numberline {८.२}रचनांचे गुणधर्म व्यक्त करणे}{128}{section*.901}%
+\contentsline {section}{\numberline {८.३}प्रथम-क्रम उपपत्तींची उदाहरणे}{129}{section*.906}%
+\contentsline {section}{\numberline {८.४} रचनेतील संबंध व्यक्त करणे}{132}{section*.917}%
+\contentsline {section}{\numberline {८.५}संचांची उपपत्ती}{133}{section*.922}%
+\contentsline {section}{\numberline {८.६}रचनांचे आकारमान व्यक्त करणे}{137}{section*.923}%
+\contentsline {section}{सारांश}{138}{section*.930}%
+\contentsline {section}{\bbl@ensure@marathi {सरावप्रश्न}}{139}{section*.931}%
+\contentsline {chapter}{\chapternumberline {९}निष्पत्ती पद्धती}{141}{chapter*.951}%
+\contentsline {section}{\numberline {९.१}परिचय}{141}{section*.952}%
+\contentsline {section}{\numberline {९.२}क्रमवर्ती कलन}{143}{section*.955}%
+\contentsline {section}{\numberline {९.३}नैसर्गिक निगमन}{144}{section*.956}%
+\contentsline {section}{\numberline {९.४}टॅब्लो}{146}{section*.957}%
+\contentsline {section}{\numberline {९.५}स्वयंसिद्धकीय निष्पत्त्या}{147}{section*.958}%
+\contentsline {chapter}{\chapternumberline {१०}क्रमवर्ती कलन}{150}{chapter*.962}%
+\contentsline {section}{\numberline {१०.१}नियम आणि निष्पत्त्या}{150}{section*.963}%
+\contentsline {section}{\numberline {१०.२}विधानीय नियम}{151}{section*.970}%
+\contentsline {subsection}{$\lnot $ साठीचे नियम}{151}{section*.971}%
+\contentsline {subsection}{$\land $ साठीचे नियम}{151}{section*.972}%
+\contentsline {subsection}{$\lor $ साठीचे नियम}{152}{section*.973}%
+\contentsline {subsection}{$\mathbin {\rightarrow }$ साठीचे नियम}{152}{section*.974}%
+\contentsline {section}{\numberline {१०.३}संख्यापकांचे नियम}{152}{section*.975}%
+\contentsline {subsection}{$\lforall $ साठीचे नियम}{152}{section*.976}%
+\contentsline {subsection}{$\lexists $ साठीचे नियम}{152}{section*.978}%
+\contentsline {section}{\numberline {१०.४}संरचनात्मक नियम}{153}{section*.979}%
+\contentsline {subsection}{दुर्बलीकरण}{154}{section*.980}%
+\contentsline {subsection}{आकुंचन}{154}{section*.981}%
+\contentsline {subsection}{अदलाबदल}{154}{section*.982}%
+\contentsline {section}{\numberline {१०.५}निष्पत्त्या}{154}{section*.983}%
+\contentsline {section}{\numberline {१०.६}निष्पत्त्या: उदाहरणे}{156}{section*.991}%
+\contentsline {section}{\numberline {१०.७}संख्यापकांसह निष्पत्त्या}{161}{section*.1000}%
+\contentsline {section}{\numberline {१०.८}सिद्धता-उपपत्तीय संकल्पना}{162}{section*.1003}%
+\contentsline {section}{\numberline {१०.९}सिद्धतायोग्यता आणि सुसंगतता}{165}{section*.1029}%
+\contentsline {section}{\numberline {१०.१०}सिद्धतायोग्यता आणि विधानीय संयोजक}{166}{section*.1042}%
+\contentsline {section}{\numberline {१०.११}सिद्धतायोग्यता आणि संख्यापक}{168}{section*.1064}%
+\contentsline {section}{\numberline {१०.१२}निर्दोषता}{169}{section*.1075}%
+\contentsline {section}{\numberline {१०.१३}एकरूपता असलेल्या निष्पत्त्या}{176}{section*.1106}%
+\contentsline {section}{\numberline {१०.१४}एकरूपता सह निर्दोषता}{177}{section*.1111}%
+\contentsline {section}{सारांश}{177}{section*.1115}%
+\contentsline {section}{\bbl@ensure@marathi {सरावप्रश्न}}{178}{section*.1116}%
+\contentsline {chapter}{\chapternumberline {११}नैसर्गिक निगमन}{181}{chapter*.1170}%
+\contentsline {section}{\numberline {११.१}नियम आणि निष्पत्त्या}{181}{section*.1171}%
+\contentsline {section}{\numberline {११.२}विधानीय नियम}{182}{section*.1174}%
+\contentsline {subsection}{$\land $ साठीचे नियम}{182}{section*.1175}%
+\contentsline {subsection}{$\lor $ साठीचे नियम}{182}{section*.1176}%
+\contentsline {subsection}{$\mathbin {\rightarrow }$ साठीचे नियम}{182}{section*.1177}%
+\contentsline {subsection}{$\lnot $ साठीचे नियम}{182}{section*.1178}%
+\contentsline {subsection}{$\bot $ साठीचे नियम}{183}{section*.1179}%
+\contentsline {section}{\numberline {११.३}संख्यापकांचे नियम}{183}{section*.1180}%
+\contentsline {subsection}{$\lforall $ साठीचे नियम}{183}{section*.1181}%
+\contentsline {subsection}{$\lexists $ साठीचे नियम}{183}{section*.1183}%
+\contentsline {section}{\numberline {११.४}निष्पत्त्या}{185}{section*.1184}%
+\contentsline {section}{\numberline {११.५}निष्पत्त्या: उदाहरणे}{186}{section*.1192}%
+\contentsline {section}{\numberline {११.६}संख्यापकांसह निष्पत्त्या}{190}{section*.1199}%
+\contentsline {section}{\numberline {११.७}सिद्धता-उपपत्तीय संकल्पना}{195}{section*.1206}%
+\contentsline {section}{\numberline {११.८}सिद्धतायोग्यता आणि सुसंगतता}{197}{section*.1235}%
+\contentsline {section}{\numberline {११.९}सिद्धतायोग्यता आणि विधानीय संयोजक}{199}{section*.1248}%
+\contentsline {section}{\numberline {११.१०}सिद्धतायोग्यता आणि संख्यापक}{201}{section*.1270}%
+\contentsline {section}{\numberline {११.११}निर्दोषता}{201}{section*.1281}%
+\contentsline {section}{\numberline {११.१२}एकरूपता असलेल्या निष्पत्त्या}{207}{section*.1307}%
+\contentsline {section}{\numberline {११.१३}एकरूपता सह निर्दोषता}{208}{section*.1312}%
+\contentsline {section}{सारांश}{209}{section*.1316}%
+\contentsline {section}{\bbl@ensure@marathi {सरावप्रश्न}}{210}{section*.1317}%
+\contentsline {chapter}{\chapternumberline {१२}संपूर्णता प्रमेय}{213}{chapter*.1373}%
+\contentsline {section}{\numberline {१२.१}परिचय}{213}{section*.1374}%
+\contentsline {section}{\numberline {१२.२}सिद्धतेचा आराखडा}{214}{section*.1375}%
+\contentsline {section}{\numberline {१२.३}वाक्यांचे संपूर्ण सुसंगत संच}{217}{section*.1376}%
+\contentsline {section}{\numberline {१२.४}हेंकिन विस्तार}{218}{section*.1390}%
+\contentsline {section}{\numberline {१२.५}लिंडेनबाउमचे पूर्वप्रमेय}{221}{section*.1407}%
+\contentsline {section}{\numberline {१२.६}प्रतिमानाची रचना}{222}{section*.1411}%
+\contentsline {section}{\numberline {१२.७}एकरूपता}{225}{section*.1439}%
+\contentsline {section}{\numberline {१२.८}संपूर्णता प्रमेय}{229}{section*.1474}%
+\contentsline {section}{\numberline {१२.९}संहतता प्रमेय}{229}{section*.1481}%
+\contentsline {section}{\numberline {१२.१०}संहतता प्रमेयाची प्रत्यक्ष सिद्धता}{232}{section*.1495}%
+\contentsline {section}{\numberline {१२.११}लोव्हेनहाइम--स्कोलेम प्रमेय}{234}{section*.1512}%
+\contentsline {section}{सारांश}{235}{section*.1521}%
+\contentsline {section}{\bbl@ensure@marathi {सरावप्रश्न}}{235}{section*.1522}%
+\contentsline {chapter}{\chapternumberline {१३}प्रथम-क्रम तर्कशास्त्रापलीकडे}{237}{chapter*.1551}%
+\contentsline {section}{\numberline {१३.१}आढावा}{237}{section*.1552}%
+\contentsline {section}{\numberline {१३.२}बहुवर्गीय तर्कशास्त्र}{238}{section*.1553}%
+\contentsline {section}{\numberline {१३.३}द्वितीय-क्रम तर्कशास्त्र}{239}{section*.1554}%
+\contentsline {section}{\numberline {१३.४}उच्च-क्रम तर्कशास्त्र}{244}{section*.1566}%
+\contentsline {section}{\numberline {१३.५}अंतःप्रज्ञावादी तर्कशास्त्र}{247}{section*.1578}%
+\contentsline {section}{\numberline {१३.६}मोडल तर्कशास्त्रे}{251}{section*.1598}%
+\contentsline {section}{\numberline {१३.७}इतर तर्कशास्त्रे}{253}{section*.1602}%
+\contentsline {part}{\partnumberline {III}ट्यूरिंग यंत्रे}{257}{part*.1603}%
+\contentsline {chapter}{\chapternumberline {१४}ट्यूरिंग यंत्रांवरील संगणने}{258}{chapter*.1604}%
+\contentsline {section}{\numberline {१४.१}परिचय}{258}{section*.1605}%
+\contentsline {section}{\numberline {१४.२}ट्यूरिंग यंत्रांचे निरूपण}{260}{section*.1611}%
+\contentsline {section}{\numberline {१४.३}ट्यूरिंग यंत्रे}{264}{section*.1622}%
+\contentsline {section}{\numberline {१४.४}स्थितिवर्णने आणि संगणने}{266}{section*.1631}%
+\contentsline {section}{\numberline {१४.५}संख्यांचे एकचिन्ही निरूपण}{268}{section*.1652}%
+\contentsline {section}{\numberline {१४.६}थांबण्याच्या अवस्था}{271}{section*.1671}%
+\contentsline {section}{\numberline {१४.७}शिस्तबद्ध यंत्रे}{273}{section*.1674}%
+\contentsline {section}{\numberline {१४.८}ट्यूरिंग यंत्रांचे संयोजन}{274}{section*.1687}%
+\contentsline {section}{\numberline {१४.९}ट्यूरिंग यंत्रांचे विविध प्रकार}{276}{section*.1700}%
+\contentsline {section}{\numberline {१४.१०}चर्च--ट्यूरिंग प्रबंध}{279}{section*.1702}%
+\contentsline {section}{सारांश}{280}{section*.1705}%
+\contentsline {section}{\bbl@ensure@marathi {सरावप्रश्न}}{280}{section*.1706}%
+\contentsline {chapter}{\chapternumberline {१५}अनिर्णेयता}{283}{chapter*.1735}%
+\contentsline {section}{\numberline {१५.१}प्रस्तावना}{283}{section*.1736}%
+\contentsline {section}{\numberline {१५.२}ट्यूरिंग यंत्रांचे प्रगणन}{285}{section*.1737}%
+\contentsline {section}{\numberline {१५.३}सार्वत्रिक ट्यूरिंग यंत्रे}{288}{section*.1746}%
+\contentsline {section}{\numberline {१५.४}थांबण्याची समस्या}{290}{section*.1762}%
+\contentsline {section}{\numberline {१५.५}निर्णय समस्या}{292}{section*.1777}%
+\contentsline {section}{\numberline {१५.६}ट्यूरिंग यंत्रांचे निरूपण}{293}{section*.1778}%
+\contentsline {section}{\numberline {१५.७}निरूपणाची पडताळणी}{297}{section*.1800}%
+\contentsline {section}{\numberline {१५.८}निर्णय समस्या सोडवता येत नाही}{303}{section*.1823}%
+\contentsline {section}{\numberline {१५.९}ट्राख्टेनब्रोटचे प्रमेय}{305}{section*.1833}%
+\contentsline {section}{सारांश}{308}{section*.1852}%
+\contentsline {section}{\bbl@ensure@marathi {सरावप्रश्न}}{309}{section*.1853}%
+\contentsline {appendix}{\chapternumberline {A}सिद्धता}{313}{chapter*.1880}%
+\contentsline {section}{\numberline {A.१}प्रस्तावना}{313}{section*.1881}%
+\contentsline {section}{\numberline {A.२}सिद्धतेची सुरुवात}{314}{section*.1882}%
+\contentsline {section}{\numberline {A.३}व्याख्यांचा वापर}{315}{section*.1883}%
+\contentsline {section}{\numberline {A.४}अनुमानाचे नमुने}{317}{section*.1891}%
+\contentsline {subsection}{संधियोगाचा वापर}{318}{section*.1892}%
+\contentsline {subsection}{संधियोग सिद्ध करणे}{318}{section*.1893}%
+\contentsline {subsection}{विकल्पयोग सिद्ध करणे}{318}{section*.1894}%
+\contentsline {subsection}{सशर्त सिद्धता}{319}{section*.1895}%
+\contentsline {subsection}{वैश्विक विधाने}{319}{section*.1896}%
+\contentsline {subsection}{प्रकरणांनुसार सिद्धता}{320}{section*.1900}%
+\contentsline {subsection}{अस्तित्ववाची विधान सिद्ध करणे}{321}{section*.1905}%
+\contentsline {subsection}{अस्तित्ववाची विधानांचा वापर}{322}{section*.1909}%
+\contentsline {section}{\numberline {A.५}एक उदाहरण}{324}{section*.1913}%
+\contentsline {section}{\numberline {A.६}आणखी एक उदाहरण}{328}{section*.1917}%
+\contentsline {section}{\numberline {A.७}व्याघाताने सिद्धता}{330}{section*.1921}%
+\contentsline {section}{\numberline {A.८}सिद्धता वाचणे}{334}{section*.1934}%
+\contentsline {section}{\numberline {A.९}मला जमत नाही!{}}{336}{section*.1939}%
+\contentsline {section}{\numberline {A.१०}इतर साधने}{338}{section*.1944}%
+\contentsline {subsection}{प्रेरणादायी चित्रफिती}{338}{section*.1945}%
+\contentsline {section}{\bbl@ensure@marathi {सरावप्रश्न}}{338}{section*.1946}%
+\contentsline {appendix}{\chapternumberline {B}विगमन}{340}{chapter*.1954}%
+\contentsline {section}{\numberline {B.१}प्रस्तावना}{340}{section*.1955}%
+\contentsline {section}{\numberline {B.२}$\mathbb {N}$ वरील विगमन}{341}{section*.1958}%
+\contentsline {section}{\numberline {B.३}प्रबळ विगमन}{344}{section*.1969}%
+\contentsline {section}{\numberline {B.४}विगमनाधारित व्याख्या}{345}{section*.1970}%
+\contentsline {section}{\numberline {B.५}संरचनात्मक विगमन}{347}{section*.1981}%
+\contentsline {section}{\numberline {B.६}संबंध आणि फलने}{349}{section*.1999}%
+\contentsline {section}{\bbl@ensure@marathi {सरावप्रश्न}}{353}{section*.2014}%
+\contentsline {appendix}{\chapternumberline {C}चरित्रे}{354}{chapter*.2027}%
+\contentsline {section}{\numberline {C.१}गेऑर्ग कँटर}{354}{section*.2028}%
+\contentsline {paragraph}{\bbl@ensure@marathi {अधिक वाचन}}{355}{section*.2031}%
+\contentsline {section}{\numberline {C.२}ॲलोन्झो चर्च}{356}{section*.2032}%
+\contentsline {paragraph}{\bbl@ensure@marathi {अधिक वाचन}}{357}{section*.2035}%
+\contentsline {section}{\numberline {C.३}गरहार्ड गेंटझेन}{357}{section*.2036}%
+\contentsline {paragraph}{\bbl@ensure@marathi {अधिक वाचन}}{358}{section*.2039}%
+\contentsline {section}{\numberline {C.४}कुर्ट गोडेल}{359}{section*.2040}%
+\contentsline {paragraph}{\bbl@ensure@marathi {अधिक वाचन}}{360}{section*.2043}%
+\contentsline {section}{\numberline {C.५}एमी नोएथर}{361}{section*.2044}%
+\contentsline {paragraph}{\bbl@ensure@marathi {अधिक वाचन}}{362}{section*.2047}%
+\contentsline {section}{\numberline {C.६}बर्ट्रंड रसेल}{363}{section*.2048}%
+\contentsline {paragraph}{\bbl@ensure@marathi {अधिक वाचन}}{364}{section*.2051}%
+\contentsline {section}{\numberline {C.७}ॲल्फ्रेड टार्स्की}{365}{section*.2052}%
+\contentsline {paragraph}{\bbl@ensure@marathi {अधिक वाचन}}{366}{section*.2055}%
+\contentsline {section}{\numberline {C.८}ॲलन ट्यूरिंग}{366}{section*.2056}%
+\contentsline {paragraph}{\bbl@ensure@marathi {अधिक वाचन}}{368}{section*.2059}%
+\contentsline {section}{\numberline {C.९}एर्न्स्ट झर्मेलो}{369}{section*.2060}%
+\contentsline {paragraph}{\bbl@ensure@marathi {अधिक वाचन}}{370}{section*.2063}%
+\contentsline {appendix}{\chapternumberline {D}ग्रीक वर्णमाला}{371}{chapter*.2064}%
+\contentsline {chapter}{शब्दसूची}{372}{section*.2065}%
+\contentsline {chapter}{\bbl@ensure@marathi {छायाचित्रांचे श्रेय}}{379}{chapter*.2068}%
+\contentsline {chapter}{\bbl@ensure@marathi {संदर्भसूची}}{381}{chapter*.2070}%
+\babel@toc {english}{}\relax 
+\babel@toc {marathi}{}\relax 
+\babel@toc {english}{}\relax 
+\babel@toc {marathi}{}\relax 
+\contentsline {chapter}{ओपन लॉजिक प्रकल्पाविषयी}{388}{chapter*.2072}%

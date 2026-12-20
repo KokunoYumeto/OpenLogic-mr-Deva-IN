@@ -1,0 +1,5 @@
+fonttools==4.63.0
+jsonschema==4.26.0
+lxml==6.1.1
+PyMuPDF==1.27.2.3
+pypdf==6.12.2

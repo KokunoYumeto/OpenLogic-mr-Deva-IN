@@ -1,0 +1,201 @@
+{
+  "components": [
+    {
+      "id": "olp",
+      "reader_checks": [
+        {
+          "all_of": [
+            "Open Logic Project",
+            "Richard Zach",
+            "Aldo Antonelli",
+            "Andrew Arana",
+            "Jeremy Avigad",
+            "Tim Button",
+            "Walter Dean",
+            "Benedict Eastaugh",
+            "Gillian Russell",
+            "Nicole Wyatt",
+            "Audrey Yap",
+            "Samara Burns",
+            "Dana Hägg",
+            "Zesen Qian"
+          ],
+          "id": "olp-contributors"
+        }
+      ]
+    },
+    {
+      "id": "slc",
+      "reader_checks": [
+        {
+          "all_of": [
+            "Richard Zach",
+            "6178f32",
+            "f31f879a",
+            "क्रिएटिव्ह कॉमन्स श्रेय ४.०"
+          ],
+          "id": "slc-licence-and-source"
+        }
+      ]
+    },
+    {
+      "id": "ai-translation",
+      "reader_checks": [
+        {
+          "all_of": [
+            "मराठी यंत्रानुवाद",
+            "OpenAI Codex (GPT-6.1 Sol, Ultra)"
+          ],
+          "id": "slc-ai-credit"
+        },
+        {
+          "all_of": [
+            "complete-v1.2",
+            "GPT-5.6 Sol",
+            "GPT-6 Sol",
+            "GPT-6.1 Sol",
+            "GPT-6 Astra",
+            "Ultra"
+          ],
+          "id": "inherited-marathi-edition"
+        }
+      ]
+    },
+    {
+      "id": "leadbeater-portraits",
+      "reader_checks": [
+        {
+          "all_of": [
+            "Matthew Leadbeater",
+            "Open Logic Portraits",
+            "CC BY-NC 4.0"
+          ],
+          "id": "portrait-credit"
+        }
+      ]
+    },
+    {
+      "id": "individual-photographs",
+      "reader_checks": [
+        {
+          "all_of": [
+            "छायाचित्रांचे श्रेय",
+            "गेऑर्ग कँटर",
+            "Otto Zeth",
+            "Nr. 3 Bild 102"
+          ],
+          "id": "cantor-credit"
+        },
+        {
+          "all_of": [
+            "ॲलोन्झो चर्च",
+            "Alonzo Church Papers",
+            "© Princeton University"
+          ],
+          "id": "church-credit"
+        },
+        {
+          "all_of": [
+            "गरहार्ड गेंटझेन",
+            "Ekhart Mentzler-Trott"
+          ],
+          "id": "gentzen-credit"
+        },
+        {
+          "all_of": [
+            "कुर्ट गोडेल",
+            "Shelby White and Leon Levy Archives Center",
+            "Kurt Gödel Papers"
+          ],
+          "id": "goedel-credit"
+        },
+        {
+          "all_of": [
+            "Box 14b, #110000",
+            "Archives Center",
+            "परवानगी आवश्यक आहे"
+          ],
+          "id": "goedel-terms"
+        },
+        {
+          "all_of": [
+            "एमी नोएथर",
+            "Joel Fuller",
+            "Cod. Ms. D. Hilbert 754, Bl. 14"
+          ],
+          "id": "noether-credit"
+        },
+        {
+          "all_of": [
+            "बर्ट्रंड रसेल",
+            "McMaster University Library",
+            "Russell Archives, Box 2, f. 4"
+          ],
+          "id": "russell-credit"
+        },
+        {
+          "all_of": [
+            "ॲल्फ्रेड टार्स्की",
+            "Bancroft Library",
+            "Banc MSS 84/49"
+          ],
+          "id": "tarski-credit"
+        },
+        {
+          "all_of": [
+            "ॲलन ट्यूरिंग",
+            "Elliott & Fry",
+            "NPG x82217",
+            "BY-NC-ND 3.0"
+          ],
+          "id": "turing-credit"
+        },
+        {
+          "all_of": [
+            "एर्न्स्ट झर्मेलो",
+            "Göttingen",
+            "Cod. Ms. D. Hilbert 754, Bl. 6 Nr. 25"
+          ],
+          "id": "zermelo-credit"
+        }
+      ]
+    },
+    {
+      "id": "devanagari-fonts",
+      "reader_checks": [
+        {
+          "all_of": [
+            "XeLaTeX",
+            "OL Marathi Serif",
+            "Noto Serif Devanagari"
+          ],
+          "id": "marathi-font-colophon"
+        }
+      ]
+    },
+    {
+      "id": "installed-fonts",
+      "reader_checks": []
+    },
+    {
+      "id": "nowidow",
+      "reader_checks": []
+    },
+    {
+      "id": "course-edition",
+      "reader_checks": [
+        {
+          "id": "current-text",
+          "all_of": [
+            "a699128f",
+            "GPT-6.3 Astra",
+            "Richard Zach",
+            "Matthew Leadbeater",
+            "CC BY 4.0",
+            "TeX Gyre Pagella"
+          ]
+        }
+      ]
+    }
+  ]
+}

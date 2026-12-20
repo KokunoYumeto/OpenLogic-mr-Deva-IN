@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "Cite Richard Zach and the Open Logic Project contributors. Identify this Marathi edition when quoting the translation."
+title: "संच, तर्कशास्त्र, संगणन"
+authors:
+  - family-names: "Zach"
+    given-names: "Richard"
+  - name: "Open Logic Project"
+url: "https://github.com/KokunoYumeto/OpenLogic-mr-Deva-IN/tree/textbooks/slc-a699128f"
+preferred-citation:
+  type: book
+  title: "संच, तर्कशास्त्र, संगणन"
+  authors:
+    - family-names: "Zach"
+      given-names: "Richard"
+    - name: "Open Logic Project"
+  year: 2026
+  url: "https://github.com/KokunoYumeto/OpenLogic-mr-Deva-IN/tree/textbooks/slc-a699128f"
+  languages:
+    - mr
+abstract: >-
+  Marathi edition of Sets, Logic, Computation by Richard Zach, based on the
+  work of the authors and contributors of The Open Logic Text. AI-translated
+  and typeset by OpenAI Codex. See the front matter and source guide for
+  credit and terms on text, portraits, photographs and fonts.

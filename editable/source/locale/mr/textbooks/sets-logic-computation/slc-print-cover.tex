@@ -1,0 +1,44 @@
+\newcommand*{\OLPloadCoverSansFont}{%
+  \usepackage[no-math]{fontspec}
+  \setsansfont[Path=../../fonts/,Script=Devanagari,BoldFont=OLMarathiSerif-Bold.ttf]{OLMarathiSerif-Regular.ttf}
+  \setmainfont[Path=../../fonts/,Script=Devanagari,BoldFont=OLMarathiSerif-Bold.ttf]{OLMarathiSerif-Regular.ttf}}
+\documentclass[cover]{../../../../sty/open-logic-book}
+\newcommand*{\olpath}{../../../..}
+\newcommand*{\ollangid}{mr}
+\newcommand*{\ollanguage}{marathi}
+\def\oljobname{slc}
+\definecolor{OLPcolor}{RGB}{151,86,7}
+\definecolor{OLPdkcolor}{RGB}{104,65,6}
+\definecolor{OLPltcolor}{RGB}{248,203,137}
+\newcommand*{\licensename}{CC BY 4.0}
+\setOLPbooktitle[संच,\protect\\ तर्कशास्त्र,\protect\\ संगणन]{संच, तर्कशास्त्र, संगणन}
+\setOLPbooksubtitle[अधितर्कशास्त्राची\protect\\ मुक्त ओळख]{अधितर्कशास्त्राची मुक्त ओळख}
+\setOLPauthor{Richard Zach}
+\setOLPbookversion{मराठी आवृत्ती}{मराठी}
+\IfFileExists{slc-print-mr.pdf}{%
+  \edef\slcPages{\number\XeTeXpdfpagecount "slc-print-mr.pdf" }%
+  \expandafter\setOLPpagenumber\expandafter{\slcPages}%
+  \typeout{Interior pages = \OLPpagenumber}%
+}{\PackageError{OpenLogic}{Build the print interior before the cover}{}}
+\usepackage{etoolbox}
+\patchcmd{\OLPprintcover}{[b][\coverartpos][s]}{[b][\coverheight][s]}{}{\PackageError{OpenLogic}{Unknown cover layout}{}}
+\patchcmd{\OLPprintcover}{\end{raggedleft}}{\end{raggedleft}\vfil}{}{\PackageError{OpenLogic}{Unknown title block}{}}
+\patchcmd{\OLPprintcover}{\vbox to\coverartheight}{\nointerlineskip\vbox to\coverartheight}{}{\PackageError{OpenLogic}{Unknown portrait block}{}}
+\patchcmd{\OLPprintcover}{\vspace*{1.7cm}}{\vspace*{1.25cm}}{}{\PackageError{OpenLogic}{Unknown top margin}{}}
+\patchcmd{\OLPprintcover}{\vspace*{1cm}}{\vspace*{.45cm}}{}{\PackageError{OpenLogic}{Unknown subtitle margin}{}}
+\newcommand*{\ollicensetext}[3]{\small #1. लेखक #2. Open Logic Project च्या मजकुराचा यंत्रानुवाद. मजकुराचा परवाना #3. रेखाचित्रे Matthew Leadbeater, CC BY-NC 4.0.}
+\renewcommand*{\OLPtitlecoverfont}{\fontsize{34pt}{41pt}\sffamily\bfseries}
+\renewcommand*{\OLPsubtitlecoverfont}{\fontsize{17pt}{23pt}\sffamily}
+\begin{document}
+\OLPprintcover{\hfill\includegraphics[width=.25\textwidth]{\olpath/assets/portraits/cantor-circle.pdf}\hfill{}
+
+\hfill{}
+\includegraphics[width=.25\textwidth]{\olpath/assets/portraits/goedel-circle.pdf}
+\hfil\includegraphics[width=.25\textwidth]{\olpath/assets/portraits/turing-circle.pdf}\hfil{}
+\includegraphics[width=.25\textwidth]{\olpath/assets/portraits/skolem-circle.pdf}
+\hfill{}
+
+\hfill{}
+\includegraphics[width=.25\textwidth]{\olpath/assets/portraits/noether-circle.pdf}\hfill{}
+}
+\end{document}

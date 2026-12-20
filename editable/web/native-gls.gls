@@ -1,0 +1,200 @@
+\glossarysection[\glossarytoctitle]{\glossarytitle}\glossarypreamble
+\begin{theglossary}\glossaryheader
+\glsgroupheading{M}\relax \glsresetentrylist %
+\glossentry{po}{\glossaryentrynumbers{\relax 
+		\setentrycounter[]{page}\olpReturn{29}\delimN 
+		\setentrycounter[]{page}\glsnumberformat{376}}}%
+\glossentry{pf}{\glossaryentrynumbers{\relax 
+		\setentrycounter[]{page}\olpReturn{42}}}%
+\glossentry{infsequence}{\glossaryentrynumbers{\relax 
+		\setentrycounter[]{page}\olpReturn{14}}}%
+\glossentry{finsequence}{\glossaryentrynumbers{\relax 
+		\setentrycounter[]{page}\olpReturn{14}}}%
+\glossentry{irreflexive}{\glossaryentrynumbers{\relax 
+		\setentrycounter[]{page}\glsignore{371}\delimN 
+		\setentrycounter[]{page}\glsnumberformat{373}}}%
+\glossentry{asymmetric}{\glossaryentrynumbers{\relax 
+		\setentrycounter[]{page}\glsignore{371}\delimN 
+		\setentrycounter[]{page}\glsnumberformat{373}}}%
+\glossentry{sf}{\glossaryentrynumbers{\relax 
+		\setentrycounter[]{page}\olpReturn{42}}}%
+\glossentry{free for}{\glossaryentrynumbers{\relax 
+		\setentrycounter[]{page}\glsignore{371}}}%
+\glossentry{eigenvariable}{\glossaryentrynumbers{\relax 
+		\setentrycounter[]{page}\glsignore{371}}}%
+\glossentry{graph}{\glossaryentrynumbers{\relax 
+		\setentrycounter[]{page}\olpReturn{42}}}%
+\glossentry{subset}{\glossaryentrynumbers{\relax 
+		\setentrycounter[]{page}\olpReturn{14}\delimN 
+		\setentrycounter[]{page}\glsnumberformat{373}}}%
+\glossentry{subformula}{\glossaryentrynumbers{\relax 
+		\setentrycounter[]{page}\glsignore{371}}}%
+\glossentry{if}{\glossaryentrynumbers{\relax 
+		\setentrycounter[]{page}\olpReturn{42}}}%
+\glossentry{bijection}{\glossaryentrynumbers{\relax 
+		\setentrycounter[]{page}\olpReturn{42}\delimN 
+		\setentrycounter[]{page}\glsnumberformat{376}}}%
+\glossentry{so}{\glossaryentrynumbers{\relax 
+		\setentrycounter[]{page}\glsignore{371}\delimN 
+		\setentrycounter[]{page}\glsnumberformat{373}}}%
+\glossentry{slo}{\glossaryentrynumbers{\relax 
+		\setentrycounter[]{page}\glsignore{371}}}%
+\glossentry{cp}{\glossaryentrynumbers{\relax 
+		\setentrycounter[]{page}\olpReturn{14}}}%
+\glossentry{sequent}{\glossaryentrynumbers{\relax 
+		\setentrycounter[]{page}\olpReturn{177}\delimN 
+		\setentrycounter[]{page}\glsnumberformat{377\delimN 378}}}%
+\glossentry{assumption}{\glossaryentrynumbers{\relax 
+		\setentrycounter[]{page}\olpReturn{209}\delimN 
+		\setentrycounter[]{page}\glsnumberformat{376}}}%
+\glossentry{ps}{\glossaryentrynumbers{\relax 
+		\setentrycounter[]{page}\olpReturn{14}}}%
+\glossentry{variable assignment}{\glossaryentrynumbers{\relax 
+		\setentrycounter[]{page}\olpReturn{123}\delimN 
+		\setentrycounter[]{page}\glsnumberformat{375}}}%
+\glossentry{church-turing thesis}{\glossaryentrynumbers{\relax 
+		\setentrycounter[]{page}\olpReturn{280}}}%
+\glossentry{Church-Turing Theorem}{\glossaryentrynumbers{\relax 
+		\setentrycounter[]{page}\glsignore{371}\delimN 
+		\setentrycounter[]{page}\glsnumberformat{374}}}%
+\glossentry{intersection}{\glossaryentrynumbers{\relax 
+		\setentrycounter[]{page}\olpReturn{14}}}%
+\glossentry{entailment}{\glossaryentrynumbers{\relax 
+		\setentrycounter[]{page}\olpReturn{123}}}%
+\glossentry{er}{\glossaryentrynumbers{\relax 
+		\setentrycounter[]{page}\olpReturn{29}}}%
+\glossentry{equinumerous}{\glossaryentrynumbers{\relax 
+		\setentrycounter[]{page}\olpReturn{64}}}%
+\glossentry{halting problem}{\glossaryentrynumbers{\relax 
+		\setentrycounter[]{page}\olpReturn{309}}}%
+\glossentry{br}{\glossaryentrynumbers{\relax 
+		\setentrycounter[]{page}\olpReturn{28}}}%
+\glossentry{dtheorem}{\glossaryentrynumbers{\relax 
+		\setentrycounter[]{page}\glsignore{371}}}%
+\glossentry{decision problem}{\glossaryentrynumbers{\relax 
+		\setentrycounter[]{page}\olpReturn{309}}}%
+\glossentry{soundness}{\glossaryentrynumbers{\relax 
+		\setentrycounter[]{page}\olpReturn{178}\delimN 
+		\setentrycounter[]{page}\olpReturn{209}}}%
+\glossentry{derivation}{\glossaryentrynumbers{\relax 
+		\setentrycounter[]{page}\olpReturn{177}\delimN 
+		\setentrycounter[]{page}\olpReturn{209}\delimN 
+		\setentrycounter[]{page}\glsnumberformat{377\delimN 378}}}%
+\glossentry{reflexive}{\glossaryentrynumbers{\relax 
+		\setentrycounter[]{page}\olpReturn{29}\delimN 
+		\setentrycounter[]{page}\glsnumberformat{372}\delimN 
+		\setentrycounter[]{page}\glsnumberformat{375}}}%
+\glossentry{$x$-variant}{\glossaryentrynumbers{\relax 
+		\setentrycounter[]{page}\glsignore{371}}}%
+\glossentry{to}{\glossaryentrynumbers{\relax 
+		\setentrycounter[]{page}\glsignore{371}}}%
+\glossentry{satisfiable}{\glossaryentrynumbers{\relax 
+		\setentrycounter[]{page}\olpReturn{123}\delimN 
+		\setentrycounter[]{page}\glsnumberformat{377}}}%
+\glossentry{preorder}{\glossaryentrynumbers{\relax 
+		\setentrycounter[]{page}\glsignore{371}}}%
+\glossentry{enumeration}{\glossaryentrynumbers{\relax 
+		\setentrycounter[]{page}\olpReturn{63}}}%
+\glossentry{mos}{\glossaryentrynumbers{\relax 
+		\setentrycounter[]{page}\olpReturn{138}}}%
+\glossentry{anti-symmetric}{\glossaryentrynumbers{\relax 
+		\setentrycounter[]{page}\olpReturn{29}\delimN 
+		\setentrycounter[]{page}\glsnumberformat{372}}}%
+\glossentry{theorem}{\glossaryentrynumbers{\relax 
+		\setentrycounter[]{page}\olpReturn{178}\delimN 
+		\setentrycounter[]{page}\olpReturn{209}}}%
+\glossentry{fdomain}{\glossaryentrynumbers{\relax 
+		\setentrycounter[]{page}\olpReturn{42}\delimN 
+		\setentrycounter[]{page}\glsnumberformat{375}}}%
+\glossentry{sdomain}{\glossaryentrynumbers{\relax 
+		\setentrycounter[]{page}\olpReturn{123}\delimN 
+		\setentrycounter[]{page}\glsnumberformat{376}}}%
+\glossentry{function}{\glossaryentrynumbers{\relax 
+		\setentrycounter[]{page}\olpReturn{42}\delimN 
+		\setentrycounter[]{page}\glsnumberformat{373}}}%
+\glossentry{closed}{\glossaryentrynumbers{\relax 
+		\setentrycounter[]{page}\olpReturn{138}}}%
+\glossentry{cs}{\glossaryentrynumbers{\relax 
+		\setentrycounter[]{page}\glsignore{371}}}%
+\glossentry{bound}{\glossaryentrynumbers{\relax 
+		\setentrycounter[]{page}\olpReturn{103}\delimN 
+		\setentrycounter[]{page}\glsnumberformat{375}}}%
+\glossentry{free}{\glossaryentrynumbers{\relax 
+		\setentrycounter[]{page}\olpReturn{103}\delimN 
+		\setentrycounter[]{page}\glsnumberformat{372}\delimN 
+		\setentrycounter[]{page}\glsnumberformat{376}}}%
+\glossentry{discharged}{\glossaryentrynumbers{\relax 
+		\setentrycounter[]{page}\olpReturn{209}\delimN 
+		\setentrycounter[]{page}\glsnumberformat{373}\delimN 
+		\setentrycounter[]{page}\glsnumberformat{375\delimN 376}}}%
+\glossentry{undischarged}{\glossaryentrynumbers{\relax 
+		\setentrycounter[]{page}\olpReturn{209}\delimN 
+		\setentrycounter[]{page}\glsnumberformat{372}}}%
+\glossentry{structure}{\glossaryentrynumbers{\relax 
+		\setentrycounter[]{page}\olpReturn{123}\delimN 
+		\setentrycounter[]{page}\glsnumberformat{374\delimR 376}}}%
+\glossentry{lo}{\glossaryentrynumbers{\relax 
+		\setentrycounter[]{page}\olpReturn{29}\delimN 
+		\setentrycounter[]{page}\glsnumberformat{375}}}%
+\glossentry{ls}{\glossaryentrynumbers{\relax 
+		\setentrycounter[]{page}\olpReturn{235}}}%
+\glossentry{sentence}{\glossaryentrynumbers{\relax 
+		\setentrycounter[]{page}\olpReturn{103}}}%
+\glossentry{disjoint}{\glossaryentrynumbers{\relax 
+		\setentrycounter[]{page}\glsignore{371}}}%
+\glossentry{inconsistent}{\glossaryentrynumbers{\relax 
+		\setentrycounter[]{page}\olpReturn{178}\delimN 
+		\setentrycounter[]{page}\olpReturn{209}}}%
+\glossentry{sat-extensionality}{\glossaryentrynumbers{\relax 
+		\setentrycounter[]{page}\olpReturn{123}}}%
+\glossentry{set-extensionality}{\glossaryentrynumbers{\relax 
+		\setentrycounter[]{page}\olpReturn{14}}}%
+\glossentry{valid}{\glossaryentrynumbers{\relax 
+		\setentrycounter[]{page}\olpReturn{123}\delimN 
+		\setentrycounter[]{page}\glsnumberformat{374}}}%
+\glossentry{range}{\glossaryentrynumbers{\relax 
+		\setentrycounter[]{page}\olpReturn{42}}}%
+\glossentry{inverse}{\glossaryentrynumbers{\relax 
+		\setentrycounter[]{page}\olpReturn{42}}}%
+\glossentry{ir}{\glossaryentrynumbers{\relax 
+		\setentrycounter[]{page}\glsignore{371}}}%
+\glossentry{transitive}{\glossaryentrynumbers{\relax 
+		\setentrycounter[]{page}\olpReturn{29}\delimN 
+		\setentrycounter[]{page}\glsnumberformat{372\delimN 373}\delimN 
+		\setentrycounter[]{page}\glsnumberformat{375}\delimN 
+		\setentrycounter[]{page}\glsnumberformat{377}}}%
+\glossentry{tc}{\glossaryentrynumbers{\relax 
+		\setentrycounter[]{page}\olpReturn{29}}}%
+\glossentry{set}{\glossaryentrynumbers{\relax 
+		\setentrycounter[]{page}\olpReturn{14}}}%
+\glossentry{difference}{\glossaryentrynumbers{\relax 
+		\setentrycounter[]{page}\glsignore{371}}}%
+\glossentry{mcs}{\glossaryentrynumbers{\relax 
+		\setentrycounter[]{page}\olpReturn{235}}}%
+\glossentry{completeness}{\glossaryentrynumbers{\relax 
+		\setentrycounter[]{page}\glsignore{371}}}%
+\glossentry{completeness-theorem}{\glossaryentrynumbers{\relax 
+		\setentrycounter[]{page}\olpReturn{235}}}%
+\glossentry{union}{\glossaryentrynumbers{\relax 
+		\setentrycounter[]{page}\olpReturn{14}}}%
+\glossentry{composition}{\glossaryentrynumbers{\relax 
+		\setentrycounter[]{page}\olpReturn{42}}}%
+\glossentry{connected}{\glossaryentrynumbers{\relax 
+		\setentrycounter[]{page}\olpReturn{29}}}%
+\glossentry{compactness theorem}{\glossaryentrynumbers{\relax 
+		\setentrycounter[]{page}\olpReturn{235}}}%
+\glossentry{symmetric}{\glossaryentrynumbers{\relax 
+		\setentrycounter[]{page}\olpReturn{29}}}%
+\glossentry{finitely satisfiable}{\glossaryentrynumbers{\relax 
+		\setentrycounter[]{page}\glsignore{371}\delimN 
+		\setentrycounter[]{page}\glsnumberformat{377}}}%
+\glossentry{derivability}{\glossaryentrynumbers{\relax 
+		\setentrycounter[]{page}\olpReturn{178}\delimN 
+		\setentrycounter[]{page}\olpReturn{209}}}%
+\glossentry{consistent}{\glossaryentrynumbers{\relax 
+		\setentrycounter[]{page}\olpReturn{178}\delimN 
+		\setentrycounter[]{page}\olpReturn{209}\delimN 
+		\setentrycounter[]{page}\glsnumberformat{376\delimN 377}}}%
+\glossentry{formula}{\glossaryentrynumbers{\relax 
+		\setentrycounter[]{page}\olpReturn{103}}}%
+\end{theglossary}\glossarypostamble
