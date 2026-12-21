@@ -1,0 +1,44 @@
+\renewcommand*{\olremixedby}{रूपांतर\par\medskip\OLPauthor}
+
+\renewcommand*{\olacknowledgements}{%
+  कॅलगरी विद्यापीठाच्या
+  \href{https://taylorinstitute.ucalgary.ca/}{Taylor Institute of Teaching and Learning}
+  आणि अल्बर्टा सरकारच्या निधीतून चालणाऱ्या Alberta Open Educational Resources
+  (ABOER) उपक्रमाचे उदार साहाय्य लाभल्याबद्दल Open Logic Project आभारी आहे.}
+
+\renewcommand*{\olillustrations}{%
+  मुखपृष्ठ आणि भागांच्या प्रारंभीची व्यक्तिचित्रे
+  \href{https://github.com/OpenLogicProject/portraits}{Matthew Leadbeater (Open Logic Portraits)}
+  यांची आहेत (© २०१६). ती
+  \href{https://creativecommons.org/licenses/by-nc/4.0/}{CC BY-NC 4.0}
+  परवान्याखाली वापरली आहेत. छायाचित्रांचे श्रेय आणि त्यांच्या वापराच्या
+  अटी पुस्तकाच्या शेवटी दिल्या आहेत.}
+
+\renewcommand*{\olcolophon}{%
+  सामायिक बांधणीची साधने तयार करणे व XeLaTeX मधील अक्षरजुळणी यांसाठी
+  OpenAI Codex ने GPT-6 Astra (Ultra) वापरले.
+  देवनागरी मजकुरासाठी Noto Serif Devanagari
+  वर आधारित OL Marathi Serif वापरले आहे. त्या मुद्राक्षरांचे श्रेय आणि वापराच्या
+  अटी त्यांच्यासोबतच्या SIL Open Font License 1.1 मध्ये दिल्या आहेत.
+  गणिती अक्षररूपांसाठी Open Logic चा गणिती विन्यास वापरला आहे.}
+
+\renewcommand*{\olbookrevision}{%
+  मायकेल हॅलेट आणि रिचर्ड झॅक यांच्या
+  \href{https://github.com/OpenLogicProject/OpenLogic/tree/a699128f273f258ed289b7219c29db3a037c4877/textbooks/intermediate-logic}{\textit{Intermediate Logic: An Open Introduction}}
+  या ग्रंथाची ही मराठी आवृत्ती हिवाळी सत्र २०२४ च्या पाठावर आधारित आहे.
+  \href{https://github.com/OpenLogicProject/OpenLogic/tree/a699128f273f258ed289b7219c29db3a037c4877}{\textit{The Open Logic Text}}
+  मधील प्रकरणांसाठी \href{https://github.com/KokunoYumeto/OpenLogic-mr-Deva-IN/tree/bdd5b1d1c6e96ee65befc1ef926c7de5c57978b4}{\textit{मुक्त तर्कशास्त्र}चा मराठी पाठ} वापरला आहे.
+  या आवृत्तीसाठी \href{https://github.com/OpenLogicProject/OpenLogic/tree/0c87d6b912a97f6d74dff9e9425ff52f7fa39bbb}{Open Logic 0c87d6b9} वापरले आहे.
+  मूळ पाठ आणि मराठी अनुवाद
+  \href{https://creativecommons.org/licenses/by/4.0/}{CC BY 4.0} परवान्याखाली उपलब्ध आहेत.
+  मूळ योगदानांचा आणि यंत्रानुवादाचा तपशील पुढील पानावर दिला आहे.}
+
+\patchcmd{\OLPfrontmatter}{\pagestyle{OLPpage}}{%
+  \begingroup
+  \parindent=0pt\relax
+  \parskip=.65\baselineskip\relax
+  \small
+  \input{include/credits}\par
+  \endgroup
+  \newpage
+  \pagestyle{OLPpage}}{}{\PackageError{il}{Cannot place the credits before the contents}{}}

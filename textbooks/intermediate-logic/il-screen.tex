@@ -1,0 +1,42 @@
+\input{olpkit-before-class}
+\def\OLPScreenEdition{1}
+\documentclass[screen]{../../../../sty/open-logic-book}
+
+\usepackage[all]{nowidow}
+
+\definecolor{OLPcolor}{RGB}{237, 27, 47}
+%\definecolor{OLPdkcolor}{RGB}{179,0,33}
+\definecolor{coolgrey}{RGB}{93, 103, 113}
+\colorlet{OLPltcolor}{coolgrey!20}
+\colorlet{OLPdkcolor}{OLPcolor}
+
+\def\oljobname{il}
+\newcommand{\olpath}{../../../..}
+\input{olpkit-before-olp}
+\input{\olpath/sty/open-logic.sty}
+\input{slc-layout.sty}
+\input{il-metadata}
+\input{\olpath/sty/open-logic-defer.sty}
+\input{olpkit-after-olp}
+
+\input{slc-displays.sty}
+\begin{document}
+\raggedbottom
+
+\OLPscreencover{\centerline{\includegraphics[width=.3\textwidth]{\olpath/assets/portraits/cantor-circle.pdf}
+\includegraphics[width=.29\textwidth]{\olpath/assets/portraits/noether-circle.pdf}}
+
+\includegraphics[width=.29\textwidth]{\olpath/assets/portraits/goedel-circle.pdf}
+\hfill
+\includegraphics[width=.29\textwidth]{\olpath/assets/portraits/tarski-circle.pdf}
+
+\centerline{\includegraphics[width=.29\textwidth]{\olpath/assets/portraits/peter-circle.pdf}
+\includegraphics[width=.29\textwidth]{\olpath/assets/portraits/kleene-circle.pdf}}
+\par\vspace*{.65in}
+}
+% Now load the actual text
+
+\input{il}
+
+\end{document}
+

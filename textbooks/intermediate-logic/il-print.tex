@@ -1,0 +1,33 @@
+\input{olpkit-before-class}
+\documentclass[print]{../../../../sty/open-logic-book}
+
+\usepackage[all]{nowidow}
+
+\definecolor{OLPcolor}{RGB}{237, 27, 47}
+%\definecolor{OLPdkcolor}{RGB}{179,0,33}
+\definecolor{coolgrey}{RGB}{93, 103, 113}
+\colorlet{OLPltcolor}{coolgrey!20}
+\colorlet{OLPdkcolor}{OLPcolor}
+
+\def\oljobname{il}
+\newcommand{\olpath}{../../../..}
+\input{olpkit-before-olp}
+\input{\olpath/sty/open-logic.sty}
+\input{slc-layout.sty}
+\input{il-metadata}
+\input{\olpath/sty/open-logic-defer.sty}
+\input{olpkit-after-olp}
+
+\definecolor{OLPcolor}{gray}{0}
+\definecolor{OLPdkcolor}{gray}{0}
+\definecolor{OLPltcolor}{gray}{.9}
+\AddToHook{begindocument/end}{\hypersetup{hidelinks}}
+\OLPbookformat{9.69in}{7.44in}{90pt}{1.3}
+\makeatletter
+\def\pdfx@everypage@xetex{ /MediaBox[0 0 535.68 697.68] /BleedBox[0 0 535.68 697.68] /CropBox[0 0 535.68 697.68] /TrimBox[0 0 535.68 697.68]}
+\makeatother
+\input{slc-displays.sty}
+\begin{document}
+\input{il}
+\cleardoublepage
+\end{document}

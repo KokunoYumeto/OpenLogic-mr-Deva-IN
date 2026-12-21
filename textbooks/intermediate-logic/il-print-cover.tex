@@ -1,0 +1,57 @@
+\newcommand*{\OLPloadCoverSansFont}{%
+  \usepackage[no-math]{fontspec}
+  \setsansfont[Path=../../fonts/,Script=Devanagari,BoldFont=OLMarathiSerif-Bold.ttf]{OLMarathiSerif-Regular.ttf}
+  \setmainfont[Path=../../fonts/,Script=Devanagari,BoldFont=OLMarathiSerif-Bold.ttf]{OLMarathiSerif-Regular.ttf}}
+\documentclass[cover]{../../../../sty/open-logic-book}
+\XeTeXgenerateactualtext=1\relax
+\newcommand*{\olpath}{../../../..}
+\newcommand*{\ollangid}{mr}
+\newcommand*{\ollanguage}{marathi}
+\def\oljobname{il}
+\definecolor{OLPcolor}{RGB}{237, 27, 47}
+\definecolor{coolgrey}{RGB}{93, 103, 113}
+\colorlet{OLPltcolor}{coolgrey!20}
+\colorlet{OLPdkcolor}{OLPcolor}
+\newcommand*{\licensename}{CC BY 4.0}
+\setOLPbooktitle[मध्यम स्तरावरील\protect\\ तर्कशास्त्र]{मध्यम स्तरावरील तर्कशास्त्र}
+\setOLPbooksubtitle{एक मुक्त परिचय}
+\setOLPauthor{Michael Hallett आणि Richard Zach}
+\setOLPbookversion{हिवाळी सत्र २०२४}{W24}
+\IfFileExists{il-print-mr.pdf}{%
+  \edef\ilPages{\number\XeTeXpdfpagecount "il-print-mr.pdf" }%
+  \expandafter\setOLPpagenumber\expandafter{\ilPages}%
+  \typeout{Interior pages = \OLPpagenumber}%
+}{\PackageError{OpenLogic}{Build the print interior before the cover}{}}
+\usepackage{etoolbox}
+\patchcmd{\OLPprintcover}{[b][\coverartpos][s]}{[b][\coverheight][s]}{}{\PackageError{OpenLogic}{Unknown cover layout}{}}
+\patchcmd{\OLPprintcover}{\end{raggedleft}}{\end{raggedleft}\vfil}{}{\PackageError{OpenLogic}{Unknown title block}{}}
+\patchcmd{\OLPprintcover}{\vbox to\coverartheight}{\nointerlineskip\vbox to\coverartheight}{}{\PackageError{OpenLogic}{Unknown portrait block}{}}
+\patchcmd{\OLPprintcover}{\vspace*{1.7cm}}{\vspace*{1.25cm}}{}{\PackageError{OpenLogic}{Unknown top margin}{}}
+\patchcmd{\OLPprintcover}{\vspace*{1cm}}{\vspace*{.45cm}}{}{\PackageError{OpenLogic}{Unknown subtitle margin}{}}
+\newcommand*{\ollicensetext}[3]{\small #1. लेखक #2. Open Logic Project च्या मजकुराचा यंत्रानुवाद. मजकुराचा परवाना #3. रेखाचित्रे Matthew Leadbeater, CC BY-NC 4.0.}
+\renewcommand*{\OLPtitlecoverfont}{\fontsize{39pt}{45pt}\sffamily\bfseries}
+\renewcommand*{\OLPsubtitlecoverfont}{\fontsize{22pt}{27pt}\sffamily}
+\newcommand*{\ILproduction}{%
+  {\small मराठी यंत्रानुवाद आणि अक्षरजुळणी AI द्वारे\par
+  समन्वय Floris Alderliefste\par}}
+\patchcmd{\OLPprintcover}{\fontsize{16pt}{19pt}}{\fontsize{13pt}{16pt}}{}{\PackageError{OpenLogic}{Unknown spine size}{}}
+\patchcmd{\OLPprintcover}{\hfill\textbf{\OLPshortbookversion}\hspace*{1.5cm}\par}{%
+  \hfill\textbf{\OLPshortbookversion}\hspace*{1.5cm}\par
+  \vskip.3cm\noindent\makebox[\spinepos][c]{\begin{minipage}{.8\spinepos}
+  \centering\ILproduction\end{minipage}}\par}{}{\PackageError{OpenLogic}{Unknown cover version block}{}}
+\usepackage[unicode,pdfauthor={Michael Hallett, Richard Zach, Open Logic Project},
+  pdftitle={मध्यम स्तरावरील तर्कशास्त्र — एक मुक्त परिचय},pdfsubject={मराठी आवृत्ती, मुखपृष्ठ}]{hyperref}
+\begin{document}
+
+\OLPprintcover{\centerline{\includegraphics[width=.254\textwidth]{\olpath/assets/portraits/cantor-circle.pdf}
+\includegraphics[width=.25\textwidth]{\olpath/assets/portraits/noether-circle.pdf}}
+
+\includegraphics[width=.25\textwidth]{\olpath/assets/portraits/goedel-circle.pdf}
+\hfill
+\includegraphics[width=.25\textwidth]{\olpath/assets/portraits/tarski-circle.pdf}
+
+\centerline{\includegraphics[width=.25\textwidth]{\olpath/assets/portraits/peter-circle.pdf}
+\includegraphics[width=.25\textwidth]{\olpath/assets/portraits/kleene-circle.pdf}}
+\par\vspace*{.84in}
+}
+\end{document}

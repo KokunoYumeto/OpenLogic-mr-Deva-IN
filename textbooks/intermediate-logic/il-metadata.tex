@@ -1,0 +1,40 @@
+% मुखपृष्ठावरील ग्रंथाची माहिती.
+
+\setOLPbooktitle[मध्यम स्तरावरील\protect\\ तर्कशास्त्र]{मध्यम स्तरावरील तर्कशास्त्र}
+\setOLPbooksubtitle{एक मुक्त परिचय}
+\setOLPauthor{Michael Hallett आणि Richard Zach}
+\setOLPbookversion{हिवाळी सत्र २०२४}{W24}
+\setOLPsourcelink{https://builds.openlogicproject.org/textbooks/intermediate-logic/}
+\setOLPauthorlink{https://richardzach.org/}
+\patchcmd{\OLPfrontmatter}{\textsc{\OLPbookversion}}{\textbf{\OLPbookversion}}{}{%
+  \PackageError{slc}{The pinned title-page version format was not found}{}%
+}
+\ifdefined\OLPScreenEdition
+% Keep both lines of the Marathi subtitle in the white title area.
+\patchcmd{\OLPscreencover}{\vspace*{1.7cm}}{\vspace*{1.55cm}}{}{%
+  \PackageError{slc}{The screen-cover top spacing was not found}{}%
+}
+\patchcmd{\OLPscreencover}{\vspace*{1cm}}{\vspace*{.2cm}}{}{%
+  \PackageError{slc}{The screen-cover subtitle spacing was not found}{}%
+}
+\renewcommand*{\OLPtitlecoverfont}{\fontsize{39pt}{45pt}\sffamily\bfseries}
+\renewcommand*{\OLPsubtitlecoverfont}{\fontsize{21pt}{25pt}\sffamily\bfseries}
+
+\fi
+\newcommand*{\ILproduction}{%
+  {\small मराठी यंत्रानुवाद आणि अक्षरजुळणी AI द्वारे\par
+  समन्वय Floris Alderliefste\par}}
+\patchcmd{\OLPfrontmatter}{\textbf{\OLPbookversion}}{%
+  \textbf{\OLPbookversion}\par\medskip\ILproduction}{}{%
+  \PackageError{il}{Title-page version anchor missing}{}}
+\ifdefined\OLPScreenEdition
+  \patchcmd{\OLPscreencover}{3.5in}{2.85in}{}{%
+    \PackageError{il}{Cover artwork position anchor missing}{}}
+  \patchcmd{\OLPscreencover}{4.5in}{5.15in}{}{%
+    \PackageError{il}{Cover artwork height anchor missing}{}}
+  \patchcmd{\OLPscreencover}{\hfill\textbf{\OLPshortbookversion}\hspace*{1cm}\par}{%
+    \hfill\textbf{\OLPshortbookversion}\hspace*{1cm}\par
+    \vskip.2cm\noindent\makebox[\stockwidth][c]{\begin{minipage}{.82\stockwidth}\centering
+    \ILproduction\end{minipage}}\par}{}{%
+    \PackageError{il}{Screen cover version anchor missing}{}}
+\fi

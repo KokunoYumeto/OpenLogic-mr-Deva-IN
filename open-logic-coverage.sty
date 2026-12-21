@@ -1,8 +1,6 @@
 % Generated coverage interface. Original content files are opened directly.
 % MIT. Regenerate the map with python3 tools/update_coverage.py.
 \makeatletter
-\newif\ifolpcovextra
-\olpcovextrafalse
 \def\olpcovcurrent{ROOT}
 \newwrite\olpcovlog
 \immediate\openout\olpcovlog=\jobname.coverage.csv
@@ -13,27 +11,8 @@
   \expandafter\gdef\csname olpcovdir@#1\endcsname{#3}%
   \expandafter\gdef\csname olpcovname@#1\endcsname{#4}}
 \newcommand\olpcovmap[2]{\expandafter\gdef\csname olpcovmap@#1\endcsname{#2}}
-\newcommand\olpcovbefore[3]{\expandafter\gdef\csname olpcovbefore@#1|#2\endcsname{#3}}
-\newcommand\olpcovafter[2]{\expandafter\gdef\csname olpcovafter@#1\endcsname{#2}}
 \newcommand\olpcovevent[2]{%
-  \immediate\write\olpcovlog{#1,#2,\csname olpcovpath@#2\endcsname,\thepage,\ifolpcovextra added\else normal\fi}}
-% Keep the ordinary reader's label behavior. Only added material retains an
-% already-defined label, including cleveref metadata, and logs that choice.
-\newcommand\olpcovinstalllabels{%
-  \NewCommandCopy\olpcovoriginallabel\label
-  \RenewDocumentCommand\label{o m}{%
-    \ifolpcovextra
-      \ifcsname olpcovlabel@##2\endcsname
-        \immediate\write\olpcovlog{retained-label,\olpcovcurrent,##2,\thepage,added}%
-      \else
-        \expandafter\gdef\csname olpcovlabel@##2\endcsname{1}%
-        \IfNoValueTF{##1}{\olpcovoriginallabel{##2}}{\olpcovoriginallabel[##1]{##2}}%
-      \fi
-    \else
-      \expandafter\gdef\csname olpcovlabel@##2\endcsname{1}%
-      \IfNoValueTF{##1}{\olpcovoriginallabel{##2}}{\olpcovoriginallabel[##1]{##2}}%
-    \fi}}
-\AddToHook{begindocument/end}{\olpcovinstalllabels}
+  \immediate\write\olpcovlog{#1,#2,\csname olpcovpath@#2\endcsname,\thepage,normal}}
 \NewCommandCopy\olpcovoriginalsection\olsection
 \NewCommandCopy\olpcovoriginalchapter\olchapter
 \NewCommandCopy\olpcovoriginalpart\olpart
@@ -62,20 +41,8 @@
     \ifolpcovmarker\olpcovoriginalpart{#2}{#3}%
     \else\olpcovoriginalpart[#1]{#2}{#3}\fi}%
   \olpcovevent{heading}{\olpcovcurrent}}
-\newcommand\olpcovinlineproblems{%
-  \ifdefined\probd
-    \let\prob\probd\let\endprob\endprobd
-    \renewenvironment{probtag}[1]{\begin{probd}}{\end{probd}}%
-    \renewcommand\theprobd{\thechapter.\arabic{probd}}%
-    \renewcommand\theHprobd{coverage.\thechapter.\arabic{probd}}%
-    \@addtoreset{probd}{chapter}%
-    \setcounter{probd}{0}%
-    \renewcommand\memendofchapterhook{}%
-    \renewcommand\OLEndChapterHook{}%
-  \fi}
 \NewCommandCopy\olpcovoriginalsubfile\subfile
 \newcommand\olpcovexecute[2]{%
-  \expandafter\gdef\csname olpcovseen@#1\endcsname{1}%
   \def\olpcovcurrent{#1}%
   \edef\olfilename{\csname olpcovname@#1\endcsname}%
   \edef\olfilebase{\csname olpcovdir@#1\endcsname/}%
@@ -89,24 +56,14 @@
   \edef\olpcovfilename{\csname olpcovpath@#1\endcsname}%
   \expandafter\olpcovoriginalsubfile\expandafter{\olpcovfilename}%
   \global\let\import@path\olpcovsavedimport
-  \ifcsname olpcovafter@#1\endcsname\csname olpcovafter@#1\endcsname\fi
   \olpcovevent{complete}{#1}}
 \newcommand\olpcovload[2]{%
   \begingroup
-  \ifolpcovextra
-    \ifcsname olpcovseen@#1\endcsname\olpcovevent{skip-visited}{#1}%
-    \else\olpcovexecute{#1}{#2}\fi
-  \else\olpcovexecute{#1}{#2}\fi
+  \olpcovexecute{#1}{#2}%
   \endgroup}
-\newcommand\OLCoverageExtra[2]{%
-  \begingroup\olpcovextratrue\olpcovinlineproblems
-  \olpcovload{#1}{#2}\endgroup}
 \newcommand\olpcovdispatch[2]{%
   \ifcsname olpcovmap@#1\endcsname
     \edef\olpcovtarget{\csname olpcovmap@#1\endcsname}%
-    \ifcsname olpcovbefore@\olpcovcurrent|\olpcovtarget\endcsname
-      \csname olpcovbefore@\olpcovcurrent|\olpcovtarget\endcsname
-    \fi
     \edef\olpcovnext{\noexpand\olpcovload{\olpcovtarget}{#2}}\olpcovnext
   \else
     \PackageError{olp-coverage}{Unregistered import #1}{Run python3 tools/update_coverage.py. No source was silently skipped.}%
@@ -124,9 +81,5 @@
   \olpcovdispatch{\olpcovkey}{inherit}\endgroup}
 \newcommand\OLCoverageAbout[1]{%
   \clearpage\olpcovload{#1}{inherit}\clearpage}
-\newcommand\OLCoverageRemaining{%
-  \begingroup\olpcovextratrue\olpcovinlineproblems
-  \olpcovremaining
-  \endgroup}
 \input{open-logic-coverage-map.tex}
 \makeatother

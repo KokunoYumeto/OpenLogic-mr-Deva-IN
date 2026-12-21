@@ -1,3 +1,217 @@
+% ---------------------------------------------------------------------------
+% Names for cross-references.
+% The texts use \zcref and \zcpageref. These lines work with both versions of
+% sty/open-logic.sty. If it loads zref-clever, the names are declared below
+% and the \crefname lines in the files of this translation have no effect.
+% If it loads cleveref, \zcref is passed on to cleveref.
+\ifdefined\zcsetup
+\providecommand*\crefname[3]{}
+\providecommand*\Crefname[3]{}
+\providecommand*\crefformat[2]{}
+\providecommand*\Crefformat[2]{}
+\providecommand*\crefpairconjunction{}
+\providecommand*\crefmiddleconjunction{}
+\providecommand*\creflastconjunction{}
+\providecommand*\crefpairgroupconjunction{}
+\providecommand*\crefmiddlegroupconjunction{}
+\providecommand*\creflastgroupconjunction{}
+\providecommand*\crefrangeconjunction{}
+\zcDeclareLanguage[gender={m,f,n},variants={direct,oblique,vocative}]{marathi}
+\zcsetup{cap=false,lang=marathi}
+\zcLanguageSetup{marathi}{
+  namesep={\nobreakspace},
+  rangesep={ ते\nobreakspace},
+  pairsep={ आणि\nobreakspace},
+  listsep={, },
+  lastsep={ आणि\nobreakspace},
+  tpairsep={ आणि\nobreakspace},
+  tlistsep={, },
+  tlastsep={ आणि\nobreakspace},
+  type=appendix,
+    gender=n,
+    variant=direct,
+    name-sg={परिशिष्ट},
+    name-pl={परिशिष्टे},
+    Name-sg={परिशिष्ट},
+    Name-pl={परिशिष्टे},
+  type=axiom,
+    gender=n,
+    variant=direct,
+    name-sg={स्वयंसिद्धक},
+    name-pl={स्वयंसिद्धके},
+    Name-sg={स्वयंसिद्धक},
+    Name-pl={स्वयंसिद्धके},
+  type=case,
+    gender=m,
+    variant=direct,
+    name-sg={प्रसंग},
+    name-pl={प्रसंग},
+    Name-sg={प्रसंग},
+    Name-pl={प्रसंग},
+  type=chapter,
+    gender=n,
+    variant=direct,
+    name-sg={प्रकरण},
+    name-pl={प्रकरणे},
+    Name-sg={प्रकरण},
+    Name-pl={प्रकरणे},
+  type=conv,
+    gender=f,
+    variant=direct,
+    name-sg={संकेतनरूढी},
+    name-pl={संकेतनरूढी},
+    Name-sg={संकेतनरूढी},
+    Name-pl={संकेतनरूढी},
+  type=corollary,
+    gender=n,
+    variant=direct,
+    name-sg={अनुप्रमेय},
+    name-pl={अनुप्रमेये},
+    Name-sg={अनुप्रमेय},
+    Name-pl={अनुप्रमेये},
+  type=definition,
+    gender=f,
+    variant=direct,
+    name-sg={व्याख्या},
+    name-pl={व्याख्या},
+    Name-sg={व्याख्या},
+    Name-pl={व्याख्या},
+  type=equation,
+    gender=n,
+    variant=direct,
+    name-sg={समीकरण},
+    name-pl={समीकरणे},
+    Name-sg={समीकरण},
+    Name-pl={समीकरणे},
+    refbounds-first-sg={,(,),},
+    refbounds={(,,,)},
+  type=example,
+    gender=n,
+    variant=direct,
+    name-sg={उदाहरण},
+    name-pl={उदाहरणे},
+    Name-sg={उदाहरण},
+    Name-pl={उदाहरणे},
+  type=figure,
+    gender=f,
+    variant=direct,
+    name-sg={आकृती},
+    name-pl={आकृत्या},
+    Name-sg={आकृती},
+    Name-pl={आकृत्या},
+  type=footnote,
+    gender=f,
+    variant=direct,
+    name-sg={तळटीप},
+    name-pl={तळटिपा},
+    Name-sg={तळटीप},
+    Name-pl={तळटिपा},
+  type=item,
+    gender=m,
+    variant=direct,
+    name-sg={मुद्दा},
+    name-pl={मुद्दे},
+    Name-sg={मुद्दा},
+    Name-pl={मुद्दे},
+  type=lemma,
+    gender=n,
+    variant=direct,
+    name-sg={पूर्वप्रमेय},
+    name-pl={पूर्वप्रमेये},
+    Name-sg={पूर्वप्रमेय},
+    Name-pl={पूर्वप्रमेये},
+  type=note,
+    gender=f,
+    variant=direct,
+    name-sg={टीप},
+    name-pl={टिपा},
+    Name-sg={टीप},
+    Name-pl={टिपा},
+  type=page,
+    gender=n,
+    variant=direct,
+    name-sg={पृ.},
+    name-pl={पृ.},
+    Name-sg={पृ.},
+    Name-pl={पृ.},
+  type=part,
+    gender=m,
+    variant=direct,
+    name-sg={भाग},
+    name-pl={भाग},
+    Name-sg={भाग},
+    Name-pl={भाग},
+  type=problem,
+    gender=m,
+    variant=direct,
+    name-sg={सराव},
+    name-pl={सरावप्रश्न},
+    Name-sg={सराव},
+    Name-pl={सरावप्रश्न},
+  type=proposition,
+    gender=n,
+    variant=direct,
+    name-sg={विधान},
+    name-pl={विधाने},
+    Name-sg={विधान},
+    Name-pl={विधाने},
+  type=remark,
+    gender=f,
+    variant=direct,
+    name-sg={टीप},
+    name-pl={टिपा},
+    Name-sg={टीप},
+    Name-pl={टिपा},
+  type=section,
+    gender=m,
+    variant=direct,
+    name-sg={उपविभाग},
+    name-pl={उपविभाग},
+    Name-sg={उपविभाग},
+    Name-pl={उपविभाग},
+  type=table,
+    gender=m,
+    variant=direct,
+    name-sg={तक्ता},
+    name-pl={तक्ते},
+    Name-sg={तक्ता},
+    Name-pl={तक्ते},
+  type=theorem,
+    gender=n,
+    variant=direct,
+    name-sg={प्रमेय},
+    name-pl={प्रमेये},
+    Name-sg={प्रमेय},
+    Name-pl={प्रमेये},
+}
+
+% Keep the language-specific reference names for these types.
+\AddToHook{begindocument/end}[olp-locale-reference-names]{%
+ \zcRefTypeSetup{equation}{name-sg,name-pl,Name-sg,Name-pl}%
+ \zcRefTypeSetup{axiom}{name-sg,name-pl,Name-sg,Name-pl}%
+ \zcRefTypeSetup{case}{name-sg,name-pl,Name-sg,Name-pl}%
+ \zcRefTypeSetup{conv}{name-sg,name-pl,Name-sg,Name-pl}%
+ \zcRefTypeSetup{note}{name-sg,name-pl,Name-sg,Name-pl}%
+}
+\zcsetup{counterresetby={ex=chapter,lem=chapter,prop=chapter,cor=chapter,defn=chapter,probd=chapter},rangetopair=false}
+\AddToHook{cmd/appendix/after}{\zcsetup{countertype={section=section,subsection=section,subsubsection=section,paragraph=section,subparagraph=section}}}
+\else
+\makeatletter
+\DeclareRobustCommand*\zcref[2][]{%
+  \def\olzcreftype{#1}\def\olzcrefS{S}\def\olzcrefrange{range}%
+  \ifx\olzcreftype\olzcrefS \Cref{#2}%
+  \else\ifx\olzcreftype\olzcrefrange \olzcrefranges#2\@nil
+  \else \cref{#2}\fi\fi}
+\def\olzcrefranges#1,#2\@nil{\crefrange{#1}{#2}}
+\DeclareRobustCommand*\zcpageref[1]{\cpageref{#1}}
+\makeatother
+\AddToHook{begindocument/end}[olp-locale-reference-appendix]{%
+  \crefname{appendix}{परिशिष्ट}{परिशिष्टे}\Crefname{appendix}{परिशिष्ट}{परिशिष्टे}%
+  \crefname{subappendix}{परिशिष्ट}{परिशिष्टे}\Crefname{subappendix}{परिशिष्ट}{परिशिष्टे}%
+}
+\fi
+% ---------------------------------------------------------------------------
+
 % Active locale adapter for upstream drivers. Original edition definitions retain CC BY 4.0.
 % Marathi locale for the Open Logic Project.
 
@@ -122,8 +336,8 @@
   क्रिएटिव्ह कॉमन्स श्रेय–अव्यावसायिक ४.० आंतरराष्ट्रीय परवान्याअंतर्गत} वापरली आहेत.}
 \renewcommand*{\olcolophon}{मराठी मजकुराची अक्षरजुळणी \LaTeX{} मध्ये केली आहे.}
 \renewcommand*{\olbookrevision}{%
-  \emph{\OLPbooktitle} या ग्रंथाची ही \gitAbbrevHash{} (\gitAuthorDate) आवृत्ती
-  \emph{Open Logic Text} च्या \OLPrevision{} आवृत्तीवर आधारित आहे.
+  \emph{\OLPbooktitle} या ग्रंथाची ही आवृत्ती Open Logic Project च्या
+  \href{https://github.com/OpenLogicProject/OpenLogic/tree/0c87d6b912a97f6d74dff9e9425ff52f7fa39bbb}{Open Logic 0c87d6b9} या आवृत्तीवर आधारित आहे.
   प्रत विनामूल्य उतरवण्यासाठी \url{\OLPsourcelink} पाहा.}
 
 % Keep the repository URL directly expandable in footer hyperlinks.

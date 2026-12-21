@@ -3,10 +3,6 @@
 
 New code: MIT. Generated TeX adapters: MIT. Content remains CC BY 4.0.
 
-Integration API: apply_coverage(package, upstream, units_tsv). ``package`` has
-``lid``, an ``after`` mapping of repository-relative paths to bytes, and
-``set(path, bytes_or_text, reason)``. No content/ entry is changed.
-
 The installed copy, tools/update_coverage.py, regenerates the TeX dispatch
 table from the editable content files. It also checks actual recorder and
 inclusion logs: --audit open-logic-complete. A read of a source file alone is
@@ -137,38 +133,9 @@ def heading_kind(source: str) -> str:
     return m[1] if m else 'body'
 
 
-def detached_namespace(path: str, upstream: Path, unit: str) -> tuple[str, str, str]:
-    """Use the source chapter's identifiers for an otherwise detached body.
-
-    This keeps partial references such as [seq][inv] in proof theory bound to
-    the original part. Inline imports never use this fallback namespace.
-    """
-    parent = Path(path).parent
-    candidates = [parent / (parent.name + '.tex'), parent / (parent.name + '-complete.tex')]
-    for candidate in candidates:
-        file = upstream / candidate
-        if not file.is_file():
-            continue
-        source = uncomment(file.read_text(encoding='utf-8-sig'))
-        match = re.search(r'\\olchapter(?![A-Za-z@])', source)
-        if match:
-            _, pos = optional(source, match.end())
-            part, pos = group(source, pos); chapter, pos = group(source, pos)
-            return part, chapter, 'extra-' + unit
-    return 'coverage', 'extra', unit
-
-
-def tsv_units(path: Path) -> list[dict]:
-    with path.open(encoding='utf-8-sig') as stream:
-        rows = list(csv.DictReader(stream, delimiter='\t'))
-    return [{'id': row['unit'], 'path': row['path in content/']} for row in rows]
-
-
 SUPPORT = r'''% Generated coverage interface. Original content files are opened directly.
 % MIT. Regenerate the map with python3 tools/update_coverage.py.
 \makeatletter
-\newif\ifolpcovextra
-\olpcovextrafalse
 \def\olpcovcurrent{ROOT}
 \newwrite\olpcovlog
 \immediate\openout\olpcovlog=\jobname.coverage.csv
@@ -179,27 +146,8 @@ SUPPORT = r'''% Generated coverage interface. Original content files are opened 
   \expandafter\gdef\csname olpcovdir@#1\endcsname{#3}%
   \expandafter\gdef\csname olpcovname@#1\endcsname{#4}}
 \newcommand\olpcovmap[2]{\expandafter\gdef\csname olpcovmap@#1\endcsname{#2}}
-\newcommand\olpcovbefore[3]{\expandafter\gdef\csname olpcovbefore@#1|#2\endcsname{#3}}
-\newcommand\olpcovafter[2]{\expandafter\gdef\csname olpcovafter@#1\endcsname{#2}}
 \newcommand\olpcovevent[2]{%
-  \immediate\write\olpcovlog{#1,#2,\csname olpcovpath@#2\endcsname,\thepage,\ifolpcovextra added\else normal\fi}}
-% Keep the ordinary reader's label behavior. Only added material retains an
-% already-defined label, including cleveref metadata, and logs that choice.
-\newcommand\olpcovinstalllabels{%
-  \NewCommandCopy\olpcovoriginallabel\label
-  \RenewDocumentCommand\label{o m}{%
-    \ifolpcovextra
-      \ifcsname olpcovlabel@##2\endcsname
-        \immediate\write\olpcovlog{retained-label,\olpcovcurrent,##2,\thepage,added}%
-      \else
-        \expandafter\gdef\csname olpcovlabel@##2\endcsname{1}%
-        \IfNoValueTF{##1}{\olpcovoriginallabel{##2}}{\olpcovoriginallabel[##1]{##2}}%
-      \fi
-    \else
-      \expandafter\gdef\csname olpcovlabel@##2\endcsname{1}%
-      \IfNoValueTF{##1}{\olpcovoriginallabel{##2}}{\olpcovoriginallabel[##1]{##2}}%
-    \fi}}
-\AddToHook{begindocument/end}{\olpcovinstalllabels}
+  \immediate\write\olpcovlog{#1,#2,\csname olpcovpath@#2\endcsname,\thepage,normal}}
 \NewCommandCopy\olpcovoriginalsection\olsection
 \NewCommandCopy\olpcovoriginalchapter\olchapter
 \NewCommandCopy\olpcovoriginalpart\olpart
@@ -228,20 +176,8 @@ SUPPORT = r'''% Generated coverage interface. Original content files are opened 
     \ifolpcovmarker\olpcovoriginalpart{#2}{#3}%
     \else\olpcovoriginalpart[#1]{#2}{#3}\fi}%
   \olpcovevent{heading}{\olpcovcurrent}}
-\newcommand\olpcovinlineproblems{%
-  \ifdefined\probd
-    \let\prob\probd\let\endprob\endprobd
-    \renewenvironment{probtag}[1]{\begin{probd}}{\end{probd}}%
-    \renewcommand\theprobd{\thechapter.\arabic{probd}}%
-    \renewcommand\theHprobd{coverage.\thechapter.\arabic{probd}}%
-    \@addtoreset{probd}{chapter}%
-    \setcounter{probd}{0}%
-    \renewcommand\memendofchapterhook{}%
-    \renewcommand\OLEndChapterHook{}%
-  \fi}
 \NewCommandCopy\olpcovoriginalsubfile\subfile
 \newcommand\olpcovexecute[2]{%
-  \expandafter\gdef\csname olpcovseen@#1\endcsname{1}%
   \def\olpcovcurrent{#1}%
   \edef\olfilename{\csname olpcovname@#1\endcsname}%
   \edef\olfilebase{\csname olpcovdir@#1\endcsname/}%
@@ -255,24 +191,14 @@ SUPPORT = r'''% Generated coverage interface. Original content files are opened 
   \edef\olpcovfilename{\csname olpcovpath@#1\endcsname}%
   \expandafter\olpcovoriginalsubfile\expandafter{\olpcovfilename}%
   \global\let\import@path\olpcovsavedimport
-  \ifcsname olpcovafter@#1\endcsname\csname olpcovafter@#1\endcsname\fi
   \olpcovevent{complete}{#1}}
 \newcommand\olpcovload[2]{%
   \begingroup
-  \ifolpcovextra
-    \ifcsname olpcovseen@#1\endcsname\olpcovevent{skip-visited}{#1}%
-    \else\olpcovexecute{#1}{#2}\fi
-  \else\olpcovexecute{#1}{#2}\fi
+  \olpcovexecute{#1}{#2}%
   \endgroup}
-\newcommand\OLCoverageExtra[2]{%
-  \begingroup\olpcovextratrue\olpcovinlineproblems
-  \olpcovload{#1}{#2}\endgroup}
 \newcommand\olpcovdispatch[2]{%
   \ifcsname olpcovmap@#1\endcsname
     \edef\olpcovtarget{\csname olpcovmap@#1\endcsname}%
-    \ifcsname olpcovbefore@\olpcovcurrent|\olpcovtarget\endcsname
-      \csname olpcovbefore@\olpcovcurrent|\olpcovtarget\endcsname
-    \fi
     \edef\olpcovnext{\noexpand\olpcovload{\olpcovtarget}{#2}}\olpcovnext
   \else
     \PackageError{olp-coverage}{Unregistered import #1}{Run python3 tools/update_coverage.py. No source was silently skipped.}%
@@ -290,10 +216,6 @@ SUPPORT = r'''% Generated coverage interface. Original content files are opened 
   \olpcovdispatch{\olpcovkey}{inherit}\endgroup}
 \newcommand\OLCoverageAbout[1]{%
   \clearpage\olpcovload{#1}{inherit}\clearpage}
-\newcommand\OLCoverageRemaining{%
-  \begingroup\olpcovextratrue\olpcovinlineproblems
-  \olpcovremaining
-  \endgroup}
 \input{open-logic-coverage-map.tex}
 \makeatother
 '''
@@ -314,8 +236,7 @@ def generated(contents: dict[str, bytes], upstream: Path, units: list[dict], lan
             if edge.target not in bypath:
                 raise ValueError(f'{p} imports an unregistered unit {edge.target}')
     # Ordering is taken from upstream's actual nested imports, including the
-    # inline subfile rule tables. The supplied registry orders disconnected
-    # alternatives after the main graph; it is not used to flatten subtrees.
+    # inline subfile rule tables. Other files are available as source only.
     ordered, active, seen = [], set(), set()
     def visit(path: str) -> None:
         if path in active:
@@ -331,22 +252,12 @@ def generated(contents: dict[str, bytes], upstream: Path, units: list[dict], lan
     for path in ('content/open-logic-about.tex', 'content/content.tex'):
         if path in bypath:
             visit(path)
+    book_units = [bypath[p] for p in ordered]
+    different = [p for p in bypath if native[p] != english[p]]
+    if different:
+        raise ValueError('Imports must match the upstream edition in order and target: ' + ', '.join(different))
     for unit in units:
         visit(unit['path'])
-    inserts = []
-    before: dict[tuple[str, str], list[Edge]] = {}
-    after: dict[str, list[Edge]] = {}
-    for parent, items in english.items():
-        present = {e.target for e in native[parent]}
-        for i, edge in enumerate(items):
-            if edge.target in present or kinds[edge.target] not in ('part', 'chapter'):
-                continue
-            following = next((e.target for e in items[i + 1:] if e.target in present), None)
-            if following:
-                before.setdefault((parent, following), []).append(edge)
-            else:
-                after.setdefault(parent, []).append(edge)
-            inserts.append({'parent': parent, 'target': edge.target, 'before': following, 'sectioning': edge.section})
     lines = ['% Generated from live source hashes; do not hand-edit.']
     for path in ordered:
         unit = bypath[path]
@@ -355,28 +266,13 @@ def generated(contents: dict[str, bytes], upstream: Path, units: list[dict], lan
             lines.append('\\olpcovmap{' + edge.key(unit) + '}{' + bypath[edge.target] + '}')
     if 'content/content.tex' in bypath:
         lines.append('\\olpcovmap{ROOT|O|0|content|content}{' + bypath['content/content.tex'] + '}')
-    def extra(edge: Edge) -> str:
-        return '\\OLCoverageExtra{' + bypath[edge.target] + '}{' + edge.section + '}'
-    for (parent, following), items in sorted(before.items()):
-        lines.append('\\olpcovbefore{' + bypath[parent] + '}{' + bypath[following] + '}{' + ''.join(extra(e) for e in items) + '}')
-    for parent, items in sorted(after.items()):
-        lines.append('\\olpcovafter{' + bypath[parent] + '}{' + ''.join(extra(e) for e in items) + '}')
-    lines.append('\\newcommand\\olpcovremaining{%')
-    for path in ordered:
-        # A detached body has no file id. Give only detached bodies a stable
-        # namespace; bodies imported inline inherit the native caller's id.
-        unit = bypath[path]
-        if kinds[path] == 'body':
-            part, chapter, section = detached_namespace(path, upstream, unit)
-            lines.append('  \\begingroup\\olfileid[' + lang + ']{' + part + '}{' + chapter + '}{' + section + '}\\olpcovload{' + unit + '}{inherit}\\endgroup%')
-        else:
-            lines.append('  \\olpcovload{' + unit + '}{section}%')
-    lines.append('}')
     manifest = {
-        'version': 1, 'lang': lang,
-        'policy': 'Preserve native nested imports; insert missing upstream structural imports before their next common sibling; visit remaining upstream-ordered roots with their native subtrees and suppress only added duplicate units.',
+        'version': 2, 'lang': lang,
+        'policy': 'The complete volume follows the upstream imports, including repeated uses. Other translated files remain available as separate sources.',
+        'book_units': book_units,
+        'source_only': [bypath[p] for p in ordered if bypath[p] not in book_units],
         'units': [{'id': bypath[p], 'path': p, 'sha256': sha(contents[p]), 'heading': kinds[p], 'order': i + 1} for i, p in enumerate(ordered)],
-        'injections': inserts,
+        'injections': [],
         'inline_subfiles': [{'parent': p, 'target': e.target} for p in ordered for e in native[p] if e.command == 'subfile'],
         'root_part_order': [bypath[e.target] for e in english.get('content/content.tex', []) if kinds[e.target] == 'part'],
         'metadata_adaptations': ([{'match': 'exact [tr] optional argument of olpart/olchapter in the Turkish edition', 'action': 'consume the source language marker without passing it as a short title; preserve every other optional short title; log each execution', 'evidence': 'supplied Turkish all722-support.tex already removes these exact language markers'}] if lang == 'tr' else []),
@@ -388,64 +284,9 @@ def generated(contents: dict[str, bytes], upstream: Path, units: list[dict], lan
         'COVERAGE.json': (json.dumps(manifest, ensure_ascii=False, indent=2) + '\n').encode(),
     }
 
-
-def install_driver(source: bytes, about: str) -> bytes:
-    text = source.decode('utf-8-sig')
-    support = '\\input{open-logic-coverage.sty}'
-    if support not in text:
-        if text.count('\\begin{document}') != 1:
-            raise ValueError('Complete driver needs one begin{document}')
-        text = text.replace('\\begin{document}', support + '\n\n\\begin{document}', 1)
-    old = '\\include{content/open-logic-about}'
-    new = '\\OLCoverageAbout{' + about + '}'
-    if old in text:
-        text = text.replace(old, new, 1)
-    elif new not in text:
-        raise ValueError('Complete driver has no known about-file include')
-    marker = '\\olimport[content]{content}'
-    if marker not in text:
-        raise ValueError('Complete driver has no known content aggregate import')
-    if '\\OLCoverageRemaining' not in text:
-        text = text.replace(marker, marker + '\n\n\\OLCoverageRemaining', 1)
-    return text.encode()
-
-
-def apply_coverage(package, upstream: Path, units_tsv: Path) -> None:
-    """Add reproducible coverage files to a make_layout.Package instance."""
-    units = tsv_units(Path(units_tsv))
-    files = generated(package.after, Path(upstream), units, package.lid)
-    before = {p: b for p, b in package.after.items() if p.startswith('content/')}
-    for name, data in files.items():
-        package.set(name, data, 'Auditable complete-reader unit coverage; original content opened directly')
-    package.set('tools/update_coverage.py', Path(__file__).read_bytes(), 'Regenerate import map from editable sources and audit actual inclusion/recorder logs')
-    about = next(u['id'] for u in units if u['path'] == 'content/open-logic-about.tex')
-    for name in list(package.after):
-        if re.fullmatch(r'open-logic-complete(?:-[A-Za-z0-9_-]+)?\.tex', name):
-            source=uncomment(package.after[name].decode('utf-8-sig'))
-            if '\\begin{document}' not in source and re.search(r'\\input\s*\{open-logic-complete(?:\.tex)?\}',source):
-                # Font/notation selector wrappers input the instrumented base
-                # driver and therefore inherit its coverage hooks exactly once.
-                continue
-            package.set(name, install_driver(package.after[name], about), 'Retain upstream complete driver and add observed all-unit coverage')
-    rc = package.after.get('latexmkrc', b'').decode()
-    begin, end = '# BEGIN OLP COVERAGE PREFLIGHT', '# END OLP COVERAGE PREFLIGHT'
-    rc = re.sub(re.escape(begin) + r'.*?' + re.escape(end) + r'\n?', '', rc, flags=re.S)
-    rc += '\n' + begin + '''
-# A clone needs Python 3.11+ and the unchanged upstream beside locale/<langid>.
-if (-e 'tools/update_coverage.py' && -e '../../sty/open-logic.sty') {
-  my $olp_coverage_python = $ENV{'PYTHON'} || 'python3';
-  system($olp_coverage_python, 'tools/update_coverage.py', '--upstream', '../..') == 0
-    or die "Open Logic coverage preflight failed; no build was started.\\n";
-}
-''' + end + '\n'
-    package.set('latexmkrc', rc, 'Regenerate the coverage map before latexmk reads complete-driver dependencies')
-    if before != {p: b for p, b in package.after.items() if p.startswith('content/')}:
-        raise AssertionError('Coverage generation changed authoritative content bytes')
-
-
 def regenerate(locale: Path, upstream: Path) -> dict:
     prior = json.loads((locale / 'COVERAGE.json').read_text(encoding='utf-8'))
-    # Keep unit membership fixed to the audited previous main+supplement set.
+    # Keep the complete source inventory separate from the book selection.
     units = [{'id': u['id'], 'path': u['path']} for u in prior['units']]
     contents = {u['path']: (locale / u['path']).read_bytes() for u in units}
     files = generated(contents, upstream, units, prior['lang'])
@@ -472,22 +313,29 @@ def audit(locale: Path, job: str) -> dict:
             cwd = Path(line[4:])
         elif line.startswith('INPUT '):
             p = Path(line[6:]); inputs.add((cwd / p if not p.is_absolute() else p).resolve())
-    expected = set(units)
+    expected = set(manifest['book_units'])
+    outside = set(manifest['source_only'])
+    if expected & outside or expected | outside != set(units):
+        raise ValueError('Inconsistent coverage manifest')
+    ordered_events = [r['unit'] for r in events if r['event'] == 'include']
+    other = [u for u in outside if (locale / units[u]['path']).resolve() in inputs]
     missing_fls = [u for u in expected if (locale / units[u]['path']).resolve() not in inputs]
-    hash_mismatch = [u for u in expected if sha((locale / units[u]['path']).read_bytes()) != units[u]['sha256']]
+    hash_mismatch = [u for u in units if sha((locale / units[u]['path']).read_bytes()) != units[u]['sha256']]
     missing_headings = [u for u in expected if units[u]['heading'] != 'body' and u not in headed]
     root_order = manifest['root_part_order']; first_root = []
     for r in events:
         if r['event'] == 'include' and r['unit'] in root_order and r['unit'] not in first_root:
             first_root.append(r['unit'])
     errors = {
+        'source_only_read': sorted(other),
+        'unexpected_context': [i for i in events if i['context'] != 'normal'],
         'missing_inclusion': sorted(expected - included), 'missing_completion': sorted(expected - completed),
         'unexpected_inclusion': sorted(included - expected), 'missing_recorder_input': sorted(missing_fls),
         'source_hash_mismatch': sorted(hash_mismatch), 'missing_rendered_heading': sorted(missing_headings),
         'root_part_order_mismatch': [] if first_root == root_order else [first_root, root_order],
     }
     return {
-        'job': job, 'expected_units': len(expected), 'included_units': len(included),
+        'job': job, 'source_files': len(units), 'source_only': len(outside), 'input_order': ordered_events, 'expected_units': len(expected), 'included_units': len(included),
         'completed_units': len(completed),
         'recorder_units': len(expected) - len(missing_fls), 'heading_units': len(headed),
         'root_part_order': {'expected': root_order, 'observed': first_root},
@@ -495,7 +343,7 @@ def audit(locale: Path, job: str) -> dict:
         'retained_labels': [r for r in events if r['event'] == 'retained-label'],
         'errors': errors, 'status': 'PASS' if not any(errors.values()) else 'FAIL',
         'evidence_sha256': {'coverage_log': sha(events_path.read_bytes()), 'recorder': sha(fls_path.read_bytes())},
-        'scope': 'Unit inclusion, actual heading execution, source hashes and root-part order only; TeX exit status, references, layout and PDF text need their independent checks.',
+        'scope': 'Coverage of the upstream book selection, heading execution, all source hashes and part order. Check the rendered text, layout and links separately.',
     }
 
 

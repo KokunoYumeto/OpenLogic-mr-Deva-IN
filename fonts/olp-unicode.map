@@ -1,0 +1,4 @@
+cmex10 default cmex10.pfb -u fonts/olp-cmex10.cmap
+cmsy10 default cmsy10.pfb -u fonts/olp-cmsy10.cmap
+stmary10 default stmary10.pfb -u fonts/olp-stmary10.cmap
+txsyc default txsyc.pfb -u fonts/olp-txsyc.cmap

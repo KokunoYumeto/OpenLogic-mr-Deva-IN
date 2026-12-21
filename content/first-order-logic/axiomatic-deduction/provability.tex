@@ -1,7 +1,7 @@
 % Part: first-order-logic
 % Chapter: axiomatic-deduction
 % Section: provability
-%READERNOTE{SOL6-A285:}
+%
 
 % संपूर्णता प्रकरणातील कमाल सुसंगत संचांसाठी आवश्यक असलेल्या निष्पन्नतेच्या गुणधर्मांची पडताळणी.
 
@@ -81,11 +81,11 @@ $\Gamma_0 \cup \Gamma_1 \subseteq \Gamma$; म्हणून $\Gamma \Proves \l
 3. & $\Gamma_0 \Proves (\lnot !A \lif \lfalse) \lif !A$ & Ax0\\
 4. & $\Gamma_0 \Proves !A$ & MP 2, 3 \\
 \end{derivation}
-%READERNOTE{OLINC-321:}
+%
 
 \item $\Gamma \cup \{ !A \} \Proves \lfalse$ आणि
 $\Gamma_1 \cup \{\lnot !A \} \Proves \lfalse$ असे गृहीत धरा.
-%READERNOTE{OLINC-326:}
+%
 
 \begin{derivation}
 1. & $\Gamma_0 \cup\{!A\} \Proves \lfalse$ & गृहीत \\
@@ -125,7 +125,7 @@ $\Gamma_0 \Proves !A \land !B$ असे गृहीत धरा
 2. & $\Gamma_0 \Proves (!A\land !B) \lif !A $ & Ax0\\
 3. & $\Gamma_0 \Proves !A \lor !B$ & MP 1, 2 \\
 \end{derivation}
-%READERNOTE{OLINC-322:}
+%
 
 म्हणून $\Gamma \Proves !A$. याचप्रमाणे सुरू होणारी !!{derivation}
 $\Gamma \Proves !B$ हे दाखवते.}}
@@ -144,7 +144,7 @@ $\Gamma \Proves !B$ हे दाखवते.}}
 
 कारण $\Gamma_0 \cup \Gamma_1 \subseteq \Gamma$, यावरून $\Gamma
 \Proves !B$ मिळते.}}
-%READERNOTE{OLINC-323:}
+%
 
 % prop:provability-lif
 \tagitem{defIf}{}{\iftag{probIf}{सराव.}{प्रथम $\Gamma \Proves \lnot !A$ असे माना.
@@ -216,7 +216,7 @@ $\Subst{!A}{x}{c}$ च्या !!{derivation} मध्ये येणाऱ�
 \Proves \lforall[x][\Subst{!A}{x}{c}]$; म्हणून एकस्वनिकतेने
 अपेक्षेप्रमाणे $\Gamma \Proves
 \lforall[x][\Subst{!A}{x}{c}]$. \end{proof}
-%READERNOTE{OLINC-325:}
+%
 
 \begin{explain}
 \olref{thm:WeakGen} मधील $x$ हा $!A$ मध्ये (अजिबात) येत नाही, ही अट
@@ -240,7 +240,7 @@ $\Subst{}{y}{c}$ या आदेशनातूनच येतात. अश�
 आस्थिती $\lforall[x]$ च्या व्याप्तीत येते आणि $x$ हा $!A$ मध्ये
 $c$ च्या जागी बसवण्यासाठी !!{free for} राहत नाही.
 \end{proof}
-%READERNOTE{OLINC-324:}
+%
 
 \begin{lem}[बद्ध चराचा बदल]
 \ollabel{lem:ChangeBdVar}

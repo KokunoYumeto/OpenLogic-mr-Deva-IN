@@ -1,7 +1,7 @@
 % Part: normal-modal-logic
 % Chapter: tableaux
 % Section: countermodels
-%READERNOTE{SOL6-A181:}
+%
 
 \documentclass[../../../include/open-logic-section]{subfiles}
 
@@ -234,7 +234,7 @@
   $\TRule{\True}{\Diamond}$ लावायचा असतो;
   म्हणजे $1.1$ आणि $1.2$ या दोन्हींसाठी:
   \begin{oltableau}
-    [\pFmla{\False}{(\Diamond p \land \Diamond q) \lif \Diamond(p \land q)}{1},
+    [\pFmla{\False}{\Diamond(p \land q) \lif (\Diamond p \land \Diamond q)}{1},
       just = \TAss, checked
       [\pFmla{\True}{\Diamond p \land \Diamond q}{1},
         just = {\TRule{\False}{\lif}[1]}, checked
@@ -244,13 +244,13 @@
             just = {\TRule{\True}{\land}[2]}, checked
             [\pFmla{\True}{\Diamond q}{1},
               just = {\TRule{\True}{\land}[2]}, checked
-              [\pFmla{\True}{p}{1.1},
+              [\pFmla{\True}{p}{1.1}, 
                 just = {\TRule{\True}{\Diamond}[4]}, checked
-                [\pFmla{\True}{q}{1.2},
+                [\pFmla{\True}{q}{1.2}, 
                   just = {\TRule{\True}{\Diamond}[5]}, checked
-                  [\pFmla{\False}{p \land q}{1.1},
+                  [\pFmla{\False}{p \land q}{1.1}, 
                     just = {\TRule{\False}{\Diamond}[3]}
-                    [\pFmla{\False}{p \land q}{1.2},
+                    [\pFmla{\False}{p \land q}{1.2}, 
                       just = {\TRule{\False}{\Diamond}[3]}
                     ]
                   ]

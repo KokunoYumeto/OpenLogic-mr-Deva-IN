@@ -1,3 +1,6 @@
+<!-- olp-0c87d6b9-banner -->
+> **2026-12-21 (`OpenLogic@0c87d6b9`, `zref-clever`):** `main` now holds the uniform `locale/mr` tree on upstream `0c87d6b9` (all 722 content units, 11 photo credits, `INDEX.md`, single root `latexmkrc`, and `textbooks/sets-logic-computation/` and `textbooks/intermediate-logic/`). See [`INDEX.md`](INDEX.md) and release [`v2026-12-21`](https://github.com/KokunoYumeto/OpenLogic-mr-Deva-IN/releases/tag/v2026-12-21). The earlier `a699128f` branch is preserved at [`archive/edition-2026-12`](https://github.com/KokunoYumeto/OpenLogic-mr-Deva-IN/tree/archive/edition-2026-12). AI translation and build checks by OpenAI Codex (`GPT-6.3 Astra`, reasoning effort max); public GitHub synchronization by `Gemini 4 Neon` (Google) at extra high effort. No independent human or native-speaker review is claimed.
+
 # Open Logic — मराठी
 
 <!-- olp-release:begin -->

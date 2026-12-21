@@ -22,7 +22,7 @@
 
 \linespread{1.05} % Palatino looks better with this
 
-\usepackage{gitinfo2}
+\InputIfFileExists{olp-locale-revision.tex}{}{}
 
 \newcommand*{\olreferencelanguage}{english}
 \input{\olpath/locale/\ollangid/open-logic-layout-preamble.tex}
@@ -47,6 +47,8 @@
 
 \AtBeginDocument{\iftag{defIff}{\typeout{OLP-COMPLETE-TAG-defIff=TRUE}}{\typeout{OLP-COMPLETE-TAG-defIff=FALSE}}}
 
+\hypersetup{pdftitle={The Open Logic Text (मराठी मजकूर)},pdfauthor={Open Logic Project},pdfsubject={मराठी यंत्रानुवाद आणि अक्षरजुळणी AI द्वारे}}
+\AtBeginDvi{\special{pdf:mapfile fonts/olp-unicode.map}}
 \begin{document}
 
 \begin{titlingpage}
@@ -64,12 +66,29 @@
 \textbf{\href{http://openlogicproject.org/}{\OLPname}}
 \vskip 4ex
 \Large
-\today
+\today\par
+{\normalsize \href{https://github.com/OpenLogicProject/OpenLogic/tree/0c87d6b912a97f6d74dff9e9425ff52f7fa39bbb}{Open Logic 0c87d6b9}\par}
+\par\bigskip
+{\normalsize मराठी मजकुराचा स्रोत · \href{https://github.com/KokunoYumeto/OpenLogic-mr-Deva-IN/tree/bdd5b1d1c6e96ee65befc1ef926c7de5c57978b4}{\texttt{bdd5b1d1c6}}%
+\ifdefined\OLPublishedRevision
+  \quad\href{https://github.com/KokunoYumeto/OpenLogic-mr-Deva-IN/tree/\OLPublishedRevision}{\texttt{\OLPublishedRevision}}%
+\fi\par}
 
 \end{raggedleft}
 
 \vfill
 
+\begin{flushleft}
+{\sffamily\small\bfseries मराठी यंत्रानुवाद आणि अक्षरजुळणी AI द्वारे\par}
+\smallskip
+{\sffamily\footnotesize
+आधीचे भाषांतर व संपादन · OpenAI Codex (GPT-5.6 Sol, GPT-6 Sol, GPT-6.1 Sol, Ultra)\par
+इंग्रजीशी जुळवणी आणि पृष्ठमांडणी · OpenAI Codex (GPT-6 Astra, Ultra), GPT-6 Astra (OpenAI, ChatGPT Pro)\par
+बांधणीची तपासणी आणि समन्वय · Claude Opus 5.5 (Anthropic, max)\par
+या आवृत्तीचे भाषांतर, संपादन आणि अक्षरजुळणी · OpenAI Codex (GPT-6.3 Astra, max)\par
+समन्वय Floris Alderliefste\par}
+\end{flushleft}
+\medskip
 \ollicense
 
 \end{titlingpage}
@@ -82,7 +101,6 @@
 
 \olimport[content]{content}
 
-\OLCoverageRemaining
 
 \photocredits
 

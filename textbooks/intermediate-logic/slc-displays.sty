@@ -1,0 +1,136 @@
+% Screen and print typesetting for the narrow book measure.
+\newcommand*{\slcIfUnit}[2]{%
+ \ifcsdef{theolpart}{%
+  \edef\slcThisUnit{\theolpart/\theolchapter/\theolsection}%
+  \ifdefstring{\slcThisUnit}{#1}{#2}{}%
+ }{}}
+\newcommand*{\slcDisplaySpace}{%
+ \medmuskip=2mu plus 1mu minus 1mu\relax
+ \thickmuskip=3mu plus 1mu minus 1mu\relax
+ \thinmuskip=2mu\relax}
+\newcommand*{\slcTighten}{%
+ \slcIfUnit{fol/com/ide}{\slcDisplaySpace}%
+ \slcIfUnit{fol/mat/set}{\slcDisplaySpace}%
+ \slcIfUnit{fol/syn/sat}{\slcDisplaySpace}%
+ \slcIfUnit{fol/syn/ext}{\slcDisplaySpace}%
+ \slcIfUnit{tur/mac/cmb}{\slcDisplaySpace}}
+% Keep short numbered statements together at page boundaries.
+\AtBeginEnvironment{prop}{%
+  \slcIfUnit{cmp/rec/exa}{\ifnum\inputlineno=99\relax\ifdefined\zcsetup\else\mdfsetup{nobreak=true}\fi\fi}%
+  \slcIfUnit{fol/com/hen}{\ifnum\inputlineno=161\relax\ifdefined\zcsetup\else\mdfsetup{nobreak=true}\fi\fi}%
+  \slcIfUnit{inc/art/sub}{\ifnum\inputlineno=43\relax\ifdefined\zcsetup\else\mdfsetup{nobreak=true}\fi\fi}%
+  \slcIfUnit{inc/art/frm}{\ifnum\inputlineno=63\relax\ifdefined\zcsetup\else\mdfsetup{nobreak=true}\fi\fi}%
+  \slcIfUnit{inc/art/plk}{\ifnum\inputlineno=237\relax\ifdefined\zcsetup\else\mdfsetup{nobreak=true}\fi\fi}}
+\AtBeginEnvironment{thm}{%
+  \slcIfUnit{inc/req/und}{\ifnum\inputlineno=23\relax\ifdefined\zcsetup\else\mdfsetup{nobreak=true}\fi\fi}}
+\AtBeginEnvironment{defish}{%
+ \slcIfUnit{fol/ntd/prl}{\ifdefined\zcsetup\else\mdfsetup{nobreak=true}\fi}%
+ \slcIfUnit{fol/ntd/qrl}{\ifdefined\zcsetup\else\mdfsetup{nobreak=true}\fi}%
+ \slcIfUnit{fol/seq/prl}{\ifdefined\zcsetup\else\mdfsetup{nobreak=true}\fi}%
+ \slcIfUnit{fol/seq/qrl}{\ifdefined\zcsetup\else\mdfsetup{nobreak=true}\fi}}
+\AtBeginEnvironment{align*}{%
+ \slcIfUnit{fol/syn/sat}{\small}%
+ \slcIfUnit{fol/com/ide}{\small}%
+ \slcIfUnit{fol/mat/set}{\small}}
+\AtBeginEnvironment{multline*}{\slcIfUnit{fol/syn/ext}{\small}}
+\AtBeginEnvironment{tikzpicture}{\slcIfUnit{tur/mac/cmb}{\small}}
+\AtBeginEnvironment{defn}{\slcIfUnit{fol/com/mod}{\raggedright\slcDisplaySpace}}
+\newcount\slcTree
+\AddToHook{cmd/olfileid/after}{\global\slcTree=0\relax}
+\AddToHook{env/prooftree/begin}[slc-tree]{%
+ \slcIfUnit{fol/ntd/pro}{\global\advance\slcTree by 1
+ \ifnum\slcTree=15\relax\fontsize{9}{11}\selectfont\slcDisplaySpace\fi}}
+\makeatletter
+\newcommand*{\slcPairingSmall}[1]{%
+ \small\setlength{\arraycolsep}{3.25pt}\slcStartDisplay}
+% Keep the append definition, proof and closing square together.
+\BeforeBeginEnvironment{prop}{\ilAtExpression{cmp/rec/seq}{72}{\Needspace{10\baselineskip}}}
+\protected\long\def\ilCaseDisplay#1\]{%
+  \def\ilRows{#1}%
+  \patchcmd{\ilRows}
+    {\text{जर $R_{m-1}(\vec{x})$ असेल आणि आधीच्या कोणत्याही अटी सत्य नसतील}}
+    {\begin{gathered}[t]\text{जर $R_{m-1}(\vec{x})$ असेल आणि आधीच्या}\\
+      \text{कोणत्याही अटी सत्य नसतील}\end{gathered}}
+    {}{\PackageError{il}{Cases expression does not match the layout}{}}
+  \slcStartDisplay\ilRows\slcCloseDisplay\endgroup}
+\protected\long\def\ilPredicateDisplay#1\]{%
+  \def\ilRows{#1}%
+  \patchcmd{\ilRows}
+    {\quad\text{तेव्हा आणि केवळ तेव्हाच जेव्हा}\quad}
+    {\\\text{तेव्हा आणि केवळ तेव्हाच जेव्हा}\\}
+    {}{\PackageError{il}{Isomorphism display does not match the layout}{}}
+  \slcStartDisplay\begin{gathered}\ilRows\end{gathered}\slcCloseDisplay\endgroup}
+\newcommand*{\ilAtExpression}[3]{%
+  \slcIfUnit{#1}{\ifnum\inputlineno=#2\relax
+    \typeout{IL placement #1 #2}#3\fi}}
+\AtBeginEnvironment{align}{%
+  \ilAtExpression{inc/req/min}{57}{\small}%
+  \ilAtExpression{inc/inp/2in}{114}{\small}}
+\newif\ifILArithmetic
+\AddToHook{file/il-derivations.tex/before}{\ILArithmetictrue}
+\AddToHook{file/il-derivations.tex/after}{\ILArithmeticfalse}
+\newcommand*{\ilArithmeticSpacing}[1]{%
+ \ifnum\inputlineno=#1\relax
+  \typeout{IL arithmetic tree #1}%
+  \ifnum#1=180\relax
+    \patchcmd{\RightSubproofLabel}{\rlap}{\hbox}{}{%
+      \PackageError{il}{Missing right subproof label width hook}{}}%
+    \let\footnotesize\scriptsize
+  \fi
+  \ifnum#1=267\relax\let\footnotesize\scriptsize\fi
+  \ifnum#1=319\relax\let\footnotesize\scriptsize\fi
+  \def\defaultHypSeparation{\hskip .78em}%
+  \def\labelSpacing{1.8pt}%
+  \medmuskip=2mu plus 1mu minus 1mu\relax
+  \thickmuskip=3mu plus 1mu minus 1mu\relax
+  \thinmuskip=2mu\relax
+ \fi}
+\AddToHook{env/prooftree/begin}[il-arithmetic]{%
+ \ifILArithmetic
+  \forcsvlist{\ilArithmeticSpacing}{146,180,267,319,369}%
+ \fi}
+\AtBeginEnvironment{align*}{\ilAtExpression{cmp/rec/tre}{58}{\small}}
+\AtBeginEnvironment{eqnarray*}{\ilAtExpression{cmp/rec/npr}{49}{\small\arraycolsep=3pt}}
+\AtBeginEnvironment{multline*}{%
+  \ilAtExpression{inc/art/sub}{29}{\small}%
+  \ilAtExpression{inc/art/pnd}{211}{\small}}
+\newcommand*{\slcOpenDisplay}{%
+ \begingroup
+ \def\slcNextDisplay{\slcStartDisplay}%
+ \slcIfUnit{sfr/siz/pai-alt}{%
+   \def\slcNextDisplay{\@ifnextchar\small{\slcPairingSmall}{\slcStartDisplay}}}%
+ \slcIfUnit{fol/com/ide}{\small}%
+ \slcIfUnit{tur/mac/cmb}{\small}%
+ \ilAtExpression{inc/req/rpc}{101}{\small}%
+ \ilAtExpression{inc/req/pri}{47}{\small}%
+ \ilAtExpression{inc/inp/prc}{74}{\small}%
+ \ilAtExpression{cmp/rec/prr}{146}{\let\slcNextDisplay\ilCaseDisplay}%
+ \ilAtExpression{mod/bas/iso}{48}{\let\slcNextDisplay\ilPredicateDisplay}%
+ \slcNextDisplay}
+\AtBeginDocument{%
+ \NewCommandCopy{\slcStartDisplay}{\[}%
+ \NewCommandCopy{\slcCloseDisplay}{\]}%
+ \protected\def\[{\slcOpenDisplay}%
+ \protected\def\]{\slcCloseDisplay\endgroup}%
+ \everydisplay\expandafter{\the\everydisplay\slcTighten}}
+\makeatother
+\DeclareHookRule{env/prooftree/begin}{slc-tree}{after}{slc-fol-layout}
+
+% Keep these short statements and numbered lists together at page breaks.
+% Keep both items of the proof on substitution together.
+\BeforeBeginEnvironment{proof}{\ilAtExpression{fol/syn/sem}{143}{\Needspace{6\baselineskip}}}
+% The concluding section on other logics fits on one page.
+\appto\SLCBeforeOLSection{\slcIfUnit{fol/byd/oth}{\Needspace{25\baselineskip}}}
+% A framed definition opens the section on substitution.
+\appto\SLCBeforeOLSection{\slcIfUnit{fol/syn/sub}{\Needspace{13\baselineskip}}}
+% Keep the two lines of each identity together.
+\AtBeginEnvironment{eqnarray*}{%
+  \ilAtExpression{cmp/rec/npr}{21}{\interdisplaylinepenalty=10000\relax}}
+\appto\SLCBeforeOLSection{\slcIfUnit{cmp/rec/ore}{\enlargethispage{1.25\baselineskip}}}
+\appto\SLCBeforeOLSection{\slcIfUnit{cmp/rec/nft}{\Needspace{10\baselineskip}}}
+% Keep two lines of the proof introducing the recursion with its display.
+\AtBeginEnvironment{proof}{\slcIfUnit{cmp/rec/tre}{\displaywidowpenalty=10000\relax\widowpenalty=10000\relax}}
+\AtBeginEnvironment{defn}{\slcIfUnit{fol/syn/fseq}{\ifdefined\zcsetup\else\mdfsetup{nobreak=true}\fi}}
+\AtBeginEnvironment{prop}{\slcIfUnit{fol/seq/ppr}{\ifdefined\zcsetup\else\mdfsetup{nobreak=true}\fi}}
+\AtBeginEnvironment{prop}{\slcIfUnit{fol/seq/qpr}{\ifdefined\zcsetup\else\mdfsetup{nobreak=true}\fi}}
+\AtBeginEnvironment{defn}{\slcIfUnit{tur/und/rep}{\ifdefined\zcsetup\else\mdfsetup{nobreak=true}\fi}}

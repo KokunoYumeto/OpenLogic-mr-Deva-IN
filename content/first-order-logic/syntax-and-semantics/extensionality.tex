@@ -58,9 +58,9 @@ $\Struct M$ आणि~$\Struct M'$ यांचा प्रांत एकच 
 हे निष्पन्न होते.
 \end{proof}
 
-शिवाय, दिलेल्या रचनेत एखाद्या पदाचे मूल्य त्या पदाच्या उपपदांच्या
-मूल्यांवरच अवलंबून असते. एखाद्या \printtoken{oblique}{formula}ची पूर्ति होते की
-नाही, हे त्या \printtoken{oblique}{formula}तील उपपदांच्या मूल्यांवरच अवलंबून असते.
+शिवाय, एखाद्या पदाचे मूल्य आणि एखादी !!{structure} एखाद्या
+\printtoken{oblique}{formula}ची पूर्ति करते की नाही, हे केवळ त्याच्या
+उपपदांच्या मूल्यांवर अवलंबून असते.
 
 \begin{prop}\ollabel{prop:ext-terms}
 $\Struct M$ ही !!a{structure}, $t$ व~$t'$ ही पदे आणि $s$ हे
@@ -100,7 +100,7 @@ $t$ वरील विगमनाने सिद्ध करू.
 & = \Value{t}{M}[\Subst{s}{\Value{t'}{M}[s]}{x}]\olmrproofreasonbreak{}\text{$\Value{\Atom{f}{\dots}}{M}[\Subst{s}{\Value{t'}{M}[s]}{x}]$ च्या व्याख्येनुसार}
   \end{aligned}
 \end{multline*}
-%READERNOTE{OLFOL-022:}
+%
 \end{enumerate}
 \end{proof}
 
@@ -109,7 +109,7 @@ $t$ वरील विगमनाने सिद्ध करू.
 चर-मूल्यांकन असू द्या. मग
 $\Sat{M}{\Subst{!A}{t'}{x}}[s]$ तेव्हा आणि केवळ तेव्हाच, जेव्हा
 $\Sat{M}{!A}[\Subst{s}{\Value{t'}{M}[s]}{x}]$.
-%READERNOTE{OLFOL-023:}
+%
 \end{prop}
 
 \begin{proof}
@@ -121,7 +121,7 @@ $\Sat{M}{!A}[\Subst{s}{\Value{t'}{M}[s]}{x}]$.
 \end{prob}
 
 \begin{explain}
-  \cref{fol:syn:ext:prop:ext-terms,fol:syn:ext:prop:ext-formulas} यांचा
+  \zcref{fol:syn:ext:prop:ext-terms,fol:syn:ext:prop:ext-formulas} यांचा
   आशय पुढीलप्रमाणे आहे. आपल्याजवळ पद~$t$ किंवा !!a{formula}~$!A$ आणि
   दुसरे पद~$t'$ असून, $\Subst{t}{t'}{x}$ चे मूल्य किंवा
   $\Subst{!A}{t'}{x}$ ची !!a{structure}~$\Struct M$ मध्ये
@@ -134,7 +134,7 @@ $\Sat{M}{!A}[\Subst{s}{\Value{t'}{M}[s]}{x}]$.
   $\Subst{s}{m}{x}$ यांच्या सापेक्ष~$t$ चे मूल्य किंवा
   $\Sat{M}{!A}[\Subst{s}{m}{x}]$ आहे की नाही हे विचारात घेऊ शकतो.
   आपण यांपैकी कोणतीही पद्धत वापरली, तरी उत्तर एकच असेल, याची हमी
-  \Cref{fol:syn:ext:prop:ext-terms,fol:syn:ext:prop:ext-formulas}
+  \zcref[S]{fol:syn:ext:prop:ext-terms,fol:syn:ext:prop:ext-formulas}
   देतात.
 \end{explain}
 
