@@ -22,7 +22,7 @@ license = "मूळ मजकूर व मराठी रूपांतर C
 # This product catalogue describes complete-v2.0.0-olp-a699128f (Open Logic a699128f); earlier products are kept under historical keys.
 [public.catalogue]
 path = "publication/catalogue.json"
-sha256 = "82f931969fce5aacf9e4b2c03f26284ec9e2cc4bf3211241a1cac64f2ff37dd4"
+sha256 = "0cd71d09162b68a6ae8ab38242b4ecf69515e41e6af81e208ac59a16a3392a89"
 
 [paths]
 content = "content"
@@ -35,7 +35,7 @@ attribution_policy = "preserve-recorded-else-unresolved"
 
 [pins.olp]
 repository = "https://github.com/OpenLogicProject/OpenLogic"
-commit = "a699128f273f258ed289b7219c29db3a037c4877"
+commit = "0c87d6b912a97f6d74dff9e9425ff52f7fa39bbb"
 
 [pins.slc]
 repository = "https://github.com/rzach/sets-logic-computation"
