@@ -1,0 +1,98 @@
+\newglossaryentry{sat-extensionality}{
+  name={विस्तारात्मकता (पूर्तिची)},
+  sort={mr058},
+  description={समान प्रांत असलेल्या दोन रचना सूत्र~$!A$ मध्ये प्रत्यक्ष
+    येणाऱ्या अतार्किक चिन्हांच्या अर्थनिर्धारणांवर एकमत असतील आणि
+    संबंधित चर-मूल्यांकने~$!A$ मधील सर्व मुक्त चरांवर एकमत असतील,
+    तर एका रचनेत तिच्या चर-मूल्यांकनाच्या सापेक्ष~$!A$ ची पूर्ति होते
+    तेव्हा आणि केवळ तेव्हाच, जेव्हा दुसऱ्या रचनेत तिच्या
+    चर-मूल्यांकनाच्या सापेक्ष~$!A$ ची पूर्ति होते
+    (\olref[fol][syn][ext]{prop:extensionality} आणि
+    \olref[fol][syn][ass]{prop:satindep} पाहा)}}
+
+\newglossaryentry{graph}{
+  name={आलेख (फलनाचा)},
+  sort={mr010},
+  description={$R_f \subseteq A \times B$ हा संबंध, जिथे
+    $R_f = \Setabs{\tuple{x,y}}{f(x) = y}$ आणि $f\colon A \pto B$
+    (\olref[sfr][fun][par]{sec} पाहा)}}
+
+\newglossaryentry{inverse}{
+  name={व्युत्क्रम फलन},
+  sort={mr062},
+  description={$f\colon A \to B$ हे \gls{bijection} असेल, तर
+    $f^{-1} \colon B \to A$ हे असे फलन आहे की $f^{-1}(y) =$ असा
+    एकमेव $x \in A$, ज्यासाठी $f(x) = y$ (\olref[sfr][fun][inv]{sec}
+    पाहा)}}
+
+\newglossaryentry{enumeration}{
+  name={प्रगणन},
+  sort={mr039},
+  description={संच~$A$ मधील सर्व {घटकांची} यादी. ती अनंतही असू शकते.
+    $A$ अरिक्त असेल, तर औपचारिकपणे प्रगणन म्हणजे
+    $f\colon \Nat \to A$ असे आच्छादक फलन. रिक्त संचाचे प्रगणन
+    म्हणजे रिकामी यादी (\olref[sfr][siz][enm]{sec} पाहा)}}
+
+\newglossaryentry{derivability}{
+  name={सिद्धतायोग्यता},
+  sort={mr077},
+  symbol={\ensuremath{\Gamma \Proves !A}},
+  description={क्रमवर्ती कलनात $!A$ हे~$\Gamma$ पासून {सिद्धतायोग्य}
+    असते, जर $\Gamma_0 \Sequent !A$ या \gls{sequent} साठी
+    \gls{derivation} अस्तित्वात असेल आणि पूर्वांग~$\Gamma_0$ ही अशी सांत
+    क्रमिका असेल की तिच्यातील प्रत्येक वाक्य~$\Gamma$ मध्ये आहे
+    (\olref[fol][seq][ptn]{sec} पाहा). नैसर्गिक निगमनात $!A$
+    हे~$\Gamma$ पासून {सिद्धतायोग्य} असते, जर अंतिम {सूत्र}~$!A$
+    असलेली अशी {निष्पत्ती} अस्तित्वात असेल की तिच्यातील प्रत्येक
+    गृहीतक एकतर {मुक्त केलेले} आहे किंवा~$\Gamma$ मध्ये आहे
+    (\olref[fol][ntd][ptn]{sec} पाहा)}}
+
+\newglossaryentry{consistent}{
+  name={सुसंगत},
+  sort={mr078},
+  description={क्रमवर्ती कलनात वाक्यांचा संच~$\Gamma$ तेव्हा आणि
+    केवळ तेव्हाच सुसंगत असतो, जेव्हा
+    सांत पूर्वांग~$\Gamma_0$ मधील प्रत्येक वाक्य~$\Gamma$ मध्ये
+    असेल अशा कोणत्याही $\Gamma_0 \Sequent \quad$ या
+    \gls{sequent} ची \gls{derivation} नसते
+    (\olref[fol][seq][ptn]{sec} पाहा). नैसर्गिक निगमनात $\Gamma$
+    तेव्हा आणि केवळ तेव्हाच सुसंगत असतो, जेव्हा $\Gamma \Proves/ \lfalse$
+    (\olref[fol][ntd][ptn]{sec} पाहा). $\Gamma$ सुसंगत नसेल,
+    तर तो विसंगत असतो.}}
+
+\newglossaryentry{eigenvariable}{
+  name={आयगेन चर},
+  sort={mr009},
+  description={संख्यापकाच्या नियमानुसार अनुमानात वापरलेले विशेष
+    स्थिरचिन्ह~$a$. क्रमवर्ती कलनात $\LeftR{\lexists}$ आणि
+    $\RightR{\lforall}$ या दोन्ही नियमांत ते निष्कर्षात येता कामा नये
+    (\olref[fol][seq][qrl]{sec} पाहा). नैसर्गिक निगमनात
+    $\Intro{\lforall}$ या नियमात ते निष्कर्षात किंवा आधारविधानाच्या
+    निष्पत्तीतील कोणत्याही \gls{undischarged} गृहीतकात येता कामा नये.
+    $\Elim{\lexists}$ या नियमात $a$ हे स्थिरचिन्ह अस्तित्ववाची
+    आधारविधान~$\lexists[x][!A(x)]$, निष्कर्ष किंवा दोन्ही आधारविधानांच्या
+    निष्पत्त्यांतील मुक्त न केलेली गृहीतके यांपैकी कशातही येता कामा नये. या नियमाने मुक्त केलेली $!A(a)$
+    ही गृहीतके याला अपवाद आहेत (\olref[fol][ntd][qrl]{sec} पाहा)}}
+
+\newglossaryentry{cs}{
+  name={बंद पदांनी आच्छादित रचना},
+  sort={mr047},
+  description={जिच्या प्रांतातील प्रत्येक घटक एखाद्या बंद पदाचे
+    {मूल्य} असतो अशी \gls{structure} (\olref[fol][syn][cov]{sec} पाहा)}}
+
+\newglossaryentry{sdomain}{
+  name={प्रांत (रचनेचा)},
+  sort={mr044},
+  text={प्रांत},
+  symbol={\ensuremath{\Domain{M}}},
+  description={\gls{structure} च्या स्थिरचिन्हांची मूल्ये आणि
+    चर-मूल्यांकनाने नेमलेली {चरांची} मूल्ये ज्या अरिक्त संचाचे घटक
+    असतात, तो संच (\olref[fol][syn][str]{sec} आणि
+    \olref[fol][syn][sat]{sec} पाहा)}}
+
+\newglossaryentry{ls}{
+  name={लोव्हेनहाइम--स्कोलेम प्रमेय},
+  sort={mr054},
+  description={गणनीय प्रथम-क्रम भाषेतील प्रत्येक पूर्ततायोग्य
+    वाक्यसंचाचे गणनीय प्रतिमान असते, असे हे प्रमेय सांगते
+    (\olref[fol][com][dls]{thm:downward-ls} पाहा)}}

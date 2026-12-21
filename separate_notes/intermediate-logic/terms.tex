@@ -1,0 +1,891 @@
+\newglossaryentry{po}{
+  name={अंशतः क्रम},
+  sort={mr001},
+  description={\textit{partial order}. \textbf{येथील निवड.} गणित ८, पृ. २, क्रमसंबंध. तर्ककोश, transitive relation. प्रत्येक जोडीची तुलना करता येईलच असे नाही.
+    \gls{reflexive}, \gls{anti-symmetric} आणि
+    \gls{transitive} असलेला संबंध (\olref[sfr][rel][ord]{sec} पाहा)}}
+
+\newglossaryentry{pf}{
+  name={अंशतः फलन},
+  sort={mr002},
+  symbol={\ensuremath{f \colon A \pto B}},
+  description={\textit{partial function}. \textbf{येथील निवड.} «फलन», आरंभ. गणितकोश, partial, «आंशिक». येथे सर्वच आदानांवर मूल्य असण्याची अट शिथिल केली आहे.
+    अंशतः फलन ही अशी संगती आहे की ती~$A$ मधील प्रत्येक
+    {घटकाशी}~$B$ मधील जास्तीत जास्त एक {घटक} जोडते. जर $f$ ने
+    $x \in A$ शी~$B$ मधील एखादा घटक जोडला, तर $f(x)$ परिभाषित
+    असते. अन्यथा ते अपरिभाषित असते (\olref[sfr][fun][par]{sec} पाहा)}}
+
+\newglossaryentry{arith-model}{
+  name={अंकगणिताचे प्रतिमान},
+  sort={mr003},
+  description={\textit{model of arithmetic}. \textbf{येथील निवड.} «गणिताचा तात्त्विक पाया», अंकगणित. तर्ककोश, semantics.
+    अंकगणिताच्या भाषेसाठीची रचना. कोणत्या उपपत्तीचे ते प्रतिमान आहे हे ठरवण्यासाठी त्या उपपत्तीची सर्व स्वयंसिद्धके त्यात खरी आहेत का ते पाहावे.
+    \olref[inc][int][def]{sec}, \olref[mod][mar][stm]{sec} पाहा.}}
+
+\newglossaryentry{infsequence}{
+  name={अनुक्रम (अनंत)},
+  sort={mr004},
+  symbol={\ensuremath{A^\omega}},
+  description={\textit{sequence (infinite)}. \textbf{पर्याय.} गणितकोश, sequence, «क्रमिका». गणित ९, पृ. ४, अनंत. पाठात «अनंत क्रमिका» हाही शब्द आहे.
+    संच~$A$ मधील {घटकांचा} मध्ये कोणतेही स्थान न सुटलेला
+    आणि कधीही न संपणारा अनुक्रम. औपचारिकपणे, $s\colon \PosInt \to A$ असे
+    फलन (\olref[sfr][set][imp]{sec} पाहा)}}
+
+\newglossaryentry{undecided}{
+  name={अनिर्णीत वाक्य},
+  sort={mr005},
+  description={\textit{undecidable sentence}. \textbf{येथील निवड.} तर्ककोश, sentence. गणितकोश, decidability. येथे एका वाक्याचा उपपत्तीशी असलेला संबंध अभिप्रेत आहे.
+    स्वतंत्र वाक्य. याउलट उपपत्ती अनिर्णेय आहे असे म्हणताना तिच्या सर्व प्रमेयांसाठी निर्णय पद्धत मिळण्याचा प्रश्न असतो.
+    \olref[inc][inp][1in]{sec}, \olref[inc][req][und]{sec} पाहा.}}
+
+\newglossaryentry{finsequence}{
+  name={अनुक्रम (सांत)},
+  sort={mr006},
+  symbol={\ensuremath{A^*}},
+  description={\textit{sequence (finite)}. \textbf{पर्याय.} गणितकोश, finite sequence, «सांत क्रमिका». गणित ९, पृ. ४, सांत. पाठात «सांत क्रमिका» व «चिन्हमाला» असेही म्हटले आहे.
+    संच~$A$ मधील {घटकांची} सांत मालिका. म्हणजेच, एखाद्या
+    $n$ साठी $A^n$ चा {घटक} (\olref[sfr][set][imp]{sec} पाहा)}}
+
+\newglossaryentry{irreflexive}{
+  name={अपरावर्ती},
+  sort={mr007},
+  description={\textit{irreflexive}. \textbf{येथील निवड.} शब्दसंग्रह, reflexive. गणितकोश, relation. येथे कोणत्याही घटकाचा स्वतःशी संबंध नसतो.
+    कोणत्याही $x \in A$ साठी $Rxx$ लागू होत नसेल, तर
+    $R$ अपरावर्ती असतो (\olref[sfr][rel][ord]{sec} पाहा)}}
+
+\newglossaryentry{nonstandard-elt}{
+  name={अमानक घटक},
+  sort={mr008},
+  description={\textit{non-standard element}. \textbf{येथील निवड.} गणित ९, पृ. २, घटक. भाषा संचालनालय, numeral.
+    अंकगणिताच्या प्रतिमानात कोणत्याही मानक संख्यांकाचे मूल्य नसलेला प्रांतातील घटक.
+    \olref[mod][mar][stm]{prop:standard-domain}, \olref[mod][mar][mdq]{ex:model-K-of-Q} पाहा.}}
+
+\newglossaryentry{nonstandard}{
+  name={अमानक प्रतिमान},
+  sort={mr009},
+  description={\textit{non-standard model}. \textbf{येथील निवड.} «गणिताचा तात्त्विक पाया», अंकगणित. शब्दसंग्रह, isomorphism.
+    अंकगणिताच्या मानक प्रतिमानाशी समरूप नसलेले प्रतिमान. या पुस्तकात पुढे रॉबिन्सन अंकगणित आणि पेआनो अंकगणित यांची अशी प्रतिमाने पाहिली आहेत.
+    \olref[mod][mar][stm]{sec}, \olref[mod][mar][mdq]{ex:model-K-of-Q} पाहा.}}
+
+\newglossaryentry{asymmetric}{
+  name={असममित},
+  sort={mr010},
+  description={\textit{asymmetric}. \textbf{येथील निवड.} गणितकोश, relation. तर्कशास्त्र, पृ. १९, संबंध. «सममित नसणे» यापेक्षा ही अट अधिक प्रबळ आहे.
+    एकही अशी जोडी $x,y\in A$ नसेल की तिच्यासाठी $Rxy$
+    आणि $Ryx$ दोन्ही लागू होतात, तर $R$ असममित असतो
+    (\olref[sfr][rel][ord]{sec} पाहा)}}
+
+\newglossaryentry{sf}{
+  name={आच्छादक},
+  sort={mr011},
+  description={\textit{surjective}. \textbf{प्रयोग.} «फलन», आच्छादक फलन.
+    फलन~$f$ ची व्याप्ती म्हणजे संपूर्ण~$B$ संच असेल, तर
+    आणि तरच $f \colon A \to B$ हे {आच्छादक} असते. म्हणजेच, प्रत्येक
+    $y \in B$ साठी किमान एक $x \in A$ असा असतो की~$f(x) = y$
+    (\olref[sfr][fun][kin]{sec} पाहा)}}
+
+\newglossaryentry{free for}{
+  name={आदेशनासाठी मुक्त},
+  sort={mr012},
+  description={\textit{free for}. \textbf{येथील निवड.} तर्ककोश, rule of substitution. तर्कशास्त्र, पृ. २६, मुक्तचर व बद्धचर.
+    पद~$t$ हे $x$ च्या {आदेशनासाठी} $!A$ मध्ये {मुक्त}
+    असते, जर $!A$ मधील~$x$ ची कोणतीही \gls{free} आस्थिती~$t$ मधील
+    एखादा चर बद्ध करणाऱ्या संख्यापकाच्या व्याप्तीत येत नसेल
+    (\olref[fol][syn][sub]{sec} पाहा)}}
+
+\newglossaryentry{prim-recursion}{
+  name={आदिम पुनरावर्तन},
+  sort={mr013},
+  description={\textit{primitive recursion}. \textbf{येथील निवड.} गणितकोश, recursive definition, successor आणि primitive element.
+    इतर आदाने तीच ठेवून शून्यावरील मूल्य पहिले फलन ठरवते. पुढचे मूल्य ठरवताना दुसऱ्या फलनाला ही आदाने, सध्याचा क्रमांक आणि त्या क्रमांकावरील मूल्य देतात. अशा रीतीने आधीच्या मूल्यावरून पुढचे मूल्य मिळते.
+    \olref[cmp][rec][prf]{defn:primitive-recursion} पाहा.}}
+
+\newglossaryentry{prim-recursive}{
+  name={आदिम पुनरावर्ती},
+  sort={mr014},
+  description={\textit{primitive recursive}. \textbf{येथील निवड.} गणितकोश, recursive व characteristic function.
+    शून्य, उत्तरवर्ती आणि प्रक्षेपण फलनांपासून केवळ संयोजन व आदिम पुनरावर्तन वापरून मिळणारे फलन. संबंधासाठी त्याचे जातिबोधक फल याच वर्गात असावे लागते.
+    \olref[cmp][rec][prf]{sec}, \olref[cmp][rec][prr]{sec} पाहा.}}
+
+\newglossaryentry{eigenvariable}{
+  name={आयगेन चर},
+  sort={mr015},
+  description={\textit{eigenvariable}. \textbf{येथील निवड.} «पुंजयामिकी»मध्ये आयगेन मूल्य. चरावरील निर्बंधाच्या तुलनेसाठी तर्कशास्त्र, पृ. ३०, सार्विक सामान्यीकरण.
+    संख्यापकाच्या नियमानुसार अनुमानात वापरलेले विशेष
+    स्थिरचिन्ह~$a$. क्रमवर्ती कलनात $\LeftR{\lexists}$ आणि
+    $\RightR{\lforall}$ या दोन्ही नियमांत ते निष्कर्षात येता कामा नये
+    (\olref[fol][seq][qrl]{sec} पाहा). नैसर्गिक निगमनात
+    $\Intro{\lforall}$ या नियमात ते निष्कर्षात किंवा आधारविधानाच्या
+    निष्पत्तीतील कोणत्याही \gls{undischarged} गृहीतकात येता कामा नये.
+    $\Elim{\lexists}$ या नियमात $a$ हे स्थिरचिन्ह अस्तित्ववाची
+    आधारविधान~$\lexists[x][!A(x)]$, निष्कर्ष किंवा दोन्ही आधारविधानांच्या
+    निष्पत्त्यांतील मुक्त न केलेली गृहीतके यांपैकी कशातही येता कामा नये. या नियमाने मुक्त केलेली $!A(a)$
+    ही गृहीतके याला अपवाद आहेत (\olref[fol][ntd][qrl]{sec} पाहा)}}
+
+\newglossaryentry{graph}{
+  name={आलेख (फलनाचा)},
+  sort={mr016},
+  description={\textit{graph (of a function)}. \textbf{येथील निवड.} «फलन», प्रतिमा. गणित ९, पृ. ८१, क्रमित जोडी. येथे आलेख म्हणजे अशा जोड्यांचा संच.
+    $R_f \subseteq A \times B$ हा संबंध, जिथे
+    $R_f = \Setabs{\tuple{x,y}}{f(x) = y}$ आणि $f\colon A \pto B$
+    (\olref[sfr][fun][par]{sec} पाहा)}}
+
+\newglossaryentry{subset}{
+  name={उपसंच},
+  sort={mr017},
+  plural={उपसंच},
+  symbol={\ensuremath{A \subseteq B}},
+  description={\textit{subset}. \textbf{प्रयोग.} गणित ९, पृ. ७.
+    ज्या संचाचा प्रत्येक {घटक} दिलेल्या संच~$B$ चा {घटक}
+    असतो, तो संच (\olref[sfr][set][sub]{sec} पाहा)}}
+
+\newglossaryentry{subformula}{
+  name={उपसूत्र},
+  sort={mr018},
+  description={\textit{subformula}. \textbf{येथील निवड.} तर्ककोश, formula, «सूत्र». येथे मोठ्या सूत्राच्या रचनेत येणारे सूत्र.
+    सूत्राचा असा भाग जो स्वतःही एक सूत्र असतो
+    (\olref[fol][syn][sbf]{sec} पाहा)}}
+
+\newglossaryentry{if}{
+  name={एकास-एक},
+  sort={mr019},
+  description={\textit{injective}. \textbf{विशेष अर्थ.} «अवकलन व समाकलन», एकासएक संवाद. येथे एकाच मूल्याला जास्तीत जास्त एक आदान असते.
+    $f \colon A \to B$ हे {एकास-एक} असते तेव्हा आणि केवळ
+    तेव्हाच, जेव्हा प्रत्येक $y \in B$ साठी जास्तीत जास्त एक $x \in A$
+    असा असतो की~$f(x) = y$. समतुल्य रीतीने, जेव्हा जेव्हा $x \neq x'$
+    तेव्हा तेव्हा $f(x) \neq f(x')$ (\olref[sfr][fun][kin]{sec} पाहा)}}
+
+\newglossaryentry{bijection}{
+  name={एकास-एक आच्छादन},
+  sort={mr020},
+  description={\textit{bijection}. \textbf{येथील निवड.} «फलन», आच्छादक फलन. «अवकलन व समाकलन», एकासएक संवाद.
+    {आच्छादक} आणि {एकास-एक} असे दोन्ही गुणधर्म असलेले फलन
+    (\olref[sfr][fun][kin]{sec} पाहा)}}
+
+\newglossaryentry{so}{
+  name={काटेकोर क्रम},
+  sort={mr021},
+  description={\textit{strict order}. \textbf{येथील निवड.} गणित ८, पृ. २, लहानमोठेपणा. तर्ककोश, transitive relation.
+    \gls{irreflexive}, \gls{asymmetric} आणि
+    \gls{transitive} असलेला संबंध (\olref[sfr][rel][ord]{sec} पाहा)}}
+
+\newglossaryentry{slo}{
+  name={काटेकोर रेषीय क्रम},
+  sort={mr022},
+  description={\textit{strict linear order}. \textbf{येथील निवड.} गणित ८, पृ. २, परिमेय संख्यांची तुलना. तर्ककोश, transitive relation.
+    संयोजित \gls{so} (\olref[sfr][rel][ord]{sec} पाहा)}}
+
+\newglossaryentry{cp}{
+  name={कार्तीय गुणाकार},
+  sort={mr023},
+  symbol={\ensuremath{A \times B}},
+  description={\textit{Cartesian product}. \textbf{प्रयोग.} विनायक जोशी, «संच», कार्तीय गुणाकार. क्रमित जोडीसाठी गणित ९, पृ. ८१.
+    $A$ मधील एक {घटक} व $B$ मधील एक {घटक} यांच्या सर्व
+    क्रमित जोड्यांचा संच.
+    $A \times B = \Setabs{\tuple{x, y}}{x \in A \text{ आणि } y \in B}$
+    (\olref[sfr][set][pai]{sec} पाहा)}}
+
+\newglossaryentry{sequent}{
+  name={क्रमवर्ती},
+  sort={mr024},
+  description={\textit{sequent}. \textbf{विशेष अर्थ.} «सिद्धि – उपपत्ती», «क्रमवर्ती कलन». येथे त्या कलनातील एक अभिव्यक्ती.
+    $\Gamma \Sequent \Delta$ या रूपाची अभिव्यक्ती, जिथे
+    $\Gamma$ आणि $\Delta$ या वाक्यांच्या सांत क्रमिका आहेत
+    (\olref[fol][seq][rul]{sec} पाहा)}}
+
+\newglossaryentry{assumption}{
+  name={गृहीतक},
+  sort={mr025},
+  description={\textit{assumption}. \textbf{प्रयोग.} «सिद्धतापद्धती», सोपाधिक सिद्धता.
+    !!a{derivation} मध्ये सर्वांत वर असलेले सूत्र. त्याला
+    आरंभीचे सूत्र असेही म्हणतात. ते \gls{discharged} किंवा मुक्त न
+    केलेले असू शकते (\olref[fol][ntd][rul]{sec} पाहा)}}
+
+\newglossaryentry{godel-number}{
+  name={गोडेल संख्या},
+  sort={mr026},
+  description={\textit{Gödel number}. \textbf{येथील निवड.} «गोडेल, कुर्ट», नावासाठी. «गणिताचा तात्त्विक पाया», अंकगणितीकरण.
+    चिन्हांची क्रमिका, पद, सूत्र किंवा निष्पत्ती यांना ठरावीक नियमानुसार दिलेली नैसर्गिक संख्या. एका चिन्हाचा संकेतांक व एकच चिन्ह असलेल्या क्रमिकेची गोडेल संख्या वेगवेगळी असू शकतात.
+    \olref[inc][art][cod]{sec}, \olref[inc][art][pnd]{sec} पाहा.}}
+
+\newglossaryentry{ps}{
+  name={घातसंच},
+  sort={mr027},
+  symbol={\ensuremath{\Pow{A}}},
+  description={\textit{power set}. \textbf{पर्याय.} «विरोधापत्ति, तार्किक», आकारिक तर्कशास्त्र आणि गणित, «घात-संच». गणित ९, पृ. ७.
+    संच~$A$ चे सर्व \glspl{subset} मिळून होणारा संच.
+    $\Pow{A} = \Setabs{x}{x \subseteq A}$ (\olref[sfr][set][sub]{sec}
+    पाहा)}}
+
+\newglossaryentry{variable assignment}{
+  name={चर-मूल्यांकन},
+  sort={mr028},
+  plural={चर-मूल्यांकने},
+  description={\textit{variable assignment}. \textbf{येथील निवड.} तर्कशास्त्र, पृ. २२, व्यक्तिचल. शासन व्यवहार कोश, valuation. येथे प्रत्येक चराला प्रांतातील एक मूल्य दिले जाते.
+    प्रत्येक {चराची}~$\Domain M$ मधील एका घटकाशी संगती
+    लावणारे \gls{function} (\olref[fol][syn][sat]{sec} पाहा)}}
+
+\newglossaryentry{church-turing thesis}{
+  name={चर्च--ट्यूरिंग प्रबंध},
+  sort={mr029},
+  description={\textit{Church--Turing Thesis}. \textbf{नामानुवाद.} «गणिताचा तात्त्विक पाया», चर्च व ट्यूरिंग यंत्र. गणितकोश, computable.
+    प्रभावी पद्धतीने संगणित करता येणारी सर्वत्र परिभाषित अंकगणितीय फलने नेमकी सामान्य पुनरावर्ती फलने आहेत, ही या प्रबंधाची येथील मांडणी.
+    \olref[cmp][rec][npr]{sec}, \olref[inc][req][crq]{sec} पाहा.}}
+
+\newglossaryentry{intersection}{
+  name={छेद},
+  sort={mr030},
+  symbol={\ensuremath{A \cap B}},
+  description={\textit{intersection}. \textbf{प्रयोग.} गणित ९, पृ. ११.
+    $A$ आणि~$B$ या दोन्ही संचांचे {घटक} असलेल्या सर्व
+    वस्तूंचा संच. $A \cap B = \Setabs{x}{x \in A \land x\in B}$
+    (\olref[sfr][set][uni]{sec} पाहा)}}
+
+\newglossaryentry{tennenbaum}{
+  name={टेनेनबाउमचे प्रमेय},
+  sort={mr031},
+  description={\textit{Tennenbaum's theorem}. \textbf{नामानुवाद.} गणितकोश, computable. «गणिताचा तात्त्विक पाया», पेआनो प्रणीत अंकगणित. तर्ककोश, theorem.
+    पेआनो अंकगणिताचे प्रत्येक संगणनक्षम प्रतिमान मानक प्रतिमानाशी समरूप असते. रॉबिन्सन अंकगणिताचे मात्र संगणनक्षम अमानक प्रतिमान मिळते. विभाग १९.९ च्या शेवटी हे प्रमेय आहे. त्याआधीच्या उदाहरणाशी तुलना करा.
+    \olref[mod][mar][cmp]{ex:comp-model-q} पाहा.}}
+
+\newglossaryentry{tarski}{
+  name={तार्स्कीचे प्रमेय},
+  sort={mr032},
+  description={\textit{Tarski's theorem}. \textbf{नामानुवाद.} तर्ककोश, truth व sentence.
+    मानक प्रतिमानात खरी असलेली अंकगणिताची वाक्ये घ्या. त्यांच्या गोडेल संख्यांचा संच त्याच अंकगणिताच्या भाषेत परिभाष्य नाही.
+    \olref[inc][inp][tar]{thm:tarski} पाहा.}}
+
+\newglossaryentry{entailment}{
+  name={तार्किक निष्पन्नता},
+  sort={mr033},
+  symbol={\ensuremath{\Gamma \Entails !A}},
+  description={\textit{entailment}. \textbf{पर्याय.} भाषाविज्ञान व वाङ्मयविद्या परिभाषा कोश, entailment, «अनिवार्य अनुमान». «तर्कशास्त्र, आकारिक», आधारविधाने आणि निष्कर्ष.
+    वाक्यांच्या संच~$\Gamma$ मधून वाक्य~$!A$ तेव्हा आणि
+    केवळ तेव्हाच तार्किकरीत्या निष्पन्न होते, जेव्हा
+    $\Sat{M}{\Gamma}$ असलेल्या प्रत्येक \gls{structure}~$\Struct M$
+    साठी $\Sat{M}{!A}$ (\olref[fol][syn][sem]{sec} पाहा)}}
+
+\newglossaryentry{er}{
+  name={तुल्यता संबंध},
+  sort={mr034},
+  description={\textit{equivalence relation}. \textbf{प्रयोग.} «गट सिद्धांत», प्रतिरूपणांची समरूपता.
+    परावर्ती, सममित आणि संक्रमक असा संबंध
+    (\olref[sfr][rel][prp]{sec} पाहा)}}
+
+\newglossaryentry{equinumerous}{
+  name={तुल्यबल},
+  sort={mr035},
+  description={\textit{equinumerous}. \textbf{प्रयोग.} «संच सिद्धांत», अनंत संच आणि संचांक.
+    $A$ पासून $B$ कडे जाणारे सर्वत्र परिभाषित एकास-एक
+    आच्छादन अस्तित्वात असेल, तर आणि तरच $A$ आणि $B$ तुल्यबल
+    असतात (\olref[sfr][siz][equ]{sec} पाहा)}}
+
+\newglossaryentry{halting problem}{
+  name={थांबण्याची समस्या},
+  sort={mr036},
+  description={\textit{halting problem}. \textbf{येथील निवड.} «गणिताचा तात्त्विक पाया», ट्यूरिंग यंत्र. गणितकोश, decidability.
+    कार्यक्रमाचा निर्देशांक आणि आदान दिले असता त्या आदानावरील संगणन थांबेल का हे ठरवण्याची समस्या.
+    \olref[cmp][rec][hlt]{sec} पाहा.}}
+
+\newglossaryentry{second-incompleteness}{
+  name={दुसरे अपूर्णता प्रमेय},
+  sort={mr037},
+  description={\textit{second incompleteness theorem}. \textbf{नामानुवाद.} «गोडेल, कुर्ट». «सिद्धि – उपपत्ती», सुसंगतता. तर्ककोश, theorem.
+    $\Th{Q}$ च्या सुसंगत, स्वयंसिद्धकांनी मांडलेल्या विस्ताराचे सिद्धतायोग्यता विधेय P1 ते P3 या अटी पूर्ण करीत असेल तर त्या विधेयाने व्यक्त केलेली स्वतःची सुसंगतता त्या उपपत्तीत सिद्ध होत नाही.
+    \olref[inc][inp][2in]{thm:second-incompleteness-gen} पाहा.}}
+
+\newglossaryentry{br}{
+  name={द्विपदी संबंध},
+  sort={mr038},
+  description={\textit{binary relation}. \textbf{येथील निवड.} गणितकोश, relation. गणित ९, पृ. ८१, क्रमित जोडी.
+    $A^{2}$ चा उपसंच. $\tuple{x, y} \in R$ यासाठी आपण
+    $Rxy$ (किंवा $xRy$) असे लिहितो (\olref[sfr][rel][set]{sec} पाहा)}}
+
+\newglossaryentry{dtheorem}{
+  name={निगमन प्रमेय},
+  sort={mr039},
+  description={\textit{deduction theorem}. \textbf{येथील निवड.} तर्ककोश, deduction व theorem. «सिद्धतापद्धती»मध्ये सोपाधिक सिद्धता पाहा.
+    गृहीतकावरून एखादे वाक्य तार्किकरीत्या निष्पन्न होणे किंवा
+    सिद्धतायोग्य असणे आणि त्याच्याशी संगत सशर्त वाक्य तार्किकरीत्या
+    निष्पन्न होणे किंवा सिद्धतायोग्य असणे यांचा संबंध हे प्रमेय सांगते.
+    चिन्हार्थविषयक रूपात (\olref[fol][syn][sem]{thm:sem-deduction}),
+    $\Gamma \cup \{!A\} \Entails !B$ तेव्हा आणि केवळ तेव्हाच, जेव्हा
+    $\Gamma \Entails !A \lif !B$. सिद्धता-उपपत्तीय रूपात,
+    $\Gamma \cup \{!A\} \Proves !B$ तेव्हा आणि केवळ तेव्हाच, जेव्हा
+    $\Gamma \Proves !A \lif !B$}}
+
+\newglossaryentry{regular}{
+  name={नियमित फलन},
+  sort={mr040},
+  description={\textit{minimization, regularity condition}. \textbf{येथील निवड.} «फलन», आरंभ. गणितकोश, minimum. नियमिततेचा अर्थ येथे शून्याच्या अस्तित्वाशी संबंधित आहे.
+    उरलेली आदाने कोणतीही असली तरी पहिल्या आदानाच्या निदान एका मूल्यासाठी शून्य देणारे सर्वत्र परिभाषित फलन.
+    \olref[cmp][rec][gen]{sec} पाहा.}}
+
+\newglossaryentry{regular-min}{
+  name={नियमित लघुतमीकरण},
+  sort={mr041},
+  description={\textit{regular minimization}. \textbf{येथील निवड.} शब्दसंग्रह, minimization. गणितकोश, minimum, «लघुतम».
+    नियमित फलनाचे मूल्य शून्य करणारे पहिल्या आदानाचे सर्वांत लहान मूल्य शोधणे. शून्यापासून एकेक पायरीने केलेला हा शोध प्रत्येक वेळी थांबतो.
+    \olref[cmp][rec][gen]{sec} पाहा.}}
+
+\newglossaryentry{decidable}{
+  name={निर्णेय},
+  sort={mr042},
+  description={\textit{decidable}. \textbf{प्रयोग.} गणितकोश, decidable.
+    सदस्यत्वाची चाचणी प्रत्येक आदानावर सांत पायऱ्यांत योग्य उत्तर देत असेल, तर संच निर्णेय आहे. उपपत्तीसाठी आपण तिच्या प्रमेयांच्या संचाची चाचणी करतो.
+    \olref[inc][int][def]{sec} पाहा.}}
+
+\newglossaryentry{soundness}{
+  name={निर्दोषता},
+  sort={mr043},
+  description={\textit{soundness}. \textbf{येथील निवड.} «तर्कशास्त्र, आकारिक», प्रामाण्य व सत्यतामूल्य. «सिद्धि – उपपत्ती», निगमन नियम. येथे संपूर्ण पद्धतीचा गुणधर्म.
+    !!a{derivation} पद्धतीचा गुणधर्म. जेव्हा जेव्हा
+    $\Gamma \Proves !A$ तेव्हा तेव्हा $\Gamma \Entails !A$ असेल, तर
+    ती पद्धती निर्दोष असते (\olref[fol][seq][sou]{sec} आणि
+    \olref[fol][ntd][sou]{sec} पाहा)}}
+
+\newglossaryentry{derivation}{
+  name={निष्पत्ती},
+  sort={mr044},
+  description={\textit{derivation}. \textbf{येथील निवड.} «सिद्धि – उपपत्ती», नैसर्गिक निगमन कलन व क्रमवर्ती कलन. तर्कशास्त्र, पृ. १०, अनुमानाचे नियम.
+    क्रमवर्ती कलनातील निष्पत्ती म्हणजे क्रमवर्तींचा असा वृक्ष
+    असतो की त्यातील प्रत्येक क्रमवर्ती एकतर आरंभीची क्रमवर्ती असते
+    किंवा तिच्या लगेच वरच्या क्रमवर्तींपासून एखाद्या निगमन नियमानुसार
+    येते (\olref[fol][seq][rul]{sec} पाहा). नैसर्गिक निगमनातील निष्पत्ती
+    म्हणजे सूत्रांचा असा वृक्ष असतो की त्यातील प्रत्येक सूत्र एकतर गृहीतक
+    असते किंवा त्याच्या लगेच वरच्या सूत्रांपासून एखाद्या निगमन
+    नियमानुसार येते (\olref[fol][ntd][rul]{sec} पाहा)}}
+
+\newglossaryentry{reflexive}{
+  name={परावर्ती},
+  sort={mr045},
+  description={\textit{reflexive}. \textbf{विशेष अर्थ.} शब्दसंग्रह, reflexive, «परावर्ती». येथे संबंधाचा गुणधर्म.
+    प्रत्येक $x \in A$ साठी $Rxx$ असेल, तर आणि तरच
+    $R$ परावर्ती असतो (\olref[sfr][rel][prp]{sec} पाहा)}}
+
+\newglossaryentry{definable}{
+  name={परिभाष्य संबंध},
+  sort={mr046},
+  description={\textit{definable relation}. \textbf{येथील निवड.} गणितकोश, relation. तर्ककोश, satisfaction.
+    संबंध लागू होणाऱ्या संख्यांच्या क्रमित याद्यांवर आणि फक्त त्यांच्यावरच मानक प्रतिमानात खरे ठरणारे सूत्र अस्तित्वात असते. येथे मानक प्रतिमानातील सत्य ही अट आहे.
+    \olref[inc][inp][tar]{sec} पाहा.}}
+
+\newglossaryentry{$x$-variant}{
+  name={$x$-पर्याय},
+  sort={mr047},
+  description={\textit{$x$-variant}. \textbf{येथील निवड.} तर्कशास्त्र, पृ. २२, व्यक्तिचल. शासन व्यवहार कोश, valuation. एका ठरावीक चराचेच मूल्य बदलण्याची मुभा असते.
+    दोन \glspl{variable assignment} एकमेकांचे $x$-पर्याय
+    असतात, $s \sim_x s'$, जर फार तर~$x$ ला नेमलेल्या मूल्याबाबत
+    ती भिन्न असतील (\olref[fol][syn][sat]{sec} पाहा)}}
+
+\newglossaryentry{first-incompleteness}{
+  name={पहिले अपूर्णता प्रमेय},
+  sort={mr048},
+  description={\textit{first incompleteness theorem}. \textbf{नामानुवाद.} «गोडेल, कुर्ट». तर्ककोश, completeness व theorem.
+    निर्णेय स्वयंसिद्धकांनी मांडता येणाऱ्या $\Th{Q}$ च्या सुसंगत विस्तारात त्याचे गोडेल वाक्य सिद्ध होत नाही. मूळ सिद्धतेत त्या वाक्याचा निषेधही सिद्ध होत नाही हे दाखवण्यासाठी $\omega$-सुसंगतता वापरतात. रॉसरने वेगळे वाक्य वापरून केवळ सुसंगततेवरून अपूर्णता सिद्ध केली.
+    \olref[inc][inp][1in]{sec}, \olref[inc][inp][ros]{sec} पाहा.}}
+
+\newglossaryentry{recursive-fn}{
+  name={पुनरावर्ती फलने},
+  sort={mr049},
+  description={\textit{recursive functions}. \textbf{पर्याय.} गणितकोश, recursive, «प्रत्यावर्ती». «गणिताचा तात्त्विक पाया», सामान्य आवर्ती फलन.
+    काही मूलभूत फलनांपासून दिलेल्या नियमांनी बांधलेली अंकगणितीय फलने. कोणते नियम वापरतो आणि सर्व आदानांवर उत्तर मिळणे आवश्यक आहे का यानुसार त्यांचे वर्ग वेगळे होतात.
+    \olref[cmp][rec][int]{sec}, \olref[cmp][rec][par]{sec}, \olref[cmp][rec][gen]{sec} पाहा.}}
+
+\newglossaryentry{to}{
+  name={पूर्ण क्रम},
+  sort={mr050},
+  description={\textit{total order}. \textbf{येथील निवड.} गणित ८, पृ. २, परिमेय संख्यांतील क्रमसंबंध. येथे «रेषीय क्रम» हाच अर्थ.
+    \gls{lo} पाहा}}
+
+\newglossaryentry{satisfiable}{
+  name={पूर्ततायोग्य},
+  sort={mr051},
+  description={\textit{satisfiable}. \textbf{येथील निवड.} तर्ककोश, satisfaction, «पूर्ति». एखाद्या रचनेत पूर्ति होऊ शकते.
+    वाक्यांचा संच~$\Gamma$ पूर्ततायोग्य असतो, जर
+    एखाद्या \gls{structure}~$\Struct M$ साठी $\Sat{M}{\Gamma}$ असेल.
+    अन्यथा तो अपूर्ततायोग्य असतो (\olref[fol][syn][sem]{sec} पाहा)}}
+
+\newglossaryentry{preorder}{
+  name={पूर्वक्रम},
+  sort={mr052},
+  description={\textit{preorder}. \textbf{येथील निवड.} गणित ८, पृ. २, क्रमसंबंध. शब्दसंग्रह, reflexive. तर्ककोश, transitive relation.
+    \gls{reflexive} आणि \gls{transitive} असलेला संबंध
+    (\olref[sfr][rel][ord]{sec} पाहा)}}
+
+\newglossaryentry{enumeration}{
+  name={प्रगणन},
+  sort={mr053},
+  description={\textit{enumeration}. \textbf{विशेष अर्थ.} भौतिकशास्त्र पारिभाषिक शब्दावली, enumeration. «संच सिद्धांत», गणनीय संच.
+    संच~$A$ मधील सर्व {घटकांची} यादी. ती अनंतही असू शकते.
+    $A$ अरिक्त असेल, तर औपचारिकपणे प्रगणन म्हणजे
+    $f\colon \Nat \to A$ असे आच्छादक फलन. रिक्त संचाचे प्रगणन
+    म्हणजे रिकामी यादी (\olref[sfr][siz][enm]{sec} पाहा)}}
+
+\newglossaryentry{mos}{
+  name={प्रतिमान},
+  sort={mr054},
+  description={\textit{model}. \textbf{येथील निवड.} तर्ककोश, satisfaction. तर्कशास्त्र, पृ. २७, विधानाचे सत्यतामूल्य. येथे संपूर्ण वाक्यसंचाची पूर्ति विचारात घ्यायची.
+    ज्या {रचनेत}~$\Gamma$ मधील प्रत्येक {वाक्य} सत्य असते,
+    ती रचना~$\Gamma$ चे प्रतिमान असते (\olref[fol][mat][exs]{sec} पाहा)}}
+
+\newglossaryentry{anti-symmetric}{
+  name={प्रतिसममित},
+  sort={mr055},
+  description={\textit{anti-symmetric}. \textbf{येथील निवड.} गणितकोश, relation. समानतेचे उदाहरण गणित ९, पृ. ६. दोन्ही दिशांनी संबंध असेल तर दोन्ही घटक एकच असतात.
+    जेव्हा जेव्हा $Rxy$ आणि $Ryx$ दोन्ही, तेव्हा तेव्हा
+    $x=y$ असेल, तर आणि तरच $R$ प्रतिसममित असतो. दुसऱ्या शब्दांत,
+    $x\neq y$ असेल, तर $Rxy$ किंवा $Ryx$ यांपैकी किमान एक लागू होत
+    नाही (\olref[sfr][rel][prp]{sec} पाहा)}}
+
+\newglossaryentry{theorem}{
+  name={प्रमेय},
+  sort={mr056},
+  symbol={\ensuremath{\Proves !A}},
+  description={\textit{theorem}. \textbf{प्रयोग.} तर्ककोश, theorem.
+    क्रमवर्ती कलनात {सूत्र}~$!A$ हे (तर्कशास्त्राचे) प्रमेय
+    असते, जर $\Sequent !A$ या क्रमवर्तीची {निष्पत्ती} अस्तित्वात असेल
+    (\olref[fol][seq][ptn]{sec} पाहा). नैसर्गिक निगमनात {सूत्र}~$!A$
+    हे प्रमेय असते, जर $!A$ ची अशी {निष्पत्ती} असेल की तिच्यात प्रत्येक
+    गृहीतक \gls{discharged} आहे (\olref[fol][ntd][ptn]{sec} पाहा).
+    $!A$ हे उपपत्ती~$\Gamma$ चे प्रमेय आहे असेही आपण म्हणतो, जर
+    $\Gamma \Proves !A$}}
+
+\newglossaryentry{fdomain}{
+  name={प्रांत (फलनाचा)},
+  sort={mr057},
+  text={प्रांत},
+  symbol={\ensuremath{\dom{f}}},
+  description={\textit{domain (of a function)}. \textbf{प्रयोग.} «फलन», प्रांत आणि सहप्रांत.
+    ज्या वस्तूंसाठी (अंशतः) फलन परिभाषित असते त्यांचा संच
+    (\olref[sfr][fun][bas]{sec} पाहा)}}
+
+\newglossaryentry{sdomain}{
+  name={प्रांत (रचनेचा)},
+  sort={mr058},
+  text={प्रांत},
+  symbol={\ensuremath{\Domain{M}}},
+  description={\textit{domain (of a structure)}. \textbf{विशेष अर्थ.} «फलन», प्रांत. तर्ककोश, semantics. येथे संख्यापक ज्या घटकांवर लागू होतात त्यांचा संच.
+    \gls{structure} च्या स्थिरचिन्हांची मूल्ये आणि
+    चर-मूल्यांकनाने नेमलेली {चरांची} मूल्ये ज्या अरिक्त संचाचे घटक
+    असतात, तो संच (\olref[fol][syn][str]{sec} आणि
+    \olref[fol][syn][sat]{sec} पाहा)}}
+
+\newglossaryentry{elementary}{
+  name={प्राथमिक सममूल्य},
+  sort={mr059},
+  description={\textit{elementarily equivalent}. \textbf{येथील निवड.} तर्ककोश, elementary valid argument forms, equivalent व sentence.
+    एकाच भाषेतील प्रत्येक वाक्याला दोन्ही रचनांत तेच सत्यतामूल्य मिळते.
+    \olref[mod][bas][iso]{defn:elem-equiv} पाहा.}}
+
+\newglossaryentry{function}{
+  name={फलन},
+  sort={mr060},
+  symbol={\ensuremath{f \colon A \to B}},
+  description={\textit{function}. \textbf{प्रयोग.} «फलन», आरंभ.
+    \gls{fdomain}~$A$ मधील प्रत्येक घटकाची सहप्रांत~$B$ मधील
+    एका घटकाशी संगती (\olref[sfr][fun][bas]{sec} पाहा)}}
+
+\newglossaryentry{representation}{
+  name={फलनाचे निरूपण},
+  sort={mr061},
+  description={\textit{representation of a function}. \textbf{पर्याय.} गणितकोश, representation, «प्रतिरूपण». «फलन», प्रतिमा. येथे निरूपणासाठी सिद्धताही हवी.
+    प्रत्येक ठरावीक आदानाचे संख्यांक घेतल्यावर सूत्र योग्य उत्तरासाठी लागू होते आणि तेच उत्तर एकमेव आहे ही दोन्ही विधाने उपपत्तीत सिद्ध झाली पाहिजेत.
+    \olref[inc][req][int]{defn:representable-fn} पाहा.}}
+
+\newglossaryentry{closed}{
+  name={बंद},
+  sort={mr062},
+  description={\textit{closed}. \textbf{येथील निवड.} तर्ककोश, sentence. भाषाविज्ञान व वाङ्मयविद्या परिभाषा कोश, entailment. येथे तार्किक निष्पन्नतेखाली बंद.
+    जेव्हा जेव्हा $\Gamma \Entails !A$ तेव्हा तेव्हा
+    $!A \in \Gamma$ असेल, तर आणि तरच {वाक्यांचा} संच~$\Gamma$ बंद
+    असतो. $\Setabs{!A}{\Gamma \Entails !A}$ हा संच~$\Gamma$ चे
+    संवरण आहे (\olref[fol][mat][int]{sec} पाहा)}}
+
+\newglossaryentry{cs}{
+  name={बंद पदांनी आच्छादित रचना},
+  sort={mr063},
+  description={\textit{covered}. \textbf{येथील निवड.} तर्ककोश, semantics. «फलन», आच्छादक फलन. येथे बंद पदांच्या मूल्यांनी संपूर्ण प्रांत व्यापला जातो.
+    जिच्या प्रांतातील प्रत्येक घटक एखाद्या बंद पदाचे
+    {मूल्य} असतो अशी \gls{structure} (\olref[fol][syn][cov]{sec} पाहा)}}
+
+\newglossaryentry{bound}{
+  name={बद्ध},
+  sort={mr064},
+  description={\textit{bound}. \textbf{विशेष अर्थ.} तर्कशास्त्र, पृ. २६, बद्धचर. येथे चराची आस्थिती विचारात घेतली आहे.
+    एखाद्या चराची आस्थिती, जी तोच चर वापरणाऱ्या
+    संख्यापकाच्या व्याप्तीत येते (\olref[fol][syn][fvs]{sec} पाहा)}}
+
+\newglossaryentry{beta}{
+  name={बीटा फलन},
+  sort={mr065},
+  description={\textit{beta function}. \textbf{येथील निवड.} «फलन», आरंभ. गणितकोश, finite sequence.
+    प्रत्येक सांत क्रमिकेसाठी असा संकेतांक असतो की त्यावर व स्थानक्रमांकावर बीटा फलन लावल्यास त्या स्थानावरील घटक मिळतो. या विधानात संकेतांक एकमेव असण्याची अट नाही.
+    \olref[inc][req][bet]{lem:beta} पाहा.}}
+
+\newglossaryentry{standard-model}{
+  name={मानक प्रतिमान},
+  sort={mr066},
+  description={\textit{standard model}. \textbf{येथील निवड.} «गणिताचा तात्त्विक पाया», पेआनो प्रणीत अंकगणित. गणितकोश, successor.
+    $\Struct{N}$ मध्ये नैसर्गिक संख्या, शून्य, उत्तरवर्ती, बेरीज, गुणाकार आणि लहान असण्याचा संबंध हे नेहमीच्या अर्थाने घेतात. या रचनेशी समरूप असलेल्या कोणत्याही रचनेलाही मानक म्हणतात.
+    \olref[inc][int][def]{def:standard-model}, \olref[mod][mar][stm]{sec} पाहा.}}
+
+\newglossaryentry{numeral}{
+  name={मानक संख्यांक},
+  sort={mr067},
+  description={\textit{standard numeral}. \textbf{येथील निवड.} भाषा संचालनालय, numeral. गणितकोश, successor.
+    $n$ साठीचे पद $\num{n}$ बनवताना शून्याच्या चिन्हाला उत्तरवर्तीचे चिन्ह $n$ वेळा लावतात. मानक प्रतिमानात या पदाचे मूल्य $n$ असते.
+    \olref[inc][int][def]{sec}, \olref[inc][req][int]{sec} पाहा.}}
+
+\newglossaryentry{free}{
+  name={मुक्त},
+  sort={mr068},
+  description={\textit{free}. \textbf{विशेष अर्थ.} तर्कशास्त्र, पृ. २६, मुक्तचर. तर्ककोश, free occurrence of variable.
+    चराची \gls{bound} नसलेली आस्थिती
+    (\olref[fol][syn][fvs]{sec} पाहा)}}
+
+\newglossaryentry{discharged}{
+  name={मुक्त केलेले},
+  sort={mr069},
+  description={\textit{discharged}. \textbf{येथील निवड.} «सिद्धतापद्धती», सोपाधिक सिद्धतेतील गृहीतकाची व्याप्ती.
+    !!a{derivation} मधील \gls{assumption} त्याच्या खालील
+    एखाद्या निगमन नियमाने मुक्त करता येते. तेव्हा नियमाला आणि
+    गृहीतकाला एकच खूण दिली जाते, उदा., $[!A]^2$. गृहीतक मुक्त
+    केले नसेल, तर त्याला मुक्त न केलेले गृहीतक म्हणतात
+    (\olref[fol][ntd][rul]{sec} पाहा)}}
+
+\newglossaryentry{undischarged}{
+  name={मुक्त न केलेले},
+  sort={mr070},
+  description={\textit{undischarged}. \textbf{येथील निवड.} «सिद्धतापद्धती», गृहीतकाची व्याप्ती. हे गृहीतक अजूनही लागू असते.
+    \gls{discharged} पाहा}}
+
+\newglossaryentry{structure}{
+  name={रचना},
+  sort={mr071},
+  symbol={\ensuremath{\Struct{M}}},
+  description={\textit{structure}. \textbf{येथील निवड.} तर्ककोश, semantics. तर्कशास्त्र, पृ. १९, विधेय आणि संबंध. येथे प्रांतासह चिन्हांचे अर्थनिर्धारण.
+    प्रथम-क्रम भाषेचे अर्थनिर्धारण. यात एक \gls{sdomain}
+    आणि भाषेतील स्थिर, विधेय आणि फलन चिन्हांना केलेल्या नेमणुका
+    असतात (\olref[fol][syn][str]{sec} पाहा)}}
+
+\newglossaryentry{lo}{
+  name={रेषीय क्रम},
+  sort={mr072},
+  description={\textit{linear order}. \textbf{येथील निवड.} गणित ८, पृ. २, क्रमसंबंध. येथे «पूर्ण क्रम» हाही शब्द वापरला आहे.
+    संयोजित \gls{po} (\olref[sfr][rel][ord]{sec} पाहा)}}
+
+\newglossaryentry{ls}{
+  name={लोव्हेनहाइम--स्कोलेम प्रमेय},
+  sort={mr073},
+  description={\textit{Löwenheim--Skolem Theorem}. \textbf{नामानुवाद.} «संच सिद्धांत», गणनीय संच. तर्ककोश, theorem. येथे गणनीय प्रतिमानाविषयीचे रूप.
+    गणनीय प्रथम-क्रम भाषेतील प्रत्येक पूर्ततायोग्य
+    वाक्यसंचाचे गणनीय प्रतिमान असते, असे हे प्रमेय सांगते
+    (\olref[fol][com][dls]{thm:downward-ls} पाहा)}}
+
+\newglossaryentry{loeb}{
+  name={लोबचे प्रमेय},
+  sort={mr074},
+  description={\textit{Löb's theorem}. \textbf{नामानुवाद.} तर्ककोश, theorem. «सिद्धि – उपपत्ती», निगमन नियम.
+    $\Th{Q}$ चा विस्तार करणारी व निर्णेय स्वयंसिद्धकांनी मांडता येणारी उपपत्ती आणि P1 ते P3 पूर्ण करणारे तिचे विधेय घ्या. वाक्याच्या सिद्धतायोग्यतेवरून ते वाक्य मिळते हे उपपत्तीत सिद्ध होत असेल तर ते वाक्यही तीत सिद्ध होते.
+    \olref[inc][inp][lob]{thm:lob} पाहा.}}
+
+\newglossaryentry{sentence}{
+  name={वाक्य},
+  sort={mr075},
+  description={\textit{sentence}. \textbf{प्रयोग.} तर्ककोश, sentence. तर्कशास्त्र, पृ. २७, मुक्तचर नसलेले विधान.
+    एकही \gls{free} चर नसलेले {सूत्र}
+    (\olref[fol][syn][fvs]{sec} पाहा)}}
+
+\newglossaryentry{disjoint}{
+  name={विभक्त},
+  sort={mr076},
+  description={\textit{disjoint}. \textbf{प्रयोग.} गणित ९, पृ. १२. तिथे «विभिन्न» हाही पर्याय आहे.
+    एकही {घटक} सामाईक नसलेले दोन संच
+    (\olref[sfr][set][uni]{sec} पाहा)}}
+
+\newglossaryentry{inconsistent}{
+  name={विसंगत},
+  sort={mr077},
+  description={\textit{inconsistent}. \textbf{येथील निवड.} «सिद्धि – उपपत्ती», सुसंगतता. तर्कशास्त्र, पृ. २, विसंगती.
+    \gls{consistent} पाहा}}
+
+\newglossaryentry{sat-extensionality}{
+  name={विस्तारात्मकता (पूर्तिची)},
+  sort={mr078},
+  description={\textit{extensionality (of satisfaction)}. \textbf{येथील निवड.} तर्ककोश, extensionality व satisfaction. येथे सूत्रात येणारी चिन्हे आणि मुक्त चर महत्त्वाचे आहेत.
+    समान प्रांत असलेल्या दोन रचना सूत्र~$!A$ मध्ये प्रत्यक्ष
+    येणाऱ्या अतार्किक चिन्हांच्या अर्थनिर्धारणांवर एकमत असतील आणि
+    संबंधित चर-मूल्यांकने~$!A$ मधील सर्व मुक्त चरांवर एकमत असतील,
+    तर एका रचनेत तिच्या चर-मूल्यांकनाच्या सापेक्ष~$!A$ ची पूर्ति होते
+    तेव्हा आणि केवळ तेव्हाच, जेव्हा दुसऱ्या रचनेत तिच्या
+    चर-मूल्यांकनाच्या सापेक्ष~$!A$ ची पूर्ति होते
+    (\olref[fol][syn][ext]{prop:extensionality} आणि
+    \olref[fol][syn][ass]{prop:satindep} पाहा)}}
+
+\newglossaryentry{set-extensionality}{
+  name={विस्तारात्मकता (संचांची)},
+  sort={mr079},
+  description={\textit{extensionality (of sets)}. \textbf{विशेष अर्थ.} तर्ककोश, extensionality. संचांसाठी गणित ९, पृ. ६, समान संच.
+    संच $A$ आणि~$B$ एकच असतात, म्हणजे $A = B$, तेव्हा
+    आणि केवळ तेव्हाच, जेव्हा~$A$ मधील प्रत्येक घटक~$B$ चा घटक
+    असतो आणि याउलटही तसेच असते (\olref[sfr][set][bas]{sec} पाहा)}}
+
+\newglossaryentry{valid}{
+  name={वैध},
+  sort={mr080},
+  symbol={\ensuremath{\Entails !A}},
+  description={\textit{valid}. \textbf{विशेष अर्थ.} तर्कशास्त्र, पृ. १, युक्तिवादाची वैधता. «तर्कशास्त्र, आकारिक», प्रामाण्य. येथे वैधता वाक्याची आहे.
+    वाक्य $!A$ तेव्हा आणि केवळ तेव्हाच \emph{वैध} असते,
+    जेव्हा प्रत्येक \gls{structure}~$\Struct M$ साठी $\Sat{M}{!A}$
+    (\olref[fol][syn][sem]{sec} पाहा)}}
+
+\newglossaryentry{range}{
+  name={व्याप्ती},
+  sort={mr081},
+  symbol={\ensuremath{\ran{f}}},
+  description={\textit{range}. \textbf{प्रयोग.} «अवकलन व समाकलन», फलनाची कक्षा किंवा व्याप्ती.
+    सहप्रांतातील जे घटक~$f$ चे प्रत्यक्ष प्रदान आहेत,
+    त्यांचा उपसंच. $\ran{f} = \Setabs{y \in B}{f(x) = y \text{ काही
+    $x \in A$ साठी}}$ (\olref[sfr][fun][bas]{sec} पाहा)}}
+
+\newglossaryentry{inverse}{
+  name={व्युत्क्रम फलन},
+  sort={mr082},
+  description={\textit{inverse function}. \textbf{येथील निवड.} «फलन» आणि «अवकलन व समाकलन», एकासएक संवाद. येथे मूळ फलन एकास-एक आणि आच्छादक आहे.
+    $f\colon A \to B$ हे \gls{bijection} असेल, तर
+    $f^{-1} \colon B \to A$ हे असे फलन आहे की $f^{-1}(y) =$ असा
+    एकमेव $x \in A$, ज्यासाठी $f(x) = y$ (\olref[sfr][fun][inv]{sec}
+    पाहा)}}
+
+\newglossaryentry{ir}{
+  name={व्युत्क्रम संबंध},
+  sort={mr083},
+  symbol={\ensuremath{R^{-1}}},
+  description={\textit{inverse relation}. \textbf{येथील निवड.} गणितकोश, relation. गणित ९, पृ. ८१, क्रमित जोडी. दोन्ही घटकांची अदलाबदल होते.
+    संबंध $R$ मधील प्रत्येक क्रमित जोडीचे दोन घटक
+    उलट क्रमाने घेऊन मिळणारा संबंध. $R^{-1} = \Setabs{\tuple{y, x}}{\tuple{x, y} \in R}$
+    (\olref[sfr][rel][ops]{sec} पाहा)}}
+
+\newglossaryentry{transitive}{
+  name={संक्रमक},
+  sort={mr084},
+  description={\textit{transitive}. \textbf{प्रयोग.} तर्ककोश, transitive relation, «संक्रमक संबंध».
+    जेव्हा जेव्हा $Rxy$ आणि $Ryz$ तेव्हा तेव्हा $Rxz$
+    असेल, तर आणि तरच $R$ संक्रमक असतो (\olref[sfr][rel][prp]{sec}
+    पाहा)}}
+
+\newglossaryentry{tc}{
+  name={संक्रमक संवरण},
+  sort={mr085},
+  symbol={\ensuremath{R^+}},
+  description={\textit{transitive closure}. \textbf{येथील निवड.} तर्ककोश, transitive relation. गणितकोश, relation. येथे किमान एक पाऊल घ्यावे लागते.
+    संबंध~$R$ समाविष्ट करणारा सर्वांत लहान \gls{transitive}
+    संबंध (\olref[sfr][rel][ops]{sec} पाहा)}}
+
+\newglossaryentry{computable-model}{
+  name={संगणनक्षम प्रतिमान},
+  sort={mr086},
+  description={\textit{computable model}. \textbf{येथील निवड.} गणितकोश, computable आणि decidable.
+    अंकगणिताच्या प्रतिमानाचा प्रांत $\Nat$ आहे. त्यात उत्तरवर्ती, बेरीज व गुणाकार ही संगणनक्षम फलने आणि लहान असण्याचा संबंध निर्णेय आहे. उदाहरणासाठी रॉबिन्सन अंकगणिताचे प्रतिमान पाहा.
+    \olref[mod][mar][cmp]{ex:comp-model-q} पाहा.}}
+
+\newglossaryentry{computably-enumerable}{
+  name={संगणनक्षमपणे प्रगणनीय},
+  sort={mr087},
+  description={\textit{computably enumerable}. \textbf{येथील निवड.} गणितकोश, computable. भौतिकशास्त्र पारिभाषिक शब्दावली, enumeration.
+    रिक्त संच किंवा संगणनक्षम फलनाने ज्यातील सर्व घटकांची यादी करता येते असा संच. यादीत पुनरावृत्ती चालते. यादीत एखादा घटक येणार नाही हे ठरवता येईलच असे नाही.
+    \olref[inc][int][def]{sec} पाहा.}}
+
+\newglossaryentry{set}{
+  name={संच},
+  sort={mr088},
+  description={\textit{set}. \textbf{प्रयोग.} गणित ९, पृ. २.
+    वस्तूंचा संग्रह. तो कसा निर्दिष्ट केला आहे, त्यातील
+    वस्तू कोणत्या क्रमाने दिल्या आहेत किंवा प्रत्येक वस्तू कितीदा
+    आली आहे, यांपासून स्वतंत्रपणे हा संग्रह विचारात घेतला जातो
+    (\olref[sfr][set][bas]{sec} पाहा)}}
+
+\newglossaryentry{difference}{
+  name={संचांचा फरक},
+  sort={mr089},
+  symbol={\ensuremath{A \setminus B}},
+  description={\textit{difference}. \textbf{येथील निवड.} गणित ९, पृ. १०–११, पूरक संच आणि छेद. पहिल्या संचातील जे घटक दुसऱ्यात नाहीत ते घ्यायचे.
+    $A$ चे जे {घटक}~$B$ चे {घटक} नाहीत, त्या सर्वांचा संच.
+    $A \setminus B = \Setabs{x}{x \in A \text{ आणि } x \notin B}$
+    (\olref[sfr][set][uni]{sec} पाहा)}}
+
+\newglossaryentry{mcs}{
+  name={संपूर्ण सुसंगत संच},
+  sort={mr090},
+  description={\textit{complete consistent set}. \textbf{येथील निवड.} «सिद्धि – उपपत्ती», सुसंगतता. तर्ककोश, completeness, «पूर्णता». येथे प्रत्येक वाक्य किंवा त्याचा निषेध संचात आहे.
+    एखादा संच सुसंगत असेल आणि प्रत्येक {वाक्य}~$!A$ साठी
+    $!A$ किंवा $\lnot !A$ यांपैकी एक त्या संचात असेल, तर आणि तरच
+    तो {वाक्यांचा} संच संपूर्ण आणि सुसंगत असतो
+    (\olref[fol][com][ccs]{sec} पाहा)}}
+
+\newglossaryentry{complete-theory}{
+  name={संपूर्ण उपपत्ती},
+  sort={mr091},
+  description={\textit{complete theory}. \textbf{येथील निवड.} तर्ककोश, completeness व sentence. «तर्कशास्त्र, आकारिक», स्वयंसिद्धकीय व्यवस्था.
+    भाषेतील प्रत्येक वाक्यासाठी ते वाक्य किंवा त्याचा निषेध सिद्ध करणारी उपपत्ती. हा गुणधर्म उपपत्तीचा आहे. निष्पत्ती पद्धतीच्या संपूर्णतेची व्याख्या वेगळी आहे.
+    \olref[inc][int][def]{sec} पाहा.}}
+
+\newglossaryentry{completeness}{
+  name={संपूर्णता},
+  sort={mr092},
+  description={\textit{completeness}. \textbf{पर्याय.} तर्ककोश, completeness, «पूर्णता». «सिद्धि – उपपत्ती», परिपूर्ण. येथे निष्पत्ती पद्धतीचा गुणधर्म.
+    !!a{derivation} पद्धतीचा गुणधर्म. जेव्हा जेव्हा $\Gamma$
+    मधून $!A$ तार्किकरीत्या निष्पन्न होते, तेव्हा तेव्हा
+    $\Gamma \Proves !A$ प्रस्थापित करणारी {निष्पत्ती} असेल, तर ती
+    पद्धती संपूर्ण असते. समतुल्य रीतीने, प्रत्येक \gls{consistent}
+    वाक्यसंच \gls{satisfiable} असेल, तर आणि तरच ती पद्धती संपूर्ण
+    असते (\olref[fol][com][int]{sec} पाहा)}}
+
+\newglossaryentry{completeness-theorem}{
+  name={संपूर्णता प्रमेय},
+  sort={mr093},
+  description={\textit{completeness theorem}. \textbf{येथील निवड.} तर्ककोश, completeness व theorem. «सिद्धि – उपपत्ती», सुसंगतता.
+    प्रथम-क्रम तर्कशास्त्र संपूर्ण आहे, म्हणजे प्रत्येक
+    \gls{consistent} वाक्यसंच \gls{satisfiable} असतो, असे हे प्रमेय
+    सांगते (\olref[fol][com][int]{sec})}}
+
+\newglossaryentry{union}{
+  name={संयोग},
+  sort={mr094},
+  symbol={\ensuremath{A \cup B}},
+  description={\textit{union}. \textbf{प्रयोग.} गणित ९, पृ. १३.
+    $A$ आणि $B$ यांतील सर्व {घटक} एकत्र घेतल्याने मिळणारा
+    संच. $A \cup B = \Setabs{x}{x \in A \lor x\in B}$
+    (\olref[sfr][set][uni]{sec} पाहा)}}
+
+\newglossaryentry{composition}{
+  name={संयोजन},
+  sort={mr095},
+  symbol={\ensuremath{g \circ f}},
+  description={\textit{composition}. \textbf{येथील निवड.} «फलन», आरंभ. येथे आधी पहिल्या फलनाचे मूल्य काढून त्यावर दुसरे फलन लावतात.
+    $f$ आणि $g$ यांची “साखळी जोडून” मिळणारे फलन.
+    $(g \circ f)(x) = g(f(x))$ (\olref[sfr][fun][cmp]{sec} पाहा)}}
+
+\newglossaryentry{connected}{
+  name={संयोजित},
+  sort={mr096},
+  description={\textit{connected}. \textbf{येथील निवड.} गणितकोश, relation. गणित ८, पृ. २, दोन भिन्न संख्यांची तुलना.
+    $x \neq y$ असलेल्या सर्व $x, y\in A$ साठी $Rxy$
+    व~$Ryx$ यांपैकी किमान एक लागू होत असेल, तर $R$ संयोजित
+    असतो (\olref[sfr][rel][prp]{sec} पाहा)}}
+
+\newglossaryentry{compactness theorem}{
+  name={संहतता प्रमेय},
+  sort={mr097},
+  description={\textit{compactness theorem}. \textbf{येथील निवड.} गणितकोश, compactness. तर्ककोश, theorem.
+    प्रत्येक \gls{finitely satisfiable} वाक्यसंच पूर्ततायोग्य
+    असतो, असे हे प्रमेय सांगते (\olref[fol][com][com]{sec} पाहा)}}
+
+\newglossaryentry{symmetric}{
+  name={सममित},
+  sort={mr098},
+  description={\textit{symmetric}. \textbf{येथील निवड.} गणितकोश, relation. तर्कशास्त्र, पृ. १९, संबंध.
+    जेव्हा जेव्हा $Rxy$ तेव्हा तेव्हा $Ryx$ असेल, तर आणि
+    तरच $R$ सममित असतो (\olref[sfr][rel][prp]{sec} पाहा)}}
+
+\newglossaryentry{isomorphism}{
+  name={समरूपण},
+  sort={mr099},
+  description={\textit{isomorphism}. \textbf{विशेष अर्थ.} शब्दसंग्रह, isomorphism, «समरूपण» व «समरूपता». «गट सिद्धांत», कृत्यरक्षक संवाद.
+    दोन रचनांच्या प्रांतांतील एकास-एक आच्छादन. ते स्थिरचिन्हांचे अर्थ आणि फलनांचे मूल्य जपते. विधेय पहिल्या रचनेत लागू होते तेव्हा आणि केवळ तेव्हाच ते संबंधित प्रतिमांवर दुसऱ्या रचनेत लागू होते.
+    \olref[mod][bas][iso]{defn:isomorphism} पाहा.}}
+
+\newglossaryentry{iso-theorem}{
+  name={समरूपता प्रमेय},
+  sort={mr100},
+  description={\textit{isomorphism theorem}. \textbf{येथील निवड.} शब्दसंग्रह, isomorphism. तर्ककोश, theorem.
+    समरूपी रचना प्राथमिक सममूल्य असतात. पहिल्या रचनेत खरे असलेले प्रत्येक वाक्य दुसरीतही खरे असते आणि उलटही.
+    \olref[mod][bas][iso]{thm:isom} पाहा.}}
+
+\newglossaryentry{finitely satisfiable}{
+  name={सांततः पूर्ततायोग्य},
+  sort={mr101},
+  description={\textit{finitely satisfiable}. \textbf{येथील निवड.} गणित ९, पृ. ४, सांत. तर्ककोश, satisfaction. सांतपणा उपसंचाचा आहे.
+    प्रत्येक सांत $\Gamma_0 \subseteq \Gamma$ पूर्ततायोग्य
+    असेल, तर आणि तरच $\Gamma$ सांततः पूर्ततायोग्य असतो
+    (\olref[fol][com][com]{sec} पाहा)}}
+
+\newglossaryentry{general-recursive}{
+  name={सामान्य पुनरावर्ती},
+  sort={mr102},
+  description={\textit{general recursive}. \textbf{पर्याय.} «गणिताचा तात्त्विक पाया», «सामान्य आवर्ती फलन». गणितकोश, recursive.
+    शून्य, उत्तरवर्ती आणि प्रक्षेपण फलनांपासून संयोजन, आदिम पुनरावर्तन व नियमित लघुतमीकरण वापरून मिळणारे फलन.
+    \olref[cmp][rec][gen]{defn:general-recursive} पाहा.}}
+
+\newglossaryentry{derivability}{
+  name={सिद्धतायोग्यता},
+  sort={mr103},
+  symbol={\ensuremath{\Gamma \Proves !A}},
+  description={\textit{derivability}. \textbf{येथील निवड.} «सिद्धि – उपपत्ती», निगमन नियम. तर्कशास्त्र, पृ. १०, सिद्धता.
+    क्रमवर्ती कलनात $!A$ हे~$\Gamma$ पासून {सिद्धतायोग्य}
+    असते, जर $\Gamma_0 \Sequent !A$ या \gls{sequent} साठी
+    \gls{derivation} अस्तित्वात असेल आणि पूर्वांग~$\Gamma_0$ ही अशी सांत
+    क्रमिका असेल की तिच्यातील प्रत्येक वाक्य~$\Gamma$ मध्ये आहे
+    (\olref[fol][seq][ptn]{sec} पाहा). नैसर्गिक निगमनात $!A$
+    हे~$\Gamma$ पासून {सिद्धतायोग्य} असते, जर अंतिम {सूत्र}~$!A$
+    असलेली अशी {निष्पत्ती} अस्तित्वात असेल की तिच्यातील प्रत्येक
+    गृहीतक एकतर {मुक्त केलेले} आहे किंवा~$\Gamma$ मध्ये आहे
+    (\olref[fol][ntd][ptn]{sec} पाहा)}}
+
+\newglossaryentry{provability-predicate}{
+  name={सिद्धतायोग्यता विधेय},
+  sort={mr104},
+  description={\textit{provability predicate}. \textbf{येथील निवड.} «सिद्धि – उपपत्ती», निगमन नियम. तर्कशास्त्र, पृ. १९, विधेय.
+    दिलेल्या गोडेल संख्येच्या वाक्यासाठी उपपत्तीतून निष्पत्ती मिळते, म्हणजे अशा निष्पत्तीचा एखादा संकेतांक अस्तित्वात आहे, हे व्यक्त करणारे सूत्र. सिद्धतायोग्यता व्यक्त करणे आणि तिचे निरूपण करणे यात फरक आहे.
+    \olref[inc][inp][1in]{sec}, \olref[inc][inp][prc]{sec} पाहा.}}
+
+\newglossaryentry{proof-conditions}{
+  name={सिद्धतायोग्यतेच्या अटी},
+  sort={mr105},
+  description={\textit{provability conditions}. \textbf{येथील निवड.} «सिद्धि – उपपत्ती», निगमन नियम. «तर्कशास्त्र, आकारिक», स्वयंसिद्धकीय व्यवस्था.
+    P1 नुसार सिद्ध वाक्याची सिद्धतायोग्यताही सिद्ध होते. P2 मध्ये मोडस पोनेन्सचा उपयोग सिद्धतायोग्यतेवर कसा होतो हे उपपत्तीत सिद्ध होते. P3 मध्ये एखादे वाक्य सिद्धतायोग्य असल्यास त्याच्या सिद्धतायोग्यतेचे विधानही सिद्धतायोग्य असते, हे उपपत्तीतच सिद्ध होते.
+    \olref[inc][inp][prc]{sec} पाहा.}}
+
+\newglossaryentry{consistent}{
+  name={सुसंगत},
+  sort={mr106},
+  description={\textit{consistent}. \textbf{प्रयोग.} «सिद्धि – उपपत्ती», सुसंगतता.
+    क्रमवर्ती कलनात वाक्यांचा संच~$\Gamma$ तेव्हा आणि
+    केवळ तेव्हाच सुसंगत असतो, जेव्हा
+    सांत पूर्वांग~$\Gamma_0$ मधील प्रत्येक वाक्य~$\Gamma$ मध्ये
+    असेल अशा कोणत्याही $\Gamma_0 \Sequent \quad$ या
+    \gls{sequent} ची \gls{derivation} नसते
+    (\olref[fol][seq][ptn]{sec} पाहा). नैसर्गिक निगमनात $\Gamma$
+    तेव्हा आणि केवळ तेव्हाच सुसंगत असतो, जेव्हा $\Gamma \Proves/ \lfalse$
+    (\olref[fol][ntd][ptn]{sec} पाहा). $\Gamma$ सुसंगत नसेल,
+    तर तो विसंगत असतो.}}
+
+\newglossaryentry{omega-consistent}{
+  name={$\omega$-सुसंगत},
+  sort={mr107},
+  description={\textit{$\omega$-consistent}. \textbf{येथील निवड.} «सिद्धि – उपपत्ती», सुसंगतता. भाषा संचालनालय, numeral.
+    एखाद्या सूत्राचा प्रत्येक मानक संख्यांकासाठी निषेध सिद्ध केला असेल तर त्याच सूत्राचे अस्तित्ववाची विधान उपपत्तीत सिद्ध होत नाही. ही अट अशा प्रत्येक सूत्रासाठी हवी.
+    \olref[inc][inp][1in]{thm:oconsis-q} पाहा.}}
+
+\newglossaryentry{formula}{
+  name={सूत्र},
+  sort={mr108},
+  description={\textit{formula}. \textbf{प्रयोग.} तर्ककोश, formula, «चिन्हबंध» आणि «सूत्र».
+    प्रथम-क्रम भाषा~$\Lang L$ मधील अशा अभिव्यक्ती ज्या
+    संबंध किंवा गुणधर्म व्यक्त करतात, किंवा सत्य किंवा असत्य असतात
+    (\olref[fol][syn][frm]{sec} पाहा)}}
+
+\newglossaryentry{fixed-point}{
+  name={स्थिरबिंदू पूर्वप्रमेय},
+  sort={mr109},
+  description={\textit{fixed-point lemma}. \textbf{येथील निवड.} «प्रमेय», पूर्वप्रमेय. «गोडेल, कुर्ट», नावासाठी.
+    एकच मुक्त चर असलेल्या प्रत्येक सूत्रासाठी असे वाक्य मिळते की त्या वाक्याच्या गोडेल संख्येचा संख्यांक सूत्रात घातल्यावर मिळणारे विधान आणि ते वाक्य समतुल्य आहेत हे $\Th{Q}$ मध्ये सिद्ध होते.
+    \olref[inc][inp][fix]{lem:fixed-point} पाहा.}}
+
+\newglossaryentry{independent}{
+  name={स्वतंत्र वाक्य},
+  sort={mr110},
+  description={\textit{independent sentence}. \textbf{येथील निवड.} तर्ककोश, sentence. «सिद्धि – उपपत्ती», निगमन नियम.
+    दिलेल्या उपपत्तीत वाक्य किंवा त्याचा निषेध यांपैकी एकही सिद्ध होत नाही. अशा वाक्याला अनिर्णीत वाक्य असेही म्हणतात.
+    \olref[inc][inp][1in]{sec}, \olref[inc][inp][ros]{sec} पाहा.}}

@@ -1,0 +1,2590 @@
+{
+  "records": [
+    {
+      "file": "content/applied-modal-logic/epistemic-logic/bisimulations.tex",
+      "type": "source marker only",
+      "line": 4,
+      "text": "%READERNOTE{SOL6-A190:}"
+    },
+    {
+      "file": "content/applied-modal-logic/epistemic-logic/language-epistemic-logic.tex",
+      "type": "source marker only",
+      "line": 4,
+      "text": "%READERNOTE{SOL6-A188:}"
+    },
+    {
+      "file": "content/applied-modal-logic/epistemic-logic/properties-accessibility.tex",
+      "type": "source marker only",
+      "line": 4,
+      "text": "%READERNOTE{SOL6-A191:}"
+    },
+    {
+      "file": "content/applied-modal-logic/epistemic-logic/public-announcement-logic-semantics.tex",
+      "type": "source marker only",
+      "line": 4,
+      "text": "%READERNOTE{SOL6-A193:}"
+    },
+    {
+      "file": "content/applied-modal-logic/epistemic-logic/relational-models.tex",
+      "type": "source marker only",
+      "line": 4,
+      "text": "%READERNOTE{SOL6-A192:}"
+    },
+    {
+      "file": "content/applied-modal-logic/epistemic-logic/truth-at-w.tex",
+      "type": "source marker only",
+      "line": 4,
+      "text": "%READERNOTE{SOL6-A189:}"
+    },
+    {
+      "file": "content/applied-modal-logic/temporal-logic/possible-histories.tex",
+      "type": "source marker only",
+      "line": 4,
+      "text": "%READERNOTE{SOL6-A187:}"
+    },
+    {
+      "file": "content/computability/computability-theory/application-fixed-point.tex",
+      "type": "source marker only",
+      "line": 42,
+      "text": "%READERNOTE{OLCMP-024:}"
+    },
+    {
+      "file": "content/computability/computability-theory/ce-closed-cup-cap.tex",
+      "type": "source marker only",
+      "line": 29,
+      "text": "%READERNOTE{OLCMP-019:}"
+    },
+    {
+      "file": "content/computability/computability-theory/complement-ce.tex",
+      "type": "source marker only",
+      "line": 44,
+      "text": "%READERNOTE{OLCMP-020:}"
+    },
+    {
+      "file": "content/computability/computability-theory/complete-ce-sets.tex",
+      "type": "source marker only",
+      "line": 50,
+      "text": "%READERNOTE{OLCMP-023:}"
+    },
+    {
+      "file": "content/computability/computability-theory/equiv-ce-defs.tex",
+      "type": "source marker only",
+      "line": 91,
+      "text": "%READERNOTE{OLCMP-017:}"
+    },
+    {
+      "file": "content/computability/computability-theory/equiv-ce-defs.tex",
+      "type": "source marker only",
+      "line": 119,
+      "text": "%READERNOTE{OLCMP-018:}"
+    },
+    {
+      "file": "content/computability/computability-theory/k-1.tex",
+      "type": "source marker only",
+      "line": 85,
+      "text": "%READERNOTE{SOL6-A031:}"
+    },
+    {
+      "file": "content/computability/computability-theory/no-universal-function.tex",
+      "type": "source marker only",
+      "line": 15,
+      "text": "%READERNOTE{OLCMP-015:}"
+    },
+    {
+      "file": "content/computability/computability-theory/non-comp-set.tex",
+      "type": "source marker only",
+      "line": 31,
+      "text": "%READERNOTE{SOL6-A032:}"
+    },
+    {
+      "file": "content/computability/computability-theory/prop-reduce.tex",
+      "type": "source marker only",
+      "line": 81,
+      "text": "%READERNOTE{OLCMP-022:}"
+    },
+    {
+      "file": "content/computability/computability-theory/reducibility.tex",
+      "type": "source marker only",
+      "line": 45,
+      "text": "%READERNOTE{OLCMP-021:}"
+    },
+    {
+      "file": "content/computability/computability-theory/russells-paradox.tex",
+      "type": "source marker only",
+      "line": 21,
+      "text": "%READERNOTE{OLCMP-016:}"
+    },
+    {
+      "file": "content/computability/computability-theory/s-m-n.tex",
+      "type": "source marker only",
+      "line": 40,
+      "text": "%READERNOTE{OLCMP-013:}"
+    },
+    {
+      "file": "content/computability/computability-theory/universal-part-function.tex",
+      "type": "source marker only",
+      "line": 40,
+      "text": "%READERNOTE{OLCMP-014:}"
+    },
+    {
+      "file": "content/computability/recursive-functions/halting-problem.tex",
+      "type": "source marker only",
+      "line": 46,
+      "text": "%READERNOTE{OLCMP-012:}"
+    },
+    {
+      "file": "content/counterfactuals/introduction/counterfactuals.tex",
+      "type": "source marker only",
+      "line": 133,
+      "text": "%READERNOTE{OLINC-238:}"
+    },
+    {
+      "file": "content/counterfactuals/minimal-change-semantics/introduction.tex",
+      "type": "source marker only",
+      "line": 4,
+      "text": "%READERNOTE{SOL6-A213:}"
+    },
+    {
+      "file": "content/counterfactuals/minimal-change-semantics/sphere-models.tex",
+      "type": "source marker only",
+      "line": 4,
+      "text": "%READERNOTE{SOL6-A214:}"
+    },
+    {
+      "file": "content/counterfactuals/minimal-change-semantics/true-false.tex",
+      "type": "source marker only",
+      "line": 4,
+      "text": "%READERNOTE{SOL6-A217:}"
+    },
+    {
+      "file": "content/first-order-logic/axiomatic-deduction/deduction-theorem-quantifiers.tex",
+      "type": "source marker only",
+      "line": 48,
+      "text": "%READERNOTE{OLAXD-002:}"
+    },
+    {
+      "file": "content/first-order-logic/axiomatic-deduction/deduction-theorem-quantifiers.tex",
+      "type": "source marker only",
+      "line": 50,
+      "text": "%READERNOTE{OLAXD-003:}"
+    },
+    {
+      "file": "content/first-order-logic/axiomatic-deduction/deduction-theorem.tex",
+      "type": "source marker only",
+      "line": 108,
+      "text": "%READERNOTE{OLAXD-001:}"
+    },
+    {
+      "file": "content/first-order-logic/axiomatic-deduction/identity.tex",
+      "type": "source marker only",
+      "line": 4,
+      "text": "%READERNOTE{OLAXD-009:}"
+    },
+    {
+      "file": "content/first-order-logic/axiomatic-deduction/provability-propositional.tex",
+      "type": "source marker only",
+      "line": 35,
+      "text": "%READERNOTE{OLAXD-004:}"
+    },
+    {
+      "file": "content/first-order-logic/axiomatic-deduction/provability-propositional.tex",
+      "type": "source marker only",
+      "line": 58,
+      "text": "%READERNOTE{OLAXD-005:}"
+    },
+    {
+      "file": "content/first-order-logic/axiomatic-deduction/provability-quantifiers.tex",
+      "type": "source marker only",
+      "line": 32,
+      "text": "%READERNOTE{OLAXD-006:}"
+    },
+    {
+      "file": "content/first-order-logic/axiomatic-deduction/provability.tex",
+      "type": "source marker only",
+      "line": 4,
+      "text": "%READERNOTE{SOL6-A285:}"
+    },
+    {
+      "file": "content/first-order-logic/axiomatic-deduction/provability.tex",
+      "type": "source marker only",
+      "line": 84,
+      "text": "%READERNOTE{OLINC-321:}"
+    },
+    {
+      "file": "content/first-order-logic/axiomatic-deduction/provability.tex",
+      "type": "source marker only",
+      "line": 88,
+      "text": "%READERNOTE{OLINC-326:}"
+    },
+    {
+      "file": "content/first-order-logic/axiomatic-deduction/provability.tex",
+      "type": "source marker only",
+      "line": 128,
+      "text": "%READERNOTE{OLINC-322:}"
+    },
+    {
+      "file": "content/first-order-logic/axiomatic-deduction/provability.tex",
+      "type": "source marker only",
+      "line": 147,
+      "text": "%READERNOTE{OLINC-323:}"
+    },
+    {
+      "file": "content/first-order-logic/axiomatic-deduction/provability.tex",
+      "type": "source marker only",
+      "line": 219,
+      "text": "%READERNOTE{OLINC-325:}"
+    },
+    {
+      "file": "content/first-order-logic/axiomatic-deduction/provability.tex",
+      "type": "source marker only",
+      "line": 243,
+      "text": "%READERNOTE{OLINC-324:}"
+    },
+    {
+      "file": "content/first-order-logic/axiomatic-deduction/soundness.tex",
+      "type": "source marker only",
+      "line": 85,
+      "text": "%READERNOTE{OLAXD-007:}"
+    },
+    {
+      "file": "content/first-order-logic/axiomatic-deduction/soundness.tex",
+      "type": "source marker only",
+      "line": 110,
+      "text": "%READERNOTE{OLAXD-008:}"
+    },
+    {
+      "file": "content/first-order-logic/beyond/higher-order-logic.tex",
+      "type": "source marker only",
+      "line": 87,
+      "text": "%READERNOTE{OLFOL-025:}"
+    },
+    {
+      "file": "content/first-order-logic/completeness/compactness-direct.tex",
+      "type": "source marker only",
+      "line": 144,
+      "text": "%READERNOTE{OLCOM-006:}"
+    },
+    {
+      "file": "content/first-order-logic/completeness/construction-of-model.tex",
+      "type": "source marker only",
+      "line": 256,
+      "text": "%READERNOTE{OLCOM-002:}"
+    },
+    {
+      "file": "content/first-order-logic/completeness/construction-of-model.tex",
+      "type": "source marker only",
+      "line": 269,
+      "text": "%READERNOTE{OLCOM-003:}"
+    },
+    {
+      "file": "content/first-order-logic/completeness/henkin-expansions.tex",
+      "type": "source marker only",
+      "line": 147,
+      "text": "%READERNOTE{OLCOM-001:}"
+    },
+    {
+      "file": "content/first-order-logic/completeness/identity.tex",
+      "type": "source marker only",
+      "line": 79,
+      "text": "%READERNOTE{OLCOM-004:}"
+    },
+    {
+      "file": "content/first-order-logic/completeness/identity.tex",
+      "type": "source marker only",
+      "line": 134,
+      "text": "%READERNOTE{OLCOM-005:}"
+    },
+    {
+      "file": "content/first-order-logic/introduction/first-order-logic.tex",
+      "type": "source marker only",
+      "line": 60,
+      "text": "%READERNOTE{OLFOL-001:}"
+    },
+    {
+      "file": "content/first-order-logic/introduction/satisfaction.tex",
+      "type": "source marker only",
+      "line": 27,
+      "text": "%READERNOTE{OLFOL-002:}"
+    },
+    {
+      "file": "content/first-order-logic/introduction/satisfaction.tex",
+      "type": "source marker only",
+      "line": 70,
+      "text": "%READERNOTE{OLFOL-003:}"
+    },
+    {
+      "file": "content/first-order-logic/introduction/substitution.tex",
+      "type": "source marker only",
+      "line": 28,
+      "text": "%READERNOTE{OLFOL-004:}"
+    },
+    {
+      "file": "content/first-order-logic/models-theories/expressing-relations.tex",
+      "type": "source marker only",
+      "line": 66,
+      "text": "%READERNOTE{OLFOL-024:}"
+    },
+    {
+      "file": "content/first-order-logic/syntax-and-semantics/assignments.tex",
+      "type": "source marker only",
+      "line": 254,
+      "text": "%READERNOTE{OLFOL-021:}"
+    },
+    {
+      "file": "content/first-order-logic/syntax-and-semantics/covered-structures.tex",
+      "type": "source marker only",
+      "line": 54,
+      "text": "%READERNOTE{OLFOL-011:}"
+    },
+    {
+      "file": "content/first-order-logic/syntax-and-semantics/extensionality.tex",
+      "type": "source marker only",
+      "line": 103,
+      "text": "%READERNOTE{OLFOL-022:}"
+    },
+    {
+      "file": "content/first-order-logic/syntax-and-semantics/extensionality.tex",
+      "type": "source marker only",
+      "line": 112,
+      "text": "%READERNOTE{OLFOL-023:}"
+    },
+    {
+      "file": "content/first-order-logic/syntax-and-semantics/formation-sequences.tex",
+      "type": "source marker only",
+      "line": 49,
+      "text": "%READERNOTE{OLFOL-006:}"
+    },
+    {
+      "file": "content/first-order-logic/syntax-and-semantics/formation-sequences.tex",
+      "type": "source marker only",
+      "line": 199,
+      "text": "%READERNOTE{OLFOL-007:}"
+    },
+    {
+      "file": "content/first-order-logic/syntax-and-semantics/formation-sequences.tex",
+      "type": "source marker only",
+      "line": 200,
+      "text": "%READERNOTE{OLFOL-008:}"
+    },
+    {
+      "file": "content/first-order-logic/syntax-and-semantics/satisfaction.tex",
+      "type": "source marker only",
+      "line": 180,
+      "text": "%READERNOTE{OLFOL-013:}"
+    },
+    {
+      "file": "content/first-order-logic/syntax-and-semantics/satisfaction.tex",
+      "type": "source marker only",
+      "line": 220,
+      "text": "%READERNOTE{OLFOL-012:}"
+    },
+    {
+      "file": "content/first-order-logic/syntax-and-semantics/satisfaction.tex",
+      "type": "source marker only",
+      "line": 307,
+      "text": "  %READERNOTE{OLFOL-014:}"
+    },
+    {
+      "file": "content/first-order-logic/syntax-and-semantics/satisfaction.tex",
+      "type": "source marker only",
+      "line": 334,
+      "text": "  %READERNOTE{OLFOL-015:}"
+    },
+    {
+      "file": "content/first-order-logic/syntax-and-semantics/satisfaction.tex",
+      "type": "source marker only",
+      "line": 350,
+      "text": "%READERNOTE{OLFOL-016:}"
+    },
+    {
+      "file": "content/first-order-logic/syntax-and-semantics/satisfaction.tex",
+      "type": "source marker only",
+      "line": 383,
+      "text": "%READERNOTE{OLFOL-017:}"
+    },
+    {
+      "file": "content/first-order-logic/syntax-and-semantics/satisfaction.tex",
+      "type": "source marker only",
+      "line": 384,
+      "text": "%READERNOTE{OLFOL-018:}"
+    },
+    {
+      "file": "content/first-order-logic/syntax-and-semantics/structures.tex",
+      "type": "source marker only",
+      "line": 81,
+      "text": "%READERNOTE{OLFOL-010:}"
+    },
+    {
+      "file": "content/first-order-logic/syntax-and-semantics/terms-formulas.tex",
+      "type": "source marker only",
+      "line": 145,
+      "text": "%READERNOTE{OLFOL-005:}"
+    },
+    {
+      "file": "content/history/set-theory/cantor-plane.tex",
+      "type": "source marker only",
+      "line": 2,
+      "text": "%READERNOTE{SOL6-A281:}"
+    },
+    {
+      "file": "content/history/set-theory/hilbert-curve.tex",
+      "type": "source marker only",
+      "line": 2,
+      "text": "%READERNOTE{SOL6-A282:}"
+    },
+    {
+      "file": "content/history/set-theory/limits.tex",
+      "type": "source marker only",
+      "line": 29,
+      "text": "%READERNOTE{OLINC-314:}"
+    },
+    {
+      "file": "content/incompleteness/arithmetization-syntax/coding-formulas.tex",
+      "type": "source marker only",
+      "line": 39,
+      "text": "%READERNOTE{SOL6-A064:}"
+    },
+    {
+      "file": "content/incompleteness/arithmetization-syntax/coding-formulas.tex",
+      "type": "source marker only",
+      "line": 93,
+      "text": "%READERNOTE{SOL6-A064:}"
+    },
+    {
+      "file": "content/incompleteness/arithmetization-syntax/coding-terms.tex",
+      "type": "source marker only",
+      "line": 94,
+      "text": "%READERNOTE{SOL6-A063:}"
+    },
+    {
+      "file": "content/incompleteness/arithmetization-syntax/proofs-in-ax.tex",
+      "type": "source marker only",
+      "line": 217,
+      "text": "%READERNOTE{SOL6-A067:}"
+    },
+    {
+      "file": "content/incompleteness/arithmetization-syntax/proofs-in-lk.tex",
+      "type": "source marker only",
+      "line": 218,
+      "text": "%READERNOTE{SOL6-A065:}"
+    },
+    {
+      "file": "content/incompleteness/arithmetization-syntax/proofs-in-nd.tex",
+      "type": "source marker only",
+      "line": 309,
+      "text": "%READERNOTE{SOL6-A066:}"
+    },
+    {
+      "file": "content/incompleteness/introduction/definitions.tex",
+      "type": "source marker only",
+      "line": 325,
+      "text": "%READERNOTE{SOL6-A055:}"
+    },
+    {
+      "file": "content/incompleteness/introduction/historical-background.tex",
+      "type": "source marker only",
+      "line": 64,
+      "text": "%READERNOTE{SOL6-A054:}"
+    },
+    {
+      "file": "content/incompleteness/introduction/historical-background.tex",
+      "type": "source marker only",
+      "line": 114,
+      "text": "%READERNOTE{SOL6-A054:}"
+    },
+    {
+      "file": "content/incompleteness/introduction/historical-background.tex",
+      "type": "source marker only",
+      "line": 192,
+      "text": "%READERNOTE{SOL6-A054:}"
+    },
+    {
+      "file": "content/incompleteness/introduction/overview.tex",
+      "type": "source marker only",
+      "line": 54,
+      "text": "%READERNOTE{SOL6-A056:}"
+    },
+    {
+      "file": "content/incompleteness/representability-in-q/beta-function.tex",
+      "type": "source marker only",
+      "line": 61,
+      "text": "%READERNOTE{SOL6-A070:}"
+    },
+    {
+      "file": "content/incompleteness/representability-in-q/c-representable.tex",
+      "type": "source marker only",
+      "line": 4,
+      "text": "%READERNOTE{SOL6-A289:}"
+    },
+    {
+      "file": "content/incompleteness/representability-in-q/c-representable.tex",
+      "type": "source marker only",
+      "line": 96,
+      "text": "%READERNOTE{OLINC-328:}"
+    },
+    {
+      "file": "content/incompleteness/representability-in-q/c-representable.tex",
+      "type": "source marker only",
+      "line": 208,
+      "text": "%READERNOTE{OLINC-327:}"
+    },
+    {
+      "file": "content/intuitionistic-logic/introduction/constructive-reasoning.tex",
+      "type": "source marker only",
+      "line": 4,
+      "text": "%READERNOTE{SOL6-A345:}"
+    },
+    {
+      "file": "content/intuitionistic-logic/semantics/introduction.tex",
+      "type": "source marker only",
+      "line": 4,
+      "text": "%READERNOTE{SOL6-A196:}"
+    },
+    {
+      "file": "content/intuitionistic-logic/semantics/propositions.tex",
+      "type": "source marker only",
+      "line": 38,
+      "text": "%READERNOTE{OLINC-331:}"
+    },
+    {
+      "file": "content/intuitionistic-logic/semantics/propositions.tex",
+      "type": "source marker only",
+      "line": 44,
+      "text": "%READERNOTE{OLINC-330:}"
+    },
+    {
+      "file": "content/intuitionistic-logic/soundness-completeness/canonical-model.tex",
+      "type": "source marker only",
+      "line": 4,
+      "text": "%READERNOTE{SOL6-A201:}"
+    },
+    {
+      "file": "content/intuitionistic-logic/soundness-completeness/decidability.tex",
+      "type": "source marker only",
+      "line": 4,
+      "text": "%READERNOTE{SOL6-A203:}"
+    },
+    {
+      "file": "content/intuitionistic-logic/soundness-completeness/decidability.tex",
+      "type": "source marker only",
+      "line": 48,
+      "text": "%READERNOTE{OLINC-226:}"
+    },
+    {
+      "file": "content/intuitionistic-logic/soundness-completeness/lindenbaum.tex",
+      "type": "source marker only",
+      "line": 4,
+      "text": "%READERNOTE{SOL6-A200:}"
+    },
+    {
+      "file": "content/intuitionistic-logic/tableaux/rules.tex",
+      "type": "source marker only",
+      "line": 4,
+      "text": "%READERNOTE{SOL6-A206:}"
+    },
+    {
+      "file": "content/intuitionistic-logic/tableaux/soundness.tex",
+      "type": "source marker only",
+      "line": 4,
+      "text": "%READERNOTE{SOL6-A207:}"
+    },
+    {
+      "file": "content/intuitionistic-logic/tableaux/soundness.tex",
+      "type": "source marker only",
+      "line": 70,
+      "text": "%READERNOTE{OLINC-233:}"
+    },
+    {
+      "file": "content/lambda-calculus/church-rosser/parallel-beta-eta-reduction.tex",
+      "type": "source marker only",
+      "line": 85,
+      "text": "%READERNOTE{SOL6-A126:}"
+    },
+    {
+      "file": "content/lambda-calculus/church-rosser/parallel-beta-reduction.tex",
+      "type": "source marker only",
+      "line": 87,
+      "text": "%READERNOTE{SOL6-A125:}"
+    },
+    {
+      "file": "content/lambda-calculus/introduction/composition.tex",
+      "type": "source marker only",
+      "line": 17,
+      "text": "%READERNOTE{SOL6-A109:}"
+    },
+    {
+      "file": "content/lambda-calculus/introduction/computable-lambda.tex",
+      "type": "source marker only",
+      "line": 18,
+      "text": "%READERNOTE{SOL6-A111:}"
+    },
+    {
+      "file": "content/lambda-calculus/introduction/currying.tex",
+      "type": "source marker only",
+      "line": 35,
+      "text": "%READERNOTE{SOL6-A105:}"
+    },
+    {
+      "file": "content/lambda-calculus/introduction/fixed-point-combinator.tex",
+      "type": "source marker only",
+      "line": 15,
+      "text": "%READERNOTE{SOL6-A113:}"
+    },
+    {
+      "file": "content/lambda-calculus/introduction/minimization.tex",
+      "type": "source marker only",
+      "line": 22,
+      "text": "%READERNOTE{SOL6-A112:}"
+    },
+    {
+      "file": "content/lambda-calculus/introduction/primitive-recursion.tex",
+      "type": "source marker only",
+      "line": 12,
+      "text": "%READERNOTE{SOL6-A110:}"
+    },
+    {
+      "file": "content/lambda-calculus/introduction/reduction.tex",
+      "type": "source marker only",
+      "line": 12,
+      "text": "%READERNOTE{SOL6-A103:}"
+    },
+    {
+      "file": "content/lambda-calculus/introduction/syntax.tex",
+      "type": "source marker only",
+      "line": 58,
+      "text": "%READERNOTE{SOL6-A102:}"
+    },
+    {
+      "file": "content/lambda-calculus/lambda-definability/arithmetical-functions.tex",
+      "type": "source marker only",
+      "line": 144,
+      "text": "%READERNOTE{SOL6-A128:}"
+    },
+    {
+      "file": "content/lambda-calculus/lambda-definability/lists.tex",
+      "type": "source marker only",
+      "line": 4,
+      "text": "%READERNOTE{SOL6-A292:}"
+    },
+    {
+      "file": "content/lambda-calculus/syntax/conversion.tex",
+      "type": "source marker only",
+      "line": 20,
+      "text": "%READERNOTE{OLINC-332:}"
+    },
+    {
+      "file": "content/lambda-calculus/syntax/de-bruijn.tex",
+      "type": "source marker only",
+      "line": 45,
+      "text": "%READERNOTE{SOL6-A121:}"
+    },
+    {
+      "file": "content/many-valued-logic/infinite-valued-logics/lukasiewicz.tex",
+      "type": "source marker only",
+      "line": 4,
+      "text": "%READERNOTE{SOL6-A143:}"
+    },
+    {
+      "file": "content/many-valued-logic/sequent-calculus/rules-and-proofs.tex",
+      "type": "source marker only",
+      "line": 4,
+      "text": "%READERNOTE{SOL6-A144:}"
+    },
+    {
+      "file": "content/many-valued-logic/three-valued-logics/kleene.tex",
+      "type": "source marker only",
+      "line": 4,
+      "text": "%READERNOTE{SOL6-A141:}"
+    },
+    {
+      "file": "content/many-valued-logic/three-valued-logics/lukasiewicz.tex",
+      "type": "source marker only",
+      "line": 4,
+      "text": "%READERNOTE{SOL6-A140:}"
+    },
+    {
+      "file": "content/many-valued-logic/three-valued-logics/multiple-designation.tex",
+      "type": "source marker only",
+      "line": 4,
+      "text": "%READERNOTE{SOL6-A142:}"
+    },
+    {
+      "file": "content/model-theory/basics/isomorphism.tex",
+      "type": "source marker only",
+      "line": 91,
+      "text": "  %READERNOTE{OLFOL-026:}"
+    },
+    {
+      "file": "content/model-theory/basics/nonstandard-arithmetic.tex",
+      "type": "source marker only",
+      "line": 4,
+      "text": "%READERNOTE{SOL6-A293:}"
+    },
+    {
+      "file": "content/model-theory/basics/nonstandard-arithmetic.tex",
+      "type": "source marker only",
+      "line": 60,
+      "text": "%READERNOTE{OLINC-334:}"
+    },
+    {
+      "file": "content/model-theory/basics/nonstandard-arithmetic.tex",
+      "type": "source marker only",
+      "line": 154,
+      "text": "  %READERNOTE{OLINC-336:}"
+    },
+    {
+      "file": "content/model-theory/basics/nonstandard-arithmetic.tex",
+      "type": "source marker only",
+      "line": 155,
+      "text": "  %READERNOTE{OLINC-337:}"
+    },
+    {
+      "file": "content/model-theory/basics/nonstandard-arithmetic.tex",
+      "type": "source marker only",
+      "line": 160,
+      "text": "  %READERNOTE{OLINC-338:}"
+    },
+    {
+      "file": "content/model-theory/basics/nonstandard-arithmetic.tex",
+      "type": "source marker only",
+      "line": 182,
+      "text": "  %READERNOTE{OLINC-335:}"
+    },
+    {
+      "file": "content/model-theory/basics/partial-iso.tex",
+      "type": "source marker only",
+      "line": 160,
+      "text": "   %READERNOTE{OLFOL-027:}"
+    },
+    {
+      "file": "content/model-theory/interpolation/definability.tex",
+      "type": "source marker only",
+      "line": 69,
+      "text": "%READERNOTE{OLFOL-043:}"
+    },
+    {
+      "file": "content/model-theory/interpolation/definability.tex",
+      "type": "source marker only",
+      "line": 98,
+      "text": "%READERNOTE{OLFOL-044:}"
+    },
+    {
+      "file": "content/model-theory/interpolation/interpolation-proof.tex",
+      "type": "source marker only",
+      "line": 182,
+      "text": "  %READERNOTE{OLFOL-042:}"
+    },
+    {
+      "file": "content/model-theory/interpolation/separation.tex",
+      "type": "source marker only",
+      "line": 76,
+      "text": "%READERNOTE{OLFOL-041:}"
+    },
+    {
+      "file": "content/model-theory/lindstrom/abstract-logics.tex",
+      "type": "source marker only",
+      "line": 76,
+      "text": "  %READERNOTE{OLFOL-045:}"
+    },
+    {
+      "file": "content/model-theory/lindstrom/lindstrom-proof.tex",
+      "type": "source marker only",
+      "line": 53,
+      "text": "  %READERNOTE{OLFOL-049:}"
+    },
+    {
+      "file": "content/model-theory/lindstrom/lindstrom-proof.tex",
+      "type": "source marker only",
+      "line": 86,
+      "text": "%READERNOTE{OLFOL-050:}"
+    },
+    {
+      "file": "content/model-theory/lindstrom/lindstrom-proof.tex",
+      "type": "source marker only",
+      "line": 87,
+      "text": "%READERNOTE{OLNOTE-001:}"
+    },
+    {
+      "file": "content/model-theory/lindstrom/lindstrom-proof.tex",
+      "type": "source marker only",
+      "line": 88,
+      "text": "%READERNOTE{SOL6-A019:}"
+    },
+    {
+      "file": "content/model-theory/lindstrom/lindstrom-proof.tex",
+      "type": "source marker only",
+      "line": 107,
+      "text": "%READERNOTE{OLFOL-051:}"
+    },
+    {
+      "file": "content/model-theory/lindstrom/lindstrom-proof.tex",
+      "type": "source marker only",
+      "line": 115,
+      "text": "%READERNOTE{OLFOL-052:}"
+    },
+    {
+      "file": "content/model-theory/lindstrom/lindstrom-proof.tex",
+      "type": "source marker only",
+      "line": 133,
+      "text": "%READERNOTE{OLFOL-053:}"
+    },
+    {
+      "file": "content/model-theory/lindstrom/lindstrom-proof.tex",
+      "type": "source marker only",
+      "line": 134,
+      "text": "%READERNOTE{OLFOL-054:}"
+    },
+    {
+      "file": "content/model-theory/lindstrom/ls-property.tex",
+      "type": "source marker only",
+      "line": 94,
+      "text": "%READERNOTE{OLFOL-046:}"
+    },
+    {
+      "file": "content/model-theory/lindstrom/ls-property.tex",
+      "type": "source marker only",
+      "line": 131,
+      "text": "%READERNOTE{OLFOL-047:}"
+    },
+    {
+      "file": "content/model-theory/lindstrom/ls-property.tex",
+      "type": "source marker only",
+      "line": 132,
+      "text": "%READERNOTE{OLFOL-048:}"
+    },
+    {
+      "file": "content/model-theory/models-of-arithmetic/computable-models.tex",
+      "type": "source marker only",
+      "line": 67,
+      "text": "%READERNOTE{OLFOL-040:}"
+    },
+    {
+      "file": "content/model-theory/models-of-arithmetic/computable-models.tex",
+      "type": "source marker only",
+      "line": 71,
+      "text": "%READERNOTE{OLFOL-039:}"
+    },
+    {
+      "file": "content/model-theory/models-of-arithmetic/introduction.tex",
+      "type": "source marker only",
+      "line": 67,
+      "text": "%READERNOTE{OLFOL-029:}"
+    },
+    {
+      "file": "content/model-theory/models-of-arithmetic/models-of-pa.tex",
+      "type": "source marker only",
+      "line": 68,
+      "text": "%READERNOTE{OLFOL-036:}"
+    },
+    {
+      "file": "content/model-theory/models-of-arithmetic/models-of-pa.tex",
+      "type": "source marker only",
+      "line": 233,
+      "text": "%READERNOTE{OLFOL-037:}"
+    },
+    {
+      "file": "content/model-theory/models-of-arithmetic/models-of-pa.tex",
+      "type": "source marker only",
+      "line": 262,
+      "text": "%READERNOTE{OLFOL-038:}"
+    },
+    {
+      "file": "content/model-theory/models-of-arithmetic/models-of-q.tex",
+      "type": "source marker only",
+      "line": 110,
+      "text": "%READERNOTE{OLFOL-034:}"
+    },
+    {
+      "file": "content/model-theory/models-of-arithmetic/models-of-q.tex",
+      "type": "source marker only",
+      "line": 177,
+      "text": "%READERNOTE{OLFOL-035:}"
+    },
+    {
+      "file": "content/model-theory/models-of-arithmetic/non-standard-models.tex",
+      "type": "source marker only",
+      "line": 99,
+      "text": "%READERNOTE{OLFOL-031:}"
+    },
+    {
+      "file": "content/model-theory/models-of-arithmetic/non-standard-models.tex",
+      "type": "source marker only",
+      "line": 108,
+      "text": "%READERNOTE{OLFOL-033:}"
+    },
+    {
+      "file": "content/model-theory/models-of-arithmetic/non-standard-models.tex",
+      "type": "source marker only",
+      "line": 118,
+      "text": "%READERNOTE{OLFOL-032:}"
+    },
+    {
+      "file": "content/model-theory/models-of-arithmetic/standard-models.tex",
+      "type": "source marker only",
+      "line": 171,
+      "text": "%READERNOTE{OLFOL-030:}"
+    },
+    {
+      "file": "content/normal-modal-logic/axioms-systems/consistency.tex",
+      "type": "source marker only",
+      "line": 4,
+      "text": "%READERNOTE{SOL6-A161:}"
+    },
+    {
+      "file": "content/normal-modal-logic/axioms-systems/derived-rules.tex",
+      "type": "source marker only",
+      "line": 4,
+      "text": "%READERNOTE{SOL6-A157:}"
+    },
+    {
+      "file": "content/normal-modal-logic/axioms-systems/introduction.tex",
+      "type": "source marker only",
+      "line": 4,
+      "text": "%READERNOTE{SOL6-A155:}"
+    },
+    {
+      "file": "content/normal-modal-logic/axioms-systems/proofs-in-K.tex",
+      "type": "source marker only",
+      "line": 4,
+      "text": "%READERNOTE{SOL6-A156:}"
+    },
+    {
+      "file": "content/normal-modal-logic/axioms-systems/provability-from-set.tex",
+      "type": "source marker only",
+      "line": 4,
+      "text": "%READERNOTE{SOL6-A160:}"
+    },
+    {
+      "file": "content/normal-modal-logic/axioms-systems/soundness.tex",
+      "type": "source marker only",
+      "line": 4,
+      "text": "%READERNOTE{SOL6-A159:}"
+    },
+    {
+      "file": "content/normal-modal-logic/completeness/canonical-models.tex",
+      "type": "source marker only",
+      "line": 4,
+      "text": "%READERNOTE{SOL6-A166:}"
+    },
+    {
+      "file": "content/normal-modal-logic/completeness/complete-consistent-sets.tex",
+      "type": "source marker only",
+      "line": 4,
+      "text": "%READERNOTE{SOL6-A163:}"
+    },
+    {
+      "file": "content/normal-modal-logic/completeness/completeness-K.tex",
+      "type": "source marker only",
+      "line": 4,
+      "text": "%READERNOTE{SOL6-A168:}"
+    },
+    {
+      "file": "content/normal-modal-logic/completeness/frame-completeness.tex",
+      "type": "source marker only",
+      "line": 4,
+      "text": "%READERNOTE{SOL6-A169:}"
+    },
+    {
+      "file": "content/normal-modal-logic/completeness/introduction.tex",
+      "type": "source marker only",
+      "line": 4,
+      "text": "%READERNOTE{SOL6-A162:}"
+    },
+    {
+      "file": "content/normal-modal-logic/completeness/lindenbaums-lemma.tex",
+      "type": "source marker only",
+      "line": 4,
+      "text": "%READERNOTE{SOL6-A164:}"
+    },
+    {
+      "file": "content/normal-modal-logic/completeness/modalities-ccs.tex",
+      "type": "source marker only",
+      "line": 4,
+      "text": "%READERNOTE{SOL6-A165:}"
+    },
+    {
+      "file": "content/normal-modal-logic/completeness/truth-lemma.tex",
+      "type": "source marker only",
+      "line": 4,
+      "text": "%READERNOTE{SOL6-A167:}"
+    },
+    {
+      "file": "content/normal-modal-logic/filtrations/S5-decidable.tex",
+      "type": "source marker only",
+      "line": 4,
+      "text": "%READERNOTE{SOL6-A172:}"
+    },
+    {
+      "file": "content/normal-modal-logic/filtrations/S5-fmp.tex",
+      "type": "source marker only",
+      "line": 4,
+      "text": "%READERNOTE{SOL6-A171:}"
+    },
+    {
+      "file": "content/normal-modal-logic/filtrations/euclidean-filtrations.tex",
+      "type": "source marker only",
+      "line": 4,
+      "text": "%READERNOTE{SOL6-A174:}"
+    },
+    {
+      "file": "content/normal-modal-logic/filtrations/introduction.tex",
+      "type": "source marker only",
+      "line": 4,
+      "text": "%READERNOTE{SOL6-A170:}"
+    },
+    {
+      "file": "content/normal-modal-logic/filtrations/more-filtrations.tex",
+      "type": "source marker only",
+      "line": 4,
+      "text": "%READERNOTE{SOL6-A173:}"
+    },
+    {
+      "file": "content/normal-modal-logic/frame-definability/definability.tex",
+      "type": "source marker only",
+      "line": 4,
+      "text": "%READERNOTE{SOL6-A151:}"
+    },
+    {
+      "file": "content/normal-modal-logic/frame-definability/properties-accessibility.tex",
+      "type": "source marker only",
+      "line": 4,
+      "text": "%READERNOTE{SOL6-A150:}"
+    },
+    {
+      "file": "content/normal-modal-logic/frame-definability/second-order-definability.tex",
+      "type": "source marker only",
+      "line": 4,
+      "text": "%READERNOTE{SOL6-A153:}"
+    },
+    {
+      "file": "content/normal-modal-logic/sequent-calculus/introduction.tex",
+      "type": "source marker only",
+      "line": 4,
+      "text": "%READERNOTE{SOL6-A183:}"
+    },
+    {
+      "file": "content/normal-modal-logic/sequent-calculus/more-rules.tex",
+      "type": "source marker only",
+      "line": 4,
+      "text": "%READERNOTE{SOL6-A185:}"
+    },
+    {
+      "file": "content/normal-modal-logic/sequent-calculus/proofs-in-K.tex",
+      "type": "source marker only",
+      "line": 4,
+      "text": "%READERNOTE{SOL6-A184:}"
+    },
+    {
+      "file": "content/normal-modal-logic/syntax-and-semantics/schemas.tex",
+      "type": "source marker only",
+      "line": 4,
+      "text": "%READERNOTE{SOL6-A149:}"
+    },
+    {
+      "file": "content/normal-modal-logic/syntax-and-semantics/substitution.tex",
+      "type": "source marker only",
+      "line": 4,
+      "text": "%READERNOTE{SOL6-A146:}"
+    },
+    {
+      "file": "content/normal-modal-logic/tableaux/completeness.tex",
+      "type": "source marker only",
+      "line": 4,
+      "text": "%READERNOTE{SOL6-A180:}"
+    },
+    {
+      "file": "content/normal-modal-logic/tableaux/countermodels.tex",
+      "type": "source marker only",
+      "line": 4,
+      "text": "%READERNOTE{SOL6-A181:}"
+    },
+    {
+      "file": "content/normal-modal-logic/tableaux/more-rules.tex",
+      "type": "source marker only",
+      "line": 4,
+      "text": "%READERNOTE{SOL6-A179:}"
+    },
+    {
+      "file": "content/normal-modal-logic/tableaux/rules-for-K.tex",
+      "type": "source marker only",
+      "line": 4,
+      "text": "%READERNOTE{SOL6-A175:}"
+    },
+    {
+      "file": "content/normal-modal-logic/tableaux/soundness.tex",
+      "type": "source marker only",
+      "line": 4,
+      "text": "%READERNOTE{SOL6-A176:}"
+    },
+    {
+      "file": "content/proof-theory/cut-elimination/ce-largest.tex",
+      "type": "source marker only",
+      "line": 4,
+      "text": "%READERNOTE{SOL6-A294:}"
+    },
+    {
+      "file": "content/proof-theory/cut-elimination/ce-largest.tex",
+      "type": "source marker only",
+      "line": 189,
+      "text": "%READERNOTE{OLINC-339:}"
+    },
+    {
+      "file": "content/proof-theory/cut-elimination/ce-largest.tex",
+      "type": "source marker only",
+      "line": 429,
+      "text": "%READERNOTE{OLINC-340:}"
+    },
+    {
+      "file": "content/proof-theory/cut-elimination/ce-topmost.tex",
+      "type": "source marker only",
+      "line": 4,
+      "text": "%READERNOTE{SOL6-A295:}"
+    },
+    {
+      "file": "content/proof-theory/cut-elimination/ce-topmost.tex",
+      "type": "source marker only",
+      "line": 172,
+      "text": "%READERNOTE{OLINC-341:}"
+    },
+    {
+      "file": "content/proof-theory/cut-elimination/ce-topmost.tex",
+      "type": "source marker only",
+      "line": 487,
+      "text": "%READERNOTE{OLINC-342:}"
+    },
+    {
+      "file": "content/proof-theory/cut-elimination/ce-topmost.tex",
+      "type": "source marker only",
+      "line": 518,
+      "text": "%READERNOTE{OLINC-343:}"
+    },
+    {
+      "file": "content/proof-theory/cut-elimination/interpolation.tex",
+      "type": "source marker only",
+      "line": 4,
+      "text": "%READERNOTE{SOL6-A296:}"
+    },
+    {
+      "file": "content/proof-theory/cut-elimination/interpolation.tex",
+      "type": "source marker only",
+      "line": 5,
+      "text": "%READERNOTE{SOL6-A303:}"
+    },
+    {
+      "file": "content/proof-theory/cut-elimination/introduction.tex",
+      "type": "source marker only",
+      "line": 4,
+      "text": "%READERNOTE{SOL6-A297:}"
+    },
+    {
+      "file": "content/proof-theory/cut-elimination/midsequent.tex",
+      "type": "source marker only",
+      "line": 4,
+      "text": "%READERNOTE{SOL6-A298:}"
+    },
+    {
+      "file": "content/proof-theory/natural-deduction/grafting.tex",
+      "type": "source marker only",
+      "line": 4,
+      "text": "%READERNOTE{SOL6-A300:}"
+    },
+    {
+      "file": "content/proof-theory/natural-deduction/quantifiers.tex",
+      "type": "source marker only",
+      "line": 4,
+      "text": "%READERNOTE{SOL6-A301:}"
+    },
+    {
+      "file": "content/proof-theory/natural-deduction/translation-N2i.tex",
+      "type": "source marker only",
+      "line": 4,
+      "text": "%READERNOTE{SOL6-A302:}"
+    },
+    {
+      "file": "content/proof-theory/normalization/introduction.tex",
+      "type": "source marker only",
+      "line": 4,
+      "text": "%READERNOTE{SOL6-A307:}"
+    },
+    {
+      "file": "content/proof-theory/normalization/permutations.tex",
+      "type": "source marker only",
+      "line": 4,
+      "text": "%READERNOTE{SOL6-A304:}"
+    },
+    {
+      "file": "content/proof-theory/normalization/reductions.tex",
+      "type": "source marker only",
+      "line": 4,
+      "text": "%READERNOTE{SOL6-A305:}"
+    },
+    {
+      "file": "content/proof-theory/normalization/reductions.tex",
+      "type": "source marker only",
+      "line": 5,
+      "text": "%READERNOTE{SOL6-A309:}"
+    },
+    {
+      "file": "content/proof-theory/normalization/translations.tex",
+      "type": "source marker only",
+      "line": 4,
+      "text": "%READERNOTE{SOL6-A306:}"
+    },
+    {
+      "file": "content/proof-theory/normalization/translations.tex",
+      "type": "source marker only",
+      "line": 5,
+      "text": "%READERNOTE{SOL6-A308:}"
+    },
+    {
+      "file": "content/proof-theory/normalization/translations.tex",
+      "type": "source marker only",
+      "line": 6,
+      "text": "%READERNOTE{SOL6-A310:}"
+    },
+    {
+      "file": "content/proof-theory/proof-search/completeness.tex",
+      "type": "source marker only",
+      "line": 4,
+      "text": "%READERNOTE{SOL6-A311:}"
+    },
+    {
+      "file": "content/proof-theory/proof-search/introduction.tex",
+      "type": "source marker only",
+      "line": 4,
+      "text": "%READERNOTE{SOL6-A314:}"
+    },
+    {
+      "file": "content/proof-theory/proof-search/search-algorithm.tex",
+      "type": "source marker only",
+      "line": 4,
+      "text": "%READERNOTE{SOL6-A312:}"
+    },
+    {
+      "file": "content/proof-theory/proof-search/tableaux.tex",
+      "type": "source marker only",
+      "line": 4,
+      "text": "%READERNOTE{SOL6-A316:}"
+    },
+    {
+      "file": "content/proof-theory/propositions-as-types/normalization.tex",
+      "type": "source marker only",
+      "line": 4,
+      "text": "%READERNOTE{SOL6-A318:}"
+    },
+    {
+      "file": "content/proof-theory/propositions-as-types/normalization.tex",
+      "type": "source marker only",
+      "line": 5,
+      "text": "%READERNOTE{SOL6-A326:}"
+    },
+    {
+      "file": "content/proof-theory/propositions-as-types/proof-terms.tex",
+      "type": "source marker only",
+      "line": 4,
+      "text": "%READERNOTE{SOL6-A323:}"
+    },
+    {
+      "file": "content/proof-theory/propositions-as-types/proofs-to-terms.tex",
+      "type": "source marker only",
+      "line": 4,
+      "text": "%READERNOTE{SOL6-A324:}"
+    },
+    {
+      "file": "content/proof-theory/propositions-as-types/reduction.tex",
+      "type": "source marker only",
+      "line": 4,
+      "text": "%READERNOTE{SOL6-A321:}"
+    },
+    {
+      "file": "content/proof-theory/propositions-as-types/rules-tN3.tex",
+      "type": "source marker only",
+      "line": 4,
+      "text": "%READERNOTE{SOL6-A320:}"
+    },
+    {
+      "file": "content/proof-theory/propositions-as-types/sequent-natural-deduction.tex",
+      "type": "source marker only",
+      "line": 4,
+      "text": "%READERNOTE{SOL6-A325:}"
+    },
+    {
+      "file": "content/proof-theory/propositions-as-types/type-preservation.tex",
+      "type": "source marker only",
+      "line": 4,
+      "text": "%READERNOTE{SOL6-A322:}"
+    },
+    {
+      "file": "content/proof-theory/propositions-as-types/type-preservation.tex",
+      "type": "source marker only",
+      "line": 5,
+      "text": "%READERNOTE{SOL6-A327:}"
+    },
+    {
+      "file": "content/proof-theory/propositions-as-types/types.tex",
+      "type": "source marker only",
+      "line": 4,
+      "text": "%READERNOTE{SOL6-A319:}"
+    },
+    {
+      "file": "content/proof-theory/sequent-calculus/admissible-derivable.tex",
+      "type": "source marker only",
+      "line": 4,
+      "text": "%READERNOTE{SOL6-A328:}"
+    },
+    {
+      "file": "content/proof-theory/sequent-calculus/interpretation-rules.tex",
+      "type": "source marker only",
+      "line": 4,
+      "text": "%READERNOTE{SOL6-A329:}"
+    },
+    {
+      "file": "content/proof-theory/sequent-calculus/introduction.tex",
+      "type": "source marker only",
+      "line": 4,
+      "text": "%READERNOTE{SOL6-A330:}"
+    },
+    {
+      "file": "content/proof-theory/sequent-calculus/invertibility.tex",
+      "type": "source marker only",
+      "line": 4,
+      "text": "%READERNOTE{SOL6-A331:}"
+    },
+    {
+      "file": "content/proof-theory/sequent-calculus/proof-examples.tex",
+      "type": "source marker only",
+      "line": 4,
+      "text": "%READERNOTE{SOL6-A332:}"
+    },
+    {
+      "file": "content/proof-theory/sequent-calculus/quantifiers.tex",
+      "type": "source marker only",
+      "line": 4,
+      "text": "%READERNOTE{SOL6-A313:}"
+    },
+    {
+      "file": "content/proof-theory/sequent-calculus/rules-G1i.tex",
+      "type": "source marker only",
+      "line": 4,
+      "text": "%READERNOTE{SOL6-A333:}"
+    },
+    {
+      "file": "content/proof-theory/sequent-calculus/rules-G3i.tex",
+      "type": "source marker only",
+      "line": 4,
+      "text": "%READERNOTE{SOL6-A334:}"
+    },
+    {
+      "file": "content/proof-theory/sequent-calculus/rules-mG3i.tex",
+      "type": "source marker only",
+      "line": 4,
+      "text": "%READERNOTE{SOL6-A335:}"
+    },
+    {
+      "file": "content/proof-theory/sequent-calculus/rules-proofs.tex",
+      "type": "source marker only",
+      "line": 4,
+      "text": "%READERNOTE{SOL6-A336:}"
+    },
+    {
+      "file": "content/proof-theory/sequent-calculus/translations.tex",
+      "type": "source marker only",
+      "line": 4,
+      "text": "%READERNOTE{SOL6-A337:}"
+    },
+    {
+      "file": "content/propositional-logic/syntax-and-semantics/completeness.tex",
+      "type": "source marker only",
+      "line": 4,
+      "text": "%READERNOTE{SOL6-A338:}"
+    },
+    {
+      "file": "content/propositional-logic/syntax-and-semantics/formation-sequences.tex",
+      "type": "source marker only",
+      "line": 138,
+      "text": "%READERNOTE{MRPL-002:}"
+    },
+    {
+      "file": "content/propositional-logic/syntax-and-semantics/formulas.tex",
+      "type": "source marker only",
+      "line": 159,
+      "text": "%READERNOTE{MRPL-001:}"
+    },
+    {
+      "file": "content/propositional-logic/syntax-and-semantics/soundness.tex",
+      "type": "source marker only",
+      "line": 4,
+      "text": "%READERNOTE{SOL6-A339:}"
+    },
+    {
+      "file": "content/second-order-logic/metatheory/introduction.tex",
+      "type": "source marker only",
+      "line": 13,
+      "text": "%READERNOTE{SOL6-A093:}"
+    },
+    {
+      "file": "content/second-order-logic/metatheory/second-order-arithmetic.tex",
+      "type": "source marker only",
+      "line": 13,
+      "text": "%READERNOTE{SOL6-A094:}"
+    },
+    {
+      "file": "content/second-order-logic/metatheory/undecidability-and-axiomatizability.tex",
+      "type": "source marker only",
+      "line": 32,
+      "text": "%READERNOTE{SOL6-A095:}"
+    },
+    {
+      "file": "content/second-order-logic/sol-and-set-theory/cardinalities.tex",
+      "type": "source marker only",
+      "line": 22,
+      "text": "%READERNOTE{SOL6-A097:}"
+    },
+    {
+      "file": "content/second-order-logic/sol-and-set-theory/power-of-continuum.tex",
+      "type": "source marker only",
+      "line": 14,
+      "text": "%READERNOTE{SOL6-A098:}"
+    },
+    {
+      "file": "content/second-order-logic/syntax-and-semantics/inf-count.tex",
+      "type": "source marker only",
+      "line": 14,
+      "text": "%READERNOTE{SOL6-A092:}"
+    },
+    {
+      "file": "content/second-order-logic/syntax-and-semantics/satisfaction.tex",
+      "type": "source marker only",
+      "line": 144,
+      "text": "  %READERNOTE{SOL6-A091:}"
+    },
+    {
+      "file": "content/set-theory/choice/countablechoice.tex",
+      "type": "source marker only",
+      "line": 2,
+      "text": "%READERNOTE{SOL6-A263:}"
+    },
+    {
+      "file": "content/set-theory/ord-arithmetic/exponentiation.tex",
+      "type": "source marker only",
+      "line": 2,
+      "text": "%READERNOTE{SOL6-A249:}"
+    },
+    {
+      "file": "content/set-theory/ordinals/iso.tex",
+      "type": "source marker only",
+      "line": 2,
+      "text": "%READERNOTE{SOL6-A231:}"
+    },
+    {
+      "file": "content/set-theory/ordinals/replacement.tex",
+      "type": "source marker only",
+      "line": 2,
+      "text": "%READERNOTE{SOL6-A234:}"
+    },
+    {
+      "file": "content/set-theory/ordinals/wo.tex",
+      "type": "source marker only",
+      "line": 2,
+      "text": "%READERNOTE{SOL6-A230:}"
+    },
+    {
+      "file": "content/set-theory/replacement/finiteaxiomatizability.tex",
+      "type": "source marker only",
+      "line": 2,
+      "text": "%READERNOTE{SOL6-A246:}"
+    },
+    {
+      "file": "content/set-theory/story/cumulative-approach.tex",
+      "type": "source marker only",
+      "line": 2,
+      "text": "%READERNOTE{SOL6-A224:}"
+    },
+    {
+      "file": "content/set-theory/story/grundgesetze.tex",
+      "type": "source marker only",
+      "line": 2,
+      "text": "%READERNOTE{SOL6-A226:}"
+    },
+    {
+      "file": "content/set-theory/story/predicativity.tex",
+      "type": "source marker only",
+      "line": 2,
+      "text": "%READERNOTE{SOL6-A223:}"
+    },
+    {
+      "file": "content/set-theory/z/infinity-again.tex",
+      "type": "source marker only",
+      "line": 2,
+      "text": "%READERNOTE{SOL6-A229:}"
+    },
+    {
+      "file": "content/set-theory/z/separation.tex",
+      "type": "source marker only",
+      "line": 2,
+      "text": "%READERNOTE{SOL6-A227:}"
+    },
+    {
+      "file": "content/sets-functions-relations/arithmetization/cauchy.tex",
+      "type": "source marker only",
+      "line": 104,
+      "text": "%READERNOTE{MRARITH-009:}"
+    },
+    {
+      "file": "content/sets-functions-relations/arithmetization/cauchy.tex",
+      "type": "source marker only",
+      "line": 142,
+      "text": "%READERNOTE{MRARITH-012:}"
+    },
+    {
+      "file": "content/sets-functions-relations/arithmetization/cauchy.tex",
+      "type": "source marker only",
+      "line": 150,
+      "text": "%READERNOTE{MRARITH-010:}"
+    },
+    {
+      "file": "content/sets-functions-relations/arithmetization/cauchy.tex",
+      "type": "source marker only",
+      "line": 162,
+      "text": "%READERNOTE{MRARITH-011:}"
+    },
+    {
+      "file": "content/sets-functions-relations/arithmetization/checking-details.tex",
+      "type": "source marker only",
+      "line": 148,
+      "text": "%READERNOTE{MRARITH-007:}"
+    },
+    {
+      "file": "content/sets-functions-relations/arithmetization/checking-details.tex",
+      "type": "source marker only",
+      "line": 171,
+      "text": "%READERNOTE{MRARITH-008:}"
+    },
+    {
+      "file": "content/sets-functions-relations/arithmetization/cuts.tex",
+      "type": "source marker only",
+      "line": 68,
+      "text": "%READERNOTE{MRARITH-004:}"
+    },
+    {
+      "file": "content/sets-functions-relations/arithmetization/cuts.tex",
+      "type": "source marker only",
+      "line": 102,
+      "text": "%READERNOTE{MRARITH-005:}"
+    },
+    {
+      "file": "content/sets-functions-relations/arithmetization/cuts.tex",
+      "type": "source marker only",
+      "line": 104,
+      "text": "%READERNOTE{MRARITH-006:}"
+    },
+    {
+      "file": "content/sets-functions-relations/arithmetization/rationals.tex",
+      "type": "source marker only",
+      "line": 57,
+      "text": "%READERNOTE{MRARITH-001:}"
+    },
+    {
+      "file": "content/sets-functions-relations/arithmetization/reals.tex",
+      "type": "source marker only",
+      "line": 25,
+      "text": "%READERNOTE{MRARITH-002:}"
+    },
+    {
+      "file": "content/sets-functions-relations/arithmetization/reals.tex",
+      "type": "source marker only",
+      "line": 77,
+      "text": "%READERNOTE{MRARITH-003:}"
+    },
+    {
+      "file": "content/sets-functions-relations/functions/function-basics.tex",
+      "type": "source marker only",
+      "line": 71,
+      "text": "%READERNOTE{OLFUN-002:}"
+    },
+    {
+      "file": "content/sets-functions-relations/functions/function-basics.tex",
+      "type": "source marker only",
+      "line": 107,
+      "text": "%READERNOTE{OLFUN-003:}"
+    },
+    {
+      "file": "content/sets-functions-relations/functions/functions-relations.tex",
+      "type": "source marker only",
+      "line": 73,
+      "text": "%READERNOTE{OLFUN-004:}"
+    },
+    {
+      "file": "content/sets-functions-relations/functions/functions-relations.tex",
+      "type": "source marker only",
+      "line": 98,
+      "text": "%READERNOTE{OLFUN-005:}"
+    },
+    {
+      "file": "content/sets-functions-relations/functions/inverses.tex",
+      "type": "source marker only",
+      "line": 66,
+      "text": "%READERNOTE{OLFUN-001:}"
+    },
+    {
+      "file": "content/sets-functions-relations/functions/isomorphic-functions.tex",
+      "type": "source marker only",
+      "line": 4,
+      "text": "%READERNOTE{SOL6-A340:}"
+    },
+    {
+      "file": "content/sets-functions-relations/inductive-defs-proofs/introduction.tex",
+      "type": "source marker only",
+      "line": 4,
+      "text": "%READERNOTE{SOL6-A341:}"
+    },
+    {
+      "file": "content/sets-functions-relations/sets/proofs-about-sets.tex",
+      "type": "source marker only",
+      "line": 4,
+      "text": "%READERNOTE{SOL6-A342:}"
+    },
+    {
+      "file": "content/sets-functions-relations/size-of-sets/comparing-size.tex",
+      "type": "source marker only",
+      "line": 109,
+      "text": "%READERNOTE{OLSIZ-007:}"
+    },
+    {
+      "file": "content/sets-functions-relations/size-of-sets/enumerability.tex",
+      "type": "source marker only",
+      "line": 153,
+      "text": "%READERNOTE{OLSIZ-001:}"
+    },
+    {
+      "file": "content/sets-functions-relations/size-of-sets/enumerability.tex",
+      "type": "source marker only",
+      "line": 278,
+      "text": "%READERNOTE{MRSIZ-001:}"
+    },
+    {
+      "file": "content/sets-functions-relations/size-of-sets/equinumerous-sets.tex",
+      "type": "source marker only",
+      "line": 100,
+      "text": "%READERNOTE{OLSIZ-006:}"
+    },
+    {
+      "file": "content/sets-functions-relations/size-of-sets/equinumerous-sets.tex",
+      "type": "source marker only",
+      "line": 101,
+      "text": "%READERNOTE{MRSIZ-004:}"
+    },
+    {
+      "file": "content/sets-functions-relations/size-of-sets/non-enumerability-alt.tex",
+      "type": "source marker only",
+      "line": 64,
+      "text": "%READERNOTE{OLSIZ-008:}"
+    },
+    {
+      "file": "content/sets-functions-relations/size-of-sets/non-enumerability-alt.tex",
+      "type": "source marker only",
+      "line": 82,
+      "text": "%READERNOTE{OLSIZ-009:}"
+    },
+    {
+      "file": "content/sets-functions-relations/size-of-sets/pairing-alt.tex",
+      "type": "source marker only",
+      "line": 25,
+      "text": "%READERNOTE{MRSIZ-003:}"
+    },
+    {
+      "file": "content/sets-functions-relations/size-of-sets/pairing-alt.tex",
+      "type": "source marker only",
+      "line": 46,
+      "text": "%READERNOTE{OLSIZ-003:}"
+    },
+    {
+      "file": "content/sets-functions-relations/size-of-sets/pairing.tex",
+      "type": "source marker only",
+      "line": 95,
+      "text": "%READERNOTE{OLSIZ-002:}"
+    },
+    {
+      "file": "content/sets-functions-relations/size-of-sets/pairing.tex",
+      "type": "source marker only",
+      "line": 110,
+      "text": "  %READERNOTE{MRSIZ-002:}"
+    },
+    {
+      "file": "content/sets-functions-relations/size-of-sets/reduction-alt.tex",
+      "type": "source marker only",
+      "line": 56,
+      "text": "%READERNOTE{OLSIZ-010:}"
+    },
+    {
+      "file": "content/sets-functions-relations/size-of-sets/reduction.tex",
+      "type": "source marker only",
+      "line": 60,
+      "text": "%READERNOTE{OLSIZ-004:}"
+    },
+    {
+      "file": "content/sets-functions-relations/size-of-sets/reduction.tex",
+      "type": "source marker only",
+      "line": 104,
+      "text": "%READERNOTE{OLSIZ-005:}"
+    }
+  ],
+  "places": [
+    {
+      "file": "content/turing-machines/machines-computations/introduction.tex",
+      "type": "history paragraph",
+      "before": "झुसे यांनी बर्लिनमधील आपल्या आईवडिलांच्या",
+      "restored": "झुसे यांनी आपल्या आईवडिलांच्या"
+    }
+  ],
+  "changes": {
+    "content/applied-modal-logic/epistemic-logic/bisimulations.tex": [
+      "6dc4fc16749eea31e27bcf30f806bbeed60d8e5c17e54814a11f15217306197f",
+      "427930847e4b8e1c7b29ab5a59f4665e5249dbb3c706843372244a5ebfd79e26"
+    ],
+    "content/applied-modal-logic/epistemic-logic/language-epistemic-logic.tex": [
+      "4bbe2ede09b93c622d9d87951c38e3a6a6a377af49ff3a42c205c1ccc0648f31",
+      "4119c16e51b76d96ac619885e3ac3bce53c1104e98ac14b5c50318a2feed36c9"
+    ],
+    "content/applied-modal-logic/epistemic-logic/properties-accessibility.tex": [
+      "87c6f315ae68963ff1809d66e165233346069c0095b7874ad579028b26b5d483",
+      "2145ff9c78b45d68d18b4e7bc6dc68d385632ac84cd69db30e8244237a97239d"
+    ],
+    "content/applied-modal-logic/epistemic-logic/public-announcement-logic-semantics.tex": [
+      "4db1168391229d8d50c6b0982f3e12df97b8825491d13c1c33bd5c85b775aaa1",
+      "f2957d9896806f25af2026915db5a4686668ef1b1be90361ff25871bb2c32d1f"
+    ],
+    "content/applied-modal-logic/epistemic-logic/relational-models.tex": [
+      "964cb5f8585a0ddd7efb0493ed39430e4c5dbb25afce26aee71c2323084fd93f",
+      "05954e89e39622d185df73b640c11237d556f3979416f2111cf28ba00e09b502"
+    ],
+    "content/applied-modal-logic/epistemic-logic/truth-at-w.tex": [
+      "9f51c83ab8058c2c7fa1c3f06afd8c1dc833f619aed910091f2ef8265b64aa0c",
+      "abf8bd8028c9ad8d0b855fdeb3be2c20f1bc86bfa7b51dc0d532229040e07695"
+    ],
+    "content/applied-modal-logic/temporal-logic/possible-histories.tex": [
+      "2fcbd2c254bb4f5a3bc112584243e6f1cf116df573ebe4cc51a07dc56dce2fd0",
+      "63ec6475873e0706194eab488ffafd7803a93d71c2290af1b4c561a0f66d8171"
+    ],
+    "content/computability/computability-theory/application-fixed-point.tex": [
+      "cec21db594b974c74433b503f6230d6d7b00ec8990b80bb190c0ad11235af8c9",
+      "13216a379100296387c5e0630f3172c5d37410bc44ca6c0c4de9558cb537f515"
+    ],
+    "content/computability/computability-theory/ce-closed-cup-cap.tex": [
+      "5aa41dc7aab96d085ba5779e5b44afbc852298dd58132e833be96afb3e73782e",
+      "d2570ad84f58d05c7b8ed2f86961bc3bcf1ae4e419807624bbded88854017f8b"
+    ],
+    "content/computability/computability-theory/complement-ce.tex": [
+      "dd72b497525e5e12978d479878bafaab4b3501cc80c6183e8e4ac31002ead754",
+      "af108832dbe6e177a28e2d208a3593544898834e0aeecdb2142c218f293736e4"
+    ],
+    "content/computability/computability-theory/complete-ce-sets.tex": [
+      "18e5b6acc9bb6942364514452fd4eb2b07ad96fa4c28dd255862b92ea4dcd66c",
+      "a7ff26751a61de49561b73eb56b9c0c9d8dcf3afe0bf4ec7ea5f3a129e6b7b66"
+    ],
+    "content/computability/computability-theory/equiv-ce-defs.tex": [
+      "de29313d3852b72ee2b7ce6ab4d6c30959a7d03e5dcdee5c2a8a87794d0c2374",
+      "a01c7758fc61342edbab0723fb71a4c032252dfc50ba30f7522f9d5faa2ec5fa"
+    ],
+    "content/computability/computability-theory/k-1.tex": [
+      "8abcf3ef5bcfe79e76660bae4434fd259e229acd62f13d974525ad4e15a194ad",
+      "22e33234cdb62ea19b3f227334d77e29bdf97528107e823b87c78d4fa91fa644"
+    ],
+    "content/computability/computability-theory/no-universal-function.tex": [
+      "d1b16eba0f9b83984500e99dd9912496bd7b5a2746fd8a3b8b7c38dd9a1af2e9",
+      "85710bef2bb084107c0df66adf26f1343a1844f6f26f070f3b863364ac4d7254"
+    ],
+    "content/computability/computability-theory/non-comp-set.tex": [
+      "c057092e75584cba52d7a9ff88dd89633a7263a481e0032ada092eecd86dc62f",
+      "be4ae60170ead3ba83673bf858042446288c2c96b9f11cc038baa91d6aa13f61"
+    ],
+    "content/computability/computability-theory/prop-reduce.tex": [
+      "8c18c2e6b4d917cc8a6d394a21ff4b76dcd3c4d1f988db817ec556ea86cbe6a0",
+      "882a43098be2212b6af08caeae85f63cdd72946c2ff808982bf1ecaf28326fba"
+    ],
+    "content/computability/computability-theory/reducibility.tex": [
+      "ee7ab9b202b8c8ea7af6abad31cd90e0ec346e4ae8aa8880cbce3421a5988de7",
+      "2b907865fa17cd910a20aa37616e3a827b58ca05d717267228e452a76dce2ebb"
+    ],
+    "content/computability/computability-theory/russells-paradox.tex": [
+      "e560ffc24d1bdef1894399faf16470485ec2fb82618073eacb64546099eea785",
+      "d550738cc6ed9c16c27ef556c4d45a1a1984ca67636b8bc92543879cd884b06f"
+    ],
+    "content/computability/computability-theory/s-m-n.tex": [
+      "879238ead7a011c6045fdbbaa8c23193a59aa24db3fad54a172a5e11f38147a6",
+      "e7165d5ec0707fb29987fd13f21c75a2d958877374305048106a4daa0d00daef"
+    ],
+    "content/computability/computability-theory/universal-part-function.tex": [
+      "5a743893abea1d0c23c5e972a6227815d9c43e91bf5985c0f6619e63e27ddb2c",
+      "04c864de79793e43386d29a5998ccc420dba471c877f5e383f834a2a1a329d1a"
+    ],
+    "content/computability/recursive-functions/halting-problem.tex": [
+      "8bf9701dfd259b9c468eac8cdcfd7ce96fec03fc73ef92e6e6e08b28b4a9e19b",
+      "fbe401506f118b6990a2ee6c254da1bc4f1c90aec98f3d98bdf8ca9a592a606b"
+    ],
+    "content/counterfactuals/introduction/counterfactuals.tex": [
+      "c2cd1971e0fbde1dbc2a467c5ff0227f9d77328d71689a67e29ee13aeb6c4374",
+      "49709da6ca33919f7290177598fc7a3ab1e3c108d50d7c8a24b8f96314a17ad3"
+    ],
+    "content/counterfactuals/minimal-change-semantics/introduction.tex": [
+      "fb5ad50a18ccdc15c917767c09b5307e2dee14037b90872d78f60d0dde7ea9be",
+      "417934b66aacbf0f7df78e24c5714a03e46d3c6775a18f78f24d22faebe4a26b"
+    ],
+    "content/counterfactuals/minimal-change-semantics/sphere-models.tex": [
+      "ba275d5e29cf35e27e8014565d2519853083a502347db6c58859d5a30b6e8f45",
+      "b6aa4d23aa382488cdc7ea86d056952dcd3542bf6962c1631f3ad195a0530418"
+    ],
+    "content/counterfactuals/minimal-change-semantics/true-false.tex": [
+      "a4e5e544523efda7ffba46b89f0380735ccfcb174d42b0fa0c66df987de08e06",
+      "e6f2d61ab3b7f1a3ed1fcf7022e0d31443d58ce5bd42724d07c9675f31b19305"
+    ],
+    "content/first-order-logic/axiomatic-deduction/deduction-theorem-quantifiers.tex": [
+      "154743026895bfa783fbf59cc3540d82c7519343807b6e26adcaa3316424739f",
+      "b70cf57bb7c20e5e4231f33c4c9f007eb65cba2e115f67afdbfc8aba675bbead"
+    ],
+    "content/first-order-logic/axiomatic-deduction/deduction-theorem.tex": [
+      "5bb355608d6ddeacaecb47f050d8e68f395b59aad1104c191135ffad0a0fe95e",
+      "0266249454c3e38cb3fc7e94e3935e0cad32ca999e8c4a6324312d2824b54ebd"
+    ],
+    "content/first-order-logic/axiomatic-deduction/identity.tex": [
+      "6c5a173e10959fbccab0ef85d0b070caf74d675bc8d00a785956ae3f06e346de",
+      "01bca134dca0233045fe3796560388cc290372bfa5ea785eb28c1ebcb8909226"
+    ],
+    "content/first-order-logic/axiomatic-deduction/provability-propositional.tex": [
+      "d87e4691786d51836e99dd94ef09e32daf440867e2f2b7a993439610344d5782",
+      "bb6ded2be0b16381a554b0b5c1bf9f1a7c6a0ddd3c51b99cdf6e865c63038d41"
+    ],
+    "content/first-order-logic/axiomatic-deduction/provability-quantifiers.tex": [
+      "7ff60f7c38e21680bdb97eb1af18b20d3f9f58b1f7a07b0aef8672544d6196c4",
+      "e7ae44508545480d87ecbc8e46540596f73f050cf880f54fd884a1ada284a4b5"
+    ],
+    "content/first-order-logic/axiomatic-deduction/provability.tex": [
+      "0142c4a25f46f2d73edaee4252060552cefef1f7989f60781690ecb07835411c",
+      "1b842c5490ad13bd3c72b710cf21157ca4756774ec5d5f706f30b58573a50bf8"
+    ],
+    "content/first-order-logic/axiomatic-deduction/soundness.tex": [
+      "7ba53e97e0aea2945e11e6d0c574e841f8fc2400ab1a4f2cac282983a59204c2",
+      "dab0f09ff0a66fb34d930f6760d29d86abd4ac992f0b3f8cd24da1a63a683c3f"
+    ],
+    "content/first-order-logic/beyond/higher-order-logic.tex": [
+      "dc98994c3bc722aa0c20af8beef23910c809b95ddeaa07927a743eca7b0508e1",
+      "7cb04f78fd53ebbc336691360cdc8620cbd937e4d22854bdc3acc7b2698c3a1d"
+    ],
+    "content/first-order-logic/completeness/compactness-direct.tex": [
+      "bf645356108f361274637b042c7427f66cb712ee6dc216710800b91f2c7ff0b5",
+      "7532fe68619ea3b64d35f983ce24f6313f2f6e87f5ce4d8fc05efdb69963a528"
+    ],
+    "content/first-order-logic/completeness/construction-of-model.tex": [
+      "07370233fe71e1eaefb8ef15d0cd68903e0ce54ffdf4df5225b88f3a13126957",
+      "93a9d1b3571ffea6045b78fafceb73a84474d32cf67535098afc31dd96e1c20c"
+    ],
+    "content/first-order-logic/completeness/henkin-expansions.tex": [
+      "68a617e3d63d224f2314bb137fd0c8764e664ffdffcd5544928dcf891f054608",
+      "fdc722adcc1b4ff5eab8833ab8de1b5d4b938cf564f8f5f71f0b6c780b0dee60"
+    ],
+    "content/first-order-logic/completeness/identity.tex": [
+      "53c7e9621a641251dd3b13e27d65bceecddd5b2944d6644f4bf5fe66f7c80963",
+      "164bd58332a15fdab454847ead8a386dc6e915fa70909cd92319c4cd9bdaf1a0"
+    ],
+    "content/first-order-logic/introduction/first-order-logic.tex": [
+      "6cccc1d953f103ecf740194ff5913dcfc943a851cbd6a36c4fc51789a12153da",
+      "9b3ff854f7c047e858a4655a14a769360033294518f828a270a775d3980bb0c3"
+    ],
+    "content/first-order-logic/introduction/satisfaction.tex": [
+      "dad6e8440eba7ee0f10081dff16b7411ca1ef279dbc2c8658cad6e3cbae391f3",
+      "8f36ec1c1fdfffc02b0c21437519d8e4df1f61d70477675d2c9b504bb6327d61"
+    ],
+    "content/first-order-logic/introduction/substitution.tex": [
+      "f6d26c6415fa0aa3966ba5ae27dbb089945d2a602f1351a774d0ac4b48108e45",
+      "c9a89d4aa171a810b1b389f45c08187485d8d2491705b47d9ef503c8bf3bcd62"
+    ],
+    "content/first-order-logic/models-theories/expressing-relations.tex": [
+      "d25bd503fe70253154c16b6cc5d16bf02c74505b65707b92008849b509807c8c",
+      "22d824480894c255b7073fc0341a8ff4031138de5d777b1c0973713e05e1d5c3"
+    ],
+    "content/first-order-logic/syntax-and-semantics/assignments.tex": [
+      "965a7bdcbd7b24aa47afa98e4c2093a24df5a2f1547ca400cfe53cd0e2ec2157",
+      "ef4831fef78cb23138c0fb9e8cc32953cc826d734f06f17e6cc76b63f98c52e8"
+    ],
+    "content/first-order-logic/syntax-and-semantics/covered-structures.tex": [
+      "f48ad0d43b03c1eb535f2e258c692d202f41924979d7720862c3509147a0e280",
+      "a239fce80d552d6af6afbbc8506665603f050c42147a243cc7a908aa8640474e"
+    ],
+    "content/first-order-logic/syntax-and-semantics/extensionality.tex": [
+      "c218226113785b1c79c3edf1bb846e9492eeac3cb85caf72b734a17a73f10054",
+      "5e6db62450577b757b98d35ae8df03435d9b40f931ee258c5b9b6d9bba5033e2"
+    ],
+    "content/first-order-logic/syntax-and-semantics/formation-sequences.tex": [
+      "207cfc5afe02b064e75c97672c28bfa8cc11d5a8b8ce2b3a841f2810d5c118a3",
+      "ca6b0498731c472c4def3ad642240fa5fe892d5f740f1bc1049fa9f42070335f"
+    ],
+    "content/first-order-logic/syntax-and-semantics/satisfaction.tex": [
+      "b9491a89fcd61d66a7fc07072949fe9cb093dcc965b97f372af3b871a2553490",
+      "a72931645c54b229bde8890668dcddd747a55cd53e862641fc4c95b0e291c0c3"
+    ],
+    "content/first-order-logic/syntax-and-semantics/structures.tex": [
+      "159c62c5b9e910aed45ecd7fb0a0cc2272c6b01a2b9b848c0f59f5663cdbc380",
+      "93d5d2efb43c20f1eddc9ccf134d8214a16e63f05c51db457181ddaa7bd7aac2"
+    ],
+    "content/first-order-logic/syntax-and-semantics/terms-formulas.tex": [
+      "59f317b4cd4150704268f64ebb2be44f2eb2a728e0e96d26562eb94ab238e82e",
+      "cfacedebe0ff7b0997f475b376eda6008f0d625cf901406b4fbccd6998592410"
+    ],
+    "content/history/set-theory/cantor-plane.tex": [
+      "919584f54adfa4d0214b44000385aca84f3634b50dd2c1d4fbb47de3a668e308",
+      "fe82d9e2d6f153d4ea2cb20b3ad57210367cbc9169d10b73b05d014179fa7c2f"
+    ],
+    "content/history/set-theory/hilbert-curve.tex": [
+      "a953497f390566d26894a9529bc0df801f92a9d7db8217672566495f3a54f2df",
+      "522f0c72fcec004b08566cdf8f5da79e4f360b2eeb546a60c8e9267394f66474"
+    ],
+    "content/history/set-theory/limits.tex": [
+      "7a44a1dfbdf9afdd1f1885c1b6264d11139d4bc7eaccc53c1f98514c34d2300c",
+      "94b8311efb3c3535e4f6f16c58a2ce21f38be12a9d8800fc6d11d8b3b697b6b2"
+    ],
+    "content/incompleteness/arithmetization-syntax/coding-formulas.tex": [
+      "3b8b831ef30b7b3670de12bfa43076469bfd7ba87a12c737907575817a98b30f",
+      "d89f12659f63225665a267adeef45356d14e9d4801b30cbe5e912bf4891c1733"
+    ],
+    "content/incompleteness/arithmetization-syntax/coding-terms.tex": [
+      "106d0eba0b61db99b43dd8137b2ac9511c7cd2951f3b027594228671f72e3e04",
+      "30b3171d7dc91652d88749ecda52f9706ed87ae31b0cb65cbe052b3b0c534b23"
+    ],
+    "content/incompleteness/arithmetization-syntax/proofs-in-ax.tex": [
+      "5607d5161ee2da3000d6fd4023552c13f7fa219fd71e43814998bd4e34ff99c7",
+      "22819a30bf7b16b29b724516c2dd5c98e531a514fce01b7e91461238dc6f2ac1"
+    ],
+    "content/incompleteness/arithmetization-syntax/proofs-in-lk.tex": [
+      "7a68c8ab0a702b775d73f6be05393226f564c549a6998b8c9d9a04bad7e5eaf1",
+      "891a7584752938c884cc42abab2c496b3645634b12e3f6efbb16d439058a6fbe"
+    ],
+    "content/incompleteness/arithmetization-syntax/proofs-in-nd.tex": [
+      "59d5c54774d553b7c9eb9223ad80ea5b647dd02e6bf68bcc0bc113575fd299b8",
+      "5b1cb003b70be36d720f7250ecc3062ba1b0099a9eb8db7424954f71cd4f3b9b"
+    ],
+    "content/incompleteness/introduction/definitions.tex": [
+      "482220cba17cd01cb13d3c26c4ac32bd86202eee0dbc70be94e0fd9998caf783",
+      "ca2f2836e348e7a4af500146ef1eb8778b93f2ad637d5dbd2849cce065ac83e1"
+    ],
+    "content/incompleteness/introduction/historical-background.tex": [
+      "c86328929b5e2f8ffd7b9ef6f6d45a5e03c6f3406398d35b3c6c95c4efda35a6",
+      "eeef488d18a91018008c08c556ce431a42de7aa555a9e0d76a603e9a39361eae"
+    ],
+    "content/incompleteness/introduction/overview.tex": [
+      "3da6d10f6c5dec75c0adbbf38998a5b9c33aca7bd07d47cbc93f7960edddd51d",
+      "ff4fa6db8919cdc61374248c06a8501dc2970cea5bd572f2582f5b59825c6506"
+    ],
+    "content/incompleteness/representability-in-q/beta-function.tex": [
+      "e785c41ad5c712e83a87f36ad5a11ee1d881834e7f97046d9154f586268d4cfe",
+      "227947d63cafac1b7d2bddd506d8771762e05fe90fc9e066249301f6bf4c8e5a"
+    ],
+    "content/incompleteness/representability-in-q/c-representable.tex": [
+      "3e5b7e09bf651fd3f1a01718c637060d0f22ab433da4d34e8bd4c6021a6f1bf9",
+      "857fddc0ef64a2379c03043077343b532320fa47420897a59096e333c6584fe3"
+    ],
+    "content/intuitionistic-logic/introduction/constructive-reasoning.tex": [
+      "c886697b133ebf1c4f220ef1702fa8665364019b3fe6b694dee493108e76308c",
+      "18bc4648d3944fa96e7c295fd7baaed8fea9eb43d33e6134ddba14931069ea5e"
+    ],
+    "content/intuitionistic-logic/semantics/introduction.tex": [
+      "141ebb5141f2c5440ffed2f97abaf606d0caf5f373bd49eabb755e85311c3704",
+      "7b760fc62f27c6f910949308781ac221687e602ab90dab46c00e318ad20a0a11"
+    ],
+    "content/intuitionistic-logic/semantics/propositions.tex": [
+      "172e043b11bbb609029cc402cb40ff5fa28da2fe57cef9f76deb9fe06cf9c852",
+      "57856ba20930526756fc78cc8a70512cd28e2e9f00f292f87239cb3c50785dfd"
+    ],
+    "content/intuitionistic-logic/soundness-completeness/canonical-model.tex": [
+      "ce3ea598bc6947e3a003c938439796dcf3a4a250f57eda40bc5e161a83ef84c5",
+      "07efd4fa08499fb0ee67aa9ddc51faa314321caf369c17936fc26826cc7763f1"
+    ],
+    "content/intuitionistic-logic/soundness-completeness/decidability.tex": [
+      "a44dfec950a7f0665c3d69df5e178dbcec06c0e25ed7f02ccc35fe81fe61d91b",
+      "3869a2c36f5a2c72b1d692705889f5b4492ad9c87078a70f7e04b93ca3d9ee5d"
+    ],
+    "content/intuitionistic-logic/soundness-completeness/lindenbaum.tex": [
+      "ba3611d945489c494885bb1fd5c7f47cdbebc34654242ecf01b2119c115789fa",
+      "601a11dca59b29e035a3e75ccbf5ca6637373d87c8e42a0358271c9834c347da"
+    ],
+    "content/intuitionistic-logic/tableaux/rules.tex": [
+      "94c05f9c820f70c63e3c5ba17f5767135ff6402b680e70372e6d77010c7ee1c4",
+      "75268bb330929bbf43956e47d77e0f66ea133857df72cd2ccd41dfd28218bab1"
+    ],
+    "content/intuitionistic-logic/tableaux/soundness.tex": [
+      "14644809506f724a670e624d57beebfccf108faa0b4b876700e9c74e11497f73",
+      "4359998e1acdeddd4cf3619b14e5c1a4b183d9535b5bf9a7b3d364ba404dbefe"
+    ],
+    "content/lambda-calculus/church-rosser/parallel-beta-eta-reduction.tex": [
+      "380d4b2840f6cd676c8acdc3e36614c8e3472342b21922a798950fa13730d27d",
+      "0a05465d3b5db9ab76822f66c9f1e086cc1f2959437f757180adadbcb4566c7a"
+    ],
+    "content/lambda-calculus/church-rosser/parallel-beta-reduction.tex": [
+      "7348a6c12ce0928a99652a76578e98834e754333f146153b4ca5421e8e310706",
+      "4f9a2107e41a4b80266b1e7696b700ecc805d0b03a882e53711c0929a1089bb1"
+    ],
+    "content/lambda-calculus/introduction/composition.tex": [
+      "fba4f3285e6ee3d12e98f748d814e2dacbc2143226774201cf8f03e91e870f0e",
+      "0293ccf59e679297a5aac656115c27e56d28fbd5764fbd3517a979119c562edf"
+    ],
+    "content/lambda-calculus/introduction/computable-lambda.tex": [
+      "15a4b5f1c28d01c54c6a594e296e3c23d7db408aeae5b24c1a73eadf59e65b8f",
+      "8b5d20d9de779366e2677a3b12c954aad9f5c831d5f56c3745e03050b2cf4303"
+    ],
+    "content/lambda-calculus/introduction/currying.tex": [
+      "37f563644b3260904f2e744cdbf103fcbbb6a864b09ef211dc41513fdf0aac1f",
+      "a261ec255787851c67da6a055a57009c54f86dca4594668c4b5e6d05ae8cfc36"
+    ],
+    "content/lambda-calculus/introduction/fixed-point-combinator.tex": [
+      "40b648e16a87e0a8f9a6511ed08f2325c2b8e2843b06b4bdc8c267550a077ed6",
+      "a68843d542f5b0d935b751cbba242e726dee8697c259321fe14e72153f4e0962"
+    ],
+    "content/lambda-calculus/introduction/minimization.tex": [
+      "a9d784b3191c0bc36f0d0e342ea8289289efda841a40a84cadd5ed31af18705c",
+      "a48d311ae128f1b4eca9e461a1060649d301680ca4c18e194b0c54be4e54a79c"
+    ],
+    "content/lambda-calculus/introduction/primitive-recursion.tex": [
+      "b6822f43cc930c377637f7dc3308d5850d9d1715bcb86d4afeb9348209a7a656",
+      "e563e009ce468cf802b411a4bad3cd8dbaa63f670abaf29b8d0d744975e45f42"
+    ],
+    "content/lambda-calculus/introduction/reduction.tex": [
+      "cddb6fc25c14f3820cf42d913beb0ccaab68a3ecd668b29a3a753783cc701729",
+      "838d0946c94f355f92483aa3c5302d3428985b903722a7337897b0207cfd6b6f"
+    ],
+    "content/lambda-calculus/introduction/syntax.tex": [
+      "365db1ddce5f634f4b85cde9765fc4687269057b6e836126d3e6757500ed6fb6",
+      "47fb9e3c3d6b59ba3b843ba7bd03e6a0e4c1d02b19f842e0266ece5e74f176c0"
+    ],
+    "content/lambda-calculus/lambda-definability/arithmetical-functions.tex": [
+      "3716a20eef3298d062d671aab08c98b525dd38593478e6654f808bc76ec85b9b",
+      "3dc57e3d65beda82a901289e111bb7d28ec3171db3730df1e66ad93abebc32ba"
+    ],
+    "content/lambda-calculus/lambda-definability/lists.tex": [
+      "ea7976bb4418eb4beee81d8defa574ea63fd06d232bbcea3bbcb47ba43fcc4b5",
+      "d54c36b322161fd5dfb13dc5410add861448f8a5a5d77074245842f28f9ebb81"
+    ],
+    "content/lambda-calculus/syntax/conversion.tex": [
+      "dfc758a45d954715e3eba4b69a45949c88a0a9335d789642649120de92ed9438",
+      "d6923a5012dcb8c4ea61b68ac11e4813d0f1d98a53cb2e8d1de89ef586424541"
+    ],
+    "content/lambda-calculus/syntax/de-bruijn.tex": [
+      "a74417bc8fc1125d16de54d5adfa653b3225fdfbcc883c0efa87a8226a4219c5",
+      "748fb58a72718ead4e58902431eaaadbbb3d82e8b764380cf1f39206974dcb70"
+    ],
+    "content/many-valued-logic/infinite-valued-logics/lukasiewicz.tex": [
+      "8cfd38b24d3dc7accc21cf0b603d66ddfc093d4f27ba7d6f54d353d173c3ef6f",
+      "8381065c4df093ac9f52cc2d9c4f9465a0970004f918f26dcde761f3fae2a3c4"
+    ],
+    "content/many-valued-logic/sequent-calculus/rules-and-proofs.tex": [
+      "43da9ff1ce8e1e5c9ca0f9ca7096980bca96c14e1249d790137a96224cd93ff5",
+      "e7e6d48fb26331d42ab1c33321c054dc834f93350691365f5aeb1bd0e2d85fa0"
+    ],
+    "content/many-valued-logic/three-valued-logics/kleene.tex": [
+      "0119d19ddc080a5e4917b99d44f62ec048970d0a7895ce7295d7323fdabff4d2",
+      "2ed583808985b2d5fd91f58a6b3ab9da35f48836ab296932d0585a192b4124dd"
+    ],
+    "content/many-valued-logic/three-valued-logics/lukasiewicz.tex": [
+      "c7ff807cea6c97faed568b3e3a0e8e7456abb06f22aaee75d355ab5c7f8abe0d",
+      "a43200290f2c7dd8a5e385e2dc3644a5123b708f7c67611d695e83ff9f10b4d2"
+    ],
+    "content/many-valued-logic/three-valued-logics/multiple-designation.tex": [
+      "bb5ed9eff8ca16dd131a09bedf96f1a4628d898c2b7eca9625793d672b8c60da",
+      "0112e7381b6f0aa24f445cc99442704e436d1f6a9eaf1aac308ff7a3f0a56c7c"
+    ],
+    "content/model-theory/basics/isomorphism.tex": [
+      "fa58a276762078f8bc9f29940cd15ca5c4fcf037e2486d7bf2c9e7c62e8ad055",
+      "8a41959219b349a800797235d94994ef570f6c90bc549ae0d0f5966057a5f692"
+    ],
+    "content/model-theory/basics/nonstandard-arithmetic.tex": [
+      "821981ee10100438ee63c0ef4d6ccd27c014c3eff8b93aa89192329526b162c4",
+      "50d12531ec1bb9f0f1b248eef1f03662d04fdcfa54104739d1ec7b346869cb3e"
+    ],
+    "content/model-theory/basics/partial-iso.tex": [
+      "4ea3cbb65d0d7bc5cd6611e3828b88c5cc0bb875697997937ae115313567b6e6",
+      "82b4498292ebf07b7c7c27b7de16bf8553781faee296c8ae89e59a8c7a433699"
+    ],
+    "content/model-theory/interpolation/definability.tex": [
+      "abbec72939d05381171195227c226ec0cc966ae3407fa07954d8fc2b27fc3be0",
+      "fc890cef54beb1c5ef4bfaf9d74f5bd118113586504ecc884f5d74e3b83d6477"
+    ],
+    "content/model-theory/interpolation/interpolation-proof.tex": [
+      "1abfc8f9964eb341f86c0cea625d36b7edb4aaceb08e93855f46fdbb4b37501a",
+      "6f4cca199ab323e2ff80ccabb710a7768ae35a32430e2fbbfb7df1a80398ec33"
+    ],
+    "content/model-theory/interpolation/separation.tex": [
+      "b40b7fff331e35f99e8224ca7755cf0a8aa4e8d659b02308cf812f80cea30200",
+      "8e3b11dc4a1b1ff6d1f8f724446b7dc23144dae9a59d7cbfa41440d8b6389f95"
+    ],
+    "content/model-theory/lindstrom/abstract-logics.tex": [
+      "b5f8bba6be68c847a4e29ab9c17738a7e02d8fed341a2227cceddbc7f8c3d56e",
+      "e5df9826e9f9cf5850a3bb17828893f1b7fa41d274840fe1833c22781a776283"
+    ],
+    "content/model-theory/lindstrom/lindstrom-proof.tex": [
+      "bafbd081b339029cce72f12bf3c7133beb4fd5835da547c3f389f8ab4765b743",
+      "660f7f17988edb82534e3cfc51bb19c11384d98cc50ede86811bf7769ac44f2e"
+    ],
+    "content/model-theory/lindstrom/ls-property.tex": [
+      "9c4aaab17f910ef5bd25d402963014e77336568ab148eb2612b86a05ea36a1dd",
+      "bb7c48d0d16fe853264f51e303ebfc95a3285762f0513c25f84c8b943a54dd26"
+    ],
+    "content/model-theory/models-of-arithmetic/computable-models.tex": [
+      "ebbe92c06f7036fbac6869822bc284c2159f2987c30ae86270e8bd7b09856344",
+      "f8ef1855cf51601fb679f526d844a6f14370865da8e6e1f64f096752b40e4731"
+    ],
+    "content/model-theory/models-of-arithmetic/introduction.tex": [
+      "7715c80005ad989fdf4422feb3565b99b0416ce35fe3e1fc229b0530a4200249",
+      "ea2fcecf96d35f67006df2f9428a9a846962edacfe85b9f1ac19a0bf7d2fb6ea"
+    ],
+    "content/model-theory/models-of-arithmetic/models-of-pa.tex": [
+      "1637a8430645da86e01e59428fef4b49a43460d6e3b73d7c15a157f84c630383",
+      "6c35a8aac2d1a850d9212580e6a0f876258bc51c397dd8e245c92ea5fefafed0"
+    ],
+    "content/model-theory/models-of-arithmetic/models-of-q.tex": [
+      "7e7dd5f0f0b26c7f752be91ab713d9eb278f702756676678f281475ecdfdb12a",
+      "6f8004ccaf8fa5cafe2d6bd569d237b11ef83c38d61a566c004e09eea88239b5"
+    ],
+    "content/model-theory/models-of-arithmetic/non-standard-models.tex": [
+      "38f52d0db5ff14c195a49573b2ccee45c59647f9980381261f7d9513698bb47f",
+      "e5d017e6545029d9ca4381e70b2a8b9863e070b24dd9c41bdb7cc6294f52b929"
+    ],
+    "content/model-theory/models-of-arithmetic/standard-models.tex": [
+      "47c72a3c88ecd046cdfc6b9a66de9f0ea3ce494f7f70636d037b2511183a41f9",
+      "48a3f91b5ef5d6f6f101302f0b318fd84075c8bdb7a6260e494edc39e33bca0b"
+    ],
+    "content/normal-modal-logic/axioms-systems/consistency.tex": [
+      "9c89a7ce1cd1b217dbb2eee92e3af26212c2108016cb1727772ffa11af4a805c",
+      "6c2941b6359e6e6afbd526b276ba933b81c5c4cd8e0f8a16231380613f2c544d"
+    ],
+    "content/normal-modal-logic/axioms-systems/derived-rules.tex": [
+      "f04ccb81b4afbe279f3024479ca42a3721135c76136a9d84a4da9d24ff89dde7",
+      "cd3b79de5e5669f82a0c9a10091587b30794b6cdc895f968fa8d621238921ae7"
+    ],
+    "content/normal-modal-logic/axioms-systems/introduction.tex": [
+      "c663a266ec3e74eef811c3a4afb5921bc0a1b6fb44bf926c1f2de191599bd26c",
+      "e4a387ab0a72d2f349479e631ca321fdbcc9d0ddd735836e7c5c930b6b731917"
+    ],
+    "content/normal-modal-logic/axioms-systems/proofs-in-K.tex": [
+      "b6e0c38bad05d942fccc697d435e68b7e1dcdb6ae9cf729443708fe130ac6a86",
+      "a0c5b3f612a14dbab622ba6ba8a9e43d41ca5c5bfcb616101494f6149e33ae8f"
+    ],
+    "content/normal-modal-logic/axioms-systems/provability-from-set.tex": [
+      "20ff48ed97e996a802cfc3c26bdf1db66fd005bfd130ddb3a7b590d077594971",
+      "f07551a3a39ffb60cd5ebc46e560fea69e4563f1183fd3c937beb88fb4e0e041"
+    ],
+    "content/normal-modal-logic/axioms-systems/soundness.tex": [
+      "494fbaa4d4fcffbac9cdbe8482f9b1d4731b2861949feba30303cdd1d417e435",
+      "d179acddfe5593316bdcc266f8a3d1cb2ac1105a46b5804d34ff674bd1893e9b"
+    ],
+    "content/normal-modal-logic/completeness/canonical-models.tex": [
+      "1bb0133c559b6acfccb03fa42e7ac41b94e1b4e1fdabe119bc98697a200e704f",
+      "21d901d042e755a215a6ed0dac4cda76e43d5a45cfa01c2711979210c45ba71e"
+    ],
+    "content/normal-modal-logic/completeness/complete-consistent-sets.tex": [
+      "9d628dc90e0580bbbf10fad77c678b442d08425cc58ab95dc06c920e29853b9c",
+      "75528d5c907e03d5155ac6d7540d2c5124b59252574983bdd8d73750d6a7afac"
+    ],
+    "content/normal-modal-logic/completeness/completeness-K.tex": [
+      "428b0d0fd386d72b957d719bcce8b68ef09f38279dd79a97a0e2b869262eef67",
+      "4014f038c3449e622de1fea0a6dfe311d6aa4acd15fe7b3419f0ef9e3e17cfcb"
+    ],
+    "content/normal-modal-logic/completeness/frame-completeness.tex": [
+      "7e20ed40e2a4a5e822e7acdbb05b870e88f847fb22537efd74d4a849a53ca6fc",
+      "8a18e8e711ac217c9497a02be3912a911f202fc0be7d112f07eb20a6292b8c8f"
+    ],
+    "content/normal-modal-logic/completeness/introduction.tex": [
+      "8cb80b2c8563ed4f94090965c934e5b2c97233bd63ac0e6465718f10ac917ada",
+      "d9a78bd5eb01a8189b66e1c505dbfc2c854e1b000ca91f83736916d28cf5afdc"
+    ],
+    "content/normal-modal-logic/completeness/lindenbaums-lemma.tex": [
+      "66a5dc35cbf3f06e29128d347de1688551dfffdad59e28915c34bd000da8b9b4",
+      "8178ede7310fef8aa2bb1f9fceb87be938b813df13a3b33af3d2df1022fb4fcf"
+    ],
+    "content/normal-modal-logic/completeness/modalities-ccs.tex": [
+      "051a66451462d978bd66e41b3fbbf4a9135664ef19bdbaa1ef2a03443ffa5cbe",
+      "9b467f31232f8e1fdf28dfa2a774d0055eea909dfa395c4af788c8529312d7f6"
+    ],
+    "content/normal-modal-logic/completeness/truth-lemma.tex": [
+      "96088a5b7701bdf2a2bb532aaa312f8a4474565a8ea902d945ba97fd7089ea76",
+      "2a2355c96f3de07116a8591c46cd7b0c5fffbee4f842f877c59b4a890a7ed593"
+    ],
+    "content/normal-modal-logic/filtrations/S5-decidable.tex": [
+      "2788cac29a28416a5a8e057dc27b2560f88419f6d0388d74a304d031ec0283f0",
+      "1c173da807e26511783afc714ab0d1ec881b86243e330e2a2811ab40e0fe0ff2"
+    ],
+    "content/normal-modal-logic/filtrations/S5-fmp.tex": [
+      "b89cd90303d3dbbda8f5c4d2ff6203509350c61f7dd3e69487407e2ee430cc4f",
+      "19c0036c5b240df1527ea45691b47ad30fc2da4b258d929d9c16008020c2b011"
+    ],
+    "content/normal-modal-logic/filtrations/euclidean-filtrations.tex": [
+      "856d3780dcd7f3e938ec418cf9f156e9a4fea6693b76ef6e21c75359391874f8",
+      "a1856f03ffe6d4fecba4c59dc3e3fe56d22204925a27f5dea98ef9aa1b3ce68a"
+    ],
+    "content/normal-modal-logic/filtrations/introduction.tex": [
+      "3f5778a58280d49c69a339ecb6be910b77d4b0b57cb2e3878fcf75c990dd5d58",
+      "a7631e047aa33d18aaa8a44cc588b396dda583c82666ad6162926b4e5670d763"
+    ],
+    "content/normal-modal-logic/filtrations/more-filtrations.tex": [
+      "d626b663a2d315149d5deabc1f69ef0dd0eec9ec9c62b785a75eff30475df82f",
+      "ed1cca268fc121cd8564ec026279657de9dba66148bb13f9c63e467376fca3b6"
+    ],
+    "content/normal-modal-logic/frame-definability/definability.tex": [
+      "aba7d8dda4cf0deef84db567afc0a2292a31ad8dfe64b45aea02328bf90ac679",
+      "8bce664d7af4668fd589337304f6c05715d06742eaf00fda15077071b6030c63"
+    ],
+    "content/normal-modal-logic/frame-definability/properties-accessibility.tex": [
+      "80b867787869b8644338a12949793fd6c454eff51b9bf3e536c82fea34322607",
+      "c249196fff51ef350c15828e86716439e7d95b4d7a5a1bfe38cc00ccdb71926e"
+    ],
+    "content/normal-modal-logic/frame-definability/second-order-definability.tex": [
+      "49edad01e09d63f70e135edd5e606e77b5ecb1ba1116543f8025483c0a70b72c",
+      "63eab53ad1a0a7d30c638540e4a82a018e494dede779398530a3ccc872c20278"
+    ],
+    "content/normal-modal-logic/sequent-calculus/introduction.tex": [
+      "8f0fbbaaff582b22c960f2f51c919f304da3523c4fd66bba8e21c41044fede5a",
+      "3df4c2cd17cddcd76cccdbd68c8c4e50aa9a588418e064c96c66dc5e020cbf90"
+    ],
+    "content/normal-modal-logic/sequent-calculus/more-rules.tex": [
+      "69862c95cd8edc16c0bd8635755c07d56231c38dad61092fbbeccc1fc592ca0d",
+      "f77c7d61ac297a5226ebf616108636ee993285114f06add3a2f12280b6c3603f"
+    ],
+    "content/normal-modal-logic/sequent-calculus/proofs-in-K.tex": [
+      "45e0471d9c5d0a8bf3590275f408027b3a7fd43c028419a5f5dc21b9c3f224ca",
+      "dbe9d1e5f9b69ecc63d3e63a6261410927c91c59a621880d9dd118ab7f51faca"
+    ],
+    "content/normal-modal-logic/syntax-and-semantics/schemas.tex": [
+      "0c489bb54878c1f8af46dfc30170abf57ffb4f1ab2c804f2c87e804fbe8dbc0b",
+      "7fc1bf7ba56378ca3f473f15e16b25fe47aa92530818dedda592742564c170be"
+    ],
+    "content/normal-modal-logic/syntax-and-semantics/substitution.tex": [
+      "0bc3c0642f8931ed73ecb3f05477d3b7e66827e338ccb2917ae618afe36d24a5",
+      "93111e9cc639eada966a09543620fa0f5f2588c098520145547943f2204275dc"
+    ],
+    "content/normal-modal-logic/tableaux/completeness.tex": [
+      "3b7612f4c9c718a59b44c4742eb8d34a5afd06d3f92c233e81e2ab275c6b30e6",
+      "698821d11ceba60ce7dcc8512c435dc1dd3f5c6d65a609d5139fccd2028c995e"
+    ],
+    "content/normal-modal-logic/tableaux/countermodels.tex": [
+      "18dbe4c4c3e8634a8fa0a405e4ccada88e0076187b31e15b7e42c2be5fbdc759",
+      "7587c88ca6a961133008a9cc8864c64bd30db856b6a2a341a00cd8257658d7d4"
+    ],
+    "content/normal-modal-logic/tableaux/more-rules.tex": [
+      "609c5c35bc02aca44308d93219ac76952f86bf45cca609c423275efa17c83c6a",
+      "3c037de6d172e7302749b4afa152e37bf50dfdbafeecafa983b95e06dbb6ee66"
+    ],
+    "content/normal-modal-logic/tableaux/rules-for-K.tex": [
+      "a9a0fdb5446fb1f48ef17535965430d2c4b8214662b1876f30394d0bca331409",
+      "d7431c6fef04b83ec126d89d1dd8b92620a09c58a59120dbf31ed4578e1e05ab"
+    ],
+    "content/normal-modal-logic/tableaux/soundness.tex": [
+      "69d71a6b5f2a4526b8a8447d67efcfad04b3c9e63ed5ff6f83e4b2ab38dc89d9",
+      "ee1fbe2f90a6d94f3b64f6c3af6d9c9b22d5951767438c37f2e53bdf297f0696"
+    ],
+    "content/proof-theory/cut-elimination/ce-largest.tex": [
+      "9f0cf34be2dfd9f744bd74bb84f9ef2c7b5b9660d75e932f6a7f6ddbf1454188",
+      "b6badf89a6450c99fc68233ce7e5d48728b68677c2711ab5a1de7c73a1237a13"
+    ],
+    "content/proof-theory/cut-elimination/ce-topmost.tex": [
+      "9d30e197c5a9015ea3a4b9117d94e6ae6c86f6b057b79e560c09533b1cd55a32",
+      "d386b133eb3abcdd18576b5e1584c88f5a538b2c7e38bca631238ab31082ec75"
+    ],
+    "content/proof-theory/cut-elimination/interpolation.tex": [
+      "46b509de57e224fa30b969c5a7fc3fa55f20a9c5663ff65d9885eb5f8e961db6",
+      "8770563a82a2e8a25c43f5c4484c8d5c490bb6c351db2f9b1bdfc9cf001dda7c"
+    ],
+    "content/proof-theory/cut-elimination/introduction.tex": [
+      "f3330ff8f28b04de2881b25e4cb726aad199c638613cc5dcd22673ed9ba8e2fd",
+      "00591006e660fc0b53e68a200a81cecc0733585e75e63b9d4f02a58c8a06444a"
+    ],
+    "content/proof-theory/cut-elimination/midsequent.tex": [
+      "bbf9391d777440907c3881e7113c2042d9c5c2477974373ef97a4048947419b8",
+      "b3be8a62df48fc9cfb1a527f5e0330474e3f69868665c231c809917bcf345437"
+    ],
+    "content/proof-theory/natural-deduction/grafting.tex": [
+      "c6796cb2961f5344c4ebee4655d7ef4ec2661a0a6ddef1f8b9425c6ba11fa360",
+      "bdc237e949232bdb1da056720d7f833d8d416e2977fc5ef722b346e4fd4d1181"
+    ],
+    "content/proof-theory/natural-deduction/quantifiers.tex": [
+      "184130bb2d6215faf5016cdbf5289b058d1a701939f253db84e6e5f1a5cdae6a",
+      "cdd2baf9d919cc79f54d434ae4b8842b7a8428bf8b8e17625bf72e05edfd3d3f"
+    ],
+    "content/proof-theory/natural-deduction/translation-N2i.tex": [
+      "8a8bc9094192a10f995a3f7035d43f98c01fb7bea9ef73333ca60af837d4738a",
+      "68028676adf2a504cb10c55af1eab6692d0b013f6dc57c1f2bd6b8e7f6b0bc0f"
+    ],
+    "content/proof-theory/normalization/introduction.tex": [
+      "24380e040e21c86fdc309f5f135d7c8097974293adf604bde3359bd1bdf25842",
+      "78d956b2d3c65dd492bc2d17491412b7a4660127fe4f14daf9e48ea8a9aca886"
+    ],
+    "content/proof-theory/normalization/permutations.tex": [
+      "c59c189a2c17e17d705c6b845af712588523d093da2c7f5805eecb43c5dab2d4",
+      "4c5f55d53b2b9dd3bce2a7d42199f0604f3ed8db2ff074eb3c0ced072723db8f"
+    ],
+    "content/proof-theory/normalization/reductions.tex": [
+      "b313efbe8a6e7e6b3cedf1930620cc6f075afe05437a3509de95f6ad152fdf71",
+      "621346d60bf28f2d5276768ed932e632c08fcae59dac3afcd6cabc49ac4b695c"
+    ],
+    "content/proof-theory/normalization/translations.tex": [
+      "96ca666fad0351b8eeb416c5d54115afa6c5f898a8723dc1722423f255c7ab33",
+      "88c6389bac266efa1496a6227e377922c1086f68c0bd8287ef88ef353ca5ed11"
+    ],
+    "content/proof-theory/proof-search/completeness.tex": [
+      "03e54b49363775adb70c12922757dd0be742bdc4a8dfce8355a4fc6d52103df5",
+      "170f157bdd10f263e7781f25f1551f0370e1bfcf4e701ea555de6a8824ad9519"
+    ],
+    "content/proof-theory/proof-search/introduction.tex": [
+      "a1f6db25b1e62c0576d4f50f587e0830aa35e505d5e5571547a64aeb825101ea",
+      "ba585c235c4ab3f276a50e381ae75a5734e7175515adf9160f380d1a476370a4"
+    ],
+    "content/proof-theory/proof-search/search-algorithm.tex": [
+      "224f32eb6472b074bf5f31a5021a4bd2f397122337c3f5d10621c6dd5bceeb81",
+      "b5e9f59676709f5fa6d14a8d0d453b7a6c706cd5186e67d5277eb15124e4a918"
+    ],
+    "content/proof-theory/proof-search/tableaux.tex": [
+      "6c58c4ac95702683e79a82d8cb733a4b0a0cb39eef822d6f0ab746ab1e498437",
+      "9884f5ab6a902bdc486043c074294b6387a151b7758dfab9590e729a24eb37fd"
+    ],
+    "content/proof-theory/propositions-as-types/normalization.tex": [
+      "adbed16060a4669dc06303e6a4b6b02ad4d35ae30230f51a120588d4ed9e4dfc",
+      "1028c2cd6f986f2823f81803245a05094131a9c2b1efb2925b7d1747ca31efb6"
+    ],
+    "content/proof-theory/propositions-as-types/proof-terms.tex": [
+      "ce76dc22054ca6c0a8107dbee611dbb33ac2103dd81730424dd91cf317007459",
+      "ad7a269c0df36509840b2e81dbaefbd8e2d57d75e0f62190c8ecf2acdba161f3"
+    ],
+    "content/proof-theory/propositions-as-types/proofs-to-terms.tex": [
+      "38a198bc32c59c320b62ce30428494d07b5ee03a7dc1fe85a418295118890abe",
+      "b9eb58177a43e3b4b7f87a6b8c938247b2d154669d6d9c3578922765e02d829f"
+    ],
+    "content/proof-theory/propositions-as-types/reduction.tex": [
+      "b17ae467349b28dee42d6576fc0da3e84f639161f7be80bce3f848ab55edca86",
+      "b82a67ae1ccae028f9fbf6c496403bb36891248a16a7650b48920f3fd0ea8d31"
+    ],
+    "content/proof-theory/propositions-as-types/rules-tN3.tex": [
+      "118e51cb12d4d2bf2b101b340dc32f6e331bacc05c51ce4d02dcdabc5c0faf58",
+      "251ac6807c53a74e7cdbaab208279905a7a6705104445322d1ed46e8bcc34254"
+    ],
+    "content/proof-theory/propositions-as-types/sequent-natural-deduction.tex": [
+      "70d93d01394598fd5ea33e52134519555eb2c013fbabd317cbddc6694db5e926",
+      "1da32dffd14ef80d36d554e9007babce7bba4dc289d2dbb269652e6d2e0760b9"
+    ],
+    "content/proof-theory/propositions-as-types/type-preservation.tex": [
+      "4006e45ffb2aaeba08b634d9d1cb9798aa03012ceaabeb942d4638cb9854d251",
+      "e00510c560bd3fa60cbfbd1b99a0f3c07052b1df3d38964a523b37852eb95c30"
+    ],
+    "content/proof-theory/propositions-as-types/types.tex": [
+      "bfe8e7675169f58b3b4193d4513662663c82bef039eaf59a36f23c5a30225663",
+      "c75dab05842554854c24cdc584b3309146b8731ab7c34124e993e0ecba53f14f"
+    ],
+    "content/proof-theory/sequent-calculus/admissible-derivable.tex": [
+      "61343c0f7723b49cf0fa8307c087d27f9a8302173431da82fc412589184cf8f1",
+      "d19386114c6b22e8752c8c941fa7bb9fef47b05f342d2f95173f645e1a24c551"
+    ],
+    "content/proof-theory/sequent-calculus/interpretation-rules.tex": [
+      "0180008e09dd655b1b8b59d0607b3c4f8128e818fe4c419cf131f572220ed61c",
+      "99bf8746b092d3915a501e599437b94ec71387884f6101951a443e4114432d7f"
+    ],
+    "content/proof-theory/sequent-calculus/introduction.tex": [
+      "7699062ce538be943d559ee7c72a75dc10306a880a276f1a645d5395ce17962a",
+      "be42b5660eb8e2e7faa91060eeab9026fc901292027c841043fa3ec0912b3fe6"
+    ],
+    "content/proof-theory/sequent-calculus/invertibility.tex": [
+      "fef014decc644c19f41fe67b081ddab3a30ac95b957cae6098d1699756e00249",
+      "c450f521958a8c36f1e3d8eeabfc1550ef8ae3421b90362fbf4ddceaf568ae2f"
+    ],
+    "content/proof-theory/sequent-calculus/proof-examples.tex": [
+      "0a62e38cd8511b9818aa9ed14b155afc3d08f1a9480b632589db3b62ecd690ca",
+      "ba106502f0d7781f36400d2296001afa2735fc104822cb4dd21c92e7fff94cfb"
+    ],
+    "content/proof-theory/sequent-calculus/quantifiers.tex": [
+      "216e72482ee2fb04cac22aad674dcebb36b4453759783aebdd242fdf923df89a",
+      "99a7939afaaad8ef3ba59f3def0b48e0ce4aae080dcf1f806d765afebca943ac"
+    ],
+    "content/proof-theory/sequent-calculus/rules-G1i.tex": [
+      "19891faff449a0010ab7379ad43dd733fa159274cd94d9793e2a46ad6abe7e7e",
+      "f388f7e61de1f955048b08f7085ba0f60cc08e22aeaf68be03a20bc9b66f6581"
+    ],
+    "content/proof-theory/sequent-calculus/rules-G3i.tex": [
+      "811bfbee6aa69e35a68f6b614342310af100aa248f1963449f826c8ed85a07a3",
+      "574d2b91d1b5e2f1a89367e81db7742801c947c73dc401d07cb1f34c7c6f5028"
+    ],
+    "content/proof-theory/sequent-calculus/rules-mG3i.tex": [
+      "9ca376686c1401eb3c7840b688ed273780d42b25844ed2e49dd1393983491282",
+      "86c4d0bf979d119a0c93ca7512e7e13d27a92b86e60fac31d6a6695cef3eafc7"
+    ],
+    "content/proof-theory/sequent-calculus/rules-proofs.tex": [
+      "2aec4670446f584e6603ee6937155c94e9facb0078c1ec4259b8e863d49c5e39",
+      "62fc4a82d7390de736038a19dd3f4dbd1930870ace903c66332fbfce424a48c8"
+    ],
+    "content/proof-theory/sequent-calculus/translations.tex": [
+      "492c7f39aa209555f88431cce989d447c886d90524cb6dc64366df24d07f76b9",
+      "df4dfa89c4789301da4a7ff59f431996c05e29a7fe0d4ed288909c4518ca3e5c"
+    ],
+    "content/propositional-logic/syntax-and-semantics/completeness.tex": [
+      "12cde23a2c93e8c4227c600164ede8cb2c00247878f978de4fd6d3d69ec2da79",
+      "fc70e93eaa366e1f87ee0cf123bd263b7ab12d43f2322380f9ead1b7f1ffbb28"
+    ],
+    "content/propositional-logic/syntax-and-semantics/formation-sequences.tex": [
+      "e7870b19014593180e2b045d57a18bdf00654fa30fad2fec9862ac3fba657df4",
+      "4ad26dbfe29174fb848288b433071f9921851b66e47c25217cd30f2af34bcbb9"
+    ],
+    "content/propositional-logic/syntax-and-semantics/formulas.tex": [
+      "98657b67a56575acc06fae28271e244a59095c74a114919de940b830d846fe91",
+      "5d5a22c3f05bc4fb6fe963e30b252e804581d9696be15ca44a7b494b1b18a458"
+    ],
+    "content/propositional-logic/syntax-and-semantics/soundness.tex": [
+      "41f47551fb79e5849f6c34ab83187fd6c80ca548a5818f39bfa914a78a3a7087",
+      "24e053899656f6bc3915f29753a470d1891b7843e7776468c156c1388ab6274c"
+    ],
+    "content/second-order-logic/metatheory/introduction.tex": [
+      "86d12768179eded3aef70bbf7d08639a97cabb6d527747ee08a4afb10b69aaff",
+      "6d50c5cdad2a0b5cbbb9c21fdb90f8ce22c475c3a630aab679c6b170fef57aac"
+    ],
+    "content/second-order-logic/metatheory/second-order-arithmetic.tex": [
+      "897b7de04dcc3705b6e094b2fa2b4ee2acd787c32811fff9ed46c9aefcd31af8",
+      "369991a5d7416c79a9dcdfc9efc7c407524c9e2ea5438c4284874beb2b5a4898"
+    ],
+    "content/second-order-logic/metatheory/undecidability-and-axiomatizability.tex": [
+      "b4562bc38dc11f53355ac1fc88bc37db49d8bf22f66a69e040dad8978b20bb96",
+      "f43f18f38bd7b710d9797b8da7fccf3978801cee81801353e7bd798cfc05a1de"
+    ],
+    "content/second-order-logic/sol-and-set-theory/cardinalities.tex": [
+      "903c4e5ddfd272cfe0d773b4cd5f150342fb658e2049249f07675f5db91b0c8f",
+      "f181c4bd99c1b6f64ee2d2dba428d50e932281ca5cb34c13fdcc77e206ee5c41"
+    ],
+    "content/second-order-logic/sol-and-set-theory/power-of-continuum.tex": [
+      "0df52e815bf47e4f9be72ee1eccf0b55835cf7abcf6a540de1de82244b25e17b",
+      "0373015fc2d5c7be63e53209de35ae1348d882cf523b5c0091003dbef17f646e"
+    ],
+    "content/second-order-logic/syntax-and-semantics/inf-count.tex": [
+      "6c30d7229b98e7abe070cf4e3f5a9cf002a2c726c9b782d2c79bac4b7c6dd17d",
+      "b0959f5c4637b770b268c38925aefa9b8ce9fd87f0ff7a88dbef7e851cfe14ab"
+    ],
+    "content/second-order-logic/syntax-and-semantics/satisfaction.tex": [
+      "089f4c7191e1298b59233bdeb5b0a68242c1802ade8da90e907597caf4b4c7bf",
+      "d6c4b929c2fb45e56756c4969b10caea0d78ef6a7e804212ad3d59716487929e"
+    ],
+    "content/set-theory/choice/countablechoice.tex": [
+      "6ae6430339b09b69acb61bf0d5a25916ab35f62e6eb0fd35a7c94e9cdf7476c3",
+      "f2c068fcd36ca037ffcb93c322910f65c4732387d8cdd07333e8ad171849be72"
+    ],
+    "content/set-theory/ord-arithmetic/exponentiation.tex": [
+      "bee4fac33600c5e8fee7156405d169de2e58ecd77ae4bfca1f83fc7c77201464",
+      "10fc1d5dfb85c2a9b8d173424dabc445101e07350a4b3e72a58d34796c4fe684"
+    ],
+    "content/set-theory/ordinals/iso.tex": [
+      "e6939f012a426f91da5f3a209050668deed8b99c3a5abdba231a11b8cf96b3b9",
+      "c1950fc532f16eb728d432bbebc7ca2b06a3cc05a83aaa2509119f23aed97c73"
+    ],
+    "content/set-theory/ordinals/replacement.tex": [
+      "8ca65e08c174d8a11704ff92625ccfdb4c18f851f39649059c23c3a27cb1f163",
+      "873259dba5f9fda361ccd3d8c84f701bb277a305f913e5a2cba38e05d2ced549"
+    ],
+    "content/set-theory/ordinals/wo.tex": [
+      "6ad8341eff193b075c0a7573999957ee33222439e34eefccb4a38dfab19dc482",
+      "6c5f53eb3b4734e12db09a3666da519dc71a6078793eda6e85ed8472bd15777b"
+    ],
+    "content/set-theory/replacement/finiteaxiomatizability.tex": [
+      "2970c3b465af58974685837d5fb34c4c33639629230a8c993405534edf230fc4",
+      "365847babb7d33b12632f3f507acf833f383ab130c40e15e81627974830f5ae1"
+    ],
+    "content/set-theory/story/cumulative-approach.tex": [
+      "e180af2c950a4c2fdc141c7825638318591326eef62060d646fabac44e0784a4",
+      "f8af6f1d6466684970a8dca06d2d1b0ceea3e0d796a4dfd948a9dc1ad793b641"
+    ],
+    "content/set-theory/story/grundgesetze.tex": [
+      "f55d0a85efeed57cccc2464f3756a83f700e90f9c16d2ef649a24c4c6a47a9bf",
+      "d86a1e122dfedf43bb96ba8e991a78cebf9ff2249bbfe7fab8a38fd2a26e614e"
+    ],
+    "content/set-theory/story/predicativity.tex": [
+      "ac5d550cc12b4d4bd28d4aecc0fe4e15a9b44877f4f128058e7fb544915190ae",
+      "881537fe7b0d9182d3af234df2aeb60a116317121cb97545d8c9e26afa747605"
+    ],
+    "content/set-theory/z/infinity-again.tex": [
+      "c5d980e256ee1c6adf900be11ea7646ba8e09c7c9c97a47652779213499ac21a",
+      "ff8bfafbcbaabd9ee9bac9eab6e93353977f0155da7aca89dcdbb38ceb0567dc"
+    ],
+    "content/set-theory/z/separation.tex": [
+      "09901b73e256580f1ba0d250b1782e063f2d05d683b90ff4b91b37281c50f8f0",
+      "b800f331e0b1c9aa046b3a24d8121342b38b1e27d34657c8d3fba2d408c4f83f"
+    ],
+    "content/sets-functions-relations/arithmetization/cauchy.tex": [
+      "6140c5da128558ace4ea2225ac68218fb94be9ab63b3d8a262aa6800ae47d19e",
+      "a85768cd22c880865ed2c5bea0ebcd33e42ac1d8590efce057070d0b4f5414b7"
+    ],
+    "content/sets-functions-relations/arithmetization/checking-details.tex": [
+      "fe75f629291238b37a79fd307cb4c68da4d693038ede41cbc4f34dc778004bac",
+      "40284e980d898e535c46b8ceeae786bfe88b98b9d8a19db854b2aaa662598c98"
+    ],
+    "content/sets-functions-relations/arithmetization/cuts.tex": [
+      "b9514f870d7f0b96fef1975704f803a0142408762385b44fdd1ad49dcf8a03cd",
+      "c72538ee70e1d899ff860a6a9b25740e879916c66f5e07e5dfa6e360a7f5187e"
+    ],
+    "content/sets-functions-relations/arithmetization/rationals.tex": [
+      "9aef149485f685092d929ace101e978f33f7aa8c9b93d068894b12b7f9ad4a6a",
+      "eafc7a1d87b554f66ebffea57732ec0d51a0fd75416d703d50f4ae308f63f1aa"
+    ],
+    "content/sets-functions-relations/arithmetization/reals.tex": [
+      "1ac86b30071e5d1a78a5d4c9343e3e0b500403f2751fcee6da216215a3141a35",
+      "5dfa2275a09cf81d787e91046f8b02a4fb18001cf0bce43efadcfebd22a55055"
+    ],
+    "content/sets-functions-relations/functions/function-basics.tex": [
+      "1c9907c9d27684147b4870f8dea6f7b2a5231d4ff8288ffffd967b7ef37c374f",
+      "90484edfe3cd94f1615a59cdef29c460212c872302650177788207d3cd02e035"
+    ],
+    "content/sets-functions-relations/functions/functions-relations.tex": [
+      "81800bd90e1aa9a0daee49ebc4c419a86d58f9785a4950c3003b65311d6e2996",
+      "ea952abbe268de5dc99d28ee1f3612b49cc73c4531ed8ff33e810e2873de97e0"
+    ],
+    "content/sets-functions-relations/functions/inverses.tex": [
+      "74646323ed725905a0aa407b2c781e1079d381da3de4543aff1a3795a2522698",
+      "d60e8070469be836eb1e008c6f564eff15def8c8da6be3968dfa2dbf89d527f7"
+    ],
+    "content/sets-functions-relations/functions/isomorphic-functions.tex": [
+      "caac536ab3ad21fb00e7c84e4ec2fd2d9fecab82bacfe0bfab545a8342b99634",
+      "3cbb9edc39afbe4e1f06cffeeabc9a54e2212ebfc83f0d8a604679a3a542b2b7"
+    ],
+    "content/sets-functions-relations/inductive-defs-proofs/introduction.tex": [
+      "82030e09cdc88753a63365749b5a77724327a7fa32022c4a00686351ebb64a1d",
+      "dd3067bec86a9fc2d715a0b6f77e71832b445bb1d74077c3d5ec4121d28446d9"
+    ],
+    "content/sets-functions-relations/sets/proofs-about-sets.tex": [
+      "2dba96d5020002236f31be923aa26d5279429491aa32b35bb1ec5e39ec9901d8",
+      "f1728d0c259c45dc5264f72ae37e0b8c2bac95262a8a953739f491a1d5cfaee7"
+    ],
+    "content/sets-functions-relations/size-of-sets/comparing-size.tex": [
+      "445e0c07cfd30007bb0d21324581813b35001090aa4faf8efa0bc91ca3dd290f",
+      "6a2f00bb5a1dfa689ae0ac3cda97b547276e0de4713a180b10c2a0b2425e9520"
+    ],
+    "content/sets-functions-relations/size-of-sets/enumerability.tex": [
+      "c0387bcc20da9a82c3ad1bfe92352082009bb112e53b5aed61b63eeaca9a6b18",
+      "1d3f2662bd39675c099a275af77b4d6a7df92279fc5553056a7aaf6eeffb4d86"
+    ],
+    "content/sets-functions-relations/size-of-sets/equinumerous-sets.tex": [
+      "b86ae9c855c193448491e72739d48115f8bf281db4b93dca75d0737a9ddf98a1",
+      "4e72e2ee2b18355070960f5ab5bbda67a43582083ed1268fe1d9f2c0a23293b0"
+    ],
+    "content/sets-functions-relations/size-of-sets/non-enumerability-alt.tex": [
+      "c9f13ba7be575b890a55746687cb60e103fa0d85f2766500880660957c627d06",
+      "95e89d1203bde53c9b1f4748bfb5f46dfca7a613bbcb237fd1cc35037035507d"
+    ],
+    "content/sets-functions-relations/size-of-sets/pairing-alt.tex": [
+      "68df71ec7263cd5139c03a558c3114dbddfd66df7725087c41cfeb15e6f4ee2c",
+      "5e0d2ec5ffdd7ca8506b34a15f4059b5d100719f4d3c876eecf35736dcb69d8f"
+    ],
+    "content/sets-functions-relations/size-of-sets/pairing.tex": [
+      "da58c2028b8c32dcfcec21ad437507544bc9734d96002640193b1b7c08181824",
+      "86b2535273a22907a88705059b7afc3536e3e01f7596c3b6e399f69b15bcbc60"
+    ],
+    "content/sets-functions-relations/size-of-sets/reduction-alt.tex": [
+      "2df29fe577563274692e9a3ebd1472087224dbf422a7b33aaa3e9a444373f8b7",
+      "e922ad1985cb531914fd240e533b1fefb5e5c0ee9cd0d40182e4af859b406343"
+    ],
+    "content/sets-functions-relations/size-of-sets/reduction.tex": [
+      "f4194878a7c700efa9eb5f39b71bbe32b404f6dec63ac4771d5fb5c5227397e9",
+      "018180a9fff45482e9a5a63e7f07b5740a065546103d28419bb64e3a7599ffc6"
+    ],
+    "content/turing-machines/machines-computations/introduction.tex": [
+      "a2e34fba0a398e520c5eda76edbb94460c1331b9c51dc0999e48bef109816202",
+      "67e63d118d5deee2e747854eb6088eb4631e5a81274ce21e963b6fbe77ac91b8"
+    ]
+  }
+}
