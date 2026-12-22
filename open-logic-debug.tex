@@ -17,7 +17,6 @@
 \newcommand*{\ollangid}{mr}
 \newcommand*{\ollanguage}{marathi}
 
-\input{\olpath/locale/\ollangid/open-logic-fonts.tex}
 
 \usepackage{gitinfo2}
 
@@ -41,7 +40,7 @@
 % the name in a cross-reference link ("Definition 3.4") is not hyphenated, so that the link cannot run from one
 % page to the next: such a link also covers the foot of the one page and the head of the next (Codex found two in the
 % Turkish books, 21 Dec 2026). On LuaTeX the right-to-left builds close every link at the end of its line instead
-% (open-logic-rtl.tex).
+% (open-logic-fonts.sty).
 \makeatletter
 \ifdefined\directlua\else
   \newlanguage\OLP@nohyphlang
