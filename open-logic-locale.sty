@@ -312,3 +312,17 @@
 \def\bibreprintedin#1{पुनर्मुद्रण आणि भाषांतर: #1}
 \def\bibcorrectedreprintof#1{#1 चे सुधारित पुनर्मुद्रण}
 \def\bibordinal#1{\ifcase#1\or 1ली\or 2री\or 3री\or 4थी\else #1वी\fi}
+
+% The imprint of the textbooks is longer here than in English, because it names
+% the models that made the translation. All of it is set in the size of the
+% licence at its foot, so that it stays on one page.
+
+\makeatletter
+\newcommand{\olp@imprint}[1]{{\fontsize{8.5pt}{11pt}\selectfont#1\par}}
+\AtBeginDocument{%
+  \@for\olp@part:=olacknowledgements,olillustrations,olcolophon,olbookrevision\do{%
+    \expandafter\let\csname olp@full@\olp@part\expandafter\endcsname
+      \csname\olp@part\endcsname
+    \expandafter\edef\csname\olp@part\endcsname{\noexpand\olp@imprint{%
+      \expandafter\noexpand\csname olp@full@\olp@part\endcsname}}}}
+\makeatother
