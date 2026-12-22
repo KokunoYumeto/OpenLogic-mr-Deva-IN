@@ -274,44 +274,27 @@
   उतरवून घेण्यासाठी:\\[.5ex]
   \url{\OLPsourcelink}}
 
-% The words of the bibliography, see `open-logic-locale.sty` in the main
-% directory; those not given here are the same as in English.
+% The words of the bibliography, for biblatex
+\DefineBibliographyStrings{marathi}{%
+  correctedreprint = {सुधारित पुनर्मुद्रण},
+  audiorecording = {ध्वनिमुद्रण},
+  audiobooks = {सार्वजनिक अधिक्षेत्रातील श्राव्य पुस्तकांचा संग्रह},
+  interview = {मुलाखत},
+  motionpicture = {चित्रपट},
+  podcast = {पॉडकास्ट ध्वनिमुद्रण},
+  videointerview = {व्हिडिओ मुलाखत},
+  videolecture = {व्हिडिओ व्याख्यान},
+  englishtranslationin = {इंग्रजी भाषांतर:},
+  translationin = {भाषांतर:},
+  reprintedtranslatedin = {पुनर्मुद्रण आणि भाषांतर:},
+  correctedreprintof = {सुधारित पुनर्मुद्रण:},}
 
-\setlocalecaption{marathi}{biband}{आणि}
-\setlocalecaption{marathi}{bibcomma}{}
-\setlocalecaption{marathi}{bibetal}{व इतर}
-\setlocalecaption{marathi}{bibeditor}{संपा.}
-\setlocalecaption{marathi}{bibeditors}{संपा.}
-\setlocalecaption{marathi}{bibedby}{संपा.}
-\setlocalecaption{marathi}{bibedition}{आवृत्ती.}
-\setlocalecaption{marathi}{bibvolume}{खंड}
-\setlocalecaption{marathi}{bibVolume}{खंड}
-\setlocalecaption{marathi}{bibnumber}{क्र.}
-\setlocalecaption{marathi}{bibNumber}{क्र.}
-\setlocalecaption{marathi}{bibchapter}{\chaptername}
-\setlocalecaption{marathi}{bibpages}{पृ.}
-\setlocalecaption{marathi}{bibof}{\unskip:}
-\setlocalecaption{marathi}{bibin}{\unskip:}
-\setlocalecaption{marathi}{bibIn}{\ignorespaces}
-\setlocalecaption{marathi}{bibtechrep}{तांत्रिक अहवाल}
-\setlocalecaption{marathi}{bibmthesis}{पदव्युत्तर प्रबंध}
-\setlocalecaption{marathi}{bibphdthesis}{पीएच.डी. प्रबंध}
-\setlocalecaption{marathi}{bibdissertation}{प्रबंध}
-\setlocalecaption{marathi}{bibnodate}{ति.न.}
-\setlocalecaption{marathi}{bibcorrectedreprint}{सुधारित पुनर्मुद्रण}
-\setlocalecaption{marathi}{bibaudiorecording}{ध्वनिमुद्रण}
-\setlocalecaption{marathi}{bibaudiobooks}{सार्वजनिक अधिक्षेत्रातील श्राव्य पुस्तकांचा संग्रह}
-\setlocalecaption{marathi}{bibinterview}{मुलाखत}
-\setlocalecaption{marathi}{bibmotionpicture}{चित्रपट}
-\setlocalecaption{marathi}{bibpodcast}{पॉडकास्ट ध्वनिमुद्रण}
-\setlocalecaption{marathi}{bibvideointerview}{व्हिडिओ मुलाखत}
-\setlocalecaption{marathi}{bibvideolecture}{व्हिडिओ व्याख्यान}
-
-\def\bibtranslationin#1{इंग्रजी भाषांतर: #1}
-\def\bibtranslatedin#1{भाषांतर: #1}
-\def\bibreprintedin#1{पुनर्मुद्रण आणि भाषांतर: #1}
-\def\bibcorrectedreprintof#1{#1 चे सुधारित पुनर्मुद्रण}
-\def\bibordinal#1{\ifcase#1\or 1ली\or 2री\or 3री\or 4थी\else #1वी\fi}
+% the letter of a year in Latin script, as in the list of works: 1935b
+\DeclareFieldFormat{extradate}{\symbol{\numexpr96+#1\relax}}
+% the edition number once: the format in marathi.lbx prints it twice
+\DefineBibliographyExtras{marathi}{%
+  \DeclareFieldFormat{edition}{\ifinteger{#1}
+    {\mkbibordedition{#1}~\bibstring{edition}}{#1\isdot}}}
 
 % The imprint of the textbooks is longer here than in English, because it names
 % the models that made the translation. All of it is set in the size of the
