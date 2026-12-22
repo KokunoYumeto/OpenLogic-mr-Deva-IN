@@ -13,7 +13,7 @@
       {\olfileid[mr]{fol}{axd}{prv}}
       {\olfileid[mr]{pl}{axd}{prv}}
 
-\olsection{\usetoken{S}{derivability} चे गुणधर्म}
+\olsection{\printtoken{oblique}{derivability}चे गुणधर्म}
 
 \begin{prop}[एकस्वनिकता] जर $\Gamma \subseteq \Delta$ आणि $\Gamma \Proves !A$
 असेल, तर $\Delta \Proves !A$ सुद्धा. \end{prop}
@@ -171,13 +171,13 @@ $\Gamma \Proves !B$ यासाठीही सिद्धता याचप�
 \end{probtag}
 
 \begin{thm}[व्यापकीकरण] \ollabel{thm:Generalization} जर $\Gamma \Proves
-!A$ असेल आणि $x$ हा $\Gamma$ मधील कोणत्याही \printtoken{oblique}{formula}मध्ये मुक्त नसेल,
+!A$ असेल आणि $x$ हे $\Gamma$ मधील कोणत्याही \printtoken{oblique}{formula}मध्ये मुक्त नसेल,
 तर $\Gamma \Proves \lforall[x][!A]$.
 \end{thm}
 
 \begin{proof} $\mathsf{Thm}_\Gamma$ वर विगमन वापरा: जर $!A$ स्वयंसिद्धक
 असेल, तर $\lforall[x][!A]$ हेसुद्धा स्वयंसिद्धक असते. जर $!A\in \Gamma$
-असेल, तर $x$ हा $!A$ मध्ये मुक्त नसतो. म्हणून $!A \lif \lforall[x][!A]$
+असेल, तर $x$ हे $!A$ मध्ये मुक्त नसते. म्हणून $!A \lif \lforall[x][!A]$
 हे स्वयंसिद्धक (\textbf{Ax3}) आहे आणि विध्यात्मक अनुमानाने $\Gamma
 \Proves \lforall[x][!A]$. आता $\Gamma \Proves !B$ आणि $\Gamma \Proves
 !B \lif !A$ यांमुळे विध्यात्मक अनुमानाने $!A$ मिळते असे माना. विगमन
@@ -190,12 +190,12 @@ $\Gamma \Proves !B$ यासाठीही सिद्धता याचप�
 
 \begin{thm}\ollabel{thm:WeakGen} (\emph{स्थिरांकांवरील दुर्बल व्यापकीकरण})
 जर $\Gamma \Proves !A$ असेल आणि $c$ हा $\Gamma$ मध्ये न येणारा
-!!a{constant} असेल, तर $!A$ मध्ये न येणारा असा चर $x$ असतो की
+!!a{constant} असेल, तर $!A$ मध्ये न येणारे असे चर $x$ असते की
 $\Gamma \Proves \lforall[x][\Subst{!A}{x}{c}]$; आणि निष्पत्तीत $c$ येत नाही.
 \end{thm}
 
 \begin{proof} $!A_1,\ldots,!A_n$ ही $\Gamma$ पासून $!A$ ची निष्पत्ती
-असू द्या; म्हणजे $!A=!A_n$. $!A_1,\ldots,!A_n$ यांमध्ये न येणारा चर $x$
+असू द्या; म्हणजे $!A=!A_n$. $!A_1,\ldots,!A_n$ यांमध्ये न येणारे चर $x$
 निवडा आणि पुढील नवी क्रमिका पाहा:
 $\Subst{!A_1}{x}{c},\ldots,\Subst{!A_n}{x}{c}.$ ही क्रमिका
 $\Gamma$ पासून $\Subst{!A}{x}{c}$ ची निष्पत्ती असते. खरेच, प्रत्येक
@@ -219,50 +219,50 @@ $\Subst{!A}{x}{c}$ च्या \printtoken{oblique}{derivation}मध्ये 
 %
 
 \begin{explain}
-\olref{thm:WeakGen} मधील $x$ हा $!A$ मध्ये (अजिबात) येत नाही, ही अट
-कमकुवत करून $x$ हा $!A$ मध्ये मुक्त नाही आणि $!A$ मध्ये $c$ च्या जागी
+\olref{thm:WeakGen} मधील $x$ हे $!A$ मध्ये (अजिबात) येत नाही, ही अट
+कमकुवत करून $x$ हे $!A$ मध्ये मुक्त नाही आणि $!A$ मध्ये $c$ च्या जागी
 बसवण्यासाठी !!{free for} आहे, इतक्याच अटी ठेवणे हे आपले उद्दिष्ट आहे.
 स्पष्टपणे, बद्ध !!{variable} बदलल्यास हे करता येते; म्हणून प्रथम तो बदल सिद्ध करू.
 \end{explain}
 
 \begin{lem}
 \ollabel{lem:free-for}
-जर $x$ हा $!A$ मध्ये $c$ च्या जागी बसवण्यासाठी मुक्त असेल आणि $y$
-हा $!A$ मध्ये मुक्त नसेल, तर $x$ हा $\Subst{!A}{y}{c}$ मध्ये
-$y$ च्या जागी बसवण्यासाठी !!{free for} असतो.
+जर $x$ हे $!A$ मध्ये $c$ च्या जागी बसवण्यासाठी मुक्त असेल आणि $y$
+हे $!A$ मध्ये मुक्त नसेल, तर $x$ हे $\Subst{!A}{y}{c}$ मध्ये
+$y$ च्या जागी बसवण्यासाठी !!{free for} असते.
 \end{lem}
 
-\begin{proof} जर $x$ हा $\Subst{!A}{y}{x}$ मध्ये $y$ च्या जागी
+\begin{proof} जर $x$ हे $\Subst{!A}{y}{x}$ मध्ये $y$ च्या जागी
 बसवण्यासाठी !!{free for} नसेल, तर $\Subst{!A}{y}{c}$ मधील $y$ ची एखादी
 मुक्त आस्थिती $\lforall[x]$ या संख्यापकाच्या व्याप्तीत येते. पण
-गृहीतकानुसार $y$ हा $!A$ मध्ये मुक्त नाही; म्हणून अशा सर्व आस्थिती
+गृहीतकानुसार $y$ हे $!A$ मध्ये मुक्त नाही; म्हणून अशा सर्व आस्थिती
 $\Subst{}{y}{c}$ या आदेशनातूनच येतात. अशा रीतीने $c$ ची एखादी
-आस्थिती $\lforall[x]$ च्या व्याप्तीत येते आणि $x$ हा $!A$ मध्ये
+आस्थिती $\lforall[x]$ च्या व्याप्तीत येते आणि $x$ हे $!A$ मध्ये
 $c$ च्या जागी बसवण्यासाठी !!{free for} राहत नाही.
 \end{proof}
 %
 
 \begin{lem}[बद्ध चराचा बदल]
 \ollabel{lem:ChangeBdVar}
-जर $x$ आणि $y$ हे $!A$ मध्ये मुक्त नसतील आणि $!A$ मध्ये $c$ च्या जागी
+जर $x$ आणि $y$ ही $!A$ मध्ये मुक्त नसतील आणि $!A$ मध्ये $c$ च्या जागी
 बसवण्यासाठी दोन्ही !!{free for} असतील, तर
 $\Proves \lforall[x][\Subst{!A}{x}{c}] \equiv
 \lforall[y][\Subst{!A}{y}{c}]$ (आणि निष्पत्तीत $c$ येत नाही).
 \end{lem}
 
 \begin{proof}
-गृहीतकांनुसार $y$ हा $!A$ मध्ये $c$ च्या जागी बसवण्यासाठी !!{free for}
-आहे आणि $x$ हा $!A$ मध्ये मुक्त नाही. म्हणून मागील
-\olref{lem:free-for} वरून $y$ हा $\Subst{!A}{x}{c}$ मध्ये $x$ च्या
+गृहीतकांनुसार $y$ हे $!A$ मध्ये $c$ च्या जागी बसवण्यासाठी !!{free for}
+आहे आणि $x$ हे $!A$ मध्ये मुक्त नाही. म्हणून मागील
+\olref{lem:free-for} वरून $y$ हे $\Subst{!A}{x}{c}$ मध्ये $x$ च्या
 जागी बसवण्यासाठी !!{free for} आहे. त्यामुळे
 $\lforall[x][\Subst{!A}{x}{c}] \lif \Subst{!A}{x}{c} \Subst{}{y}{x}$
-हे स्वयंसिद्धक (\textbf{Ax1}) आहे. $x$ हा $!A$ मध्ये मुक्त नसल्यामुळे
+हे स्वयंसिद्धक (\textbf{Ax1}) आहे. $x$ हे $!A$ मध्ये मुक्त नसल्यामुळे
 $\Subst{!A}{x}{c} \Subst{}{y}{x} = \Subst{!A}{y}{c}$; म्हणून
 \[
 \Proves \lforall[x][\Subst{!A}{x}{c}] \lif \Subst{!A}{y}{c},
 \]
 आणि निगमन प्रमेयाने $\lforall[x][\Subst{!A}{x}{c}] \Proves
-\Subst{!A}{y}{c}$. $y$ हा $!A$ मध्ये मुक्त नसल्यामुळे तो
+\Subst{!A}{y}{c}$. $y$ हे $!A$ मध्ये मुक्त नसल्यामुळे ते
 $\lforall[x][\Subst{!A}{x}{c}]$ मध्येही मुक्त नाही. त्यामुळे
 व्यापकीकरणाने $\lforall[x][\Subst{!A}{x}{c}] \Proves
 \lforall[y][\Subst{!A}{y}{c}]$; पुन्हा निगमन प्रमेयाने
@@ -275,17 +275,17 @@ $\Proves \lforall[x][\Subst{!A}{x}{c}] \lif
 \begin{thm}[स्थिरांकांवरील प्रबळ व्यापकीकरण]
 \ollabel{thm:StrongGen}
 जर $\Gamma \Proves !A$ असेल, !!{constant} $c$ हा $\Gamma$ मध्ये येत
-नसेल, आणि $x$ हा $!A$ मध्ये मुक्त नसेल पण $!A$ मध्ये $c$ च्या जागी
+नसेल, आणि $x$ हे $!A$ मध्ये मुक्त नसेल पण $!A$ मध्ये $c$ च्या जागी
 बसवण्यासाठी !!{free for} असेल, तर
 $\Gamma \Proves \lforall[x][\Subst{!A}{x}{c}]$.
 \end{thm}
 
 \begin{proof}
 $\Gamma \Proves !A$ आणि $c$ हा $\Gamma$ मध्ये नाही; म्हणून दुर्बल
-व्यापकीकरणाने $!A$ मध्ये न येणारा !!a{variable} $y$ असतो की
-$\Gamma \Proves \lforall[y][\Subst{!A}{y}{c}]$. $y$ हा $!A$ मध्ये
-(अजिबात) येत नसल्यामुळे तो $!A$ मध्ये मुक्तही नसतो आणि $!A$ मध्ये
-$c$ च्या जागी बसवण्यासाठी !!{free for} असतो. गृहीतकानुसार $x$ हाही
+व्यापकीकरणाने $!A$ मध्ये न येणारे !!a{variable} $y$ असते की
+$\Gamma \Proves \lforall[y][\Subst{!A}{y}{c}]$. $y$ हे $!A$ मध्ये
+(अजिबात) येत नसल्यामुळे ते $!A$ मध्ये मुक्तही नसते आणि $!A$ मध्ये
+$c$ च्या जागी बसवण्यासाठी !!{free for} असते. गृहीतकानुसार $x$ हेही
 $!A$ मध्ये मुक्त नाही आणि $!A$ मध्ये $c$ च्या जागी बसवण्यासाठी !!{free for}
 आहे; म्हणून बद्ध !!{variable} बदलण्याच्या अटी पूर्ण होतात. त्यामुळे
 $\Proves \lforall[x][\Subst{!A}{x}{c}] \equiv

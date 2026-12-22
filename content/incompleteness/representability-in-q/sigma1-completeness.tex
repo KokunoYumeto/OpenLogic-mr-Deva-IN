@@ -130,8 +130,7 @@ $\Th{Q} \Proves \eq[\num n][\num m]$;
 $\Th{Q} \Proves \eq[t_1][t_2]$.
 $n \neq m$ असेल, तर
 $\Th{Q} \Proves \eq/[\num n][\num m]$;
-एकरूपतेचे नियम पुन्हा वापरल्यास
-$\Th{Q} \Proves \eq/[t_1][t_2]$.
+एकरूपतेची संक्रमकता पुन्हा वापरल्यास $\Th{Q} \Proves \eq/[t_1][t_2]$.
 
 आता $!A \ident t_1 < t_2$ असे घेऊ. दोन्ही प्रकरणांत
 $!Q_8$ या स्वयंसिद्धकाचा आधार घेऊ. त्यानुसार सर्व
@@ -143,9 +142,7 @@ $x < y \liff \lexists[z][\eq[z' + x][y]]$.
 \olref{lem:q-proves-clterm-id} नुसार
 $\Th{Q} \Proves \eq[t_1][\num n]$ आणि
 $\Th{Q} \Proves \eq[t_2][\num m]$.
-या पूर्वप्रमेयाच्या पहिल्या भागाने निश्चित संख्यांकांची बेरीज
-काढल्यास
-$\Th{Q} \Proves \eq[\num n + {\num k}'][\num m]$.
+या पूर्वप्रमेयाच्या पहिल्या भागाने $\Th{Q} \Proves \eq[\num n + {\num k}'][\num m]$.
 एकरूपतेच्या संक्रमकतेने मग
 $\Th{Q} \Proves \eq[{\num k}' + t_1][t_2]$;
 म्हणून
@@ -191,13 +188,13 @@ $k=\Value{t}{N}$. तर
     \olref[inc][req][min]{lem:less-zero} नुसार
     $x<\num 0$ अशी कोणतीही संख्या नसते; म्हणून
     सममूल्यतेची डावी बाजू $\Th{Q}$ मध्ये सिद्ध होते.
-    उजवीकडील रिक्त संधियोगाला $\ltrue$ मानतो;
+    त्याचप्रमाणे रिक्त संधियोग म्हणजे फक्त $\ltrue$ असे मानता येते;
     तोही $\Th{Q}$ मध्ये सिद्ध होतो.
     %
     म्हणून आता $k$ या एखाद्या नैसर्गिक संख्येसाठी
     $\Value{t}{N} = k+1$ असे समजू.
     \olref{lem:q-proves-clterm-id} नुसार
-    $\bforall{x<\num{k+1}}{!A(x)}$ या रूपाच्या \printtoken{oblique}{formula}साठी काम करणे पुरेसे आहे.
+    $\bforall{x<\num{k+1}}{!A(x)}$ या रूपाच्या \printtoken{oblique}{formula}वर काम करत आहोत असे मानता येते.
 
     समजा
     $\Th{Q} \Proves \bforall{x<\num{k+1}}{!A(x)}$,
@@ -242,7 +239,7 @@ $\Th{Q} \Proves !A$.
 %
 आधार प्रकरण \olref{lem:atomic-completeness} ने
 मिळते; आता विगमनाचा टप्पा पाहू. सोयीसाठी,
-नकरणाच्या प्रकरणाची विभागणी, ज्या \printtoken{oblique}{formula}ला नकरण लावले आहे त्या सूत्राच्या रचनेनुसार करू.
+नकरणाच्या प्रकरणाची उपप्रकरणांत विभागणी, ज्या \printtoken{oblique}{formula}ला नकरण लावले आहे त्या सूत्राच्या रचनेनुसार करू.
 
 \begin{enumerate}
 \item $(!A \land !B)$ हे $\Struct{N}$ मध्ये सत्य
@@ -290,15 +287,14 @@ $\Th{Q} \Proves
 $\Th{Q} \Proves \bforall{x<t}{!A(x)}$.
 %
 \item परिबद्ध अस्तित्ववाची संख्यापकाचे
-प्रकरणही वैश्विक संख्यापकासारखेच आहे:
+प्रकरणही परिबद्ध वैश्विक संख्यापकासारखेच आहे:
 येथे $\bexists{x < t}{!A(x)}$ या रूपाचे
 !!a{sentence} असते.
 %
 \item $\lnot \bforall{x<t}{!A(x)}$ हे
 $\Struct{N}$ मध्ये सत्य आहे असे समजा;
 येथे $t$ हे बंद पद. हे !!{sentence}
-$\bexists{x<t}{\lnot !A(x)}$ या \printtoken{oblique}{sentence}शी सममूल्य आहे आणि ही सममूल्यता
-$\Th{Q}$ मध्येही सिद्ध करता येते. म्हणून
+$\bexists{x<t}{\lnot !A(x)}$ या \printtoken{oblique}{sentence}शी सममूल्य आहे आणि ही सममूल्यता $\Th{Q}$ मध्ये सिद्ध करता येते. म्हणून
 परिबद्ध अस्तित्ववाची संख्यापकाचा युक्तिवाद
 लागू करता येतो.
 %
@@ -348,8 +344,7 @@ $\lexists{x}!A(x)$ हे $\Struct{N}$ मध्ये
 $\Sat{N}{!A(x)}[s]$.
 पूर्ति-संबंधाच्या नेहमीच्या गुणधर्मांनुसार
 $\Sat{N}{!A(\num n)}$.
-परंतु $!A(\num n)$ हे बंद $\Delta_0$ !!{formula}
-आहे; म्हणून \olref{lem:delta0-completeness} ने
+परंतु $!A(\num n)$ हे $\Delta_0$ !!{formula} आहे; म्हणून \olref{lem:delta0-completeness} ने
 $\Th{Q} \Proves !A(\num n)$.
 मग तर्कनियमांनी
 $\Th{Q} \Proves \lexists[x][!A(x)]$.

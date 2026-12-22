@@ -44,7 +44,7 @@ $\sFmla{\True}{!A}$ या \printtoken{oblique}{signed formula}ची \emph{प�
 $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$; आणि \iftag{FOL}{ती}{ते}
 $\sFmla{\False}{!A}$ ची पूर्ति करते तेव्हा आणि केवळ तेव्हाच, जेव्हा
 $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!A}$. $\iftag{FOL}{\Struct{M}}{\pAssign{v}}$
-\printtoken{oblique plural}{signed formula}च्या संचाची~$\Gamma$ पूर्ति करते तेव्हा आणि केवळ तेव्हाच,
+\printtoken{oblique plural}{signed formula}च्या संच~$\Gamma$ ची पूर्ति करते तेव्हा आणि केवळ तेव्हाच,
 जेव्हा \iftag{FOL}{ती}{ते} प्रत्येक $\sFmla{S}{!A} \in \Gamma$ ची पूर्ति करते. $\Gamma$ ची पूर्ति
 \iftag{FOL}{करणारी}{करणारे} \iftag{FOL}{!!a{structure}}{!!a{valuation}} असेल, तर तो
 \emph{पूर्ततायोग्य} आणि अन्यथा \emph{अपूर्ततायोग्य} असतो.
@@ -212,8 +212,7 @@ $\Gamma$ आणि नियमाचे निष्कर्ष मिळू�
   \Gamma$ साठी $\{\sFmla{\False}{!A}, \sFmla{\True}{!B_1}, \dots,
   \sFmla{\True}{!B_n}\}$ चा बंद !!{tableau} असतो.
   \olref{thm:tableau-soundness} नुसार, प्रत्येक
-  \iftag{FOL}{!!{structure}}{!!{valuation}}~$\iftag{FOL}{\Struct{M}}{\pAssign{v}}$
-  काही $!B_i$ असत्य करते किंवा $!A$ सत्य करते. म्हणून
+  \iftag{FOL}{!!{structure}}{!!{valuation}}~$\iftag{FOL}{\Struct{M}}{\pAssign{v}}$ एखादे $!B_i$ असत्य करते किंवा $!A$ सत्य करते. म्हणून
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma}$ असेल, तर
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$ सुद्धा असेल.
 \end{proof}

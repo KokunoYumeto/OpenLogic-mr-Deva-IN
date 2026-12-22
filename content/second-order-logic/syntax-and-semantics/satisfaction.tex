@@ -153,7 +153,7 @@ $u$ यांसाठीही
     m & \text{जर } y \ident x\\
     s(y) & \text{अन्यथा},
   \end{cases}\]
-  $X$ हा $n$-स्थानी
+  $X$ हे $n$-स्थानी
   संबंध-!!{variable}
   आणि $M \subseteq
   \Domain{M}^n$
@@ -166,7 +166,7 @@ $u$ यांसाठीही
     M & \text{जर } y \ident X\\
     s(y) & \text{अन्यथा}.
   \end{cases}\]
-  $u$ हा $n$-स्थानी
+  $u$ हे $n$-स्थानी
   फलन-!!{variable}
   आणि $f\colon \Domain{M}^n
   \to \Domain{M}$
@@ -180,11 +180,11 @@ $u$ यांसाठीही
     s(y) & \text{अन्यथा}.
   \end{cases}\]
   प्रत्येक बाबतीत
-  $y$ हा कोणताही
+  $y$ हे कोणतेही
   प्रथम-क्रम किंवा
   द्वितीय-क्रम
   !!{variable}
-  असू शकतो.
+  असू शकते.
 \end{defn}
 
 \begin{defn}[पूर्ति]
@@ -233,8 +233,8 @@ $u$ यांसाठीही
   पण द्वितीय-क्रम
   !!{variable}s
   $X$ आणि~$Y$
-  आहेत (येथे हे
-  एक-स्थानी मानले
+  आहेत (येथे ही
+  एक-स्थानी मानली
   आहेत).
   याच्याशी संबंधित
   प्रथम-क्रम
@@ -261,7 +261,7 @@ $u$ यांसाठीही
   !!a{sentence}
   नाही (त्यात
   $X$ आणि~$Y$
-  हे मुक्त
+  ही मुक्त
   !!{variable}s
   आहेत);
   म्हणून त्याची
@@ -320,23 +320,9 @@ $u$ यांसाठीही
 \end{ex}
 
 \begin{ex}
-  $\Sat{M}{\lexists[Y][(\lexists[y][\Atom{Y}{y}] \land
-  \lforall[z][(\Atom{X}{z} \liff \lnot \Atom{Y}{z})])]}[s]$
-  हे तेव्हाच खरे
-  असते जेव्हा
-  असा $N \subseteq \Domain{M}$
-  असतो की
-  $\Sat{M}{(\lexists[y][\Atom{Y}{y}] \land \lforall[z][(\Atom{X}{z}
-  \liff \lnot \Atom{Y}{z})])}[\Subst{s}{N}{Y}]$.
-  आणि असे
-  $N \neq \emptyset$
-  असताना
-  ($\Sat{M}{\lexists[y][\Atom{Y}{y}]}[\Subst{s}{N}{Y}]$
-  मिळण्यासाठी)
-  आणि आधीच्या
-  उदाहरणाप्रमाणे
-  $N = \Domain{M} \setminus s(X)$
-  असताना घडते.
+  असा $N \subseteq \Domain{M}$ असेल की $\Sat{M}{(\lexists[y][\Atom{Y}{y}] \land \lforall[z][(\Atom{X}{z}
+  \liff \lnot \Atom{Y}{z})])}[\Subst{s}{N}{Y}]$, तर $\Sat{M}{\lexists[Y][(\lexists[y][\Atom{Y}{y}] \land
+  \lforall[z][(\Atom{X}{z} \liff \lnot \Atom{Y}{z})])]}[s]$ हे खरे असते. आणि असे कोणत्याही $N \neq \emptyset$ साठी ($\Sat{M}{\lexists[y][\Atom{Y}{y}]}[\Subst{s}{N}{Y}]$ मिळण्यासाठी) आणि आधीच्या उदाहरणाप्रमाणे $N = \Domain{M} \setminus s(X)$ साठी घडते.
   दुसऱ्या शब्दांत,
   $\Sat{M}{\lexists[Y][(\lexists[y][\Atom{Y}{y}] \land
   \lforall[z][(\Atom{X}{z} \liff \lnot \Atom{Y}{z})])]}[s]$
@@ -348,10 +334,8 @@ $u$ यांसाठीही
   \Domain{M}$
   असेल तेव्हा आणि
   केवळ तेव्हाच खरे असते.
-  म्हणून
-  $\Domain{M}
-  = \{1, 2, 3\}$
-  आणि
+  म्हणून, उदाहरणार्थ, $\Domain{M}
+  = \{1, 2, 3\}$ आणि
   $s(X) = \{1, 2\}$
   असल्यास
   \printtoken{oblique}{formula}ची
@@ -388,11 +372,7 @@ $u$ यांसाठीही
   \[
   \lexists[X][\lexists[Y][(\lexists[y][\Atom{Y}{y}] \land
       \lforall[z][(\Atom{X}{z} \liff \lnot \Atom{Y}{z})])]]
-  \]
-  कोणत्याही
-  चर-मूल्यांकन~$s$
-  च्या सापेक्ष
-  याची पूर्ति होते,
+  \] याची कोणत्याही चर-मूल्यांकन~$s$ च्या सापेक्ष पूर्ति होते,
   कारण
   $M \subseteq \Domain{M}$
   पण
