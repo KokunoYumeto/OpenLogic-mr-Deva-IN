@@ -1,33 +1,56 @@
-\input{olpkit-before-class}
+% il-print.tex
+
+% driver file il-print.tex to produce the Intermediate logic textbook for
+% printing on KDPs's quarto stock.
+
+% Unicode fonts for the script of the translation, as in the SLC of this localization: math in
+% Palatino, text fonts from the locale's font file (loaded after \ollangid below)
+\newcommand*{\OLPloadCoverSansFont}{}
+\newcommand*{\OLPloadSansFont}{}
+\newcommand*{\OLPloadMainFont}{}
+\newcommand*{\OLPloadMathFont}{\usepackage{mathpazo}}
+
+% \pdfminorversion=3 (pdfTeX and LuaLaTeX only)
 \documentclass[print]{../../../../sty/open-logic-book}
 
-\usepackage[all]{nowidow}
-
-\definecolor{OLPcolor}{RGB}{237, 27, 47}
-%\definecolor{OLPdkcolor}{RGB}{179,0,33}
-\definecolor{coolgrey}{RGB}{93, 103, 113}
-\colorlet{OLPltcolor}{coolgrey!20}
-\colorlet{OLPdkcolor}{OLPcolor}
+%\usepackage[nonumberlist,toc,style=index]{glossaries}
+%\makeglossaries
 
 \def\oljobname{il}
-\newcommand{\olpath}{../../../..}
-\input{olpkit-before-olp}
-\input{\olpath/sty/open-logic.sty}
-\input{slc-layout.sty}
-\input{il-metadata}
-\input{\olpath/sty/open-logic-defer.sty}
-\input{olpkit-after-olp}
 
-\definecolor{OLPcolor}{gray}{0}
-\definecolor{OLPdkcolor}{gray}{0}
-\definecolor{OLPltcolor}{gray}{.9}
-\AddToHook{begindocument/end}{\hypersetup{hidelinks}}
-\OLPbookformat{9.69in}{7.44in}{90pt}{1.3}
-\makeatletter
-\def\pdfx@everypage@xetex{ /MediaBox[0 0 535.68 697.68] /BleedBox[0 0 535.68 697.68] /CropBox[0 0 535.68 697.68] /TrimBox[0 0 535.68 697.68]}
-\makeatother
-\input{slc-displays.sty}
+% \olpath has to point to the location of the OLP main
+% directory/folder.  We're compiling from subdirectory
+% courses/incompleteness-computability/, so the main directory is two
+% levels up.
+
+\newcommand{\olpath}{../../../..}
+
+\newcommand*{\ollangid}{mr}
+\newcommand*{\ollanguage}{marathi}
+\input{\olpath/locale/\ollangid/open-logic-fonts.tex}
+
+% load all the Open Logic definitions. This will also load the
+% local definitions in open-logic-sample-config.sty
+
+\input{\olpath/sty/open-logic.sty}
+
+\input{il-metadata}
+
+% we want all the problems deferred to the very end
+
+\input{\olpath/sty/open-logic-defer.sty}
+
+% load glossary entries
+
+%\loadglsentries{include/glossary}
+
+% end preamble
+
 \begin{document}
+
+% Now load the actual text
+
 \input{il}
-\cleardoublepage
+
 \end{document}
+

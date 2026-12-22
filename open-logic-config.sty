@@ -1,135 +1,206 @@
-% Active locale adapter for upstream drivers. Original edition definitions retain CC BY 4.0.
-% Marathi text tokens. The OLP token and variant keys are stable.
-% Marathi does not distinguish upper and lower case or use an indefinite article.
-\newcommand*{\mrsettexttoken}[3]{%
-  \settexttoken{#1}{#2}{#3}[#2][#3]%
-  \definetoken{a}{#1}{}%
-  \definetoken{A}{#1}{}}
-\newcommand*{\mrsettokenoblique}[3]{%
-  \definetoken{oblique}{#1}{#2}%
-  \definetoken{oblique plural}{#1}{#3}}
+% मराठी भाषांतरातील संज्ञा. ही फाइल प्रकल्पाच्या open-logic-config.sty नंतर वाचली
+% जाते आणि तिच्यात जे बदलते तेवढेच आहे.
+\settexttoken{language}{भाषा}{भाषा}[भाषा][भाषा]
+\settexttoken{formula}{सूत्र}{सूत्रे}[सूत्र][सूत्रे]
+\settexttoken{subformula}{उपसूत्र}{उपसूत्रे}[उपसूत्र][उपसूत्रे]
+\settexttoken{sentence}{वाक्य}{वाक्ये}[वाक्य][वाक्ये]
+\settexttoken{variable}{चर}{चरे}[चर][चरे]
+\settexttoken{propositional variable}{विधानीय चर}{विधानीय चरे}[विधानीय चर][विधानीय चरे]
+\settexttoken{constant}{स्थिरांक}{स्थिरांक}[स्थिरांक][स्थिरांक]
+\settexttoken{predicate}{विधेय}{विधेये}[विधेय][विधेये]
+\settexttoken{function}{फलनचिन्ह}{फलनचिन्हे}[फलनचिन्ह][फलनचिन्हे]
+\settexttoken{operator}{संकारक}{संकारक}[संकारक][संकारक]
+\settexttoken{main operator}{मुख्य संकारक}{मुख्य संकारक}[मुख्य संकारक][मुख्य संकारक]
+\settexttoken{free for}{आदेशनासाठी मुक्त}{आदेशनासाठी मुक्त}[आदेशनासाठी मुक्त][आदेशनासाठी मुक्त]
+\settexttoken{identity}{एकरूपता}{एकरूपता}[एकरूपता][एकरूपता]
+\settexttoken{conditional}{सशर्त}{सशर्त सूत्रे}[सशर्त][सशर्त सूत्रे]
+\settexttoken{biconditional}{द्विसशर्त}{द्विसशर्त सूत्रे}[द्विसशर्त][द्विसशर्त सूत्रे]
+\settexttoken{falsity}{असत्यता}{असत्यता}[असत्यता][असत्यता]
+\settexttoken{truth}{सत्यता}{सत्यता}[सत्यता][सत्यता]
+\settexttoken{structure}{रचना}{रचना}[रचना][रचना]
+\settexttoken{valuation}{सत्य-मूल्यांकन}{सत्य-मूल्यांकने}[सत्य-मूल्यांकन][सत्य-मूल्यांकने]
+\settexttoken{domain}{प्रांत}{प्रांत}[प्रांत][प्रांत]
+\settexttoken{value}{मूल्य}{मूल्ये}[मूल्य][मूल्ये]
+\settexttoken{relational model}{संबंधी प्रतिमान}{संबंधी प्रतिमाने}[संबंधी प्रतिमान][संबंधी प्रतिमाने]
+\settexttoken{derivation}{निष्पत्ती}{निष्पत्त्या}[निष्पत्ती][निष्पत्त्या]
+\settexttoken{derive}{निष्पन्न}{निष्पन्न}[निष्पन्न][निष्पन्न]
+\settexttoken{derivable}{निष्पन्न करता येण्याजोगे}{निष्पन्न करता येण्याजोगी}[निष्पन्न करता येण्याजोगे][निष्पन्न करता येण्याजोगी]
+\settexttoken{derivability}{निष्पन्नता}{निष्पन्नता}[निष्पन्नता][निष्पन्नता]
+\settexttoken{nonderivability}{अनिष्पन्नता}{अनिष्पन्नता}[अनिष्पन्नता][अनिष्पन्नता]
+\settexttoken{proof}{निष्पत्ती}{निष्पत्त्या}[निष्पत्ती][निष्पत्त्या]
+\settexttoken{prove}{निष्पन्न}{निष्पन्न}[निष्पन्न][निष्पन्न]
+\settexttoken{proving}{निष्पन्न करणे}{निष्पन्न करणे}[निष्पन्न करणे][निष्पन्न करणे]
+\settexttoken{provable}{निष्पन्न करता येण्याजोगे}{निष्पन्न करता येण्याजोगी}[निष्पन्न करता येण्याजोगे][निष्पन्न करता येण्याजोगी]
+\settexttoken{provability}{निष्पन्नता}{निष्पन्नता}[निष्पन्नता][निष्पन्नता]
+\settexttoken{nonprovability}{अनिष्पन्नता}{अनिष्पन्नता}[अनिष्पन्नता][अनिष्पन्नता]
+\settexttoken{introduction}{प्रवेशन}{प्रवेशन}[प्रवेशन][प्रवेशन]
+\settexttoken{elimination}{विलोपन}{विलोपन}[विलोपन][विलोपन]
+\settexttoken{tableau}{टॅब्लो}{टॅब्लो}[टॅब्लो][टॅब्लो]
+\settexttoken{signed formula}{चिन्हांकित सूत्र}{चिन्हांकित सूत्रे}[चिन्हांकित सूत्र][चिन्हांकित सूत्रे]
+\settexttoken{complete}{संपूर्ण}{संपूर्ण}[संपूर्ण][संपूर्ण]
+\settexttoken{axiomatizable}{निर्णेय स्वयंसिद्धकसंचाने निरूपणयोग्य}{निर्णेय स्वयंसिद्धकसंचाने निरूपणयोग्य}[निर्णेय स्वयंसिद्धकसंचाने निरूपणयोग्य][निर्णेय स्वयंसिद्धकसंचाने निरूपणयोग्य]
+\settexttoken{axiomatized}{स्वयंसिद्धकांद्वारे निरूपित}{स्वयंसिद्धकांद्वारे निरूपित}[स्वयंसिद्धकांद्वारे निरूपित][स्वयंसिद्धकांद्वारे निरूपित]
+\settexttoken{axiomatizability}{निर्णेय स्वयंसिद्धकसंचाने निरूपणयोग्यता}{निर्णेय स्वयंसिद्धकसंचाने निरूपणयोग्यता}[निर्णेय स्वयंसिद्धकसंचाने निरूपणयोग्यता][निर्णेय स्वयंसिद्धकसंचाने निरूपणयोग्यता]
+\settexttoken{represents}{निरूपण}{निरूपण}[निरूपण][निरूपण]
+\settexttoken{representable}{निरूपणीय}{निरूपणीय}[निरूपणीय][निरूपणीय]
+\settexttoken{discharge}{मुक्त}{मुक्त}[मुक्त][मुक्त]
+\settexttoken{discharged}{मुक्त केलेले}{मुक्त केलेली}[मुक्त केलेले][मुक्त केलेली]
+\settexttoken{undischarged}{मुक्त न केलेले}{मुक्त न केलेली}[मुक्त न केलेले][मुक्त न केलेली]
+\settexttoken{enumerable}{गणनीय}{गणनीय}[गणनीय][गणनीय]
+\settexttoken{nonenumerable}{अगणनीय}{अगणनीय}[अगणनीय][अगणनीय]
+\settexttoken{denumerable}{गणनीय अनंत}{गणनीय अनंत}[गणनीय अनंत][गणनीय अनंत]
+\settexttoken{element}{घटक}{घटक}[घटक][घटक]
+\settexttoken{injective}{एकास-एक}{एकास-एक}[एकास-एक][एकास-एक]
+\settexttoken{injection}{एकास-एक फलन}{एकास-एक फलने}[एकास-एक फलन][एकास-एक फलने]
+\settexttoken{surjective}{आच्छादक}{आच्छादक}[आच्छादक][आच्छादक]
+\settexttoken{surjection}{आच्छादन}{आच्छादने}[आच्छादन][आच्छादने]
+\settexttoken{bijective}{एकास-एक व आच्छादक}{एकास-एक व आच्छादक}[एकास-एक व आच्छादक][एकास-एक व आच्छादक]
+\settexttoken{bijection}{एकास-एक आच्छादन}{एकास-एक आच्छादने}[एकास-एक आच्छादन][एकास-एक आच्छादने]
+\settexttoken{decidable}{निर्णेय}{निर्णेय}[निर्णेय][निर्णेय]
+\settexttoken{computably enumerable}{संगणनक्षमपणे प्रगणनीय}{संगणनक्षमपणे प्रगणनीय}[संगणनक्षमपणे प्रगणनीय][संगणनक्षमपणे प्रगणनीय]
+\settexttoken{c.e.}{संगणनक्षमपणे प्रगणनीय}{संगणनक्षमपणे प्रगणनीय}[संगणनक्षमपणे प्रगणनीय][संगणनक्षमपणे प्रगणनीय]
+\settexttoken{argument}{फलसाधक}{फलसाधक}[फलसाधक][फलसाधक]
+\settexttoken{parameter}{प्राचल}{प्राचले}[प्राचल][प्राचले]
+\settexttoken{lambda define}{लॅम्डा-परिभाषित}{लॅम्डा-परिभाषित}[लॅम्डा-परिभाषित][लॅम्डा-परिभाषित]
+\settexttoken{lambda defined}{लॅम्डा-परिभाषित}{लॅम्डा-परिभाषित}[लॅम्डा-परिभाषित][लॅम्डा-परिभाषित]
+\settexttoken{lambda definable}{लॅम्डा-परिभाष्य}{लॅम्डा-परिभाष्य}[लॅम्डा-परिभाष्य][लॅम्डा-परिभाष्य]
+\settexttoken{height}{उंची}{उंची}[उंची][उंची]
+\settexttoken{hp}{उंची}{उंची}[उंची][उंची]
+\settexttoken{depth}{खोली}{खोली}[खोली][खोली]
+\settexttoken{colorC}{लाल}{लाल}[लाल][लाल]
+\settexttoken{colorD}{निळा}{निळे}[निळा][निळे]
+\settexttoken{colorE}{हिरवा}{हिरवे}[हिरवा][हिरवे]
 
-\mrsettexttoken{language}{भाषा}{भाषा}
-\mrsettexttoken{formula}{सूत्र}{सूत्रे}
-\mrsettexttoken{subformula}{उपसूत्र}{उपसूत्रे}
-\mrsettexttoken{sentence}{वाक्य}{वाक्ये}
-\mrsettexttoken{variable}{चर}{चरे}
-\mrsettexttoken{propositional variable}{विधानीय चर}{विधानीय चरे}
-\mrsettexttoken{constant}{स्थिरांक}{स्थिरांक}
-\mrsettexttoken{predicate}{विधेय}{विधेये}
-\mrsettexttoken{function}{फलनचिन्ह}{फलनचिन्हे}
-\mrsettexttoken{operator}{संकारक}{संकारक}
-\mrsettexttoken{main operator}{मुख्य संकारक}{मुख्य संकारक}
-\mrsettexttoken{free for}{आदेशनासाठी मुक्त}{आदेशनासाठी मुक्त}
-\mrsettexttoken{identity}{एकरूपता}{एकरूपता}
-\mrsettexttoken{conditional}{सशर्त}{सशर्त सूत्रे}
-\mrsettexttoken{biconditional}{द्विसशर्त}{द्विसशर्त सूत्रे}
-\mrsettexttoken{falsity}{असत्यता}{असत्यता}
-\mrsettexttoken{truth}{सत्यता}{सत्यता}
-\mrsettexttoken{structure}{रचना}{रचना}
-\mrsettexttoken{valuation}{सत्य-मूल्यांकन}{सत्य-मूल्यांकने}
-\mrsettexttoken{domain}{प्रांत}{प्रांत}
-\mrsettexttoken{value}{मूल्य}{मूल्ये}
-\mrsettexttoken{relational model}{संबंधी प्रतिमान}{संबंधी प्रतिमाने}
-\mrsettexttoken{derivation}{निष्पत्ती}{निष्पत्त्या}
-\mrsettexttoken{derive}{निष्पन्न}{निष्पन्न}
-\mrsettexttoken{derivable}{निष्पन्न करता येण्याजोगे}{निष्पन्न करता येण्याजोगी}
-\mrsettexttoken{derivability}{निष्पन्नता}{निष्पन्नता}
-\mrsettexttoken{nonderivability}{अनिष्पन्नता}{अनिष्पन्नता}
-\mrsettexttoken{proof}{निष्पत्ती}{निष्पत्त्या}
-\mrsettexttoken{prove}{निष्पन्न}{निष्पन्न}
-\mrsettexttoken{proving}{निष्पन्न करणे}{निष्पन्न करणे}
-\mrsettexttoken{provable}{निष्पन्न करता येण्याजोगे}{निष्पन्न करता येण्याजोगी}
-\mrsettexttoken{provability}{निष्पन्नता}{निष्पन्नता}
-\mrsettexttoken{nonprovability}{अनिष्पन्नता}{अनिष्पन्नता}
-\mrsettexttoken{introduction}{प्रवेशन}{प्रवेशन}
-\mrsettexttoken{elimination}{विलोपन}{विलोपन}
-\mrsettexttoken{tableau}{टॅब्लो}{टॅब्लो}
-\mrsettexttoken{signed formula}{चिन्हांकित सूत्र}{चिन्हांकित सूत्रे}
-\mrsettexttoken{complete}{संपूर्ण}{संपूर्ण}
-\mrsettexttoken{axiomatizable}{निर्णेय स्वयंसिद्धकसंचाने निरूपणयोग्य}{निर्णेय स्वयंसिद्धकसंचाने निरूपणयोग्य}
-\mrsettexttoken{axiomatized}{स्वयंसिद्धकांद्वारे निरूपित}{स्वयंसिद्धकांद्वारे निरूपित}
-\mrsettexttoken{axiomatizability}{निर्णेय स्वयंसिद्धकसंचाने निरूपणयोग्यता}{निर्णेय स्वयंसिद्धकसंचाने निरूपणयोग्यता}
-\mrsettexttoken{represents}{निरूपण}{निरूपण}
-\mrsettexttoken{representable}{निरूपणीय}{निरूपणीय}
-\mrsettexttoken{discharge}{मुक्त}{मुक्त}
-\mrsettexttoken{discharged}{मुक्त केलेले}{मुक्त केलेली}
-\mrsettexttoken{undischarged}{मुक्त न केलेले}{मुक्त न केलेली}
-\mrsettexttoken{enumerable}{गणनीय}{गणनीय}
-\mrsettexttoken{nonenumerable}{अगणनीय}{अगणनीय}
-\mrsettexttoken{denumerable}{गणनीय अनंत}{गणनीय अनंत}
-\mrsettexttoken{element}{घटक}{घटक}
-\mrsettexttoken{injective}{एकास-एक}{एकास-एक}
-\mrsettexttoken{injection}{एकास-एक फलन}{एकास-एक फलने}
-\mrsettexttoken{surjective}{आच्छादक}{आच्छादक}
-\mrsettexttoken{surjection}{आच्छादन}{आच्छादने}
-\mrsettexttoken{bijective}{एकास-एक व आच्छादक}{एकास-एक व आच्छादक}
-\mrsettexttoken{bijection}{एकास-एक आच्छादन}{एकास-एक आच्छादने}
-\mrsettexttoken{decidable}{निर्णेय}{निर्णेय}
-\mrsettexttoken{computably enumerable}{संगणनक्षमपणे प्रगणनीय}{संगणनक्षमपणे प्रगणनीय}
-\mrsettexttoken{c.e.}{संगणनक्षमपणे प्रगणनीय}{संगणनक्षमपणे प्रगणनीय}
-\mrsettexttoken{argument}{फलसाधक}{फलसाधक}
-\mrsettexttoken{parameter}{प्राचल}{प्राचले}
-\mrsettexttoken{lambda define}{लॅम्डा-परिभाषित}{लॅम्डा-परिभाषित}
-\mrsettexttoken{lambda defined}{लॅम्डा-परिभाषित}{लॅम्डा-परिभाषित}
-\mrsettexttoken{lambda definable}{लॅम्डा-परिभाष्य}{लॅम्डा-परिभाष्य}
-\mrsettexttoken{height}{उंची}{उंची}
-\mrsettexttoken{hp}{उंची}{उंची}
-\mrsettexttoken{depth}{खोली}{खोली}
-\mrsettexttoken{colorC}{लाल}{लाल}
-\mrsettexttoken{colorD}{निळा}{निळे}
-\mrsettexttoken{colorE}{हिरवा}{हिरवे}
+% मराठीत अनिश्चित उपपद (a, an) नाही.
+\definetoken{a}{language}{}\definetoken{A}{language}{}
+\definetoken{a}{formula}{}\definetoken{A}{formula}{}
+\definetoken{a}{subformula}{}\definetoken{A}{subformula}{}
+\definetoken{a}{sentence}{}\definetoken{A}{sentence}{}
+\definetoken{a}{variable}{}\definetoken{A}{variable}{}
+\definetoken{a}{propositional variable}{}\definetoken{A}{propositional variable}{}
+\definetoken{a}{constant}{}\definetoken{A}{constant}{}
+\definetoken{a}{predicate}{}\definetoken{A}{predicate}{}
+\definetoken{a}{function}{}\definetoken{A}{function}{}
+\definetoken{a}{operator}{}\definetoken{A}{operator}{}
+\definetoken{a}{main operator}{}\definetoken{A}{main operator}{}
+\definetoken{a}{free for}{}\definetoken{A}{free for}{}
+\definetoken{a}{identity}{}\definetoken{A}{identity}{}
+\definetoken{a}{conditional}{}\definetoken{A}{conditional}{}
+\definetoken{a}{biconditional}{}\definetoken{A}{biconditional}{}
+\definetoken{a}{falsity}{}\definetoken{A}{falsity}{}
+\definetoken{a}{truth}{}\definetoken{A}{truth}{}
+\definetoken{a}{structure}{}\definetoken{A}{structure}{}
+\definetoken{a}{valuation}{}\definetoken{A}{valuation}{}
+\definetoken{a}{domain}{}\definetoken{A}{domain}{}
+\definetoken{a}{value}{}\definetoken{A}{value}{}
+\definetoken{a}{relational model}{}\definetoken{A}{relational model}{}
+\definetoken{a}{derivation}{}\definetoken{A}{derivation}{}
+\definetoken{a}{derive}{}\definetoken{A}{derive}{}
+\definetoken{a}{derivable}{}\definetoken{A}{derivable}{}
+\definetoken{a}{derivability}{}\definetoken{A}{derivability}{}
+\definetoken{a}{nonderivability}{}\definetoken{A}{nonderivability}{}
+\definetoken{a}{proof}{}\definetoken{A}{proof}{}
+\definetoken{a}{prove}{}\definetoken{A}{prove}{}
+\definetoken{a}{proving}{}\definetoken{A}{proving}{}
+\definetoken{a}{provable}{}\definetoken{A}{provable}{}
+\definetoken{a}{provability}{}\definetoken{A}{provability}{}
+\definetoken{a}{nonprovability}{}\definetoken{A}{nonprovability}{}
+\definetoken{a}{introduction}{}\definetoken{A}{introduction}{}
+\definetoken{a}{elimination}{}\definetoken{A}{elimination}{}
+\definetoken{a}{tableau}{}\definetoken{A}{tableau}{}
+\definetoken{a}{signed formula}{}\definetoken{A}{signed formula}{}
+\definetoken{a}{complete}{}\definetoken{A}{complete}{}
+\definetoken{a}{axiomatizable}{}\definetoken{A}{axiomatizable}{}
+\definetoken{a}{axiomatized}{}\definetoken{A}{axiomatized}{}
+\definetoken{a}{axiomatizability}{}\definetoken{A}{axiomatizability}{}
+\definetoken{a}{represents}{}\definetoken{A}{represents}{}
+\definetoken{a}{representable}{}\definetoken{A}{representable}{}
+\definetoken{a}{discharge}{}\definetoken{A}{discharge}{}
+\definetoken{a}{discharged}{}\definetoken{A}{discharged}{}
+\definetoken{a}{undischarged}{}\definetoken{A}{undischarged}{}
+\definetoken{a}{enumerable}{}\definetoken{A}{enumerable}{}
+\definetoken{a}{nonenumerable}{}\definetoken{A}{nonenumerable}{}
+\definetoken{a}{denumerable}{}\definetoken{A}{denumerable}{}
+\definetoken{a}{element}{}\definetoken{A}{element}{}
+\definetoken{a}{injective}{}\definetoken{A}{injective}{}
+\definetoken{a}{injection}{}\definetoken{A}{injection}{}
+\definetoken{a}{surjective}{}\definetoken{A}{surjective}{}
+\definetoken{a}{surjection}{}\definetoken{A}{surjection}{}
+\definetoken{a}{bijective}{}\definetoken{A}{bijective}{}
+\definetoken{a}{bijection}{}\definetoken{A}{bijection}{}
+\definetoken{a}{decidable}{}\definetoken{A}{decidable}{}
+\definetoken{a}{computably enumerable}{}\definetoken{A}{computably enumerable}{}
+\definetoken{a}{c.e.}{}\definetoken{A}{c.e.}{}
+\definetoken{a}{argument}{}\definetoken{A}{argument}{}
+\definetoken{a}{parameter}{}\definetoken{A}{parameter}{}
+\definetoken{a}{lambda define}{}\definetoken{A}{lambda define}{}
+\definetoken{a}{lambda defined}{}\definetoken{A}{lambda defined}{}
+\definetoken{a}{lambda definable}{}\definetoken{A}{lambda definable}{}
+\definetoken{a}{height}{}\definetoken{A}{height}{}
+\definetoken{a}{hp}{}\definetoken{A}{hp}{}
+\definetoken{a}{depth}{}\definetoken{A}{depth}{}
+\definetoken{a}{colorC}{}\definetoken{A}{colorC}{}
+\definetoken{a}{colorD}{}\definetoken{A}{colorD}{}
+\definetoken{a}{colorE}{}\definetoken{A}{colorE}{}
 
-% Cases selected explicitly by modules where a postposition needs an oblique stem.
-\mrsettokenoblique{language}{भाषे}{भाषां}
-\mrsettokenoblique{formula}{सूत्रा}{सूत्रां}
-\mrsettokenoblique{subformula}{उपसूत्रा}{उपसूत्रां}
-\mrsettokenoblique{sentence}{वाक्या}{वाक्यां}
-\mrsettokenoblique{variable}{चरा}{चरां}
-\mrsettokenoblique{propositional variable}{विधानीय चरा}{विधानीय चरां}
-\mrsettokenoblique{constant}{स्थिरांका}{स्थिरांकां}
-\mrsettokenoblique{predicate}{विधेया}{विधेयां}
-\mrsettokenoblique{function}{फलनचिन्हा}{फलनचिन्हां}
-\mrsettokenoblique{operator}{संकारका}{संकारकां}
-\mrsettokenoblique{main operator}{मुख्य संकारका}{मुख्य संकारकां}
-\mrsettokenoblique{structure}{रचने}{रचनां}
-\mrsettokenoblique{valuation}{सत्य-मूल्यांकना}{सत्य-मूल्यांकनां}
-\mrsettokenoblique{domain}{प्रांता}{प्रांतां}
-\mrsettokenoblique{value}{मूल्या}{मूल्यां}
-\mrsettokenoblique{derivation}{निष्पत्ती}{निष्पत्त्यां}
-\mrsettokenoblique{proof}{निष्पत्ती}{निष्पत्त्यां}
-\mrsettokenoblique{element}{घटका}{घटकां}
-\mrsettokenoblique{tableau}{टॅब्लो}{टॅब्लों}
-\mrsettokenoblique{signed formula}{चिन्हांकित सूत्रा}{चिन्हांकित सूत्रां}
-\mrsettokenoblique{injection}{एकास-एक फलना}{एकास-एक फलनां}
-\mrsettokenoblique{surjection}{आच्छादना}{आच्छादनां}
-\mrsettokenoblique{bijection}{एकास-एक आच्छादना}{एकास-एक आच्छादनां}
-\mrsettokenoblique{argument}{फलसाधका}{फलसाधकां}
-\mrsettokenoblique{parameter}{प्राचला}{प्राचलां}
+% सामान्यरूपे: मजकुरात \printtoken{oblique}{...} आणि \printtoken{oblique plural}{...}
+\definetoken{oblique}{language}{भाषे}\definetoken{oblique plural}{language}{भाषां}
+\definetoken{oblique}{formula}{सूत्रा}\definetoken{oblique plural}{formula}{सूत्रां}
+\definetoken{oblique}{subformula}{उपसूत्रा}\definetoken{oblique plural}{subformula}{उपसूत्रां}
+\definetoken{oblique}{sentence}{वाक्या}\definetoken{oblique plural}{sentence}{वाक्यां}
+\definetoken{oblique}{variable}{चरा}\definetoken{oblique plural}{variable}{चरां}
+\definetoken{oblique}{propositional variable}{विधानीय चरा}\definetoken{oblique plural}{propositional variable}{विधानीय चरां}
+\definetoken{oblique}{constant}{स्थिरांका}\definetoken{oblique plural}{constant}{स्थिरांकां}
+\definetoken{oblique}{predicate}{विधेया}\definetoken{oblique plural}{predicate}{विधेयां}
+\definetoken{oblique}{function}{फलनचिन्हा}\definetoken{oblique plural}{function}{फलनचिन्हां}
+\definetoken{oblique}{operator}{संकारका}\definetoken{oblique plural}{operator}{संकारकां}
+\definetoken{oblique}{main operator}{मुख्य संकारका}\definetoken{oblique plural}{main operator}{मुख्य संकारकां}
+\definetoken{oblique}{structure}{रचने}\definetoken{oblique plural}{structure}{रचनां}
+\definetoken{oblique}{valuation}{सत्य-मूल्यांकना}\definetoken{oblique plural}{valuation}{सत्य-मूल्यांकनां}
+\definetoken{oblique}{domain}{प्रांता}\definetoken{oblique plural}{domain}{प्रांतां}
+\definetoken{oblique}{value}{मूल्या}\definetoken{oblique plural}{value}{मूल्यां}
+\definetoken{oblique}{derivation}{निष्पत्ती}\definetoken{oblique plural}{derivation}{निष्पत्तीं}
+\definetoken{oblique}{proof}{निष्पत्ती}\definetoken{oblique plural}{proof}{निष्पत्तीं}
+\definetoken{oblique}{element}{घटका}\definetoken{oblique plural}{element}{घटकां}
+\definetoken{oblique}{tableau}{टॅब्लो}\definetoken{oblique plural}{tableau}{टॅब्लों}
+\definetoken{oblique}{signed formula}{चिन्हांकित सूत्रा}\definetoken{oblique plural}{signed formula}{चिन्हांकित सूत्रां}
+\definetoken{oblique}{injection}{एकास-एक फलना}\definetoken{oblique plural}{injection}{एकास-एक फलनां}
+\definetoken{oblique}{surjection}{आच्छादना}\definetoken{oblique plural}{surjection}{आच्छादनां}
+\definetoken{oblique}{bijection}{एकास-एक आच्छादना}\definetoken{oblique plural}{bijection}{एकास-एक आच्छादनां}
+\definetoken{oblique}{argument}{फलसाधका}\definetoken{oblique plural}{argument}{फलसाधकां}
+\definetoken{oblique}{parameter}{प्राचला}\definetoken{oblique plural}{parameter}{प्राचलां}
+\definetoken{oblique}{conditional}{सशर्त सूत्रा}\definetoken{oblique plural}{conditional}{सशर्त सूत्रां}
+\definetoken{oblique}{biconditional}{द्विसशर्त सूत्रा}\definetoken{oblique plural}{biconditional}{द्विसशर्त सूत्रां}
+\definetoken{oblique}{relational model}{संबंधी प्रतिमाना}\definetoken{oblique plural}{relational model}{संबंधी प्रतिमानां}
+\definetoken{oblique}{derivability}{निष्पन्नते}\definetoken{oblique plural}{derivability}{निष्पन्नतां}
+\definetoken{oblique}{falsity}{असत्यते}\definetoken{oblique plural}{falsity}{असत्यतां}
+\definetoken{oblique}{truth}{सत्यते}\definetoken{oblique plural}{truth}{सत्यतां}
 
-\mrsettokenoblique{conditional}{सशर्त सूत्रा}{सशर्त सूत्रां}
-\mrsettokenoblique{biconditional}{द्विसशर्त सूत्रा}{द्विसशर्त सूत्रां}
-\mrsettokenoblique{relational model}{संबंधी प्रतिमाना}{संबंधी प्रतिमानां}
-
-% Historical English past-verb forms are represented by d/D.
+% कर्मणी रूपे: !!{derive}d, !!{prove}d, !!{lambda define}d
 \definetoken{d}{derive}{निष्पन्न}
 \definetoken{D}{derive}{निष्पन्न}
 \definetoken{d}{prove}{निष्पन्न}
 \definetoken{D}{prove}{निष्पन्न}
 \definetoken{d}{lambda define}{लॅम्डा-परिभाषित}
 \definetoken{D}{lambda define}{लॅम्डा-परिभाषित}
+\makeatletter
+\RenewDocumentCommand \@printtoken { t^ ta m !ts !td } {%
+  \IfBooleanTF {#5}%
+    {\IfBooleanTF {#1}{\printtoken{D}{#3}}{\printtoken{d}{#3}}}%
+    {\IfBooleanTF {#1}%
+      {\IfBooleanTF {#2}%
+        {\ifcsstring{TOK@A@#3}{}%
+          {\IfBooleanTF {#4}{\printtoken{P}{#3}}{\printtoken{S}{#3}}}%
+          {\Article{#3}~\IfBooleanTF {#4}{\printtoken{p}{#3}}{\printtoken{s}{#3}}}}%
+        {\IfBooleanTF {#4}{\printtoken{P}{#3}}{\printtoken{S}{#3}}}}%
+      {\IfBooleanTF {#2}%
+        {\ifcsstring{TOK@a@#3}{}{}{\article{#3}~}}%
+        {}%
+       \IfBooleanTF {#4}{\printtoken{p}{#3}}{\printtoken{s}{#3}}}}%
+}
+\makeatother
 
-\renewcommand*{\article}[1]{}
-\renewcommand*{\Article}[1]{}
-% Keep the two OLP switches, and leave whitespace or a Marathi suffix to the module.
-\expandafter\RenewDocumentCommand\csname @printtoken\endcsname{t^ ta m !ts !td}{%
-  \IfBooleanTF{#5}
-    {\IfBooleanTF{#1}{\printtoken{D}{#3}}{\printtoken{d}{#3}}}
-    {\IfBooleanTF{#1}
-       {\IfBooleanTF{#4}{\printtoken{P}{#3}}{\printtoken{S}{#3}}}
-       {\IfBooleanTF{#4}{\printtoken{p}{#3}}{\printtoken{s}{#3}}}}}
-
-% Text labels in proof diagrams. The operators and optional indices stay in math.
+% नियमांची लघुरूपे
 \RenewDocumentCommand \Intro { m o }{%
   \ensuremath{{#1}\,\text{प्र.}\IfNoValueF{#2}{_{#2}}}}
 \RenewDocumentCommand \Elim { m o }{%
@@ -141,8 +212,9 @@
 \DeclareDocumentMacro \Exchange {\ensuremath{\text{अ.}}}
 \DeclareDocumentMacro \Cut {\ensuremath{\text{कट}}}
 \DeclareDocumentMacro \Hyp {\ensuremath{\text{गृहीतक}}}
-\DeclareDocumentMacro \TAss {\text{गृहीतक}}
 
+% नियमांतील आणि प्रसंगांनुसार दिलेल्या सिद्धतांतील शब्द
+\RenewDocumentCommand{\TAss}{}{\text{गृहीतक}}
 \RenewDocumentCommand \indcase { s t{!} m m +m }{%
   \DeclareDocumentMacro \indfrm {#3}%
   \DeclareDocumentMacro \indfrmp {#3}%
@@ -150,78 +222,320 @@
   \IfBooleanTF{#1}{$#3$ हे अणुसूत्र आहे. }{$#3 \ident #4$: }%
   \IfBooleanTF{#2}{हा भाग सरावासाठी.}{#5}}
 
-\tikzset{initial text=प्रारंभ}
+% संच-पदानुक्रमातील टप्प्यांविषयीच्या तत्त्वांची नावे
+\renewcommand\stageshier{\emph{टप्पे मूलभूत आहेत}}
+\renewcommand\stagesord{\emph{टप्पे क्रमित आहेत}}
+\renewcommand\stagesacc{\emph{टप्प्यांत संचय होतो}}
+\renewcommand\stagessucc{\emph{टप्पे पुढे चालू राहतात}}
+\renewcommand\stagesinf{\emph{टप्पे अनंततेपर्यंत पोहोचतात}}
+\renewcommand\limofsize{\emph{आकारमानाच्या मर्यादेचे तत्त्व}}
+\renewcommand\stagesinex{\emph{टप्पे संपवता येत नाहीत}}
+\renewcommand\stagescofin{\emph{संचाने निर्देशांकित प्रत्येक टप्पा-कुटुंबापुढे टप्पा असतो}}
 
-% Exact macro counterpart of tools/marathi_layout_projection.py.
-\providecommand\olmrdefinitionlayout[1]{}
-\providecommand\olmrdisplaybreak[1]{ }
-\providecommand\olmrproofreasonbreak[1]{ }
-\def\OLMRQuantParse\lforall[#1]\lforall[#2]\OLMRStop#3#4#5{\lforall[#1][\lforall #2][(#3 \lif (#4 \lor #5))]}
-\newcommand\olmrimplicationdisplay[4]{\OLMRQuantParse#1\OLMRStop{#2}{#3}{#4}}
+% अवस्था-आकृतीत प्रारंभिक अवस्थेच्या बाणापाशी असलेला शब्द
+\AtBeginDocument{\tikzset{initial text/.try=प्रारंभ}}
 
-\providecommand*{\olmrsourcecitation}[1]{%
-  \ifcsname olmrsourcecitation@#1\endcsname
-    \csname olmrsourcecitation@#1\endcsname
-  \else
-    \PackageError{slc-mr}{Unknown scholarly citation #1}{}%
-  \fi
-}
-\expandafter\newcommand\csname olmrsourcecitation@cantor-treatment\endcsname{\footnote{ऑलिव्हर डाइझर, \emph{Einführung in die Mengenlehre}, पृ.~218, आणि लिओपोल्डिनाचे \href{https://www.leopoldina.org/en/members/member-list/detail/georg-cantor}{कँटर यांचे सदस्यचरित्र} पाहा.}}
-\expandafter\newcommand\csname olmrsourcecitation@gentzen-publication\endcsname{\footnote{गेंटझेन यांच्या लेखांच्या \href{https://doi.org/10.1007/BF01201353}{पहिल्या} आणि \href{https://doi.org/10.1007/BF01201363}{दुसऱ्या} भागांच्या प्रकाशकनोंदी पाहा.}}
-\expandafter\newcommand\csname olmrsourcecitation@godel-degree\endcsname{\footnote{व्हिएन्ना विद्यापीठाचे \href{https://geschichte.univie.ac.at/de/artikel/von-der-berechenbarkeit-zum-modernen-computer}{इतिहासवर्णन} आणि इन्स्टिट्यूट फॉर ॲडव्हान्स्ड स्टडीची \href{https://www.ias.edu/scholars/godel}{गोडेल यांची नोंद} पाहा.}}
-\expandafter\newcommand\csname olmrsourcecitation@russell-prison-and-pacifism\endcsname{\footnote{तुरुंगवास आणि सुटकेच्या दिनांकासाठी मॅकमास्टर विद्यापीठाचा \href{https://russell-letters.mcmaster.ca/chronology}{कालक्रम} पाहा. बलप्रयोगावरील रसेल यांची भूमिका त्यांच्या \href{https://bracers.mcmaster.ca/30909}{पत्रात} स्पष्ट होते.}}
-\expandafter\newcommand\csname olmrsourcecitation@turing-bombe\endcsname{\footnote{बॉम्ब यंत्राविषयी राष्ट्रीय संगणन संग्रहालयाची \href{https://www.tnmoc.org/bombe}{नोंद} पाहा.}}
-\expandafter\newcommand\csname olmrsourcecitation@turing-clarke\endcsname{\footnote{क्लार्क यांच्यावरील जीसीएचक्यूचे \href{https://www.gchq.gov.uk/information/joan-clarke}{चरित्र} पाहा.}}
-\expandafter\newcommand\csname olmrsourcecitation@zermelo-appointments\endcsname{\footnote{झर्मेलो यांच्या प्राध्यापकपदाचा कालक्रम आणि राजीनाम्याची पार्श्वभूमी फ्रायबुर्ग विद्यापीठाच्या \href{https://uni-freiburg.de/math/geschichte-i/}{विभागाच्या इतिहासात} आणि \href{https://home.mathematik.uni-freiburg.de/mildenberger/freiburg2014/zermelo.html}{झर्मेलो यांच्या चरित्रात} दिली आहे.}}
-\expandafter\newcommand\csname olmrsourcecitation@avigad-logic-and-computation\endcsname{या अध्यायाची ओपन लॉजिक प्रकल्पातील मांडणी जेरेमी अविगॅड यांच्या \href{https://www.andrew.cmu.edu/user/avigad/Teaching/landc_notes.pdf\#page=105}{\emph{Logic and Computation}} या व्याख्यानांच्या टिपणांतील प्रकरण ८ वर आधारित आहे (जानेवारी २००२, पृ.~९९ पुढे).}
+% शीर्षकांत तर्कपद्धतींची नावे बदलू नयेत (G2i, G2I नाही)
+\AddToNoCaseChangeList{\Log}
 
-% Shared layout adjustment, applied to all drivers.
+% अक्षरजुळणी: ओळींमध्ये थोडी लवचीकता
 \setlength{\emergencystretch}{3em}
-\ifdefined\setpnumwidth\setpnumwidth{3em}\setrmarg{4em}\fi
 
-% === MR SYSTEMIC DEVANAGARI TYPOGRAPHY & SCRIPT POLISH ===
-% 1. Global definition of 'sentences' token (used in sol/syn/lan; covers Complete, Debug, Standalone)
-\mrsettexttoken{sentences}{वाक्ये}{वाक्ये}
-\mrsettokenoblique{sentences}{वाक्यां}{वाक्यां}
+% \coloneq (:=), which Richard's math font newtxmath provides and set theory's \defis uses; this
+% localization typesets mathematics in Palatino (mathpazo), which has no \coloneq
+\providecommand*{\coloneq}{\mathrel{\mathop:}=}
 
-% 2. Ensure \TAss stays translated in Marathi after all package hooks
-\AddToHook{begindocument/end}[olp-mr-tass]{%
-  \DeclareDocumentMacro\TAss{\text{गृहीतक}}%
-}
-
-% 3. Devanagari-aware \text{...} in math mode (ensures Devanagari shaping + subtle breathing space)
+% Fitting (21 Dec 2026): no line of a translated textbook may stick out beyond the margin. The textbooks keep Richard's
+% drivers, so the fitting is here, where LOCALIZATION.md puts redefinitions; its internal names differ from the copy in the
+% complete-text driver, which is read later and sets the same; titles and running heads only in the textbook class; the comma
+% rule is set inside each formula.
+% A chapter or part title whose widest word is wider than
+% the line is set smaller, so that the word fits; a running head wider than the room beside the page
+% number is scaled down; a display, proof tree or table wider than the line is scaled down to the line. What fits
+% is set as before.
+\RequirePackage{adjustbox}
+% a web address (\url) may break between any two of its characters, so that an address alone on its line stays
+% inside the margin (xurl; 21 Dec 2026)
+\RequirePackage{xurl}
+\edef\OLPlocfitrestoreat{\catcode`\noexpand\@=\the\catcode`\@\relax}\makeatletter
 \ExplSyntaxOn
-\regex_const:Nn \c_olp_mr_deva_regex { [\x{0900}-\x{097F}] }
-\AddToHook{begindocument/end}[olp-mr-deva-math-text]{%
-  \NewCommandCopy{\OLPMrOrigText}{\text}%
-  \DeclareRobustCommand{\text}[1]{{\ifmmode
-      \regex_match:NnTF \c_olp_mr_deva_regex { #1 }
-        {\mkern2mu\OLPMrOrigText{\foreignlanguage{marathi}{\setlength{\mathsurround}{1pt}#1}}\mkern2mu}%
-        {\OLPMrOrigText{#1}}%
-    \else
-      \regex_match:NnTF \c_olp_mr_deva_regex { #1 }
-        {\mbox{\foreignlanguage{marathi}{\setlength{\mathsurround}{1pt}#1}}}%
-        {\mbox{#1}}%
-    \fi
-  }}%
-  \pdfstringdefDisableCommands{\def\text#1{#1}}%
-}
+\dim_new:N \g__olplocfit_dim
+\seq_new:N \l__olplocfit_seq
+\box_new:N \l__olplocfit_box
+\seq_new:N \l__olplocfit_math_seq
+\int_new:N \l__olplocfit_int
+\cs_new_protected:Npn \__olplocfit_words:n #1
+  {
+    \seq_set_split:Nnn \l__olplocfit_seq { ~ } {#1}
+    \seq_map_inline:Nn \l__olplocfit_seq
+      {
+        \hbox_set:Nn \l__olplocfit_box {##1}
+        \dim_compare:nNnT { \box_wd:N \l__olplocfit_box } > { \g__olplocfit_dim }
+          { \dim_gset:Nn \g__olplocfit_dim { \box_wd:N \l__olplocfit_box } }
+      }
+  }
+% of a title with a formula the words outside the formula are measured
+\cs_new_protected:Npn \OLPlocfittitle #1#2
+  {
+    \dim_gzero:N \g__olplocfit_dim
+    \int_zero:N \l__olplocfit_int
+    \seq_set_split:Nnn \l__olplocfit_math_seq { $ } {#2}
+    \seq_map_inline:Nn \l__olplocfit_math_seq
+      {
+        \int_incr:N \l__olplocfit_int
+        \int_if_odd:nT { \l__olplocfit_int } { \__olplocfit_words:n {##1} }
+      }
+    \dim_compare:nNnT { \g__olplocfit_dim } > { \linewidth }
+      {
+        \iow_log:n { OLPlocfit:~title~set~smaller }
+        \fontsize
+          { \dim_eval:n { #1 * \dim_ratio:nn { \linewidth } { \g__olplocfit_dim } * 97 / 100 } }
+          { \dim_eval:n { #1 * \dim_ratio:nn { \linewidth } { \g__olplocfit_dim } * 97 / 100 } }
+        \selectfont
+      }
+  }
 \ExplSyntaxOff
-
-% 4. Breathing space around inline math, gentle tabular padding, ToC section numwidth,
-%    item cross-ref formatting, photo-credit orphan guard, and English Pagella bibliography
-\RequirePackage{needspace}
-\AddToHook{begindocument/end}[olp-mr-typography]{%
-  \setlength{\mathsurround}{1pt}%
-  \ifdefined\extrarowheight\setlength{\extrarowheight}{1.5pt}\fi
-  \ifdefined\cftsectionnumwidth\setlength{\cftsectionnumwidth}{3.3em}\fi
-  \crefformat{enumi}{#2(#1)#3}%
-  \crefformat{enumii}{#2(#1)#3}%
-  \Crefformat{enumi}{#2(#1)#3}%
-  \Crefformat{enumii}{#2(#1)#3}%
-  \ifdefined\bibfont\renewcommand{\bibfont}{\selectlanguage{english}\rmfamily}\fi
-  \ifdefined\bibcleanup\renewcommand{\bibcleanup}{\vskip-\lastskip\selectlanguage{marathi}}\fi
-}
-\AddToHook{cmd/photocredits/before}[olp-mr-photocredits-guard]{%
-  \Needspace{8\baselineskip}%
-}
+\ifdefined\barwidth
+\renewcommand*{\printchaptertitle}[1]{%
+  \chaptitlefont\OLPlocfittitle{\f@size pt}{#1}#1\\[-\baselineskip]%
+  \hspace*{-20pt}%
+  \smash{\color{OLPcolor}\rule{\barwidth}{350pt}}}
+\renewcommand*{\printparttitle}[1]{\parttitlefont\OLPlocfittitle{\f@size pt}{#1}#1}
+\fi
+\newsavebox\OLP@locfitbox
+\newlength\OLP@locfitwd
+\newcommand*{\OLPlocfithead}[1]{%
+  \setlength\OLP@locfitwd{\dimexpr\linewidth-3em\relax}% inside memoir's head parbox
+  \sbox\OLP@locfitbox{#1}%
+  \ifdim\wd\OLP@locfitbox>\OLP@locfitwd\wlog{OLPlocfit: running head scaled}%
+    \resizebox{\OLP@locfitwd}{!}{\usebox\OLP@locfitbox}\else\usebox\OLP@locfitbox\fi}
+\AtBeginDocument{\ifcsname ps@OLPpage\endcsname
+  \def\OLP@loctmp{screen}%
+  \ifx\OLPassetversion\OLP@loctmp
+    \makeoddhead{OLPpage}{\small\sffamily\color{OLPcolor}\OLPlocfithead{\leftmark}}{}{\color{OLPcolor}\sffamily\bfseries\thepage}%
+    \makeevenhead{OLPpage}{\small\sffamily\color{OLPcolor}\OLPlocfithead{\leftmark}}{}{\color{OLPcolor}\sffamily\bfseries\thepage}%
+  \else
+    \makeoddhead{OLPpage}{\small\sffamily\color{OLPcolor}\OLPlocfithead{\rightmark}}{}{\color{OLPcolor}\sffamily\bfseries\thepage}%
+    \makeevenhead{OLPpage}{\color{OLPcolor}\sffamily\bfseries\thepage}{}{\small\sffamily\color{OLPcolor}\OLPlocfithead{\leftmark}}%
+  \fi\fi}
+% displays: measured first; one with \intertext, a tag or a label is left as it is
+\newif\ifOLP@locplain
+% \in@ of the kernel, for an argument that may contain a blank line
+\long\def\OLP@locin#1#2{\long\def\OLP@locin@##1#1##2##3\OLP@locin@{\ifx\OLP@locmark##2\in@false\else\in@true\fi}%
+  \OLP@locin@#2#1\OLP@locmark\OLP@locin@}
+\long\def\OLP@loccheckplain#1{\OLP@locplaintrue
+  \OLP@locin{\intertext}{#1}\ifin@\OLP@locplainfalse\fi
+  \OLP@locin{\shortintertext}{#1}\ifin@\OLP@locplainfalse\fi
+  \OLP@locin{\tag}{#1}\ifin@\OLP@locplainfalse\fi
+  \OLP@locin{\notag}{#1}\ifin@\OLP@locplainfalse\fi
+  \OLP@locin{\nonumber}{#1}\ifin@\OLP@locplainfalse\fi
+  \OLP@locin{\label}{#1}\ifin@\OLP@locplainfalse\fi}
+\long\def\[#1\]{\OLP@loccheckplain{#1}%
+  \ifOLP@locplain\sbox\OLP@locfitbox{$\displaystyle#1$}\fi
+  \ifOLP@locplain\ifdim\wd\OLP@locfitbox>\linewidth\else\OLP@locplainfalse\fi\fi
+  \ifOLP@locplain\wlog{OLPlocfit: display scaled from \the\wd\OLP@locfitbox\space to \the\linewidth}%
+    \begin{equation*}\resizebox{\linewidth}{!}{\usebox\OLP@locfitbox}\end{equation*}%
+  \else\begin{equation*}#1\end{equation*}\fi}
+% proof trees (bussproofs, as open-logic.sty defines prooftree)
+% (the finished proof is in the box register \thecur{myBox}; it is scaled there, and \DisplayProof places it)
+\renewenvironment{prooftree}
+  {\begin{center}\bottomAlignProof}
+  {\edef\OLP@loccur{\thecur{myBox}}%
+   \ifdim\wd\OLP@loccur>\linewidth
+     \wlog{OLPlocfit: proof tree scaled from \the\wd\OLP@loccur\space to \the\linewidth}%
+     \setbox\OLP@loccur=\hbox{\resizebox{\linewidth}{!}{\box\OLP@loccur}}%
+   \fi
+   \DisplayProof\end{center}}
+% tables in a table float
+\newif\ifOLP@locintable
+\AtBeginEnvironment{table}{\OLP@locintabletrue}
+\BeforeBeginEnvironment{tabular}{\ifOLP@locintable\begin{adjustbox}{max width=\linewidth,max totalheight=.86\textheight}\fi}
+\AfterEndEnvironment{tabular}{\ifOLP@locintable\end{adjustbox}\fi}
+% a web address (\url) may also break after a hyphen
+\g@addto@macro\UrlBreaks{\do\-}
+% a comma in an inline formula may end a line, with the penalty of a binary operator
+\mathchardef\OLP@loccomma=\mathcode`\,
+\begingroup\lccode`\~=`\,\lowercase{\endgroup\def~}{\OLP@loccomma\ifinner\penalty\binoppenalty\fi}
+\everymath\expandafter{\the\everymath\mathcode`\,=32768\relax}
+% the text of a link (\href) may break after a dot, as a web address does: only a text of plain characters
+% (no command, no formula), and only where hyperref's \href@split is the one this was written for
+\protected\long\def\OLP@locbreakdots#1{%
+  \edef\OLP@loctmpa{\detokenize{#1}}%
+  \edef\OLP@loctmpb{\noexpand\in@{\@backslashchar}{\OLP@loctmpa}}\OLP@loctmpb
+  \ifin@\else\edef\OLP@loctmpb{\noexpand\in@{\string$}{\OLP@loctmpa}}\OLP@loctmpb\fi
+  \ifin@\expandafter\@firstoftwo\else\expandafter\@secondoftwo\fi
+    {#1}{\OLP@locbreakdots@{#1}}}
+\ExplSyntaxOn
+\tl_new:N \l__olplocfit_tl
+\cs_new_protected:Npn \OLP@locbreakdots@ #1
+  {
+    \tl_set:Nn \l__olplocfit_tl {#1}
+    \tl_replace_all:Nnn \l__olplocfit_tl { . } { . \penalty \exhyphenpenalty }
+    \tl_use:N \l__olplocfit_tl
+  }
+\ExplSyntaxOff
+\begingroup
+  \catcode`\$=6 \catcode`\#=12
+  \gdef\OLP@lochrefsplit@old$1#$2#$3\\$4{\hyper@@link{$1}{$2}{$4}\endgroup}%
+  \gdef\OLP@lochrefsplit@new$1#$2#$3\\$4{\hyper@@link{$1}{$2}{\OLP@locbreakdots{$4}}\endgroup}%
+\endgroup
+\AddToHook{begindocument/end}{\ifx\href@split\OLP@lochrefsplit@old\let\href@split\OLP@lochrefsplit@new
+  \else\ifx\href@split\OLP@hrefsplit@new\else\PackageWarning{OpenLogic}{fitting: link texts are left as they are (hyperref's \string\href@split\space differs)}\fi\fi}
+% align* and multline*: a display too wide is set as aligned or gathered and scaled down to the line. An
+% align* with \intertext keeps its common alignment unless one of its parts is too wide; then each part is set on
+% its own, with the text between them. (In right-to-left books babel ends every align* with an empty \tag*{};
+% \tag@true below keeps that hook for the inner align* only.)
+\newif\ifOLP@locwide
+\expandafter\let\expandafter\OLP@localignstar\csname align*\endcsname
+\expandafter\let\expandafter\OLP@locendalignstar\csname endalign*\endcsname
+\renewenvironment{align*}{\collect@body\OLP@localign}{}
+\long\def\OLP@localign#1{\OLP@locin{\intertext}{#1}%
+  \ifin@
+    \global\OLP@locwidefalse
+    \OLP@locmeasure#1\intertext{}\OLP@locend\OLP@locmeasureall{#1}
+    \ifOLP@locwide\OLP@locsplitalign#1\intertext{}\OLP@locend\else\OLP@locorigalign{#1}\fi
+  \else\OLP@localignpart{#1}\fi
+  \tag@true}
+\long\def\OLP@locmeasure#1\intertext#2#3\OLP@locend{%
+  \ifblank{#1}{}{\OLP@loccheckplain{#1}%
+    \ifOLP@locplain\sbox\OLP@locfitbox{$\displaystyle\begin{aligned}#1\end{aligned}$}%
+      \ifdim\wd\OLP@locfitbox>\linewidth\global\OLP@locwidetrue\fi\fi}%
+  \ifblank{#3}{}{\OLP@locmeasure#3\OLP@locend}}
+\long\def\OLP@locsplitalign#1\intertext#2#3\OLP@locend{%
+  \OLP@localignpart{#1}#2%
+  \ifblank{#3}{}{\OLP@locsplitalign#3\OLP@locend}}
+\long\def\OLP@localignpart#1{\ifblank{#1}{}{\OLP@localignpart@{#1}}}
+\long\def\OLP@localignpart@#1{\OLP@loccheckplain{#1}%
+  \ifOLP@locplain\sbox\OLP@locfitbox{$\displaystyle\begin{aligned}#1\end{aligned}$}\fi
+  \ifOLP@locplain\ifdim\wd\OLP@locfitbox>\linewidth\else\OLP@locplainfalse\fi\fi
+  \ifOLP@locplain\wlog{OLPlocfit: display scaled from \the\wd\OLP@locfitbox\space to \the\linewidth}%
+    \begin{equation*}\resizebox{\linewidth}{!}{\usebox\OLP@locfitbox}\end{equation*}%
+  \else\OLP@locorigalign{#1}\fi}
+\long\def\OLP@locorigalign#1{\begingroup
+    \expandafter\let\csname align*\endcsname\OLP@localignstar
+    \expandafter\let\csname endalign*\endcsname\OLP@locendalignstar
+    \begin{align*}#1\end{align*}%
+  \endgroup}
+\expandafter\let\expandafter\OLP@locmultlinestar\csname multline*\endcsname
+\expandafter\let\expandafter\OLP@locendmultlinestar\csname endmultline*\endcsname
+\renewenvironment{multline*}{\collect@body\OLP@locmultline}{}
+\long\def\OLP@locmultline#1{\OLP@loccheckplain{#1}%
+  \ifOLP@locplain\sbox\OLP@locfitbox{$\displaystyle\begin{gathered}#1\end{gathered}$}\fi
+  \ifOLP@locplain\ifdim\wd\OLP@locfitbox>\linewidth\else\OLP@locplainfalse
+    % it fits the line, but multline* sets its first line \multlinegap from the left margin and its last line
+    % \multlinegap from the right one: a smaller gap for this display, so that its widest line fits
+    \ifdim\wd\OLP@locfitbox>\dimexpr\linewidth-\multlinegap\relax
+      \multlinegap=\dimexpr\linewidth-\wd\OLP@locfitbox\relax
+      \wlog{OLPlocfit: multline gap set to \the\multlinegap}%
+    \fi\fi\fi
+  \ifOLP@locplain\wlog{OLPlocfit: display scaled from \the\wd\OLP@locfitbox\space to \the\linewidth}%
+    \begin{equation*}\resizebox{\linewidth}{!}{\usebox\OLP@locfitbox}\end{equation*}%
+  \else\begingroup
+    \expandafter\let\csname multline*\endcsname\OLP@locmultlinestar
+    \expandafter\let\csname endmultline*\endcsname\OLP@locendmultlinestar
+    \begin{multline*}#1\end{multline*}%
+  \endgroup\fi}
+% (for the six textbooks, 21 Dec 2026) the material that Sets, Logic, Computation does not have:
+% with \intertext, the parts of an align* share their columns, so the whole is measured too
+\long\def\OLP@locmeasureall#1{\OLP@locplaintrue
+  \OLP@locin{\tag}{#1}\ifin@\OLP@locplainfalse\fi
+  \OLP@locin{\notag}{#1}\ifin@\OLP@locplainfalse\fi
+  \OLP@locin{\nonumber}{#1}\ifin@\OLP@locplainfalse\fi
+  \OLP@locin{\label}{#1}\ifin@\OLP@locplainfalse\fi
+  \ifOLP@locplain\sbox\OLP@locfitbox{$\displaystyle\def\intertext##1{\\}\def\shortintertext##1{\\}\begin{aligned}#1\end{aligned}$}%
+    \ifdim\wd\OLP@locfitbox>\linewidth\global\OLP@locwidetrue\fi\fi}
+% derivations are tables too: scaled down to the line, and no taller than the page leaves room for
+\AtBeginEnvironment{derivation}{\OLP@locintabletrue}
+% tableaux (oltableau): set in a box first; one wider than the line is scaled down to it
+\newsavebox\OLP@loctabbox
+\renewenvironment{oltableau}
+  {\center\setbox\OLP@loctabbox\hbox\bgroup\tableau{}}
+  {\endtableau\egroup
+   \ifdim\wd\OLP@loctabbox>\linewidth
+     \wlog{OLPlocfit: tableau scaled from \the\wd\OLP@loctabbox\space to \the\linewidth}%
+     \resizebox{\linewidth}{!}{\usebox\OLP@loctabbox}%
+   \else\usebox\OLP@loctabbox\fi
+   \endcenter}
+% a proof tree placed with \DisplayProof outside the prooftree environment is scaled down to the line as well
+\let\OLP@locDisplayProof\DisplayProof
+\def\DisplayProof{\edef\OLP@loccur{\thecur{myBox}}%
+  \ifdim\wd\OLP@loccur>\linewidth
+    \wlog{OLPlocfit: proof tree scaled from \the\wd\OLP@loccur\space to \the\linewidth}%
+    \setbox\OLP@loccur=\hbox{\resizebox{\linewidth}{!}{\box\OLP@loccur}}%
+  \fi\OLP@locDisplayProof}
+% eqnarray*: measured as its three columns, as LaTeX sets them; one wider than the line is scaled down to it
+\expandafter\let\expandafter\OLP@loceqnstar\csname eqnarray*\endcsname
+\expandafter\let\expandafter\OLP@locendeqnstar\csname endeqnarray*\endcsname
+\renewenvironment{eqnarray*}{\collect@body\OLP@loceqnarray}{}
+\def\OLP@loceqcr{{\ifnum0=`}\fi\@ifstar\OLP@loceqcr@\OLP@loceqcr@}
+\def\OLP@loceqcr@{\@ifnextchar[\OLP@loceqcr@@{\ifnum0=`{\fi}\cr}}
+\def\OLP@loceqcr@@[#1]{\ifnum0=`{\fi}\cr\noalign{\vskip#1}}
+\long\def\OLP@loceqnarray#1{\OLP@loccheckplain{#1}%
+  \ifOLP@locplain\sbox\OLP@locfitbox{$\displaystyle\vcenter{\let\\\OLP@loceqcr\m@th\openup\jot\tabskip\z@skip
+    \halign{\hfil$\displaystyle{##}$&\hskip2\arraycolsep\hfil${##}$\hfil&\hskip2\arraycolsep$\displaystyle{##}$\hfil\cr
+      #1\crcr}}$}\fi
+  \ifOLP@locplain\ifdim\wd\OLP@locfitbox>\linewidth\else\OLP@locplainfalse\fi\fi
+  \ifOLP@locplain\wlog{OLPlocfit: display scaled from \the\wd\OLP@locfitbox\space to \the\linewidth}%
+    \begin{equation*}\resizebox{\linewidth}{!}{\usebox\OLP@locfitbox}\end{equation*}%
+  \else\begingroup
+    \expandafter\let\csname eqnarray*\endcsname\OLP@loceqnstar
+    \expandafter\let\csname endeqnarray*\endcsname\OLP@locendeqnstar
+    \begin{eqnarray*}#1\end{eqnarray*}%
+  \endgroup\fi}
+% \multirow{..}{*}{text} in a column of fixed width (p): text wider than the column is set to the column's width, as with
+% {=}, so that it stays inside its cell; in other columns, and where it fits, it is set as before
+% (multirow is loaded by open-logic.sty before this file is read)
+\ifdefined\@xmultirow
+  \patchcmd\@xmultirow{\if*#4\multirow@vbox{#1}{}{\hbox{\strut#6\strut}}}{\if*#4\OLP@locmrstar{#1}{#6}}%
+    {\wlog{OLPlocfit: multirow * capped at the column width}}{\wlog{OLPlocfit: multirow left as it is}}\fi
+\long\def\OLP@locmrstar#1#2{\setbox\z@\hbox{\strut#2\strut}%
+  \ifdim\wd\z@>\linewidth
+    \wlog{OLPlocfit: multirow text set to the column width (\the\wd\z@\space for \the\linewidth)}%
+    \multirow@vbox{#1}{\setlength\hsize{\linewidth}\@parboxrestore}{\strut#2\strut\par}%
+  \else\multirow@vbox{#1}{}{\box\z@}\fi}
+% a list that starts right after a run-in heading (a definition or theorem whose text opens with a list): when the heading and
+% the first label do not fit on the line together, the heading is first set as a paragraph of its own (it can then break, as a
+% heading followed by text does), and the list starts on the next line
+\newdimen\OLP@loclistdim
+\def\OLP@loclisthead{%
+  \if@inlabel\ifvmode
+    \OLP@loclistdim\wd\@labels \advance\OLP@loclistdim\itemindent
+    \ifdim\OLP@loclistdim>\dimexpr\linewidth-\leftmargin-\rightmargin\relax
+      \wlog{OLPlocfit: list after a run-in heading moved to the next line}%
+      \leavevmode
+    \fi
+  \fi\fi}
+\patchcmd\list{\@trivlist}{\OLP@loclisthead\@trivlist}%
+  {\wlog{OLPlocfit: a list after a long run-in heading starts on the next line}}{\wlog{OLPlocfit: list left as it is}}
+% a numbered align whose widest row is wider than the line (long words or references in its \text parts) is set in a smaller
+% size, so that it fits; numbers and labels kept.
+% amsmath ends align*, flalign and alignat with \endalign, so \endalign stays as it is except at the end of an align this has set;
+% the rows are measured as aligned, where a tag or label is skipped: amsmath's \invalid@tag (which aligned calls for \tag)
+% only removes the tag, read as an argument, so that a tag with braces inside it is read whole.
+\newif\ifOLP@locnumwrap
+\let\OLP@locnalign\align
+\let\OLP@locendnalign\endalign
+\def\align{\collect@body\OLP@locnumalign}
+\def\endalign{\ifOLP@locnumwrap\else\expandafter\OLP@locendnalign\fi}
+\long\def\OLP@locnumalignorig#1{\begingroup\let\align\OLP@locnalign\let\endalign\OLP@locendnalign\OLP@locnumwrapfalse
+  \begin{align}#1\end{align}\endgroup}
+\long\def\OLP@locnumalign#1{\OLP@locplaintrue
+  \OLP@locin{\intertext}{#1}\ifin@\OLP@locplainfalse\fi
+  \OLP@locin{\shortintertext}{#1}\ifin@\OLP@locplainfalse\fi
+  \OLP@locin{\displaybreak}{#1}\ifin@\OLP@locplainfalse\fi
+  \ifOLP@locplain
+    \begingroup
+      \def\invalid@tag##1{\gobble@tag}\let\label\@gobble\let\ollabel\@gobble\let\notag\relax\let\nonumber\relax
+      \global\setbox\OLP@locfitbox\hbox{$\displaystyle\begin{aligned}#1\end{aligned}$}%
+    \endgroup
+    \ifdim\wd\OLP@locfitbox>\linewidth\else\OLP@locplainfalse\fi
+  \fi
+  \ifOLP@locplain
+    \wlog{OLPlocfit: numbered display set smaller (\the\wd\OLP@locfitbox\space for \the\linewidth)}%
+    \begingroup
+      \fontsize{\the\dimexpr\dimexpr\f@size pt*\linewidth/\wd\OLP@locfitbox\relax*97/100\relax}{\f@baselineskip}\selectfont
+      \OLP@locnumalignorig{#1}%
+    \endgroup
+  \else\OLP@locnumalignorig{#1}\fi
+  \OLP@locnumwraptrue}
+\OLPlocfitrestoreat

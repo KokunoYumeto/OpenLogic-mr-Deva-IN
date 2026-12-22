@@ -22,7 +22,7 @@
 नेमून दिलेली फलने यांपासून त्याचे !!{value} काढले जाते. विधेयांना
 दिलेल्या अर्थनिर्धारणामुळे \printtoken{oblique}{structure}च्या प्रांतात !!{formula} सत्य
 होत असेल, तर \printtoken{oblique}{formula}ची त्या \printtoken{oblique}{structure}त \emph{पूर्ति
-होते}. पूर्तिची ही संकल्पना विगमनाधारित रीतीने विनिर्दिष्ट केली जाते:
+होते}. पूर्तीची ही संकल्पना विगमनाधारित रीतीने विनिर्दिष्ट केली जाते:
 आण्विक \printtoken{oblique plural}{formula}ची पूर्ति केव्हा होते हे \printtoken{oblique}{structure}चे
 विनिर्देशन थेट सांगते; आणि एखाद्या जटिल \printtoken{oblique}{formula}ची पूर्ति केव्हा
 होते हे आपण त्याचा मुख्य संयोजक किंवा संख्यापक आणि त्याच्या तात्काळ
@@ -32,7 +32,7 @@
 \printtoken{oblique}{formula}च्या तात्काळ \printtoken{oblique}{subformula}त मुक्त
 !!{variable} असतो आणि !!{structure}s या \printtoken{oblique plural}{variable}ची
 !!{value}s विनिर्दिष्ट करत नाहीत.
-ही अडचण हाताळण्यासाठी आपण \emph{चर-मूल्यांकने} ही आणतो आणि पूर्तिची
+ही अडचण हाताळण्यासाठी आपण \emph{!!{variable}-मूल्यांकने} ही आणतो आणि पूर्तीची
 व्याख्या केवळ \printtoken{oblique}{structure}च्या सापेक्ष न देता, !!a{structure} आणि
 चर-मूल्यांकन या दोहोंच्या सापेक्ष देतो.
 \end{explain}
@@ -56,7 +56,7 @@
 
 \begin{defn}[पदांचे !!^{value}]
 $t$ हे भाषा~$\Lang L$ हिचे पद, $\Struct M$ ही~$\Lang L$ साठीची
-!!{structure} आणि $s$ हे~$\Struct M$ साठीचे चर-मूल्यांकन असेल, तर \emph{!!{value}}~$\Value{t}{M}[s]$ पुढीलप्रमाणे
+!!{structure} आणि $s$ हे~$\Struct M$ साठीचे !!{variable}-मूल्यांकन असेल, तर \emph{!!{value}}~$\Value{t}{M}[s]$ पुढीलप्रमाणे
 परिभाषित केले जाते:
 \begin{enumerate}
 \item \indcase{t}{c}{$\Value{\indfrm}{M}[s] = \Assign{\indcomplex}{M}$.}
@@ -70,9 +70,9 @@ $t$ हे भाषा~$\Lang L$ हिचे पद, $\Struct M$ ही~$\Lang
 \end{defn}
 
 \begin{defn}[$x$-पर्याय]
-$s$ हे !!a{structure}~$\Struct M$ साठीचे चर-मूल्यांकन
+$s$ हे !!a{structure}~$\Struct M$ साठीचे !!{variable}-मूल्यांकन
 असेल, तर~$s$ पासून फार तर~$x$ ला नेमून दिलेल्या मूल्यातच भिन्न असणारे
-$\Struct M$ साठीचे कोणतेही चर-मूल्यांकन~$s'$ याला~$s$ चा
+$\Struct M$ साठीचे कोणतेही !!{variable}-मूल्यांकन~$s'$ याला~$s$ चा
 \emph{$x$-पर्याय} म्हणतात. $s'$ हा~$s$ चा $x$-पर्याय असेल, तर आपण
 $\varAssign{s'}{s}{x}$ असे लिहितो.
 \end{defn}
@@ -84,7 +84,7 @@ $\varAssign{s'}{s}{x}$ असे लिहितो.
 \end{explain}
 
 \begin{defn}
-  $s$ हे !!a{structure}~$\Struct M$ साठीचे चर-मूल्यांकन
+  $s$ हे !!a{structure}~$\Struct M$ साठीचे !!{variable}-मूल्यांकन
   आणि $m \in \Domain{M}$ असेल, तर चर-मूल्यांकन~$\Subst{s}{m}{x}$ हे पुढील
   रीतीने परिभाषित केलेले चर-मूल्यांकन आहे:
   \[\Subst{s}{m}{x}(y) = \begin{cases}
@@ -99,7 +99,7 @@ $\varAssign{s'}{s}{x}$ असे लिहितो.
 
 \begin{defn}[पूर्ति]
 \ollabel{defn:satisfaction}
-!!a{structure}~$\Struct M$ मध्ये चर-मूल्यांकन~$s$ याच्या
+!!a{structure}~$\Struct M$ मध्ये !!{variable}-मूल्यांकन~$s$ याच्या
 सापेक्ष !!a{formula}~$!A$ ची पूर्ति, संकेतांत $\Sat{M}{!A}[s]$, पुढीलप्रमाणे
 पुनरावर्ती रीतीने परिभाषित केली जाते. (``$\Sat{M}{!A}[s]$ नाही'' या
 अर्थाने आपण $\Sat/{M}{!A}[s]$ असे लिहितो.)
@@ -168,12 +168,11 @@ $!B(m)$ हे !!a{formula} नसते (म्हणजे $\Subst{!B}{m}{x}$ 
 संच !!{denumerable} आहे; म्हणून $\Domain{M}$ हा !!{enumerable} नसेल,
 तर प्रत्येक वस्तूला नाव देण्यासाठी पुरेसे !!{constant}s सुद्धा नसतात.
 
-ही अडचण सोडवण्यासाठी आपण चर-मूल्यांकने आणतो; त्यांमुळे
+ही अडचण सोडवण्यासाठी आपण !!{variable}-मूल्यांकने आणतो; त्यांमुळे
 चरे प्रांतातील \printtoken{oblique plural}{element}शी थेट जोडता येतात. मग, उदाहरणार्थ,
 \iftag{prvEx}{$\lexists[x][!B(x)]$}{$\lforall[x][!B(x)]$} ची~$\Struct M$
 मध्ये पूर्ति तेव्हा आणि केवळ तेव्हाच होते, जेव्हा
-\iftag{prvEx}{किमान एका $m \in \Domain{M}$ साठी}{प्रत्येक
-$m \in \Domain{M}$ साठी $\Sat{M}{!B(m)}$}, असे न म्हणता आपण म्हणतो:
+\iftag{prvEx}{किमान एका $m \in \Domain{M}$ साठी}{प्रत्येक $m \in \Domain{M}$ साठी} $\Sat{M}{!B(m)}$, असे न म्हणता आपण म्हणतो:
 त्या सूत्राची~$\Struct M$ मध्ये~$s$ च्या \emph{सापेक्ष} पूर्ति तेव्हा आणि केवळ
 तेव्हाच होते, जेव्हा $!B(x)$ ची~$\Subst{s}{m}{x}$ च्या सापेक्ष
 \iftag{prvEx}{किमान एका}{प्रत्येक} $m \in \Domain M$ साठी पूर्ति होते.
@@ -203,11 +202,11 @@ $s(x) = 1$ हे~$\Struct{M}$ साठीचे चर-मूल्यां�
 \Value{f(a,b)}{M}[s] & = \Assign{f}{M}(1, 2) = 1+2 = 3.
 \intertext{$f(f(a,b),a)$ चे मूल्य काढण्यासाठी पुढील अभिव्यक्ती विचारात घ्यावी लागते:}
 \Value{f(f(a,b),a)}{M}[s] & = \Assign{f}{M}(\Value{f(a, b)}{M}[s],
-\Value{a}{M}[s])\olmrdisplaybreak{}= \Assign{f}{M}(3, 1) = 3,
+\Value{a}{M}[s]) = \Assign{f}{M}(3, 1) = 3,
 \intertext{कारण $3+1 > 3$. $s(x) = 1$ आणि $\Value{x}{M}[s] =
   s(x)$ असल्यामुळे आपल्याकडे पुढील समीकरणही आहे:}
 \Value{f(f(a,b),x)}{M}[s] & = \Assign{f}{M}(\Value{f(a, b)}{M}[s],
-\Value{x}{M}[s])\olmrdisplaybreak{}= \Assign{f}{M}(3, 1) = 3,
+\Value{x}{M}[s]) = \Assign{f}{M}(3, 1) = 3,
 \end{align*}
 
 आण्विक !!{formula}~$R(t_1, t_2)$ च्या फलसाधकांच्या मूल्यांची क्रमित
@@ -340,7 +339,7 @@ $s_1 = s$ हे लक्षात घ्या ($s$ हा नेहमीच 
 \]
 $\Sat/{M}{R(a,x)}[\Subst{s}{3}{x}]$ आणि
 $\Sat/{M}{R(a,x)}[\Subst{s}{4}{x}]$ असल्यामुळे, सशर्त सूत्राच्या
-उत्तरांगाची सत्यता तपासावी लागणारी प्रकरणे फक्त $m = 1$ आणि
+उत्तरांगाची सत्यता तपासावी लागणारी रोचक प्रकरणे फक्त $m = 1$ आणि
 $m = 2$ ही आहेत. $\Sat{M}{\lexists[y][R(x,y)]}[\Subst{s}{1}{x}]$ आहे
 का? किमान एक $n \in \Domain M$ असा असेल की
 $\Sat{M}{R(x,y)}[\Subst{\Subst{s}{1}{x}}{n}{y}]$, तर ते खरे आहे.
@@ -350,7 +349,7 @@ $\tuple{1,1} \in \Assign{R}{M}$ असल्यामुळे उत्तर �
 %
 
 $\Sat{M}{\lexists[y][R(x,y)]}[\Subst{s}{2}{x}]$ आहे का हे ठरवण्यासाठी
-आपल्याला चर-मूल्यांकने
+आपल्याला !!{variable}-मूल्यांकने
 $\Subst{\Subst{s}{2}{x}}{n}{y}$ तपासावी लागतात. इथे $n = 1$ साठी हे
 चर-मूल्यांकन $s_2 = \Subst{s}{2}{x}$ आहे आणि ते $R(x,y)$ ची पूर्ति करत
 नाही ($s_2(x) = 2$, $s_2(y) = 1$ आणि
@@ -373,7 +372,7 @@ $\Sat{M}{\lexists[y][R(x,y)]}[\Subst{s}{m}{x}]$ ($m = 1$, $2$ असेल त�
 \]
 फक्त $m = 1$ आणि $m = 2$ यांच्यासाठी
 $\Sat{M}{R(a,x)}[\Subst{s}{m}{x}]$. पण~$m$ च्या या दोन्ही मूल्यांपैकी
-प्रत्येकासाठी एक $n \in \Domain M$ आहे---$m=1$ साठी $n = 4$
+प्रत्येकासाठी पुन्हा एक $n \in \Domain M$ आहे---उदा., $m=1$ साठी $n = 4$
 आणि $m=2$ साठी $n = 1$---ज्यामुळे
 $\Sat/{M}{R(x,y)}[\Subst{\Subst{s}{m}{x}}{n}{y}]$ आणि म्हणून $m = 1$
 व $m = 2$ साठी
@@ -437,7 +436,7 @@ $\Sat{M}{\lforall[x][!B(x)]}[s]$ तेव्हा आणि केवळ त�
 तुमचे उत्तर का योग्य आहे ते स्पष्ट करा.
 
 (b) ज्यात या \printtoken{oblique}{formula}ची पूर्ति होत नाही अशी वेगळी रचना आणि
-चर-मूल्यांकन द्या.
+!!{variable}-मूल्यांकन द्या.
 \end{prob}
 
 \end{document}

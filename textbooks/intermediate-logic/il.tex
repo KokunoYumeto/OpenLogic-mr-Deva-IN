@@ -1,19 +1,10 @@
-% Generated from upstream il.tex at 910f42b283dc756cc3847a920b48a16f8c154cbe.
-% Localized settings are loaded from the accompanying preamble files.
 % ic.tex
 %
 % driver file ic.tex to produce text
 
-\newif\ifslcChapterSummaries
-\slcChapterSummariestrue
-\preto\OLEndChapterHook{%
-  \ifslcChapterSummaries
-  \edef\slcSummaryFile{include/summary-\number\value{chapter}.tex}%
-  \IfFileExists{\slcSummaryFile}{%
-    \section*{सारांश}\addcontentsline{toc}{section}{सारांश}%
-    {\let\emph\textbf\input{\slcSummaryFile}}}{}%
-  \fi
-}
+\preto\OLEndChapterHook{\IfFileExists{include/summary-\thechapter}
+        {\section*{सारांश}\addcontentsline{toc}{section}{सारांश}
+        \let\emph\textbf\input{include/summary-\thechapter}\let\emph\textit}{}}
 
 \problemsperchapter
 \allowdisplaybreaks
@@ -24,14 +15,7 @@
 
 \input{include/preface}
 
-\ifdefined\OLPScreenEdition
-  \let\ILPrintBreak\cleardoublepage
-  \let\cleardoublepage\clearpage
-  \mainmatter
-  \let\cleardoublepage\ILPrintBreak
-\else
-  \mainmatter
-\fi
+\mainmatter
 
 \olimport*[sets-functions-relations]{sets-functions-relations}
 
@@ -79,10 +63,8 @@
 
 \OLEndChapterHook
 
-\slcChapterSummariesfalse
 \appendix
-\AddToHookNext{cmd/mempartstarinfo/after}{\addcontentsline{toc}{part}{परिशिष्टे}}
-\part*{परिशिष्टे}
+\part*{परिशिष्टे}\addcontentsline{toc}{part}{परिशिष्टे}
 
 \input{il-derivations}\label{deriv:chap}
 
@@ -93,8 +75,8 @@
 \stopproblems
 \def\ifproblems#1{}
 
+\def\figurename{आकृती}
 
-\setlength{\olphotowidth}{.45\textwidth}
 \chapter{चरित्रे}\label{bios:chap}
 
 \olimport*[history/biographies]{georg-cantor}
@@ -124,12 +106,7 @@
 \clearpage
 \photocredits
 
-\nocite{Peter1967,Frege1953}
 \bibliographystyle{\olpath/bib/natbib-oup}
-\bibliography{\olpath/bib/open-logic,il}
+\bibliography{\olpath/bib/open-logic.bib,il.bib}
 
-{% The two-line Marathi heading leaves less room for the About text.
-\addtolength{\beforechapskip}{-\baselineskip}%
-\addtolength{\afterchapskip}{-\baselineskip}%
-\AddToHookNext{cmd/memchapstarinfo/after}{\markboth{ओपन लॉजिक प्रकल्पाविषयी}{ओपन लॉजिक प्रकल्पाविषयी}}%
-\olimport*{\olpath/locale/\ollangid/content/open-logic-about}\par}
+\olimport*{\olpath/locale/\ollangid/content/open-logic-about}

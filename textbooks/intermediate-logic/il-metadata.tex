@@ -1,40 +1,13 @@
-% मुखपृष्ठावरील ग्रंथाची माहिती.
+% Metadata for boxes-and-diamonds
 
-\setOLPbooktitle[मध्यम स्तरावरील\protect\\ तर्कशास्त्र]{मध्यम स्तरावरील तर्कशास्त्र}
+\setOLPbooktitle{मध्यम स्तरावरील तर्कशास्त्र}
 \setOLPbooksubtitle{एक मुक्त परिचय}
-\setOLPauthor{Michael Hallett आणि Richard Zach}
-\setOLPbookversion{हिवाळी सत्र २०२४}{W24}
-\setOLPsourcelink{https://builds.openlogicproject.org/textbooks/intermediate-logic/}
+\setOLPauthor{Michael Hallett \& Richard Zach}
+\setOLPbookversion{हिवाळी सत्र 2024}{W24}
+\setOLPsourcelink{https://github.com/KokunoYumeto/OpenLogic-mr-Deva-IN/tree/main/textbooks/intermediate-logic}
 \setOLPauthorlink{https://richardzach.org/}
-\patchcmd{\OLPfrontmatter}{\textsc{\OLPbookversion}}{\textbf{\OLPbookversion}}{}{%
-  \PackageError{slc}{The pinned title-page version format was not found}{}%
-}
-\ifdefined\OLPScreenEdition
-% Keep both lines of the Marathi subtitle in the white title area.
-\patchcmd{\OLPscreencover}{\vspace*{1.7cm}}{\vspace*{1.55cm}}{}{%
-  \PackageError{slc}{The screen-cover top spacing was not found}{}%
-}
-\patchcmd{\OLPscreencover}{\vspace*{1cm}}{\vspace*{.2cm}}{}{%
-  \PackageError{slc}{The screen-cover subtitle spacing was not found}{}%
-}
-\renewcommand*{\OLPtitlecoverfont}{\fontsize{39pt}{45pt}\sffamily\bfseries}
-\renewcommand*{\OLPsubtitlecoverfont}{\fontsize{21pt}{25pt}\sffamily\bfseries}
 
-\fi
-\newcommand*{\ILproduction}{%
-  {\small मराठी यंत्रानुवाद आणि अक्षरजुळणी AI द्वारे\par
-  समन्वय Floris Alderliefste\par}}
-\patchcmd{\OLPfrontmatter}{\textbf{\OLPbookversion}}{%
-  \textbf{\OLPbookversion}\par\medskip\ILproduction}{}{%
-  \PackageError{il}{Title-page version anchor missing}{}}
-\ifdefined\OLPScreenEdition
-  \patchcmd{\OLPscreencover}{3.5in}{2.85in}{}{%
-    \PackageError{il}{Cover artwork position anchor missing}{}}
-  \patchcmd{\OLPscreencover}{4.5in}{5.15in}{}{%
-    \PackageError{il}{Cover artwork height anchor missing}{}}
-  \patchcmd{\OLPscreencover}{\hfill\textbf{\OLPshortbookversion}\hspace*{1cm}\par}{%
-    \hfill\textbf{\OLPshortbookversion}\hspace*{1cm}\par
-    \vskip.2cm\noindent\makebox[\stockwidth][c]{\begin{minipage}{.82\stockwidth}\centering
-    \ILproduction\end{minipage}}\par}{}{%
-    \PackageError{il}{Screen cover version anchor missing}{}}
-\fi
+% the translation was made by artificial intelligence
+\renewcommand*{\olremixedby}{पुनःसंकलन: \OLPauthor\\[.6ex]{\normalsize कृत्रिम बुद्धिमत्तेने केलेले भाषांतर (KokunoYumeto संग्रह)}}
+\let\olOrigColophon\olcolophon
+\renewcommand*{\olcolophon}{कृत्रिम बुद्धिमत्तेने केलेले मराठी भाषांतर, ज्याचे कोणत्याही माणसाने परीक्षण केलेले नाही (KokunoYumeto संग्रह). शरद सत्र 2021 च्या इंग्रजी पाठाचा (F21$\alpha$) ग्रंथविशिष्ट मराठी यंत्रानुवाद आणि त्याचे संपादन OpenAI Codex ने GPT-6.1 Sol वापरून केले. सामायिक पाठाचा मराठी यंत्रानुवाद OpenAI Codex ने GPT-5.6 Sol आणि GPT-6 Sol वापरून केला. पहिल्या भागांतील दहा प्रकरणांचे मराठी सारांश रिचर्ड झॅक यांच्या संच, तर्कशास्त्र, संगणन या पुस्तकातही आहेत. या कामांसाठी तर्कप्रयत्नाची पातळी Ultra होती. सामायिक पाठाची जुळवणी, संपादन आणि अक्षरजुळणी यांत OpenAI चे GPT-6 Astra (Ultra) आणि GPT-6 Astra (ChatGPT Pro), Anthropic चे Claude Opus 5.5 (effort max) आणि Google चे Gemini 4 Neon (extra high effort) यांचा सहभाग आहे. या मराठी आवृत्तीतील अतिरिक्त यंत्रानुवाद, ग्रंथाचे संपादन आणि अक्षरजुळणी OpenAI Codex (GPT-6.3 Astra, reasoning effort max) याने केली आहे. या पुस्तकाचे प्रारंभीचे प्रकरण, सारांश 15 आणि 18, टार्स्की आणि लोब यांच्या प्रमेयांवरील विभाग, आणि शीर्षके यांचे भाषांतर Claude Opus 5.6 (Anthropic) या मॉडेलने कमाल प्रयत्नपातळीवर (effort max) सध्याच्या इंग्रजी पाठावरून नव्याने केले आहे; त्यासाठी Codex चे भाषांतर मसुदा म्हणून वापरले. अपूर्णता आणि संगणनक्षमता या पुस्तकातून घेतलेले सारांश आणि परिशिष्ट यांचे भाषांतर Claude Opus 5.6 (Anthropic) या मॉडेलने कमाल प्रयत्नपातळीवर (effort max), Gemini 4 Neon (Google) या मॉडेलने अतिशय उच्च प्रयत्नपातळीवर (extra high effort) केलेल्या मसुद्यावरून, केले आहे. ज्या मॉडेलांनी प्रकरणांचे भाषांतर केले, त्यांची नावे भाषांतराच्या README मध्ये आहेत.\par\olOrigColophon}

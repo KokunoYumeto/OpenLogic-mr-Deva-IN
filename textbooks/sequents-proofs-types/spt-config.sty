@@ -1,0 +1,88 @@
+% Configuration file for Logic II textbook
+
+% Let's be unpretentious and use A, B, C, etc. for formulas ...
+
+\ollatinformulas
+
+% ... and use bold italic instead of Fraktur for structures
+
+\DeclareMathAlphabet{\mathbi}{OT1}{pplx}{b}{it}
+
+% use the complex formula in induction cases rather
+
+\DeclareDocumentCommand \indcase { s t{!} m m +m }{%
+  \DeclareDocumentMacro \indfrm {#3}%
+  \DeclareDocumentMacro \indfrmp {#3}%
+  \DeclareDocumentMacro \indcomplex {#4}%
+  \IfBooleanTF{#1}
+     {$#3$ हे अणुसूत्र आहे. }{$#3 \ident #4$: }
+  \IfBooleanTF{#2}
+     {हा भाग सरावासाठी.}
+     {#5}}
+
+% no Fraktur
+
+\DeclareDocumentCommand \Struct { m }{\applytofirst{\mathbi}{#1}}
+\DeclareDocumentCommand \mModel { m }{\applytofirst{\mathbi}{#1}}
+\DeclareDocumentCommand \pAssign { m }{\applytofirst{\mathbi}{#1}}
+
+% Rule names
+
+\DeclareDocumentMacro \FalseInt {\ensuremath{\mathrm{X}}}
+\DeclareDocumentMacro \FalseCl {\ensuremath{\mathrm{IP}}}
+
+\DeclareDocumentCommand \Intro { m o } {\ensuremath{{#1}\mathrm{I}\IfNoValueTF{#2}{}{_{#2}}}}
+
+\DeclareDocumentCommand \Elim { m o } {\ensuremath{{#1}\mathrm{E}\IfNoValueTF{#2}{}{_{#2}}}}
+
+\DeclareDocumentMacro \TAss {AS}
+
+% I think I like ``countable'' and ``uncountable'' better?
+
+\settexttoken{enumerable}{गणनीय}{गणनीय}[गणनीय][गणनीय]\definetoken{a}{enumerable}{}\definetoken{A}{enumerable}{}
+
+\settexttoken{nonenumerable}{अगणनीय}{अगणनीय}[अगणनीय][अगणनीय]\definetoken{a}{nonenumerable}{}\definetoken{A}{nonenumerable}{}
+
+\settexttoken{denumerable}{गणनीय अनंत}{गणनीय अनंत}[गणनीय अनंत][गणनीय अनंत]\definetoken{a}{denumerable}{}\definetoken{A}{denumerable}{}
+
+% proof theory - so say "proof", "provable", etc.
+
+% - `derivation`: derivation in a calculus, proof
+
+\settexttoken{derivation}{सिद्धता}{सिद्धता}[सिद्धता][सिद्धता]\definetoken{a}{derivation}{}\definetoken{A}{derivation}{}\definetoken{oblique}{derivation}{सिद्धते}\definetoken{oblique plural}{derivation}{सिद्धतां}
+
+% - `derive`: derive in a calculus, prove
+
+\settexttoken{derive}{सिद्ध}{सिद्ध}[सिद्ध][सिद्ध]\definetoken{a}{derive}{}\definetoken{A}{derive}{}\definetoken{d}{derive}{सिद्ध}\definetoken{D}{derive}{सिद्ध}
+
+% - `derivable`: derivable in a calculus, provable
+
+\settexttoken{derivable}{सिद्धतायोग्य}{सिद्धतायोग्य}[सिद्धतायोग्य][सिद्धतायोग्य]\definetoken{a}{derivable}{}\definetoken{A}{derivable}{}
+
+% - `derivability`: derivability in a calculus, provability
+
+\settexttoken{derivability}{सिद्धतायोग्यता}{सिद्धतायोग्यता}[सिद्धतायोग्यता][सिद्धतायोग्यता]\definetoken{a}{derivability}{}\definetoken{A}{derivability}{}\definetoken{oblique}{derivability}{सिद्धतायोग्यते}\definetoken{oblique plural}{derivability}{सिद्धतायोग्यतां}
+
+% - `nonderivability`: derivability in a calculus, unprovability
+
+\settexttoken{nonderivability}{सिद्धतायोग्यतेचा अभाव}{सिद्धतायोग्यतेचा अभाव}[सिद्धतायोग्यतेचा अभाव][सिद्धतायोग्यतेचा अभाव]\definetoken{a}{nonderivability}{}\definetoken{A}{nonderivability}{}
+
+
+% Biconditional, verum are defined symbols
+
+\tagtrue{defIff,defTrue}
+\tagfalse{prvIff,prvTrue}
+
+% I'll leave cases for conditional, universal quantifier as exercises
+
+\tagtrue{probAnd,probIf,probAll}
+
+% Proof theory, so "proof" instead of "derivation"
+
+\settexttoken{proof}{सिद्धता}{सिद्धता}[सिद्धता][सिद्धता]\definetoken{a}{proof}{}\definetoken{A}{proof}{}\definetoken{oblique}{proof}{सिद्धते}\definetoken{oblique plural}{proof}{सिद्धतां}
+\settexttoken{prove}{सिद्ध}{सिद्ध}[सिद्ध][सिद्ध]\definetoken{a}{prove}{}\definetoken{A}{prove}{}\definetoken{d}{prove}{सिद्ध}\definetoken{D}{prove}{सिद्ध}
+\settexttoken{proving}{सिद्ध करणे}{सिद्ध करणे}[सिद्ध करणे][सिद्ध करणे]\definetoken{a}{proving}{}\definetoken{A}{proving}{}
+\settexttoken{provable}{सिद्धतायोग्य}{सिद्धतायोग्य}[सिद्धतायोग्य][सिद्धतायोग्य]\definetoken{a}{provable}{}\definetoken{A}{provable}{}
+\settexttoken{provability}{सिद्धतायोग्यता}{सिद्धतायोग्यता}[सिद्धतायोग्यता][सिद्धतायोग्यता]\definetoken{a}{provability}{}\definetoken{A}{provability}{}
+\settexttoken{nonprovability}{सिद्धतायोग्यतेचा अभाव}{सिद्धतायोग्यतेचा अभाव}[सिद्धतायोग्यतेचा अभाव][सिद्धतायोग्यतेचा अभाव]\definetoken{a}{nonprovability}{}\definetoken{A}{nonprovability}{}
+

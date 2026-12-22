@@ -1,0 +1,48 @@
+% bd-print-cover.tex
+
+% make a cover PDF for KDP Crown Quarto booksize.
+
+% Unicode fonts for the script of the translation, as in the SLC of this localization: math in
+% Palatino, text fonts from the locale's font file (loaded after \ollangid below)
+\newcommand*{\OLPloadCoverSansFont}{}
+\newcommand*{\OLPloadSansFont}{}
+\newcommand*{\OLPloadMainFont}{}
+\newcommand*{\OLPloadMathFont}{\usepackage{mathpazo}}
+
+\documentclass[cover]{../../../../sty/open-logic-book}
+
+\def\olpath{../../../..}
+
+\newcommand*{\ollangid}{mr}
+\newcommand*{\ollanguage}{marathi}
+\input{\olpath/locale/\ollangid/open-logic-fonts.tex}
+
+\input{\olpath/sty/open-logic.sty}
+
+\input{bd-metadata.tex}
+
+% the width of the spine: the number of pages of the print version
+\IfFileExists{bd-print-mr.pdf}{\edef\olpages{\number\XeTeXpdfpagecount "bd-print-mr.pdf" }}{\PackageError{OpenLogic}{Typeset bd-print.tex first}{}}
+\expandafter\setOLPpagenumber\expandafter{\olpages}
+
+\definecolor{OLPcolor}{RGB}{124,67,110}
+\definecolor{OLPdkcolor}{RGB}{173, 94, 153}
+\definecolor{OLPltcolor}{RGB}{239,189,227}
+
+%\usepackage[x-1a]{pdfx}
+
+\begin{document}
+
+\OLPprintcover{\hfill
+\includegraphics[width=.29\textwidth]{\olpath/assets/portraits/barcan-circle.pdf}
+\includegraphics[width=.29\textwidth]{\olpath/assets/portraits/carnap-circle.pdf}\hfill{}
+
+\includegraphics[width=.29\textwidth]{\olpath/assets/portraits/antonelli-circle.pdf}\hfill
+\includegraphics[width=.29\textwidth]{\olpath/assets/portraits/lewis-circle.pdf}\hfill
+\includegraphics[width=.29\textwidth]{\olpath/assets/portraits/prior-circle.pdf}
+
+\hfill\includegraphics[width=.29\textwidth]{\olpath/assets/portraits/heyting-circle.pdf}
+\includegraphics[width=.29\textwidth]{\olpath/assets/portraits/kripke-circle.pdf}\hfill{}
+
+\vspace{-.5cm}}
+\end{document}

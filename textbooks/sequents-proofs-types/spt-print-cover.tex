@@ -1,0 +1,51 @@
+% spt-print-cover.tex
+
+% make a cover PDF for KDP Crown Quarto booksize.
+
+% Unicode fonts for the script of the translation, as in the SLC of this localization: math in
+% Palatino, text fonts from the locale's font file (loaded after \ollangid below)
+\newcommand*{\OLPloadCoverSansFont}{}
+\newcommand*{\OLPloadSansFont}{}
+\newcommand*{\OLPloadMainFont}{}
+\newcommand*{\OLPloadMathFont}{\usepackage{mathpazo}}
+
+\documentclass[cover]{../../../../sty/open-logic-book}
+
+\def\olpath{../../../..}
+
+\newcommand*{\ollangid}{mr}
+\newcommand*{\ollanguage}{marathi}
+\input{\olpath/locale/\ollangid/open-logic-fonts.tex}
+
+\input{\olpath/sty/open-logic.sty}
+
+\input{spt-metadata.tex}
+
+% the width of the spine: the number of pages of the print version
+\IfFileExists{spt-print-mr.pdf}{\edef\olpages{\number\XeTeXpdfpagecount "spt-print-mr.pdf" }}{\PackageError{OpenLogic}{Typeset spt-print.tex first}{}}
+\expandafter\setOLPpagenumber\expandafter{\olpages}
+
+\definecolor{OLPcolor}{RGB}{124,67,110}
+\definecolor{OLPdkcolor}{RGB}{173, 94, 153}
+\definecolor{OLPltcolor}{RGB}{239,189,227}
+
+%\usepackage[x-1a]{pdfx}
+
+% the translated title needs a smaller title font on the cover than the English one (Richard sets
+% 40pt/45pt on his IC screen cover); size from tb7/mr/COVER_FONTS.tsv
+\renewcommand*{\OLPtitlecoverfont}{\fontsize{54pt}{59pt}\sffamily\bfseries}
+
+\begin{document}
+
+% \OLPprintcover, as in the other print covers (the English calls \OLPscreencover here)
+\OLPprintcover{\hfill\includegraphics[width=.29\textwidth]{\olpath/assets/portraits/curry-circle.pdf}
+\includegraphics[width=.29\textwidth]{\olpath/assets/portraits/gentzen-circle.pdf}\hfill{}
+
+\includegraphics[width=.29\textwidth]{\olpath/assets/portraits/hilbert-circle.pdf}\hfill
+\includegraphics[width=.29\textwidth]{\olpath/assets/portraits/kleene-circle.pdf}\hfill
+
+\hfill\includegraphics[width=.29\textwidth]{\olpath/assets/portraits/heyting-circle.pdf}
+\includegraphics[width=.29\textwidth]{\olpath/assets/portraits/craig-circle.pdf}\hfill{}
+
+\vspace{-.5cm}}
+\end{document}

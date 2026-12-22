@@ -14,44 +14,44 @@
 \begin{explain}
 एखाद्या सामान्य मोडल तर्कशास्त्राच्या~$\Sigma$ सापेक्ष संपूर्ण
 $\Sigma$-सुसंगत संच~$\Delta$ हे ज्याची जगे आहेत,
-असे प्रतिमान~$\mModel{M^\Sigma}$ रचताना अशा “जगां”मधील
+असे प्रतिमान~$\mModel{M^\Sigma}$ रचताना अशा ``जगां''मधील
 प्राप्यता संबंध~$R^\Sigma$ देखील परिभाषित करावा लागेल.
 प्राप्यता संबंध (आणि सत्य-मूल्यांकन~$V^\Sigma$) यांची व्याख्या
 अशी हवी की $\mSat{M^\Sigma}{!A}[\Delta]$ असेल तेव्हा
-आणि तेव्हाच $!A \in \Delta$. हे कसे करावे?
+आणि केवळ तेव्हाच $!A \in \Delta$. हे कसे करावे?
 
 प्राप्यता संबंध परिभाषित केल्यावर, जगातील सत्यतेच्या
 व्याख्येनुसार \iftag{prvBox}{$\mSat{M^\Sigma}{\Box!A}[\Delta]$
-  असेल तेव्हा आणि तेव्हाच $R^\Sigma\Delta\Delta'$ असलेल्या
+  असेल तेव्हा आणि केवळ तेव्हाच $R^\Sigma\Delta\Delta'$ असलेल्या
   प्रत्येक $\Delta'$ साठी $\mSat{M^\Sigma}{!A}[\Delta']$}
   {$\mSat{M^\Sigma}{\Diamond!A}[\Delta]$ असेल तेव्हा
-  आणि तेव्हाच $R^\Sigma\Delta\Delta'$ असलेल्या किमान एका
+  आणि केवळ तेव्हाच $R^\Sigma\Delta\Delta'$ असलेल्या किमान एका
   $\Delta'$ साठी $\mSat{M^\Sigma}{!A}[\Delta']$}.
-$\mSat{M^\Sigma}{!A}[\Delta]$ असेल तेव्हा आणि तेव्हाच
+$\mSat{M^\Sigma}{!A}[\Delta]$ असेल तेव्हा आणि केवळ तेव्हाच
 $!A \in \Delta$ हे सिद्ध करण्यासाठी हे विशेषतः
-मोडल संकारकाने सुरू होणाऱ्या !!{formula}s साठी खरे असणे
+मोडल संकारकाने सुरू होणाऱ्या \printtoken{oblique plural}{formula}साठी खरे असणे
 आवश्यक आहे; म्हणजे
 \iftag{prvBox}{$\mSat{M^\Sigma}{\Box!A}[\Delta]$ असेल
-  तेव्हा आणि तेव्हाच $\Box !A \in \Delta$}
+  तेव्हा आणि केवळ तेव्हाच $\Box !A \in \Delta$}
   {$\mSat{M^\Sigma}{\Diamond!A}[\Delta]$ असेल
-  तेव्हा आणि तेव्हाच $\Diamond !A \in \Delta$}.
+  तेव्हा आणि केवळ तेव्हाच $\Diamond !A \in \Delta$}.
 ही आवश्यकता आणि
 \iftag{prvBox}{$\Box !A$}{$\Diamond !A$}
 साठी जगातील सत्यतेची व्याख्या एकत्र केल्यास:
 \[
 \iftag{prvBox}{%
-  \Box!A \in \Delta \text{ तेव्हा आणि तेव्हाच } !A \in \Delta' \text{
+  \Box!A \in \Delta \text{ तेव्हा आणि केवळ तेव्हाच } !A \in \Delta' \text{
     प्रत्येक $\Delta'$ साठी, जेथे } R^\Sigma\Delta\Delta'}{%
-  \Diamond!A \in \Delta \text{ तेव्हा आणि तेव्हाच } !A \in \Delta' \text{
+  \Diamond!A \in \Delta \text{ तेव्हा आणि केवळ तेव्हाच } !A \in \Delta' \text{
     किमान एका } \Delta' \text{ साठी, जेथे } R^\Sigma\Delta\Delta'}
 \]
 \iftag{prvBox}{डावीकडून उजवीकडे जाणारी दिशा पाहा:
   $\Box !A \in \Delta$ असेल, तर कोणत्याही $!A$
   आणि $R^\Sigma\Delta\Delta'$ असलेल्या कोणत्याही
   $\Delta'$ साठी $!A \in \Delta'$ असे ती सांगते.
-  प्रत्येक $\Box!A \in \Delta$ साठी $!A \in \Delta'$
-  असेल तेव्हा आणि तेव्हाच $R^\Sigma\Delta\Delta'$
-  अशी अट ठेवल्यास हे खरे ठरते. या द्विसशर्ताच्या
+  $R^\Sigma\Delta\Delta'$ असेल तेव्हा आणि केवळ तेव्हाच
+  प्रत्येक $\Box!A \in \Delta$ साठी $!A \in \Delta'$,
+  अशी अट ठेवल्यास हे खरे ठरते. ``तेव्हा आणि केवळ तेव्हाच''च्या
   उजव्या बाजूची अट संक्षिप्तपणे
   $\Setabs{!A}{\Box!A \in \Delta} \subseteq \Delta'$
   अशी लिहिता येते.}{उजवीकडून डावीकडे जाणारी दिशा
@@ -60,23 +60,23 @@ $!A \in \Delta$ हे सिद्ध करण्यासाठी हे व
   तर $\Diamond!A \in \Delta$ असे ती सांगते.
   प्रत्येक $!A \in \Delta'$ साठी $\Diamond!A \in
   \Delta$ असेल तेव्हा $R^\Sigma\Delta\Delta'$
-  खरा ठरतो अशी अट ठेवल्यास हे खरे ठरते. या
-  द्विसशर्ताच्या उजव्या बाजूची अट संक्षिप्तपणे
+  खरा ठरतो अशी अट ठेवल्यास हे खरे ठरते.
+  ``तेव्हा आणि केवळ तेव्हाच''च्या उजव्या बाजूची अट संक्षिप्तपणे
   $\Setabs{\Diamond!A}{!A \in \Delta'} \subseteq \Delta$
   अशी लिहिता येते.}
 
 मग प्रश्न असा आहे: $R^\Sigma$ ची ही व्याख्या
 \iftag{prvBox}{$\Box !A \in \Delta$ असेल तेव्हा आणि
-  तेव्हाच $\mSat{M^\Sigma}{\Box !A}[\Delta]$ याची
+  केवळ तेव्हाच $\mSat{M^\Sigma}{\Box !A}[\Delta]$ याची
   खरोखर हमी देते का? \iftag{prvDiamond}{ती
     }{}}{}\iftag{prvDiamond}{$\Diamond !A \in \Delta$
-  असेल तेव्हा आणि तेव्हाच
+  असेल तेव्हा आणि केवळ तेव्हाच
   $\mSat{M^\Sigma}{\Diamond !A}[\Delta]$ याचीही
   हमी देते का?}{} पुढील काही निष्कर्ष हे सिद्ध करतील.
 \end{explain}
 
 \begin{defn}
-  $\Gamma$ हा !!{formula}s चा संच असेल, तर
+  $\Gamma$ हा \printtoken{oblique plural}{formula}चा संच असेल, तर
   \begin{align*}
     \Box\Gamma & = \Setabs{\Box !B}{!B \in \Gamma}\\
     \Diamond\Gamma & = \Setabs{\Diamond !B}{!B \in \Gamma}\\
@@ -86,20 +86,18 @@ $!A \in \Delta$ हे सिद्ध करण्यासाठी हे व
   \end{align*}
 \end{defn}
 
-दुसऱ्या शब्दांत, $\Box\Gamma$ म्हणजे~$\Gamma$ मधील
-प्रत्येक !!{formula} च्या पुढे $\Box$ लावलेला संच;
-ही सर्व सूत्रे~$\Gamma$ मधूनच घेतली जातात.
+दुसऱ्या शब्दांत, $\Box\Gamma$ म्हणजे~$\Gamma$ मधील प्रत्येक \printtoken{oblique}{formula}च्या पुढे $\Box$ लावून मिळणारा~$\Gamma$;
 $\Box^{-1}\Gamma$ मध्ये~$\Gamma$ मधील $\Box$ ने
-सुरू होणाऱ्या सर्व !!{formula}s मधील सुरुवातीचा
+सुरू होणाऱ्या सर्व \printtoken{oblique plural}{formula}मधील सुरुवातीचा
 $\Box$ काढून टाकला जातो. ही व्याख्या स्वतंत्रपणे
-फारशी महत्त्वाची नाही, पण संकेतलेखन बरेच सोपे करते.
+फारशी महत्त्वाची नाही, पण चिन्हांकन बरेच सोपे करते.
 
 लक्षात घ्या की $\Box\Box^{-1}\Gamma \subseteq \Gamma$:
 \[
 \Box\Box^{-1}\Gamma = \Setabs{\Box!B}{\Box!B \in \Gamma}
 \]
 म्हणजे हा~$\Gamma$ मधील $\Box$ ने सुरू होणाऱ्या
-सर्व !!{formula}s चाच संच आहे.
+सर्व \printtoken{oblique plural}{formula}चाच संच आहे.
 
 \begin{lem}\ollabel{lem:box1}
   $\Gamma \Proves[\Sigma] !A$ असेल, तर
@@ -138,21 +136,21 @@ $\Box$ काढून टाकला जातो. ही व्याख्�
 \begin{prop}\ollabel{prop:box}
   $\Gamma$ हा संपूर्ण $\Sigma$-सुसंगत असेल,
   तर $\Box !A \in \Gamma$ असेल तेव्हा आणि
-  तेव्हाच $\Box^{-1} \Gamma \subseteq \Delta$
+  केवळ तेव्हाच $\Box^{-1} \Gamma \subseteq \Delta$
   असलेल्या प्रत्येक संपूर्ण $\Sigma$-सुसंगत
   $\Delta$ साठी $!A \in \Delta$ असेल.
 \end{prop}
 
 \begin{proof}
   $\Gamma$ हा संपूर्ण $\Sigma$-सुसंगत आहे
-  असे समजा. डावीकडून उजवीकडे जाणारी दिशा सोपी आहे:
+  असे समजा. ``फक्त तरच'' ही दिशा सोपी आहे:
   $\Box !A \in \Gamma$ आणि
   $\Box^{-1}\Gamma \subseteq \Delta$ असे
   समजा. $\Box!A \in \Gamma$ असल्याने
   $!A \in \Box^{-1}\Gamma \subseteq \Delta$;
   म्हणून $!A \in \Delta$.
 
-  उजवीकडून डावीकडे जाणाऱ्या दिशेसाठी आपण प्रतिपरिवर्तन सिद्ध करू:
+  ``जर'' या दिशेसाठी आपण प्रतिपरिवर्तन सिद्ध करू:
   $\Box!A \notin \Gamma$ असे समजा.
   $\Gamma$ हा संपूर्ण $\Sigma$-सुसंगत
   असल्याने तो निगमनतः बंद आहे;
@@ -173,7 +171,7 @@ $\Box$ काढून टाकला जातो. ही व्याख्�
 \begin{prop}\ollabel{prop:diamond}
   $\Gamma$ हा संपूर्ण $\Sigma$-सुसंगत असेल,
   तर $\Diamond !A \in \Gamma$ असेल तेव्हा
-  आणि तेव्हाच $\Diamond\Delta \subseteq
+  आणि केवळ तेव्हाच $\Diamond\Delta \subseteq
   \Gamma$ असलेला एखादा संपूर्ण
   $\Sigma$-सुसंगत $\Delta$ असा असेल की
   $!A \in \Delta$.
@@ -226,12 +224,12 @@ $\Box$ काढून टाकला जातो. ही व्याख्�
   $\Gamma$ आणि $\Delta$ हे संपूर्ण
   $\Sigma$-सुसंगत असोत. मग
   $\Box^{-1}\Gamma \subseteq \Delta$
-  असेल तेव्हा आणि तेव्हाच
+  असेल तेव्हा आणि केवळ तेव्हाच
   $\Diamond\Delta \subseteq \Gamma$.
 \end{lem}
 
 \begin{proof}
-  डावीकडून उजवीकडे जाणारी दिशा: $\Box^{-1}\Gamma
+  ``फक्त तरच'' ही दिशा: $\Box^{-1}\Gamma
   \subseteq \Delta$ असे समजा आणि
   $\Diamond!A \in \Diamond\Delta$
   (म्हणजे $!A \in \Delta$) असे धरा.
@@ -247,7 +245,7 @@ $\Box$ काढून टाकला जातो. ही व्याख्�
   विरुद्ध आहे. म्हणून आवश्यकतेनुसार
   $\Box\lnot!A \notin \Gamma$.
 
-  उजवीकडून डावीकडे जाणारी दिशा: $\Diamond\Delta
+  ``जर'' ही दिशा: $\Diamond\Delta
   \subseteq \Gamma$ असे समजा.
   प्रतिपरिवर्तन वापरू: $\Box!A
   \notin \Gamma$ दाखवण्यासाठी
@@ -259,7 +257,7 @@ $\Box$ काढून टाकला जातो. ही व्याख्�
   $\Diamond\lnot!A \in \Gamma$.
   पण सामान्य मोडल तर्कशास्त्रात
   $\Diamond\lnot!A$ हे
-  $\lnot\Box !A$ शी समतुल्य आहे;
+  $\lnot\Box !A$ शी सममूल्य आहे;
   आणि दुसरे सूत्र~$\Gamma$ मध्ये
   असेल, तर सुसंगततेमुळे
   $\Box!A \notin\Gamma$,
@@ -274,7 +272,7 @@ $\Box$ काढून टाकला जातो. ही व्याख्�
 \begin{prop}\ollabel{prop:diamond}
   $\Gamma$ हा संपूर्ण $\Sigma$-सुसंगत
   असेल, तर $\Diamond !A \in \Gamma$
-  असेल तेव्हा आणि तेव्हाच
+  असेल तेव्हा आणि केवळ तेव्हाच
   $\Diamond\Delta \subseteq
   \Gamma$ असा एखादा संपूर्ण
   $\Sigma$-सुसंगत $\Delta$
@@ -285,31 +283,31 @@ $\Box$ काढून टाकला जातो. ही व्याख्�
 $\Gamma$ हा संपूर्ण $\Sigma$-सुसंगत
 आहे असे समजा. \Dual{} आणि निगमनतः बंद असल्यामुळे
 $\Diamond!A \in \Gamma$ असेल तेव्हा
-आणि तेव्हाच $\lnot\Box\lnot !A \in
+आणि केवळ तेव्हाच $\lnot\Box\lnot !A \in
 \Gamma$. $\Gamma$ संपूर्ण
 $\Sigma$-सुसंगत असल्याने
 \olref[ccs]{prop:ccs-properties}\olref[ccs]{prop:ccs-lnot}
 नुसार $\lnot\Box\lnot !A \in \Gamma$
-असेल तेव्हा आणि तेव्हाच
+असेल तेव्हा आणि केवळ तेव्हाच
 $\Box\lnot !A \notin \Gamma$.
 \olref{prop:box} नुसार
 $\Box\lnot !A \notin \Gamma$
-असेल तेव्हा आणि तेव्हाच
+असेल तेव्हा आणि केवळ तेव्हाच
 $\Box^{-1}\Gamma \subseteq \Delta$
 आणि $\lnot!A \notin \Delta$
 असा एखादा संपूर्ण $\Sigma$-सुसंगत
 $\Delta$ असतो. असा कोणताही~$\Delta$
 घ्या. \olref{lem:box-iff-diamond}
 नुसार $\Box^{-1}\Gamma \subseteq \Delta$
-असेल तेव्हा आणि तेव्हाच
+असेल तेव्हा आणि केवळ तेव्हाच
 $\Diamond\Delta \subseteq \Gamma$.
 तसेच
 \olref[ccs]{prop:ccs-properties}\olref[ccs]{prop:ccs-lnot}
 नुसार $\lnot !A \notin \Delta$
-असेल तेव्हा आणि तेव्हाच
+असेल तेव्हा आणि केवळ तेव्हाच
 $!A \in \Delta$. म्हणून
 $\Diamond!A \in \Gamma$
-असेल तेव्हा आणि तेव्हाच
+असेल तेव्हा आणि केवळ तेव्हाच
 $\Diamond\Delta \subseteq \Gamma$
 आणि $!A \in \Delta$ असा एखादा
 संपूर्ण $\Sigma$-सुसंगत $\Delta$
@@ -322,12 +320,12 @@ $\Diamond\Delta \subseteq \Gamma$
   $\Gamma$ हा संपूर्ण $\Sigma$-सुसंगत
   असेल, तर पुढील विधान दाखवा:
   \iftag{prvBox}{$\Diamond !A \in \Gamma$
-    असेल तेव्हा आणि तेव्हाच
+    असेल तेव्हा आणि केवळ तेव्हाच
     $\Box^{-1}\Gamma \subseteq \Delta$
     आणि $!A \in \Delta$ असा संपूर्ण
     $\Sigma$-सुसंगत $\Delta$ असतो.}
     {$\Box !A \in
-    \Gamma$ असेल तेव्हा आणि तेव्हाच
+    \Gamma$ असेल तेव्हा आणि केवळ तेव्हाच
     $\Box^{-1} \Gamma \subseteq \Delta$
     असलेल्या प्रत्येक संपूर्ण
     $\Sigma$-सुसंगत $\Delta$ साठी

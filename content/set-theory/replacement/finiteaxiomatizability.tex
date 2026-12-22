@@ -29,7 +29,7 @@ $\psi(X)$ चा पहिला संधियोगघटक वापरल�
     \Th{T} &\Proves \exists M(\psi(M) \land (\exists N \psi(N))^M)
   \intertext{म्हणून विशेषतः:}
     \Th{T} &\Proves \exists M(\psi(M) \land (\exists N \in M)((N\text{ संक्रमक आहे})^N \land (\theta^N)^M))
-  \intertext{आता संक्रमणाविषयीच्या प्राथमिक युक्तिवादावरून:}
+  \intertext{आता संक्रमकतेविषयीच्या प्राथमिक युक्तिवादावरून:}
     \Th{T} &\Proves \exists M(\psi(M) \land (\exists N \in M)(N\text{ संक्रमक आहे} \land \theta^N))
   \end{align*}
 म्हणून $\Th{T}$ विसंगत आहे.\footnote{या ``प्राथमिक युक्तिवादा''त संक्रमक संचांसाठी काही ``निरपेक्षतेविषयीची तथ्ये'' सिद्ध करावी लागतात.}
@@ -41,14 +41,14 @@ $\psi(X)$ चा पहिला संधियोगघटक वापरल�
   $\Th{T}$ ही $\Z$ मध्ये सांत नवीन स्वयंसिद्धके जोडून मिळालेली उपपत्ती असू द्या. $\Th{T} \Proves \ZF$ असेल, तर $\Th{T}$ विसंगत आहे. (येथे \olref{zfnotfinitely} प्रमाणेच गृहीत निर्बंध आहेत.)
 \end{prop}
 \begin{proof}
-  विभक्तीकरणाची (अनंत अनेक) उदाहरणे \emph{वगळून} $\Th{T}$ च्या सर्व स्वयंसिद्धकांचे संधियोग $\theta$ ने दर्शवा. \olref{zfnotfinitely} प्रमाणे $\theta$ पासून $\psi$ परिभाषित केल्यास $\Th{T} \Proves \exists M \psi(M)$ हे दाखवता येते.
+  विभक्तीकरणाचे (अनंत अनेक) दृष्टांत \emph{वगळून} $\Th{T}$ च्या सर्व स्वयंसिद्धकांचे संधियोग $\theta$ ने दर्शवा. \olref{zfnotfinitely} प्रमाणे $\theta$ पासून $\psi$ परिभाषित केल्यास $\Th{T} \Proves \exists M \psi(M)$ हे दाखवता येते.
 
   \olref{zfnotfinitely} प्रमाणे, $\Th{T} \Proves \sigma$ असेल तेव्हा $\Th{T} \Proves \forall X(\psi(X) \lif \sigma^X)$ मिळते हा रूपबंध सिद्ध करता येतो. मग \olref{zfnotfinitely} प्रमाणेच सिद्धता पूर्ण होते.
 
-  तथापि, हा रूपबंध सिद्ध करण्यासाठी \olref{zfnotfinitely} पेक्षा थोडे अधिक काम लागते. कारण विभक्तीकरणाची उदाहरणे $\Th{T}$ मध्ये असली, तरी ती $\theta$ चे संधियोगघटक नाहीत. पण प्रत्येक विभक्तीकरण-उदाहरण $\sigma$ साठी $\Th{T} \Proves \forall X(X\text{ संक्रमक आहे} \lif \sigma^X)$ हे सिद्ध करून हा अडथळा दूर करता येतो. हे वाचकांसाठी सोडतो.
+  तथापि, हा रूपबंध सिद्ध करण्यासाठी \olref{zfnotfinitely} पेक्षा थोडे अधिक काम लागते. कारण विभक्तीकरणाचे दृष्टांत $\Th{T}$ मध्ये असले, तरी ते $\theta$ चे संधियोगघटक नाहीत. पण प्रत्येक विभक्तीकरण-दृष्टांत $\sigma$ साठी $\Th{T} \Proves \forall X(X\text{ संक्रमक आहे} \lif \sigma^X)$ हे सिद्ध करून हा अडथळा दूर करता येतो. हे वाचकांसाठी सोडतो.
 \end{proof}
 \begin{prob}
-  प्रत्येक विभक्तीकरण-उदाहरण $\sigma$ साठी $\Z \Proves \forall X(X\text{ संक्रमक आहे} \lif \sigma^X)$ आहे हे दाखवा. (हा रूपबंध आपण \olref[sth][replacement][finiteaxiomatizability]{finiteextensionofZ} मध्ये वापरला.)
+  प्रत्येक विभक्तीकरण-दृष्टांत $\sigma$ साठी $\Z \Proves \forall X(X\text{ संक्रमक आहे} \lif \sigma^X)$ आहे हे दाखवा. (हा रूपबंध आपण \olref[sth][replacement][finiteaxiomatizability]{finiteextensionofZ} मध्ये वापरला.)
 \end{prob}
 \begin{prob}
   प्रत्येक $\phi \in \Z$ साठी $\ZF \Proves \phi^{V_{\omega+\omega}}$ आहे हे दाखवा.
@@ -57,7 +57,7 @@ $\psi(X)$ चा पहिला संधियोगघटक वापरल�
   \olref[sth][replacement][finiteaxiomatizability]{zfnotfinitely} आणि \olref[sth][replacement][finiteaxiomatizability]{finiteextensionofZ} यांच्या सिद्धतांमध्ये वापरलेले उर्वरित रूपबंधात्मक निष्कर्ष तपासा.
 \end{prob}
 
-\olref[sth][replacement][absinf]{sec} मध्ये म्हटल्याप्रमाणे, यावरून प्रतिस्थापन हे \olref[ordinals][ordtype]{thmOrdinalRepresentation} पेक्षा काटेकोरपणे अधिक सामर्थ्यवान आहे असे दिसते. किंवा थोडे अधिक नेमके सांगायचे तर: $\Z$ + ``प्रत्येक सुक्रमण एका अद्वितीय क्रमसूचक संख्येशी समरूपी आहे'' ही उपपत्ती सुसंगत असेल, तर प्रतिस्थापनाचे काही उदाहरण तिला सिद्ध करता येत नाही.
+\olref[sth][replacement][absinf]{sec} मध्ये म्हटल्याप्रमाणे, यावरून प्रतिस्थापन हे \olref[ordinals][ordtype]{thmOrdinalRepresentation} पेक्षा काटेकोरपणे अधिक सामर्थ्यवान आहे असे दिसते. किंवा थोडे अधिक नेमके सांगायचे तर: $\Z$ + ``प्रत्येक सुक्रमण एका एकमेव क्रमसूचक संख्येशी समरूपी आहे'' ही उपपत्ती सुसंगत असेल, तर प्रतिस्थापनाचा एखादा दृष्टांत तिला सिद्ध करता येत नाही.
 
   %  गृहीतकानुसार $\psi^{V_\alpha}$ चे रूप असे आहे:
   %  \[

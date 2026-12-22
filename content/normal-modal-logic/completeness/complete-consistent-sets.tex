@@ -11,11 +11,11 @@
 
 \olsection{संपूर्ण $\Sigma$-सुसंगत संच}
 
-$\Sigma$ हा मोडल !!{formula}s चा संच आहे असे
+$\Sigma$ हा मोडल \printtoken{oblique plural}{formula}चा संच आहे असे
 समजा---सामान्य मोडल तर्कशास्त्राची स्वयंसिद्धके
 किंवा परिभाषक तत्त्वे म्हणून त्यांच्याकडे पाहा.
 संच~$\Gamma$ हा $\Sigma$-सुसंगत असेल तेव्हा
-आणि तेव्हाच $\Gamma \Proves/[\Sigma] \lfalse$;
+आणि केवळ तेव्हाच $\Gamma \Proves/[\Sigma] \lfalse$;
 म्हणजे प्रत्येक $!A_i \in \Gamma$ असताना
 $\Sigma$ पासून~$!A_1 \lif (!A_2 \lif \cdots (!A_n \lif
 \lfalse)\dots)$ ची !!{derivation} नसते.
@@ -23,13 +23,13 @@ $\Sigma$ पासून~$!A_1 \lif (!A_2 \lif \cdots (!A_n \lif
 जग विशिष्ट प्रकारचा $\Sigma$-सुसंगत संच
 असेल. तो केवळ $\Sigma$-सुसंगत नसून
 महत्तम अर्थाने तसा असेल: प्रत्येक मोडल
-!!{formula} चे सत्यतामूल्य तो ठरवेल.
+\printtoken{oblique}{formula}चे सत्यतामूल्य तो ठरवेल.
 प्रत्येक $!A$ साठी $!A
 \in \Gamma$ किंवा $\lnot !A \in \Gamma$:
 
 \begin{defn}
   संच~$\Gamma$ हा \emph{संपूर्ण $\Sigma$-सुसंगत}
-  असेल तेव्हा आणि तेव्हाच तो $\Sigma$-सुसंगत
+  असेल तेव्हा आणि केवळ तेव्हाच तो $\Sigma$-सुसंगत
   असेल आणि प्रत्येक~$!A$ साठी
   $!A \in \Gamma$ किंवा $\lnot !A \in \Gamma$
   यांपैकी एक विधान खरे असेल.
@@ -61,19 +61,19 @@ $\Sigma$ पासून~$!A_1 \lif (!A_2 \lif \cdots (!A_n \lif
     $\ltrue \in \Gamma$}{}
   \item \ollabel{prop:ccs-lnot}%
     $\lnot!A \in \Gamma$ असेल तेव्हा आणि
-    तेव्हाच $!A \notin
+    केवळ तेव्हाच $!A \notin
     \Gamma$.
   \tagitem{prvAnd}{\ollabel{prop:ccs-land}%
-    $!A \land !B \in \Gamma$ असेल तेव्हा आणि तेव्हाच
+    $!A \land !B \in \Gamma$ असेल तेव्हा आणि केवळ तेव्हाच
     $!A \in \Gamma$ आणि $!B \in \Gamma$ असतील.}{}
   \tagitem{prvOr}{\ollabel{prop:ccs-lor}%
-    $!A \lor !B \in \Gamma$ असेल तेव्हा आणि तेव्हाच
+    $!A \lor !B \in \Gamma$ असेल तेव्हा आणि केवळ तेव्हाच
     $!A \in \Gamma$ किंवा $!B \in \Gamma$ असेल.}{}
   \tagitem{prvIf}{\ollabel{prop:ccs-lif}%
-    $!A \lif !B \in \Gamma$ असेल तेव्हा आणि तेव्हाच
+    $!A \lif !B \in \Gamma$ असेल तेव्हा आणि केवळ तेव्हाच
     $!A \notin \Gamma$ किंवा $!B \in \Gamma$ असेल.}{}
   \tagitem{prvIff}{\ollabel{prop:ccs-liff}%
-    $!A \liff !B \in \Gamma$ असेल तेव्हा आणि तेव्हाच
+    $!A \liff !B \in \Gamma$ असेल तेव्हा आणि केवळ तेव्हाच
     $!A \in \Gamma$ आणि $!B \in
     \Gamma$ दोन्ही असतील, किंवा
     $!A \notin \Gamma$ आणि $!B \notin \Gamma$

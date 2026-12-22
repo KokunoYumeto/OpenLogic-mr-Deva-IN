@@ -49,7 +49,7 @@ $\{\True,\False\}$ वर त्यांचे मर्यादन केल�
   \item $!A \ident \lnot !B$ असेल, तर
   \begin{align*}
     \pValue v[\Log L](!A) & = \tf{\lnot}[\Log L](\pValue v[\Log L](!B)) & &\text{\olref[val]{defn:pValue} नुसार}\\
-    & = \tf{\lnot}[\Log L](\pValue v[\LogCL](!B)) && \text{विगमन-गृहीतकानुसार}\\
+    & = \tf{\lnot}[\Log L](\pValue v[\LogCL](!B)) && \text{विगमन गृहीतकानुसार}\\
     & = \tf{\lnot}[\LogCL](\pValue v[\LogCL](!B))
 &&\text{\olref{prop:not} या गृहीतकानुसार,}\\
 &&&\text{कारण $\pValue v[\LogCL](!B) \in \{\True, \False\}$,}\\
@@ -58,7 +58,7 @@ $\{\True,\False\}$ वर त्यांचे मर्यादन केल�
 \item $!A \ident (!B \land !C)$ असेल, तर
 \begin{align*}
   \pValue v[\Log L](!A) & = \tf{\land}[\Log L](\pValue v[\Log L](!B), \pValue v[\Log L](!C)) & &\text{\olref[val]{defn:pValue} नुसार}\\
-  & = \tf{\land}[\Log L](\pValue v[\LogCL](!B),\pValue v[\LogCL](!C)) && \text{विगमन-गृहीतकानुसार}\\
+  & = \tf{\land}[\Log L](\pValue v[\LogCL](!B),\pValue v[\LogCL](!C)) && \text{विगमन गृहीतकानुसार}\\
   & = \tf{\land}[\LogCL](\pValue v[\LogCL](!B),\pValue v[\LogCL](!C))
 &&\text{\olref{prop:land} या गृहीतकानुसार,}\\
 &&&\text{कारण $\pValue v[\LogCL](!B),\pValue v[\LogCL](!C) \in \{\True, \False\}$,}\\

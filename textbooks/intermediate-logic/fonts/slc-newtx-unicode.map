@@ -1,8 +1,0 @@
-txsyc default txsyc.pfb -u fonts/slc-txsyc.cmap
-txsys default SLCMathTrialtxsys.pfb -u fonts/slc-math-trial-txsys.cmap
-ntxsym default SLCMathTrialtxsym.pfb -u fonts/slc-math-trial-txsym.cmap
-txmiaX default SLCMathTrialtxmiaX.pfb -u fonts/slc-math-trial-txmiaX.cmap
-NewTXMI default SLCMathTrialNewTXMI.pfb -u fonts/slc-math-trial-NewTXMI-tape-marker.cmap
-txexs default SLCMathTrialtxexs.pfb -u fonts/slc-math-trial-txexs.cmap
-txexas default SLCMathTrialtxexas.pfb -u fonts/slc-math-trial-txexas.cmap
-stmary10 default stmary10.pfb -u fonts/olp-stmary10.cmap

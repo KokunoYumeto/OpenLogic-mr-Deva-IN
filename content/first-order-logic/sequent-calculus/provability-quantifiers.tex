@@ -40,14 +40,14 @@ $!A(x)$ मध्ये येत नाही आणि म्हणून आ�
 \begin{proof}
 \begin{tagenumerate}{prvEx,prvAll}
 \tagitem{prvEx}{$!A(t) \Sequent \lexists[x][!A(x)]$ ही क्रमवर्ती
-  निष्पन्न करता येण्याजोगी आहे:
+  !!{derivable}s आहे:
   \begin{prooftree}
     \Axiom$!A(t) \fCenter !A(t)$
     \RightLabel{\RightR{\lexists}}
     \UnaryInf$!A(t) \fCenter \lexists[x][!A(x)]$
     \end{prooftree}}{}
 \tagitem{prvAll}{$\lforall[x][!A(x)] \Sequent !A(t)$ ही क्रमवर्ती
-  निष्पन्न करता येण्याजोगी आहे:
+  !!{derivable}s आहे:
   \begin{prooftree}
     \Axiom$!A(t) \fCenter !A(t)$
     \RightLabel{\LeftR{\lforall}}

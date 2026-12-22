@@ -1,21 +1,41 @@
-% मध्यम स्तरावरील तर्कशास्त्र या पाठ्यपुस्तकातील संकेतपद्धती.
+% Configuration file for Logic II textbook
+
+% Let's be unpretentious and use A, B, C, etc. for formulas ...
 
 \ollatinformulas
 
+% ... and use bold italic instead of Fraktur for structures
+
 \DeclareMathAlphabet{\mathbi}{OT1}{pplx}{b}{it}
+
 \DeclareDocumentCommand \Struct { m }{\applytofirst{\mathbi}{#1}}
 
+% - `\TMblank` - symbol for a blank
 \DeclareDocumentMacro \TMblank {\sqcup}
+
+% - `\TMstroke` - single stroke symbol on tape
 \DeclareDocumentMacro \TMstroke {I}
 
-\input{locale/mr/locale/slc-token-overrides.sty}
 
-% द्विशर्त आणि सत्य स्थिरांक व्याख्येने दिले आहेत.
+% I think I like ``countable'' and ``uncountable'' better?
+
+\settexttoken{enumerable}{गणनीय}{गणनीय}[गणनीय][गणनीय]\definetoken{a}{enumerable}{}\definetoken{A}{enumerable}{}
+
+\settexttoken{nonenumerable}{अगणनीय}{अगणनीय}[अगणनीय][अगणनीय]\definetoken{a}{nonenumerable}{}\definetoken{A}{nonenumerable}{}
+
+\settexttoken{denumerable}{गणनीय अनंत}{गणनीय अनंत}[गणनीय अनंत][गणनीय अनंत]\definetoken{a}{denumerable}{}\definetoken{A}{denumerable}{}
+
+% Biconditional, verum are defined symbols
+
 \tagtrue{defIff,defTrue}
 \tagfalse{prvIff,prvTrue}
 
-% निवडक प्रवेशन व विलोपन प्रकरणे सरावासाठी राखली आहेत.
+% I'll leave cases for conditional, universal quantifier as exercises
+
 \tagtrue{probAnd,probIf,probAll}
 
-% स्वयंसिद्धकीय आणि टॅब्लो सिद्धता-पद्धती वगळल्या आहेत.
+% Which proof system?  Not sure yet, let's use natural deduction for
+% now. prfND is on by default, we just have to supress includion of
+% the sequent calculus.
+
 \tagfalse{prfAX,prfTab}

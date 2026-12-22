@@ -28,7 +28,7 @@ $\Gamma \cup \{!A\}$ पासून $!B$ च्या \printtoken{oblique}{deri
 \olref[ded]{thm:deduction-thm} च्या सिद्धतेप्रमाणेच पुढे जाऊ. निगमन
 नियम \QR{} असेल, तर $!B \ident !C \lif \lforall[x][!D(x)]$ आहे आणि
 $!C \lif !D(a)$ या रूपाचे !!a{formula} त्या \printtoken{oblique}{derivation}मध्ये आधी
-येते, जेथे स्थिरांक $a$ हा~$!C$, $!A$ किंवा $\Gamma$ मध्ये येत नाही. म्हणून
+येते, जेथे $a$ हा~$!C$, $!A$ किंवा $\Gamma$ मध्ये येत नाही. म्हणून
 आपल्याकडे पुढील आहे:
 \begin{align*}
   \Gamma \cup \{!A\} & \Proves !C \lif !D(a),\\
@@ -38,7 +38,7 @@ $!C \lif !D(a)$ या रूपाचे !!a{formula} त्या \printtoken{
   & \Proves (!A \lif (!C \lif !D(a))) \lif ((!A \land !C) \lif !D(a))\\
   \intertext{आणि विध्यात्मक अनुमानामुळे पुढील मिळते:}
   \Gamma & \Proves (!A \land !C) \lif !D(a).\\
-  \intertext{आयगेन चराची अट अजूनही लागू असल्यामुळे, या \printtoken{oblique}{derivation}मध्ये \QR ने समर्थित एक पायरी जोडून पुढील मिळवता येते:}
+  \intertext{आयगेन चराची अट अजूनही लागू असल्यामुळे, या \printtoken{oblique}{derivation}मध्ये \QR{} ने समर्थित एक पायरी जोडून पुढील मिळवता येते:}
     \Gamma & \Proves (!A \land !C) \lif \lforall[x][!D(x)].\\
     \intertext{आपल्याकडे पुढीलही आहे:}
     & \Proves ((!A \land !C) \lif \lforall[x][!D(x)]) \lif (!A \lif (!C \lif \lforall[x][!D(x)])),\\

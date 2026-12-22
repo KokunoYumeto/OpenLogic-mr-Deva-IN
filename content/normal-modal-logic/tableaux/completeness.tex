@@ -12,12 +12,12 @@
 \olsection{\Log{K} साठी संपूर्णता}
 
 \begin{explain}
-  !!{tableau}s ची पद्धत संपूर्ण आहे हे
+  \printtoken{oblique plural}{tableau}ची पद्धत संपूर्ण आहे हे
   दाखवण्यासाठी पुढील विधान सिद्ध करावे लागते:
   $\Gamma \Proves !A$ दाखवणारा बंद !!{tableau}
   नसेल, तर $\Gamma \Entails/ !A$; म्हणजे
   प्रतिप्रतिमान अस्तित्वात असते.
-  पण ‘बंद !!{tableau} नाही’ याचा अर्थ
+  पण ``बंद !!{tableau} नाही'' याचा अर्थ
   तो बांधण्याचा प्रत्येक प्रयत्न बंद होण्यात
   अयशस्वी होतो. युक्ती अशी की प्रत्येक प्रयत्न
   अयशस्वी होत असेल, तर एक विशिष्ट
@@ -38,7 +38,7 @@
 \end{explain}
 
 \begin{defn}
-  !!a{tableau} मधील शाखेला संपूर्ण
+  \printtoken{oblique}{tableau}मधील शाखेला संपूर्ण
   म्हणतात, जर नियम लावता येईल असे
   $\sFmla{S}{!A}[\sigma]$ हे पूर्वचिन्हयुक्त
   !!{formula} शाखेवर असताना पुढील गोष्टीही
@@ -49,12 +49,12 @@
       पूर्वचिन्हयुक्त !!{formula}s;
     \item विधानीय, शाखा फोडणाऱ्या नियमाच्या
       बाबतीत संबंधित निष्कर्षरूप
-      !!{formula}s पैकी एक;
+      \printtoken{oblique plural}{formula}पैकी एक;
     \item नवे पूर्वचिन्ह लागणाऱ्या मोडल नियमाच्या
       बाबतीत किमान एक शक्य निष्कर्ष;
     \item वापरलेले पूर्वचिन्ह लागणाऱ्या मोडल
       नियमाच्या बाबतीत शाखेवर असलेल्या
-      प्रत्येक योग्य पूर्वचिन्हासाठी संबंधित
+      प्रत्येक पूर्वचिन्हासाठी संबंधित
       निष्कर्ष.
   \end{enumerate}
 \end{defn}
@@ -72,14 +72,14 @@ $\sFmla{\True}{!B \lor !C}[\sigma]$
 शाखेवर \iftag{prvBox}
 {$\sFmla{\False}{\Box}[\sigma]$}
 {$\sFmla{\True}{\Diamond}[\sigma]$}
-असेल, तर काही~$n$ साठी अनुक्रमे
+असेल, तर किमान एका~$n$ साठी
 \iftag{prvBox}{$\sFmla{\False}{\Box}[\sigma.n]$}
 {$\sFmla{\True}{\Diamond}[\sigma.n]$}
 हेही असते. आणि शाखेवर
 \iftag{prvBox}{$\sFmla{\True}{\Box}[\sigma]$}
 {$\sFmla{\False}{\Diamond}[\sigma]$}
 असेल, तर शाखेवर $\sigma.n$ वापरलेले
-असेल अशा प्रत्येक~$n$ साठी अनुक्रमे
+असेल अशा प्रत्येक~$n$ साठी
 \iftag{prvBox}{$\sFmla{\True}{\Box}[\sigma.n]$}
 {$\sFmla{\False}{\Diamond}[\sigma.n]$}
 हेही असते.
@@ -91,17 +91,17 @@ $\sFmla{\True}{!B \lor !C}[\sigma]$
 \end{prop}
 
 \begin{proof}
-  $\Gamma$ साठीच्या !!a{tableau} मधील
+  $\Gamma$ साठीच्या \printtoken{oblique}{tableau}मधील
   एखादी खुली शाखा घ्या. त्या शाखेवर नियम
   लावता येतील अशी सांत पूर्वचिन्हयुक्त
   !!{formula}s आहेत. ठरलेल्या एखाद्या क्रमाने
   (उदाहरणार्थ, वरून खाली), ज्या
-  पूर्वचिन्हयुक्त !!{formula}s साठी
+  पूर्वचिन्हयुक्त \printtoken{oblique plural}{formula}साठी
   (1)--(4) या अटी आधीच पूर्ण होत नाहीत,
   त्यांपैकी प्रत्येकाला लागू होणारे नियम
   लावून शाखा विस्तारित करा. काही वेळा शाखा
   फुटतील; मग उरलेल्या पूर्वचिन्हयुक्त
-  !!{formula}s साठी प्रत्येक नव्या शाखेच्या
+  \printtoken{oblique plural}{formula}साठी प्रत्येक नव्या शाखेच्या
   टोकावर नियम लावा. पूर्वचिन्हयुक्त
   !!{formula}s आणि शाखेवर वापरलेली
   पूर्वचिन्हे यांची संख्या सांत असल्याने
@@ -120,10 +120,10 @@ $\sFmla{\True}{!B \lor !C}[\sigma]$
 \begin{proof}
 वरील विधानानुसार, $\Gamma$ साठी असा
 !!a{tableau} असतो की त्याची प्रत्येक शाखा
-संपूर्ण असते. बंद !!{tableau} नसल्याने,
-त्या !!a{tableau} मध्ये किमान एक शाखा
+संपूर्ण असते. त्यासाठी बंद !!{tableau} नसल्याने,
+असा !!a{tableau} असतो की त्यातील किमान एक शाखा
 खुली आणि संपूर्ण असते. त्या शाखेवरील
-पूर्वचिन्हयुक्त !!{formula}s चा संच
+पूर्वचिन्हयुक्त \printtoken{oblique plural}{formula}चा संच
 $\Delta$ आणि त्यात आलेल्या पूर्वचिन्हांचा
 संच $P(\Delta)$ असू द्या.
 
@@ -138,7 +138,7 @@ R\sigma\sigma' \quad \text{तेव्हा आणि केवळ तेव�
 \[
 V(p) = \Setabs{\sigma}{\sFmla{\True}{p}[\sigma] \in \Delta}.
 \]
-आता~$!A$ च्या रचनेवरून आगमनाने पुढील
+आता~$!A$ च्या रचनेवरून विगमनाने पुढील
 दाखवू: $\sFmla{\True}{!A}[\sigma] \in
 \Delta$ असेल, तर
 $\mSat{M(\Delta)}{!A}[\sigma]$; आणि
@@ -160,14 +160,14 @@ $\sFmla{\False}{!A}[\sigma] \in \Delta$
       $\sFmla{\True}{\indfrm}[\sigma] \in \Delta$,
       तर शाखा संपूर्ण असल्याने
       $\sFmla{\False}{!B}[\sigma] \in \Delta$.
-      आगमनाच्या गृहीतकानुसार
+      विगमन गृहीतकानुसार
       $\mSat/{M(\Delta)}{!B}[\sigma]$;
       म्हणून $\mSat{M(\Delta)}{\indfrm}[\sigma]$.
 
       $\sFmla{\False}{\indfrm}[\sigma] \in \Delta$
       असेल, तर शाखा संपूर्ण असल्याने
       $\sFmla{\True}{!B}[\sigma] \in \Delta$.
-      आगमनाच्या गृहीतकानुसार
+      विगमन गृहीतकानुसार
       $\mSat{M(\Delta)}{!B}[\sigma]$;
       म्हणून $\mSat/{M(\Delta)}{\indfrm}[\sigma]$.}}
   \item \indcase{!A}{!B \land !C}{\iftag{probAnd}{सरावासाठी.}{जर
@@ -175,7 +175,7 @@ $\sFmla{\False}{!A}[\sigma] \in \Delta$
       तर शाखा संपूर्ण असल्याने
       $\sFmla{\True}{!B}[\sigma] \in \Delta$
       आणि $\sFmla{\True}{!C}[\sigma] \in \Delta$
-      ही दोन्ही विधाने सत्य असतात. आगमनाच्या गृहीतकानुसार
+      ही दोन्ही विधाने सत्य असतात. विगमन गृहीतकानुसार
       $\mSat{M(\Delta)}{!B}[\sigma]$ आणि
       $\mSat{M(\Delta)}{!C}[\sigma]$.
       म्हणून $\mSat{M(\Delta)}{\indfrm}[\sigma]$.
@@ -184,7 +184,7 @@ $\sFmla{\False}{!A}[\sigma] \in \Delta$
       असेल, तर शाखा संपूर्ण असल्याने
       $\sFmla{\False}{!B}[\sigma] \in \Delta$
       किंवा $\sFmla{\False}{!C}[\sigma] \in \Delta$.
-      आगमनाच्या गृहीतकानुसार
+      विगमन गृहीतकानुसार
       $\mSat/{M(\Delta)}{!B}[\sigma]$ किंवा
       $\mSat/{M(\Delta)}{!B}[\sigma]$.
       म्हणून $\mSat/{M(\Delta)}{\indfrm}[\sigma]$.}}
@@ -193,7 +193,7 @@ $\sFmla{\False}{!A}[\sigma] \in \Delta$
       तर शाखा संपूर्ण असल्याने
       $\sFmla{\True}{!B}[\sigma] \in \Delta$
       किंवा $\sFmla{\True}{!C}[\sigma] \in \Delta$.
-      आगमनाच्या गृहीतकानुसार
+      विगमन गृहीतकानुसार
       $\mSat{M(\Delta)}{!B}[\sigma]$ किंवा
       $\mSat{M(\Delta)}{!C}[\sigma]$.
       म्हणून $\mSat{M(\Delta)}{\indfrm}[\sigma]$.
@@ -202,7 +202,7 @@ $\sFmla{\False}{!A}[\sigma] \in \Delta$
       असेल, तर शाखा संपूर्ण असल्याने
       $\sFmla{\False}{!B}[\sigma] \in \Delta$
       आणि $\sFmla{\False}{!C}[\sigma] \in \Delta$
-      ही दोन्ही विधाने सत्य असतात. आगमनाच्या गृहीतकानुसार
+      ही दोन्ही विधाने सत्य असतात. विगमन गृहीतकानुसार
       $\mSat/{M(\Delta)}{!B}[\sigma]$ आणि
       $\mSat/{M(\Delta)}{!B}[\sigma]$.
       म्हणून $\mSat/{M(\Delta)}{\indfrm}[\sigma]$.}}
@@ -211,7 +211,7 @@ $\sFmla{\False}{!A}[\sigma] \in \Delta$
       तर शाखा संपूर्ण असल्याने
       $\sFmla{\False}{!B}[\sigma] \in \Delta$
       किंवा $\sFmla{\True}{!C}[\sigma] \in \Delta$.
-      आगमनाच्या गृहीतकानुसार
+      विगमन गृहीतकानुसार
       $\mSat/{M(\Delta)}{!B}[\sigma]$ किंवा
       $\mSat{M(\Delta)}{!C}[\sigma]$.
       म्हणून $\mSat{M(\Delta)}{\indfrm}[\sigma]$.
@@ -220,7 +220,7 @@ $\sFmla{\False}{!A}[\sigma] \in \Delta$
       असेल, तर शाखा संपूर्ण असल्याने
       $\sFmla{\True}{!B}[\sigma] \in \Delta$
       आणि $\sFmla{\False}{!C}[\sigma] \in \Delta$
-      ही दोन्ही विधाने सत्य असतात. आगमनाच्या गृहीतकानुसार
+      ही दोन्ही विधाने सत्य असतात. विगमन गृहीतकानुसार
       $\mSat{M(\Delta)}{!B}[\sigma]$ आणि
       $\mSat/{M(\Delta)}{!B}[\sigma]$.
       म्हणून $\mSat/{M(\Delta)}{\indfrm}[\sigma]$.}}
@@ -231,7 +231,7 @@ $\sFmla{\False}{!A}[\sigma] \in \Delta$
       $\sFmla{\True}{!B}[\sigma.n] \in \Delta$.
       म्हणजे $R\sigma\sigma'$ होईल अशा
       प्रत्येक $\sigma' \in P(\Delta)$ साठी
-      हे खरे आहे. आगमनाच्या गृहीतकानुसार,
+      हे खरे आहे. विगमन गृहीतकानुसार,
       $R\sigma\sigma'$ असलेल्या प्रत्येक
       $\sigma'$ साठी
       $\mSat{M(\Delta)}{!B}[\sigma']$.
@@ -241,7 +241,7 @@ $\sFmla{\False}{!A}[\sigma] \in \Delta$
       असेल, तर शाखा संपूर्ण असल्याने
       काही $\sigma.n$ साठी
       $\sFmla{\False}{!B}[\sigma.n] \in \Delta$.
-      आगमनाच्या गृहीतकानुसार
+      विगमन गृहीतकानुसार
       $\mSat/{M(\Delta)}{!B}[\sigma.n]$.
       $R\sigma(\sigma.n)$ असल्याने
       $\mSat/{M(\Delta)}{!B}[\sigma']$
@@ -252,7 +252,7 @@ $\sFmla{\False}{!A}[\sigma] \in \Delta$
       तर शाखा संपूर्ण असल्याने
       काही $\sigma.n$ साठी
       $\sFmla{\True}{!B}[\sigma.n] \in \Delta$.
-      आगमनाच्या गृहीतकानुसार
+      विगमन गृहीतकानुसार
       $\mSat{M(\Delta)}{!B}[\sigma.n]$.
       $R\sigma(\sigma.n)$ असल्याने
       $\mSat{M(\Delta)}{!B}[\sigma']$
@@ -265,7 +265,7 @@ $\sFmla{\False}{!A}[\sigma] \in \Delta$
       $\sFmla{\False}{!B}[\sigma.n] \in \Delta$.
       म्हणजे $R\sigma\sigma'$ होईल अशा
       प्रत्येक $\sigma' \in P(\Delta)$ साठी
-      हे खरे आहे. आगमनाच्या गृहीतकानुसार,
+      हे खरे आहे. विगमन गृहीतकानुसार,
       $R\sigma\sigma'$ असलेल्या प्रत्येक
       $\sigma'$ साठी
       $\mSat/{M(\Delta)}{!B}[\sigma']$.

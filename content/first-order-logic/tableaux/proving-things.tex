@@ -13,18 +13,18 @@
 \olsection{\usetoken{P}{tableau} ची उदाहरणे}
 
 \begin{ex}
-$(!A \land !B) \lif !A$ या !!{sentence} साठी बंद !!{tableau} शोधू या.
+$(!A \land !B) \lif !A$ या \printtoken{oblique}{sentence}साठी बंद !!{tableau} शोधू या.
 
-संबंधित गृहीतक !!{tableau} च्या सर्वांत वर लिहून आपण सुरुवात करतो.
+संबंधित गृहीतक \printtoken{oblique}{tableau}च्या सर्वांत वर लिहून आपण सुरुवात करतो.
 \begin{oltableau}
   [\sFmla{\False}{(\formula{A} \land \formula{B}) \lif \formula{A}},
     just = \TAss]
 \end{oltableau}
 
 एकच गृहीतक असल्यामुळे ज्याला नियम लावता येईल असे एकच !!{signed formula}
-आहे. (प्रत्येक !!{signed formula} ला नेहमी जास्तीत जास्त एकच नियम लागू
-करता येतो: तो म्हणजे !!{sentence} च्या संबंधित चिन्हाचा आणि
-!!{main operator} चा नियम.) या स्थितीत याचा अर्थ असा की आपण
+आहे. (प्रत्येक \printtoken{oblique}{signed formula}ला नेहमी जास्तीत जास्त एकच नियम लागू
+करता येतो: तो म्हणजे \printtoken{oblique}{sentence}च्या संबंधित चिन्हाचा आणि
+\printtoken{oblique}{main operator}चा नियम.) या स्थितीत याचा अर्थ असा की आपण
 $\TRule{\False}{\lif}$ लावला पाहिजे.
 \begin{oltableau}
   [\sFmla{\False}{(\formula{A} \land \formula{B}) \lif \formula{A}},
@@ -35,9 +35,9 @@ $\TRule{\False}{\lif}$ लावला पाहिजे.
     ]
   ]
 \end{oltableau}
-कोणत्या !!{signed formula}s ना त्यांचे संबंधित नियम लावले आहेत याची नोंद
+कोणत्या \printtoken{oblique plural}{signed formula}ना त्यांचे संबंधित नियम लावले आहेत याची नोंद
 ठेवण्यासाठी आपण त्या वाक्याशेजारी खूण करतो. मात्र नियम सर्व खुल्या शाखांवर
-लावला असेल \emph{तरच} खूण करा. एखाद्या !!a{signed formula} ला प्रत्येक
+लावला असेल \emph{तरच} खूण करा. एखाद्या \printtoken{oblique}{signed formula}ला प्रत्येक
 खुल्या शाखेत संबंधित नियम लावल्यानंतर त्याच्याकडे परत जाऊन तो नियम पुन्हा
 लावावा लागणार नाही. येथे एकच शाखा असल्यामुळे नियम एकदाच लावावा लागतो.
 (या खुणा केवळ टॅब्लो तयार करण्याची सोय आहेत आणि टॅब्लोच्या विन्यासाचा
@@ -63,7 +63,7 @@ $\sFmla{\True}{!A \land !B}$. $\TRule{\True}{\land}$ नियम लावल�
 शाखेत आता $\sFmla{\True}{!A}$ (ओळ~$4$ वर) आणि
 $\sFmla{\False}{!A}$ (ओळ~$3$ वर) ही दोन्ही असल्यामुळे शाखा बंद आहे.
 ती एकमेव शाखा असल्यामुळे !!{tableau} बंद आहे. आपण
-~$(!A \land !B) \lif !A$ साठी बंद !!{tableau} शोधला आहे.
+$(!A \land !B) \lif !A$ साठी बंद !!{tableau} शोधला आहे.
 \end{ex}
 
 \begin{ex}
@@ -74,7 +74,7 @@ $\sFmla{\False}{!A}$ (ओळ~$3$ वर) ही दोन्ही असल्�
   [\sFmla{\False}{(\lnot \formula{A} \lor \formula{B}) \lif
       (\formula{A} \lif \formula{B})}, just=\TAss]
 \end{oltableau}
-या !!{tableau} मधील एकमेव !!{signed formula} चा !!{main operator}~$\lif$
+या \printtoken{oblique}{tableau}मधील एकमेव \printtoken{oblique}{signed formula}चा !!{main operator}~$\lif$
 आणि चिन्ह~$\False$ आहे; म्हणून त्याला $\TRule{\False}{\lif}$ नियम लावल्यावर
 पुढील परिणाम मिळतो:
 \begin{oltableau}
@@ -90,9 +90,9 @@ $\sFmla{\False}{!A}$ (ओळ~$3$ वर) ही दोन्ही असल्�
 \end{oltableau}
 आता ओळ~$2$ ला~$\TRule{\True}{\lor}$ लावायचा की ओळ~$3$ ला
 $\TRule{\False}{\lif}$ लावायचा, असा पर्याय आपल्यापुढे आहे. प्रत्येक
-!!{signed formula} ला त्याचा संबंधित नियम प्रत्येक शाखेत लावला, तर आपण कोणता
+\printtoken{oblique}{signed formula}ला त्याचा संबंधित नियम प्रत्येक शाखेत लावला, तर आपण कोणता
 क्रम निवडतो याने प्रत्यक्षात फरक पडत नाही. म्हणून पहिला पर्याय निवडू या.
-$\TRule{\True}{\lor}$ नियमामुळे !!{tableau} ची शाखा फुटू शकते आणि नियमाचे
+$\TRule{\True}{\lor}$ नियमामुळे \printtoken{oblique}{tableau}ची शाखा फुटू शकते आणि नियमाचे
 दोन निष्कर्ष त्या दोन नव्या शाखांना जोडलेल्या नव्या !!{signed formula}s
 असतील. त्यामुळे पुढील परिणाम मिळतो:
 \begin{oltableau}
@@ -113,7 +113,7 @@ $\TRule{\True}{\lor}$ नियमामुळे !!{tableau} ची शाख�
 संबंधित नियम लावला असेल तरच !!a{signed formula} शेजारी खूण करतो, हे आठवा.
 म्हणून नियम ज्याला लागू होतो ते !!{signed formula} असलेल्या प्रत्येक
 शाखेच्या शेवटी तो नियम लावणे उचित ठरते. त्यामुळे विविध शाखांत खाली जाऊन त्या
-!!{signed formula} कडे पुन्हा परतावे लागत नाही.
+\printtoken{oblique}{signed formula}कडे पुन्हा परतावे लागत नाही.
 \begin{oltableau}
   [\sFmla{\False}{(\lnot \formula{A} \lor \formula{B}) \lif
       (\formula{A} \lif \formula{B})}, just=\TAss, checked
@@ -137,7 +137,7 @@ $\TRule{\True}{\lor}$ नियमामुळे !!{tableau} ची शाख�
 \end{oltableau}
 उजवी शाखा आता बंद आहे. डाव्या शाखेत आपण अजूनही ओळ~$4$ ला
 $\TRule{\True}{\lnot}$ नियम लावू शकतो. त्यामुळे
-~$\sFmla{\False}{!A}$ मिळते आणि डावी शाखा बंद होते:
+$\sFmla{\False}{!A}$ मिळते आणि डावी शाखा बंद होते:
 \begin{oltableau}
   [\sFmla{\False}{(\lnot \formula{A} \lor \formula{B}) \lif
       (\formula{A} \lif \formula{B})}, just=\TAss, checked
@@ -168,7 +168,7 @@ $\TRule{\True}{\lnot}$ नियम लावू शकतो. त्याम�
 \begin{ex}
 कितीही !!{signed formula}s गृहीतके म्हणून घेऊन त्यांच्यासाठी !!{tableau}s
 देता येतात. शाखा फोडू देणारे एकाहून अधिक नियम लावणेही अनेकदा आवश्यक असते;
-आणि सर्वसाधारणपणे !!a{tableau} मध्ये कितीही शाखा असू शकतात. उदाहरणार्थ,
+आणि सर्वसाधारणपणे \printtoken{oblique}{tableau}मध्ये कितीही शाखा असू शकतात. उदाहरणार्थ,
 पुढील सूत्रांसाठीचा !!a{tableau} विचारात घ्या:
 $\{\sFmla{\True}{!A \lor (!B \land !C)}, \sFmla{\False}{(!A \lor !B) \land (!A
   \lor !C)}\}$. पहिल्या गृहीतकाला $\TRule{\True}{\lor}$ लावून आपण

@@ -1,19 +1,10 @@
-% Generated from upstream slc.tex at 6178f32f61645f3b62ef621b4c5a88f8e67778ad.
-% Localized settings are loaded from the accompanying preamble files.
 % slc.tex
 %
 % driver file slc.tex to produce text
 
-\newif\ifslcChapterSummaries
-\slcChapterSummariestrue
-\preto\OLEndChapterHook{%
-  \ifslcChapterSummaries
-  \edef\slcSummaryFile{include/summary-\number\value{chapter}.tex}%
-  \IfFileExists{\slcSummaryFile}{%
-    \section*{सारांश}\addcontentsline{toc}{section}{सारांश}%
-    {\let\emph\textbf\input{\slcSummaryFile}}}{}%
-  \fi
-}
+\preto\OLEndChapterHook{\IfFileExists{include/summary-\thechapter}
+        {\section*{सारांश}\addcontentsline{toc}{section}{सारांश}
+        \let\emph\textbf\input{include/summary-\thechapter}\let\emph\textit}{}}
 
 \problemsperchapter
 
@@ -37,7 +28,7 @@
 \noindent\includegraphics[width=\textwidth]{illustrations/CantorChapter}
 \vfill
 
-\mainmatter\olpFolioLinks
+\mainmatter
 
 \olimport*[sets-functions-relations]{sets-functions-relations}
 
@@ -68,10 +59,8 @@
 \noindent\includegraphics[width=\textwidth]{illustrations/NoetherChapter}
 \vfill
 
-\slcChapterSummariesfalse
 \appendix
-\AddToHookNext{cmd/mempartstarinfo/after}{\addcontentsline{toc}{part}{परिशिष्टे}}
-\part*{परिशिष्टे}
+\part*{परिशिष्टे}\addcontentsline{toc}{part}{परिशिष्टे}
 
 \olimport*[methods/proofs]{proofs}
 
@@ -80,6 +69,7 @@
 \stopproblems
 \def\ifproblems#1{}
 
+\def\figurename{आकृती}
 \setlength{\olphotowidth}{.45\textwidth}
 
 \chapter{चरित्रे}
@@ -106,18 +96,13 @@
 
 %\backmatter
 
-\glsaddallunused
-\printglossary[style=index,title=शब्दसूची,toctitle=शब्दसूची]
+\glsaddall
+\printglossaries
 
 \clearpage
 \photocredits
 
-\nocite{Frege1953}
 \bibliographystyle{\olpath/bib/natbib-oup}
-\bibliography{\olpath/bib/open-logic}
+\bibliography{\olpath/bib/open-logic.bib}
 
-{% The two-line Marathi heading leaves less room for the About text.
-\addtolength{\beforechapskip}{-\baselineskip}%
-\addtolength{\afterchapskip}{-\baselineskip}%
-\AddToHookNext{cmd/memchapstarinfo/after}{\markboth{ओपन लॉजिक प्रकल्पाविषयी}{ओपन लॉजिक प्रकल्पाविषयी}}%
-\olimport*{\olpath/locale/\ollangid/content/open-logic-about}\par}
+\olimport*{\olpath/locale/\ollangid/content/open-logic-about}

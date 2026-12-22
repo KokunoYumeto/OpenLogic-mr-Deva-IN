@@ -12,8 +12,7 @@
 
 \olsection{\usetoken{S}{derivability} आणि सुसंगतता}
 
-आता आपण !!{derivability} संबंधाचे अनेक गुणधर्म सिद्ध करू. ते स्वतंत्रपणेही
-महत्त्वाचे आहेत, पण संपूर्णता प्रमेयाच्या सिद्धतेत प्रत्येकाची भूमिका असेल.
+आता आपण !!{derivability} संबंधाचे अनेक गुणधर्म सिद्ध करू. ते स्वतंत्रपणेही रोचक आहेत, पण संपूर्णता प्रमेयाच्या सिद्धतेत प्रत्येकाची भूमिका असेल.
 
 \begin{prop}\ollabel{prop:provability-contr}
   जर $\Gamma \Proves !A$ आणि $\Gamma \cup \{!A\}$ विसंगत असेल, तर
@@ -23,9 +22,9 @@
 \begin{proof}
 असे सांत संच $\Gamma_0$ आणि $\Gamma_1 \subseteq \Gamma$ असतात की
 $\Log{LK}$ मध्ये $\Gamma_0 \Sequent !A$ आणि $!A, \Gamma_1
-\Sequent \quad$ या क्रमवर्ती निष्पन्न होतात. $\Gamma_0 \Sequent !A$ ची $\Log{LK}$-!!{derivation}
-~$\pi_0$ आणि $\Gamma_1, !A \Sequent \quad$ ची $\Log{LK}$-!!{derivation}
-~$\pi_1$ अशी नावे देऊ. मग आपण !!{derive} करू शकतो
+\Sequent \quad$ या क्रमवर्ती !!{derive} होतात. $\Gamma_0 \Sequent !A$ ची $\Log{LK}$-!!{derivation}
+$\pi_0$ आणि $\Gamma_1, !A \Sequent \quad$ ची $\Log{LK}$-!!{derivation}
+$\pi_1$ अशी नावे देऊ. मग आपण !!{derive} करू शकतो
 \begin{prooftree}
 \AxiomC{}
 \RightLabel{$\pi_0$}
@@ -82,7 +81,7 @@ $\Gamma \Proves \lnot !A$ तेव्हा आणि केवळ तेव्
 \begin{proof}
   समजा $\Gamma \Proves !A$ आणि $\lnot !A \in \Gamma$. मग $\Gamma_0 \Sequent
   !A$ ची !!a{derivation}~$\pi$ असते. $\lnot !A, \Gamma_0 \Sequent \quad$
-  ही क्रमवर्तीही निष्पन्न करता येण्याजोगी आहे:
+  ही क्रमवर्तीही !!{derivable}s आहे:
   \begin{prooftree}
     \AxiomC{}
     \RightLabel{$\pi$}
@@ -109,7 +108,7 @@ $\Gamma \Proves \lnot !A$ तेव्हा आणि केवळ तेव्
 \subseteq \Gamma$ असतात की $!A, \Gamma_0 \Sequent \quad$ आणि
 $\lnot !A, \Gamma_1 \Sequent \quad$ यांच्या अनुक्रमे
 $\Log{LK}$-!!{derivation}s $\pi_0$ आणि $\pi_1$ असतात. मग पुढील
-क्रमवर्ती निष्पन्न करता येते:
+क्रमवर्ती !!{derive} करता येते:
 \begin{prooftree}
 \AxiomC{}
 \RightLabel{$\pi_0$}

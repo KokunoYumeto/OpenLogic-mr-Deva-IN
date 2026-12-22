@@ -16,8 +16,8 @@ $\Gamma \Proves/ !A$ असे गृहीत धरून
 $\mSat{M}{\Gamma}$ आणि~$\mSat/{M}{!A}$
 असे प्रतिमान रचले जाते.
 
-अभिजात तर्कशास्त्रात !!{derivability} चा संबंध
-सुसंगततेच्या संकल्पनेत आणता येतो. कारण !!{formula}s च्या
+अभिजात तर्कशास्त्रात \printtoken{oblique}{derivability}चा संबंध
+सुसंगततेच्या संकल्पनेत आणता येतो. कारण \printtoken{oblique plural}{formula}च्या
 एखाद्या संचापासून !!a{formula}~$!A$
 !!{derivable} असते तेव्हा आणि केवळ तेव्हाच
 त्या संचात~$!A$ चे नकरण घातल्यावर मिळणारा
@@ -31,8 +31,7 @@ $\Proves !A$ असा निष्कर्ष काढता येत ना
 
 म्हणून प्रतिमान~$\mModel{M}$ रचताना
 !!{formula}~$!A$ ची !!{derivability} नसणे
-याची नोंद ठेवावी लागेल. त्यामुळे अभिजात
-पद्धतीप्रमाणे प्रतिमान~$\mModel{M}$
+याची नोंद ठेवावी लागेल. त्यामुळे प्रतिमान~$\mModel{M}$
 रचण्यासाठी $\Gamma^* \supseteq \Gamma$
 असा संपूर्ण संच वापरता येणार नाही;
 कारण प्रत्येक संपूर्ण संच~$\Gamma^*$ साठी
@@ -42,7 +41,7 @@ $\Gamma^* \Proves !A \lor \lnot !A$.
 सूत्रांच्या अभाज्य संचाची संकल्पना वापरू:
 
 \begin{defn}\ollabel{defn:prime}
-  !!{formula}s चा संच~$\Gamma$
+  \printtoken{oblique plural}{formula}चा संच~$\Gamma$
   \emph{अभाज्य} असतो तेव्हा आणि केवळ तेव्हाच
   पुढील अटी पूर्ण होतात:
   \begin{enumerate}
@@ -66,9 +65,9 @@ $\Gamma^* \Proves !A \lor \lnot !A$.
 
 \begin{proof}
   $!B \lor !C$ या रूपातील सर्व
-  !!{formula}s चे एक प्रगणन
+  \printtoken{oblique plural}{formula}चे एक प्रगणन
   $!B_1 \lor !C_1$, $!B_2 \lor !C_2$, \dots,
-  असू द्या. !!{formula}s च्या संचांची
+  असू द्या. \printtoken{oblique plural}{formula}च्या संचांची
   वाढती क्रमिका~$\Gamma_n$ परिभाषित करू;
   प्रत्येक $\Gamma_{n+1}$ हा $\Gamma_n$
   मध्ये एक नवे !!{formula} मिळवून
@@ -78,7 +77,7 @@ $\Gamma^* \Proves !A \lor \lnot !A$.
   की $\Gamma^*$ अभाज्य राहील आणि
   $\Gamma^* \Proves/ !A$ सुद्धा राहील.
   यासाठी प्रत्येक पायरीवर पुढील अटी
-  पूर्ण करणारा पहिला विकल्पयोग~
+  पूर्ण करणारा पहिला विकल्पयोग
   $!B_i \lor !C_i$ शोधला पाहिजे:
   \begin{enumerate}
   \item\ollabel{gamma-1}
@@ -91,8 +90,8 @@ $\Gamma^* \Proves !A \lor \lnot !A$.
   असेल, तर $\Gamma_n$ मध्ये $!B_i$
   मिळवू; अन्यथा $!C_i$ मिळवू.
   हे यशस्वी होते ते दाखवायचे आहे.
-  सध्या \olref{gamma-1} आणि~
-  \olref{gamma-2} पूर्ण करणारा सर्वात
+  सध्या \olref{gamma-1} आणि
+  \olref{gamma-2} पूर्ण करणारा सर्वांत
   लहान $i$ म्हणजे $i(n)$ असे ठरवू.
 
   $\Gamma_0 = \Gamma$ असे ठेवून
@@ -113,7 +112,7 @@ $\Gamma^* \Proves !A \lor \lnot !A$.
 
   प्रथम प्रत्येक $n$ साठी
   $\Gamma_n \Proves/ !A$ हे दाखवू.
-  $n$ वर आगमन करू. $n = 0$ साठी
+  $n$ वर विगमन करू. $n = 0$ साठी
   हा दावा प्रमेयाच्या गृहीतकामुळे,
   म्हणजे $\Gamma \Proves/ !A$ मुळे,
   खरा आहे. $n>0$ असेल, तर
@@ -153,7 +152,7 @@ $\Gamma^* \Proves !A \lor \lnot !A$.
   $\Gamma' \Proves !A$.
   प्रत्येक $!D \in \Gamma'$ कोणत्या
   तरी~$i$ साठी $\Gamma_i$ मध्ये असले
-  पाहिजे. यांपैकी सर्वात मोठा $n$ घ्या. $i \le n$ असेल, तर
+  पाहिजे. यांपैकी सर्वांत मोठा $n$ घ्या. $i \le n$ असेल, तर
   $\Gamma_i \subseteq \Gamma_n$;
   म्हणून $\Gamma' \subseteq \Gamma_n$.
   पण मग $\Gamma_n \Proves !A$,
@@ -163,7 +162,7 @@ $\Gamma^* \Proves !A \lor \lnot !A$.
   शेवटी $\Gamma^*$ अभाज्य आहे,
   म्हणजे \olref{defn:prime} मधील
   \olref{defn:prime1},
-  \olref{defn:prime2} आणि~
+  \olref{defn:prime2} आणि
   \olref{defn:prime3} या अटी
   पूर्ण करतो, हे दाखवू.
 

@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "या भाषांतराचा संदर्भ देताना लेखक म्हणून Open Logic Project आणि वापरलेली आवृत्ती नमूद करा."
+title: "Open Logic Text: मराठी भाषांतर"
+type: software
+authors:
+  - name: "Open Logic Project"
+repository-code: "https://github.com/KokunoYumeto/OpenLogic-mr-Deva-IN"
+license: CC-BY-4.0
+abstract: >-
+  Open Logic Text चे मराठी भाषांतर, OpenLogic च्या स्थानिकीकरणांच्या मांडणीत. भाषांतर, संपादन आणि अक्षरजुळणी कृत्रिम बुद्धिमत्तेने केली आहे; कोणत्याही माणसाने त्याचे पुनरावलोकन केलेले नाही.
+preferred-citation:
+  type: book
+  title: "Open Logic Text: मराठी भाषांतर"
+  authors:
+    - name: "Open Logic Project"
+  translators:
+    - name: "OpenAI Codex, GPT-5.6 Sol (reasoning effort ultra)"
+    - name: "OpenAI Codex, GPT-6 Sol (reasoning effort ultra)"
+    - name: "OpenAI Codex, GPT-6.1 Sol (reasoning effort ultra)"
+    - name: "OpenAI Codex, GPT-6.3 Astra (reasoning effort max)"
+  year: 2026
+  url: "https://github.com/KokunoYumeto/OpenLogic-mr-Deva-IN"
+references:
+  - type: book
+    title: "Open Logic Text"
+    authors:
+      - name: "Open Logic Project"
+    url: "https://openlogicproject.org/"

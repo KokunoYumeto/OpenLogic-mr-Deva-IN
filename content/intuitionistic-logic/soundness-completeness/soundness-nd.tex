@@ -24,24 +24,24 @@
 \begin{proof}
   $\Gamma \Proves !A$ असेल, तर $\Gamma \Entails !A$,
   हे सिद्ध करू. $\Gamma$ पासून~$!A$ च्या
-  !!{derivation} वर विगमनाने सिद्धता करतो.
+  \printtoken{oblique}{derivation}वर विगमनाने सिद्धता करतो.
 
   \begin{enumerate}
-  \item !!{derivation} मध्ये केवळ गृहीतक~$!A$ असेल,
+  \item \printtoken{oblique}{derivation}मध्ये केवळ गृहीतक~$!A$ असेल,
     तर $!A \Proves !A$. आता $!A \Entails !A$ हे
     दाखवायचे आहे. $ \mSat{M}{!A}[w]$ असे समजा.
     मग उघडच $\mSat{M}{!A}[w]$.
 
-  \item !!{derivation} चा शेवट $\Intro{\land}$ ने होतो:
+  \item \printtoken{oblique}{derivation}चा शेवट $\Intro{\land}$ ने होतो:
     \iftag{probAnd}{सराव.}{आधारविधान~$!B$ ची
       !!{undischarged} गृहीतके~$\Gamma$ यांपासून आणि
       आधारविधान~$!C$ ची !!{undischarged}
       गृहीतके~$\Delta$ यांपासून असलेल्या
-      !!{derivation}s वरून $\Gamma \Proves
+      \printtoken{oblique plural}{derivation}वरून $\Gamma \Proves
       !B$ आणि $\Delta \Proves !C$ हे मिळते.
       विगमन गृहीतकानुसार $\Gamma \Entails !B$
       आणि $\Delta \Entails !C$. संपूर्ण
-      !!{derivation} ची !!{undischarged} गृहीतके
+      \printtoken{oblique}{derivation}ची !!{undischarged} गृहीतके
       $\Gamma$ व $\Delta$ मिळून असल्यामुळे
       $\Gamma \cup \Delta \Entails !A \land !B$
       हे दाखवायचे आहे. म्हणून
@@ -52,7 +52,7 @@
       $\mSat{M}{!C}[w]$. म्हणून
       $\mSat{M}{!B \land !C}[w]$.}
 
-  \item !!{derivation} चा शेवट $\Elim{\land}$ ने होतो:
+  \item \printtoken{oblique}{derivation}चा शेवट $\Elim{\land}$ ने होतो:
     \iftag{probAnd}{सराव.}{आधारविधान $!B
         \land !C$ ची !!{undischarged} गृहीतके
         $\Gamma$ यांपासून असलेली !!{derivation}
@@ -67,9 +67,9 @@
         त्याचप्रमाणे $\Elim\land$ चा शेवट~$!C$
         ने होत असेल, तर $\Gamma \Entails !C$.}
 
-  \item !!{derivation} चा शेवट $\Intro{\lor}$ ने होतो:
+  \item \printtoken{oblique}{derivation}चा शेवट $\Intro{\lor}$ ने होतो:
     \iftag{probOr}{सराव.}{आधारविधान $!B$ आहे,
-      आणि~$!B$ येथे संपणाऱ्या !!{derivation} ची
+      आणि~$!B$ येथे संपणाऱ्या \printtoken{oblique}{derivation}ची
       !!{undischarged} गृहीतके $\Gamma$ आहेत,
       असे समजा. मग $\Gamma \Proves !B$;
       विगमन गृहीतकानुसार $\Gamma \Entails !B$.
@@ -81,7 +81,7 @@
       त्याचप्रमाणे आधारविधान~$!C$ असेल, तर
       $\Gamma \Entails !C$.}
 
-  \item !!{derivation} चा शेवट~$\Elim{\lor}$ ने होतो:
+  \item \printtoken{oblique}{derivation}चा शेवट~$\Elim{\lor}$ ने होतो:
     \iftag{probOr}{सराव.}{आधारविधानांवर संपणाऱ्या
       !!{derivation}s अनुक्रमे $!B \lor !C$ ची
       !!{undischarged} गृहीतके~$\Gamma$,
@@ -117,10 +117,10 @@
     म्हणून दोन्ही प्रकारांत
     $\mSat{M}{!D}[w]$, हेच दाखवायचे होते.}
 
-  \item !!{derivation} चा शेवट $\Intro{\lif}$ ने होतो
+  \item \printtoken{oblique}{derivation}चा शेवट $\Intro{\lif}$ ने होतो
     आणि निष्कर्ष~$!B\lif !C$ आहे. मग
     आधारविधान~$!C$ आहे, आणि त्या आधारविधानावर
-    संपणाऱ्या !!{derivation} ची
+    संपणाऱ्या \printtoken{oblique}{derivation}ची
     !!{undischarged} गृहीतके~$\Gamma \cup
     \{!B\}$ आहेत. म्हणून
     $\Gamma \cup \{!B\} \Proves !C$;
@@ -140,7 +140,7 @@
     असल्याने $\mSat{M}{!C}[w']$,
     हेच दाखवायचे होते.
 
-  \item !!{derivation} चा शेवट $\Elim{\lif}$ ने होतो
+  \item \printtoken{oblique}{derivation}चा शेवट $\Elim{\lif}$ ने होतो
     आणि निष्कर्ष~$!C$ आहे. आधारविधाने
     $!B \lif !C$ आणि $!B$ आहेत;
     त्यांची !!{derivation}s अनुक्रमे
@@ -170,7 +170,7 @@
     $\mSat{M}{!B}[w]$. म्हणून
     अपेक्षेप्रमाणे $\mSat{M}{!C}[w]$.
 
-  \item !!{derivation} चा शेवट $\FalseInt$ ने होतो
+  \item \printtoken{oblique}{derivation}चा शेवट $\FalseInt$ ने होतो
     आणि निष्कर्ष~$!A$ आहे. आधारविधान
     $\lfalse$ आहे; त्या आधारविधानाची
     !!{derivation} ज्या
@@ -191,8 +191,8 @@
     पण हे अशक्य आहे; कारण व्याख्येनुसार
     $\mSat/{M}{\lfalse}[w]$.
     म्हणून $\Gamma \Entails !A$.
-  \item !!{derivation} चा शेवट $\Intro\lnot$ ने होतो: सराव.
-  \item !!{derivation} चा शेवट $\Elim\lnot$ ने होतो: सराव.
+  \item \printtoken{oblique}{derivation}चा शेवट $\Intro\lnot$ ने होतो: सराव.
+  \item \printtoken{oblique}{derivation}चा शेवट $\Elim\lnot$ ने होतो: सराव.
   \end{enumerate}
 \end{proof}
 

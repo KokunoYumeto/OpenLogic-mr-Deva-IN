@@ -1,21 +1,25 @@
-.PHONY: all screen print cover FORCE
-.NOTPARALLEL:
-all: screen print cover
+# मध्यम स्तरावरील तर्कशास्त्र
+# Makefile
 
-screen: il-screen-mr.pdf
-il-screen-mr.pdf: il-screen.tex FORCE
-	latexmk -r ../../latexmkrc -halt-on-error -file-line-error $<
+# YOU DO NOT HAVE TO USE THIS MAKEFILE
+# Just run latexmk -r ../../latexmkrc on whichever tex file you want to compile
 
-print: il-print-mr.pdf
-il-print-mr.pdf: il-print.tex FORCE
-	latexmk -r ../../latexmkrc -halt-on-error -file-line-error $<
+.PHONY: FORCE_MAKE all print clean
 
-cover: il-print-cover-mr.pdf
-il-print-cover-mr.pdf: il-print-cover.tex il-print-mr.pdf FORCE
-	latexmk -r ../../latexmkrc -halt-on-error -file-line-error $<
-FORCE:
+all: il-screen-mr.pdf il-print-mr.pdf il-print-cover-mr.pdf index.html
 
-PANDOC ?= pandoc
-INDEX_TEMPLATE ?= ../../../../misc/index-template.html
-index.html: README.md $(wildcard $(INDEX_TEMPLATE)) FORCE
-	$(PANDOC) $< -f markdown -t html --standalone $(if $(wildcard $(INDEX_TEMPLATE)),--template $(INDEX_TEMPLATE),) -o $@
+print: il-print-mr.pdf il-print-cover-mr.pdf
+
+# the cover reads the number of pages of the print version
+il-print-cover-mr.pdf: il-print-mr.pdf
+
+%-mr.pdf: %.tex FORCE_MAKE
+	latexmk -r ../../latexmkrc $<
+
+# the page of the book on builds.openlogicproject.org, made from README.md
+index.html: README.md ../../../../misc/index-template.html il-screen-mr.pdf
+	convert il-screen-mr.pdf[0] il.png
+	pandoc --template ../../../../misc/index-template.html -f markdown -t html -o index.html README.md
+
+clean:
+	latexmk -r ../../latexmkrc -c il-screen.tex il-print.tex il-print-cover.tex

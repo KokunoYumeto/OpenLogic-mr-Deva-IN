@@ -1,0 +1,47 @@
+% settheory-print-cover.tex
+
+% make a cover PDF for KDP Crown Quarto booksize.
+
+% Unicode fonts for the script of the translation, as in the SLC of this localization: math in
+% Palatino, text fonts from the locale's font file (loaded after \ollangid below)
+\newcommand*{\OLPloadCoverSansFont}{}
+\newcommand*{\OLPloadSansFont}{}
+\newcommand*{\OLPloadMainFont}{}
+\newcommand*{\OLPloadMathFont}{\usepackage{mathpazo}}
+
+\documentclass[cover]{../../../../sty/open-logic-book}
+
+\def\olpath{../../../..}
+
+\newcommand*{\ollangid}{mr}
+\newcommand*{\ollanguage}{marathi}
+\input{\olpath/locale/\ollangid/open-logic-fonts.tex}
+
+\input{\olpath/sty/open-logic.sty}
+
+\input{settheory-metadata.tex}
+
+% the width of the spine: the number of pages of the print version
+\IfFileExists{settheory-print-mr.pdf}{\edef\olpages{\number\XeTeXpdfpagecount "settheory-print-mr.pdf" }}{\PackageError{OpenLogic}{Typeset settheory-print.tex first}{}}
+\expandafter\setOLPpagenumber\expandafter{\olpages}
+
+\definecolor{OLPcolor}{HTML}{4c9141}
+\definecolor{OLPdkcolor}{HTML}{2a4724}
+\definecolor{OLPltcolor}{HTML}{c4dabd}
+
+%\usepackage[x-1a]{pdfx}
+
+\begin{document}
+
+\OLPprintcover{\includegraphics[width=.29\textwidth]{\olpath/assets/portraits/cantor-circle.pdf}\hfill
+\includegraphics[width=.29\textwidth]{\olpath/assets/portraits/skolem-circle.pdf}\hfill
+\includegraphics[width=.29\textwidth]{\olpath/assets/portraits/frege-circle.pdf}
+
+\hfill\includegraphics[width=.29\textwidth]{\olpath/assets/portraits/zermelo-circle.pdf}\hfill
+%\includegraphics[width=.29\textwidth]{\olpath/assets/portraits/goedel-circle.pdf}\hfill
+\includegraphics[width=.29\textwidth]{\olpath/assets/portraits/russell-circle.pdf}\hfill{}
+
+%\hfill\includegraphics[width=.29\textwidth]{\olpath/assets/portraits/noether-circle.pdf}
+\hfill\includegraphics[width=.29\textwidth]{\olpath/assets/portraits/dedekind-circle.pdf}\hfill{}
+}
+\end{document}

@@ -36,8 +36,8 @@ $!A \Proves !B$ असेल, तर $\Gamma \Proves !B$, असे
 \begin{proof}
   $\{!A, !A \lif !B\} \Proves !B$ हे आपल्याकडे आहे:
   \begin{derivation}
-    1. & $!A$ & \Hyp\\
-    2. & $!A \lif !B$ & \Hyp\\
+    1. & $!A$ & गृहीत\\
+    2. & $!A \lif !B$ & गृहीत\\
     3. & $!B$ & 1, 2, MP
   \end{derivation}
   \olref[ptn]{prop:transitivity} वरून $\Gamma \Proves !B$.
@@ -58,7 +58,7 @@ $!A \Proves !B$ असेल, तर $\Gamma \Proves !B$, असे
 $\Gamma \cup \{!A\} \Proves !A$. म्हणून \olref{prop:mp} वरून
 $\Gamma \cup \{!A\} \Proves !B$.
 
-``केवळ जर'' या दिशेसाठी, $\Gamma \cup \{!A\}$ पासून $!B$ च्या
+``फक्त तरच'' या दिशेसाठी, $\Gamma \cup \{!A\}$ पासून $!B$ च्या
 \printtoken{oblique}{derivation}च्या लांबीवर विगमन करू.
 
 विगमनाच्या आधारपायरीसाठी, लांबी~$1$ असलेल्या प्रत्येक \printtoken{oblique}{derivation}साठी
@@ -110,7 +110,7 @@ $\Gamma \Proves !A \lif !B$ मिळते.
   \Proves \lnot !B$ असेल, तर $\Gamma \cup \{ !B\} \Proves
   !A$ (प्रतिपरिवर्तन); \ollabel{derivfacts:b}
 \item  $\{ !A, \lnot!A\} \Proves
-    !B$ (Ex Falso Quodlibet, म्हणजे असत्यापासून काहीही; स्फोटाचे तत्त्व); \ollabel{derivfacts:c}
+    !B$ (Ex Falso Quodlibet, स्फोटाचे तत्त्व); \ollabel{derivfacts:c}
 \item  $\{ \lnot\lnot!A\} \Proves
   !A$ (द्विनकरण विलोपन);\ollabel{derivfacts:d}
 \item $\Gamma \Proves \lnot\lnot!A$ असेल, तर $\Gamma \Proves

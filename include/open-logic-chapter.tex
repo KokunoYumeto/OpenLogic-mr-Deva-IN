@@ -16,24 +16,14 @@
 \newcommand*{\ollangid}{mr}
 \newcommand*{\ollanguage}{marathi}
 
-\newcommand*{\olreferencelanguage}{english}
-\input{\olpath/locale/\ollangid/open-logic-layout-preamble.tex}
-\input{\olpath/locale/\ollangid/open-logic-jobname.sty}
+\input{\olpath/locale/\ollangid/open-logic-fonts.tex}
 \input{\olpath/sty/open-logic.sty}
-\input{\olpath/locale/\ollangid/open-logic-page-layout.sty}
 \input{\olpath/sty/open-logic-debug.sty}
 
-% Supply the chapter identifier before memoir typesets the standalone heading.
-\NewCommandCopy\MRStandaloneChapter\olchapter
-\RenewDocumentCommand\olchapter{o m m m}{%
-  \olchapterid[mr]{#2}{#3}%
-  \IfNoValueTF{#1}{\MRStandaloneChapter{#2}{#3}{#4}}%
-                  {\MRStandaloneChapter[#1]{#2}{#3}{#4}}}
 \def\thechapter{\theolchapter}
 
 \pagestyle{openlogic}
 
-\input{\olpath/locale/\ollangid/open-logic-standalone-frame-reserve.sty}
 \begin{document}
 
 This file should not be compiled on its own. It is merely a template to

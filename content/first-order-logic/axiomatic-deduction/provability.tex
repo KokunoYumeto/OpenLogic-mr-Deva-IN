@@ -18,8 +18,8 @@
 \begin{prop}[एकस्वनिकता] जर $\Gamma \subseteq \Delta$ आणि $\Gamma \Proves !A$
 असेल, तर $\Delta \Proves !A$ सुद्धा. \end{prop}
 
-\begin{proof} कोणताही परिमित $\Gamma_0 \subseteq \Gamma$ हा~$\Delta$ चासुद्धा
-परिमित उपसंच असतो. म्हणून $\Gamma_0 \Proves !A$ ची !!a{derivation}
+\begin{proof} कोणताही सांत $\Gamma_0 \subseteq \Gamma$ हा~$\Delta$ चासुद्धा
+सांत उपसंच असतो. म्हणून $\Gamma_0 \Proves !A$ ची !!a{derivation}
 $\Delta \Proves !A$ हेही दाखवते. \end{proof}
 
 \begin{prop}\ollabel{prop:provability} $\Gamma \Proves !A$ तेव्हा आणि केवळ
@@ -171,7 +171,7 @@ $\Gamma \Proves !B$ यासाठीही सिद्धता याचप�
 \end{probtag}
 
 \begin{thm}[व्यापकीकरण] \ollabel{thm:Generalization} जर $\Gamma \Proves
-!A$ असेल आणि $x$ हा $\Gamma$ मधील कोणत्याही !!{formula} मध्ये मुक्त नसेल,
+!A$ असेल आणि $x$ हा $\Gamma$ मधील कोणत्याही \printtoken{oblique}{formula}मध्ये मुक्त नसेल,
 तर $\Gamma \Proves \lforall[x][!A]$.
 \end{thm}
 
@@ -209,9 +209,9 @@ $\Subst{(!A_j \lif !A_i)}{x}{c}
 = \Subst{!A_j}{x}{c} \lif \Subst{!A_i}{x}{c}$ यांपासून विध्यात्मक
 अनुमानाने मिळते. \end{itemize}
 नव्या क्रमिकेत !!{constant} $c$ उरलेला नाही, हे स्पष्ट आहे. आता
-$\Subst{!A}{x}{c}$ च्या !!{derivation} मध्ये येणाऱ्या $\Gamma$ मधील
-!!{formula}s चा संच $\Gamma'$ असू द्या. मग $\Gamma'$ मधील कोणत्याही
-!!{formula} मध्ये $x$ मुक्त नाही आणि $\Gamma' \Proves \Subst{!A}{x}{c}$.
+$\Subst{!A}{x}{c}$ च्या \printtoken{oblique}{derivation}मध्ये येणाऱ्या $\Gamma$ मधील
+\printtoken{oblique plural}{formula}चा संच $\Gamma'$ असू द्या. मग $\Gamma'$ मधील कोणत्याही
+\printtoken{oblique}{formula}मध्ये $x$ मुक्त नाही आणि $\Gamma' \Proves \Subst{!A}{x}{c}$.
 व्यापकीकरणाने (\olref{thm:Generalization}) $\Gamma'
 \Proves \lforall[x][\Subst{!A}{x}{c}]$; म्हणून एकस्वनिकतेने
 अपेक्षेप्रमाणे $\Gamma \Proves
@@ -222,7 +222,7 @@ $\Subst{!A}{x}{c}$ च्या !!{derivation} मध्ये येणाऱ�
 \olref{thm:WeakGen} मधील $x$ हा $!A$ मध्ये (अजिबात) येत नाही, ही अट
 कमकुवत करून $x$ हा $!A$ मध्ये मुक्त नाही आणि $!A$ मध्ये $c$ च्या जागी
 बसवण्यासाठी !!{free for} आहे, इतक्याच अटी ठेवणे हे आपले उद्दिष्ट आहे.
-बद्ध !!{variable} बदलल्यास हे करता येते; म्हणून प्रथम तो बदल सिद्ध करू.
+स्पष्टपणे, बद्ध !!{variable} बदलल्यास हे करता येते; म्हणून प्रथम तो बदल सिद्ध करू.
 \end{explain}
 
 \begin{lem}
@@ -267,9 +267,8 @@ $\lforall[x][\Subst{!A}{x}{c}]$ मध्येही मुक्त नाह�
 व्यापकीकरणाने $\lforall[x][\Subst{!A}{x}{c}] \Proves
 \lforall[y][\Subst{!A}{y}{c}]$; पुन्हा निगमन प्रमेयाने
 $\Proves \lforall[x][\Subst{!A}{x}{c}] \lif
-\lforall[y][\Subst{!A}{y}{c}]$. उलट दिशेची
-$\Proves \lforall[y][\Subst{!A}{y}{c}] \lif \lforall[x]
-[\Subst{!A}{x}{c}]$ ही सिद्धता पूर्णपणे सममित आहे; त्यामुळे
+\lforall[y][\Subst{!A}{y}{c}]$. $\Proves \lforall[y][\Subst{!A}{y}{c}] \lif \lforall[x]
+[\Subst{!A}{x}{c}]$ ची सिद्धता पूर्णपणे सममित आहे; त्यामुळे
 निष्कर्ष Taut वापरून मिळतो.
 \end{proof}
 

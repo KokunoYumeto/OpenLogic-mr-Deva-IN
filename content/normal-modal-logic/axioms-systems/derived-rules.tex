@@ -12,9 +12,7 @@
 \olsection{व्युत्पन्न नियम}
 
 !!{derivation}s शोधणे आणि लिहिणे कठीण, किचकट
-आणि पुनरावृत्तीचे काम आहे. उदाहरणार्थ, $!A \lif !B$
-पासून $\Box !A \lif \Box !B$ कडे जायचे असेल,
-म्हणजे नियम~\RK{} लावायचा असेल, तर आधी \Nec{} लावावा लागतो,
+आणि पुनरावृत्तीचे काम आहे हे उघड आहे. उदाहरणार्थ, पुष्कळदा $!A \lif !B$ पासून $\Box !A \lif \Box !B$ कडे जायचे असते, म्हणजे नियम~\RK{} लावायचा असतो. त्यासाठी आधी \Nec{} लावावा लागतो,
 मग~\Ax{K} चा योग्य दृष्टांत लिहावा लागतो आणि नंतर~\MP{}
 लावावा लागतो. तसेच $!A \lif !B$ आणि $!B \lif !C$
 पासून $!A \lif !C$ कडे जाण्यासाठी पुढील (लांब)
@@ -23,14 +21,14 @@
 (!A \lif !B) \lif ((!B \lif !C) \lif (!A \lif !C))
 \]
 आणि \MP{} दोनदा लावावा लागतो. अनेकदा एखादे उप-!!{formula}
-त्याच्याशी समतुल्य असलेल्या सूत्राने बदलायचे असते;
+त्याच्याशी सममूल्य असल्याचे माहीत असलेल्या सूत्राने बदलायचे असते;
 उदाहरणार्थ, \iftag{prvDiamond}{$\Diamond
   !A$ च्या जागी $\lnot\Box\lnot !A$}{$\Box !A$ च्या जागी
   $\lnot\Diamond\lnot !A$}, किंवा
 $\lnot\lnot !A$ च्या जागी $!A$. म्हणून संपूर्ण
 !!{derivation} लिहिण्याऐवजी मध्यवर्ती पायऱ्या
 !!{derivable} का आहेत, एवढेच नोंदवणे सोयीचे आहे.
-त्यासाठी !!{derivability} विषयी काही तथ्ये गोळा करू.
+त्यासाठी \printtoken{oblique}{derivability}विषयी काही तथ्ये गोळा करू.
 
 \begin{prop}
   $\Log{K} \Proves !A_1$, \dots, $\Log{K} \Proves !A_n$
@@ -63,7 +61,7 @@ $\lnot\lnot !A$ च्या जागी $!A$. म्हणून संपू�
 \end{proof}
 
 या विधानाचा वापर~\RK{} ने दर्शवू. या परिणामांमुळे
-!!{derivability} विषयीची विधाने किती सोप्या
+\printtoken{oblique}{derivability}विषयीची विधाने किती सोप्या
 रीतीने सिद्ध करता येतात, ते पाहू.
 
 \begin{prop}
@@ -88,7 +86,7 @@ $\lnot\lnot !A$ च्या जागी $!A$. म्हणून संपू�
 \end{proof}
 
 \begin{prob}
-  $!C$ च्या जटिलतेवर विगमन करून
+  $!C$ च्या गुंतागुंतीवर विगमन करून
   \olref[nml][prf][der]{prop:rewriting} सिद्ध करा:
   $\Log{K} \Proves !A \liff !B$ असेल, तर
   $\Log{K} \Proves \Subst{!C}{!A}{q} \liff \Subst{!C}{!B}{q}$
@@ -96,7 +94,7 @@ $\lnot\lnot !A$ च्या जागी $!A$. म्हणून संपू�
 \end{prob}
 
 $\Diamond$ चे $\Box$ मध्ये (किंवा उलट) रूपांतर करायचे
-असेल, किंवा !!a{formula} मधील दुहेरी नकरण काढायचा
+असेल, किंवा \printtoken{oblique}{formula}मधील दुहेरी नकरण काढायचा
 असेल, तेव्हा हे विधान विशेष उपयोगी ठरते.
 पुढे $!C(!A)$ च्या जागी !!a{formula}~$!C(!B)$ लिहिताना
 \olref{prop:rewriting} चा वापर ``$!A$ हे $!B$ च्या जागी''
@@ -133,7 +131,7 @@ $\Diamond$ चे $\Box$ मध्ये (किंवा उलट) रूप�
   $\lnot\Box\lnot\lnot p$ ही एकच सूत्रे आहेत.}
 \end{proof}
 
-वरील !!{derivation} मधील अंतिम पायरी
+वरील \printtoken{oblique}{derivation}मधील अंतिम पायरी
 ``$p$ हे $\lnot\lnot p$ च्या जागी'' ही पुढील पायऱ्यांचे
 संक्षिप्त रूप आहे:
   \begin{derivation}
@@ -147,14 +145,14 @@ $\Diamond$ चे $\Box$ मध्ये (किंवा उलट) रूप�
 $\lnot \Box q \lif \Diamond \lnot p$,
 $\lnot\lnot p$ आणि~$p$ आहेत.
 
-!!a{formula} मध्ये $\lnot\Diamond !A$ हे उप-!!{formula}
+\printtoken{oblique}{formula}मध्ये $\lnot\Diamond !A$ हे उप-!!{formula}
 असेल, तर \olref{prop:rewriting} वापरून त्याच्या जागी
 $\Box\lnot !A$ लिहिता येते, कारण
 $\Log{K} \Proves \lnot\Diamond !A \liff \Box\lnot !A$.
 हा आणि यांसारखे बदल थोडक्यात
 ``$\Box\lnot$ हे $\lnot\Diamond$ च्या जागी'' असे दर्शवू.
 
-पुढील विधानामुळे !!{derivability} विषयीचे परिणाम
+पुढील विधानामुळे \printtoken{oblique}{derivability}विषयीचे परिणाम
 रूपबंधात्मक पद्धतीने सिद्ध करता येतात. उदाहरणार्थ,
 आधीचे विधान केवळ $\Log{K} \Proves \lnot\Box p \lif
 \Diamond \lnot p$ एवढेच दाखवत नाही; कोणत्याही~$!A$
@@ -167,16 +165,16 @@ $\Log{K} \Proves \lnot\Diamond !A \liff \Box\lnot !A$.
 \end{prop}
 
 \begin{proof}
-  संपूर्ण !!{derivation} वर आदेशन लावल्यानेही योग्य
-  !!{derivation} मिळते, हे तपासणे किचकट पण नेहमीचे
-  काम आहे ($!B$ च्या !!{derivation} च्या लांबीवर
+  संपूर्ण \printtoken{oblique}{derivation}वर आदेशन लावल्यानेही योग्य
+  !!{derivation} मिळते, हे तपासणे कंटाळवाणे पण नेहमीचे
+  काम आहे ($!B$ च्या \printtoken{oblique}{derivation}च्या लांबीवर
   विगमन करा). विशेषतः, सर्वतः सत्य दृष्टांतांचे
   आदेशन-दृष्टांतही सर्वतः सत्य दृष्टांत असतात;
   \iftag{prvDiamond}{\Dual{} आणि~}{}\Ax{K}
   यांच्या दृष्टांतांचे आदेशन-दृष्टांतही
   \iftag{prvDiamond}{\Dual{} आणि~}{}\Ax{K}
-  यांचेच दृष्टांत असतात; आणि आधारसूत्रांमध्ये
-  व निष्कर्षात !!{propositional variable}s च्या
+  यांचेच दृष्टांत असतात; आणि आधारविधानांमध्ये
+  व निष्कर्षात \printtoken{oblique plural}{propositional variable}च्या
   जागी !!{formula}s ठेवले तरी \MP{} व~\Nec{}
   यांचा वापर योग्यच राहतो.
 \end{proof}

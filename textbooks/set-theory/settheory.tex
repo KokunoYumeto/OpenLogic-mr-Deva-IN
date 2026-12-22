@@ -1,0 +1,347 @@
+% !TeX root = ./settheory-screen.tex
+% settheory.tex
+%
+% driver file settheory.tex to produce text
+
+\preto\OLEndChapterHook{\IfFileExists{include/summary-\thechapter}
+        {\section*{सारांश}\addcontentsline{toc}{section}{सारांश}
+        \let\emph\textbf\input{include/summary-\thechapter}\let\emph\textit}{}}
+
+\problemsperchapter
+
+\allowdisplaybreaks
+
+\frontmatter
+
+\OLPfrontmatter
+
+\input{include/preface}
+
+\mainmatter
+
+\part{पूर्वरंग}
+
+\olchapter{his}{set}{इतिहास आणि दंतकथा}
+
+संच उपपत्तीचे तात्त्विक महत्त्व समजून घेण्यासाठी, संच उपपत्ती मुळात
+का उदयास आली याची थोडी जाण असणे उपयोगी ठरेल. आणि ते
+समजून घेण्यासाठी गणिताचा इतिहास आणि दंतकथा
+यांबद्दल थोडा विचार करणे उपयोगी ठरेल. म्हणून संच उपपत्तीची चर्चा
+मुळात सुरू करण्याआधी आपण एका अगदी संक्षिप्त ``इतिहासा''ने सुरुवात करू. पण हा शब्द
+आपण सावधगिरीच्या अवतरणचिन्हांत ठेवतो, कारण हा इतिहास अगदी संक्षिप्त, अत्यंत निवडक
+आणि काहीसा वादग्रस्त आहे.
+
+\olimport*[history/set-theory]{infinitesimals}
+\olimport*[history/set-theory]{limits}
+\olimport*[history/set-theory]{pathologies}
+\olimport*[history/set-theory]{mythology}
+
+\section{पुढील वाटेचा आराखडा}
+
+मागील विभागाच्या बोधाचा एक भाग असा की गणिताचा
+इतिहास मोठ्या प्रमाणात विजेत्यांनी लिहिला. त्यांना आपले घोडे
+दामटायचे होते; तात्त्विक आणि गणितीय घोडे. गणिताच्या इतिहासाचा
+गंभीर अभ्यास गंभीरपणे अवघड (आणि फलदायी) असतो, आणि
+मिनर्व्हाचे घुबड फक्त सांजवेळीच उड्डाण करते.
+
+असे असले तरी, ``विलक्षण'' निष्कर्षांबरोबर
+चित्तवेधक नव्या गणितीय साधनांचा विकास झाला, आणि
+गणितीय काटेकोरपणाच्या निकषांचा पुनर्विचार झाला, हे निर्विवाद आहे. उदाहरणार्थ, त्यांच्यासाठी
+सांतत्याचा (``वास्तव संख्यारेषेचा'') एका विशिष्ट प्रकारे
+विचार करणे, आणि फलनांचा बिंदुवार प्रतिचित्रणे म्हणून विचार करणे आवश्यक ठरले. आणि
+शेवटी, या सर्व साधनांच्या पूर्ण विकासासाठी संच उपपत्तीचा
+काटेकोर विकास आवश्यक ठरला. या पुस्तकाच्या उर्वरित भागात त्या विकासाचा
+काही भाग स्पष्ट केला जाईल.
+
+\Olref[sfr][][]{part} मध्ये \emph{अनौपचारिक} संच
+उपपत्तीची एक आवृत्ती मांडली जाईल; नुकतेच वर्णन केलेले
+सर्व गणित विकसित करण्यासाठी ती सहज पुरेशी आहे. याला थोडा वेळ लागेल. पण
+\olref[sfr][][]{part} च्या अखेरीस आपण हे समजून घेण्याच्या स्थितीत असू की
+वास्तव संख्यांना विशिष्ट संच कसे मानायचे, आणि त्यांवरील
+फलनांना---अवकाश भरणाऱ्या वक्रांसह---\emph{आणखी} संच कसे मानायचे.
+
+पण या संच उपपत्तीची \emph{अनौपचारिकता}
+\olref[sth][][]{part} मध्ये समोर येईल, जेव्हा आपली संचसैद्धान्तिक विरोधापत्तींशी गाठ पडेल, आणि
+गोष्टींचे कितीतरी अधिक नेमके वर्णन करण्याची गरज जाणवेल. त्या टप्प्यावर
+आपल्याला संचांची स्वयंसिद्धकीय मांडणी विकसित करावी लागेल; ती
+वापरून आपले सर्व अनौपचारिक निष्कर्ष पुन्हा मिळवता येतील, आणि त्याच वेळी (आशा आहे की)
+विरोधापत्ती टाळता येतील. (गणितीय काटेकोरपणाचे घुबडही फक्त
+सांजवेळीच उड्डाण करते.)
+
+\OLEndChapterHook
+
+\olpart{sfr}{अनौपचारिक संच उपपत्ती}
+
+\section*{\Olref[sfr][][]{part} चा परिचय}
+
+\olref[sfr][][]{part} मध्ये आपण संचांचा साध्या, अनौपचारिक
+रीतीने विचार करू. \Olref[sfr][set][]{chap} मध्ये ही मूलभूत कल्पना मांडली जाईल की संच
+म्हणजे विस्तारात्मक दृष्टीने पाहिलेले संग्रह, आणि काही अगदी
+मूलभूत क्रियांचा परिचय करून दिला जाईल. त्यानंतर \zcref[range]{sfr:rel::chap,sfr:fun::chap} मध्ये
+संच उपपत्ती आपल्याला संबंधांविषयी आणि
+(म्हणून) फलनांविषयी कसे बोलू देते हे स्पष्ट केले जाईल.
+
+\zcref[S,range]{sfr:siz::chap,sfr:infinite::chap} मध्ये मग
+अनौपचारिक संच उपपत्तीच्या काही प्रारंभिक कामगिरींचा विचार केला जाईल.
+\olref[sfr][siz][]{chap} मध्ये संचांची त्यांच्या आकारमानाच्या दृष्टीने
+तुलना कशी करायची याचा आपण शोध घेतो. \olref[sfr][arith][]{chap} मध्ये आपण
+पूर्णांक, परिमेय संख्या आणि वास्तव संख्या यांचे न्यूनीकरण संच उपपत्ती अधिक
+मूलभूत अंकगणित यांत कसे करता येईल याचा शोध घेतो. \olref[sfr][infinite][]{chap} मध्ये आपण
+संच उपपत्तीच्या आत मूलभूत अंकगणित कसे राबवता येईल याचा विचार करतो.
+
+पुन्हा सांगायचे तर, हे सर्व \emph{अनौपचारिकपणे} केले जाईल. पण
+\olref[sfr][][]{part} मध्ये आपण जे काही करतो ते सर्व पूर्णपणे काटेकोरपणे करता येते, तेही
+\olref[sth][][]{part} मध्ये आपण परिचय करून देत असलेल्या आकारिक संच उपपत्तीत.
+
+\olchapter{sfr}{set}{सुरुवात}
+
+\olimport*[sets-functions-relations/sets]{basics}
+\olimport*[sets-functions-relations/sets]{subsets}
+\olimport*[sets-functions-relations/sets]{important-sets}
+\olimport*[sets-functions-relations/sets]{unions-and-intersections}
+\olimport*[sets-functions-relations/sets]{pairs-and-products}
+\olimport*[sets-functions-relations/sets]{russells-paradox}
+
+\OLEndChapterHook
+
+\olchapter{sfr}{rel}{संबंध}
+
+\olimport*[sets-functions-relations/relations]{relations-as-sets}
+\olimport*[sets-functions-relations/relations]{reflections}
+\olimport*[sets-functions-relations/relations]{special-properties}
+\olimport*[sets-functions-relations/relations]{equivalence-relations}
+\olimport*[sets-functions-relations/relations]{orders}
+\olimport*[sets-functions-relations/relations]{operations}
+
+\OLEndChapterHook
+
+\olchapter{sfr}{fun}{फलने}
+
+\olimport*[sets-functions-relations/functions]{function-basics}
+\olimport*[sets-functions-relations/functions]{function-kinds}
+\olimport*[sets-functions-relations/functions]{functions-relations}
+\olimport*[sets-functions-relations/functions]{inverses}
+\olimport*[sets-functions-relations/functions]{composition}
+
+\OLEndChapterHook
+
+\olchapter{sfr}{siz}{संचांचे आकारमान}
+
+\olimport*[sets-functions-relations/size-of-sets]{introduction}
+\olimport*[sets-functions-relations/size-of-sets]{enumerability-alt}
+\olimport*[sets-functions-relations/size-of-sets]{zig-zag}
+\olimport*[sets-functions-relations/size-of-sets]{pairing}
+\olimport*[sets-functions-relations/size-of-sets]{non-enumerability-alt}
+\olimport*[sets-functions-relations/size-of-sets]{reduction-alt}
+\olimport*[sets-functions-relations/size-of-sets]{equinumerous-sets}
+\olimport*[sets-functions-relations/size-of-sets]{comparing-size}
+\olimport*[sets-functions-relations/size-of-sets]{schroder-bernstein}
+\olimport*[history/set-theory]{cantor-plane}
+\olimport*[history/set-theory]{hilbert-curve}
+
+\OLEndChapterHook
+
+\olsetchapter{nosection}
+\chapter{अंकगणितीकरण}
+
+\olref[his][set][]{chap} मध्ये आपण काही ऐतिहासिक पार्श्वभूमी पाहिली:
+आपल्याकडे संच उपपत्ती मुळात \emph{का} आहे, याविषयीची.
+\zcref[range]{sfr:set::chap,sfr:siz::chap} मध्ये मग आपण
+अनौपचारिक संच उपपत्तीची काही तत्त्वे सविस्तर अभ्यासली. त्यामुळे
+संबंध आणि फलने कशी रचायची, संचांच्या आकारमानांची तुलना कशी
+करायची, \emph{आणि अशाच काही गोष्टी} आता आपल्याला अनौपचारिकपणे समजतात.
+
+ही शिदोरी गाठीशी असल्याने आपण संच उपपत्तीच्या काही प्रारंभिक
+कामगिरींकडे वळू शकतो: गणिताच्या मोठमोठ्या भागांचे (एका अर्थाने)
+संच उपपत्ती आणि अंकगणित यांत न्यूनीकरण करणे. हे या प्रकरणाचे
+उद्दिष्ट आहे.
+
+\olimport*[sets-functions-relations/arithmetization]{arithmetization}
+
+\chapter{अनंत संच}
+
+मागील प्रकरणात, काही अनौपचारिक संच उपपत्ती आणि नैसर्गिक संख्या गृहीत धरून
+अनेक गोष्टी---पूर्णांक, परिमेय संख्या आणि वास्तव संख्या---कशा रचायच्या
+हे आपण दाखवले. या प्रकरणाचा प्रश्न असा आहे:
+संच उपपत्ती वापरून नैसर्गिक संख्यांचा संच \emph{स्वतःच}
+आपल्याला रचता येतो का?
+
+\olimport*[sets-functions-relations/infinite]{infinite}
+\olresetchapter
+
+\OLEndPartHook
+
+\olpart{sth}{संचांची क्रमिक संकल्पना}
+
+\section*{\Olref[sth][][]{part} चा परिचय}
+
+\Olref[sfr][][]{part} मध्ये संचांची चर्चा साध्या, अनौपचारिक रीतीने केली. आता
+ती अधिक काटेकोर करण्याची आणि संचांची आकारिक उपपत्ती देण्याची वेळ आली आहे.
+हे \olref[sth][][]{part} चे उद्दिष्ट आहे.
+
+आपली आकारिक उपपत्ती ही केवळ एकच द्विस्थानी विधेय असलेली प्रथम-क्रम
+उपपत्ती आहे: $\in$. आपण अशी अनेक स्वयंसिद्धके मांडू, जी
+सदस्यत्व संबंधाचे वर्तन निश्चित करतात. मात्र ही
+स्वयंसिद्धके आपण गरज पडेल तेव्हाच मांडू, आणि ती समोर येतील तसतसे
+त्यांचे समर्थन कसे करता येईल याचा विचार करू. परिणामी, आपण आपली स्वयंसिद्धके
+पुढील प्रकरणांत \emph{सर्वत्र} मांडत जाऊ.
+
+तरीही, सर्व स्वयंसिद्धकांची यादी एकाच ठिकाणी असणे वाचकाला
+उपयोगी पडू शकेल. म्हणून येथे ती \emph{सर्व} स्वयंसिद्धके दिली आहेत, ज्यांचा
+विचार आपण \olref[sth][][]{part} मध्ये करणार आहोत. \olref[sfr][][]{part} प्रमाणेच,
+लहान आणि मोठ्या अक्षरांची निवड केवळ
+वाचनसुलभतेनुसार केली आहे:
+
+\begin{defish}
+\emph{विस्तारात्मकता.}
+\[\forall A \forall B(\forall x(x \in A \liff x \in B) \lif A = B)\]
+\end{defish}
+
+\begin{defish}
+\emph{संयोग.}
+\[
+\forall A \exists U \forall x(x \in U \liff (\exists b \in A)x \in b),
+\]
+म्हणजे, $\bigcup A$ हा कोणत्याही संच~$A$ साठी अस्तित्वात असतो.
+\end{defish}
+
+\begin{defish}
+\emph{जोड्या.}
+\[
+\forall a \forall b \exists P \forall x (x \in P \liff
+(x = a \lor x = b)),
+\]
+म्हणजे, $\{a, b\}$ हा कोणत्याही $a$ आणि~$b$ साठी अस्तित्वात असतो.
+\end{defish}
+
+\begin{defish}
+\emph{घातसंच.}
+\[
+\forall A \exists P \forall x(x \in P \liff (\forall z \in x)z \in A),
+\]
+म्हणजे, $\Pow{A}$ हा कोणत्याही संच~$A$ साठी अस्तित्वात असतो.
+\end{defish}
+
+\begin{defish}
+\emph{अनंतता.}
+\begin{multline*}
+\exists I((\exists o \in I)\forall x(x \notin o) \land {}\\
+(\forall x \in I)(\exists s \in I)\forall z(z \in s \liff (z \in x \lor z = x))),
+\end{multline*}
+म्हणजे, असा एक संच असतो की $\emptyset$ हा त्याचा !!a{element} आहे आणि
+तो $x \mapsto x \cup \{x\}$ खाली बंद आहे.
+\end{defish}
+
+\begin{defish}
+\emph{पायाभूतता.}
+\[
+\forall A(\forall x\, x \notin A \lor (\exists b \in A)(\forall x \in A)x \notin b),
+\]
+म्हणजे, $A = \emptyset$ किंवा $(\exists b \in A)A\cap b = \emptyset$.
+\end{defish}
+
+\begin{defish}
+\emph{सुक्रमण.}
+प्रत्येक संच $A$ साठी, $A$ ला सुक्रमित करणारा संबंध असतो.
+(हे स्वयंसिद्धक प्रथम-क्रम तर्कशास्त्रात पूर्ण लिहून काढणे इतके कष्टाचे आहे की त्याच्या नादी लागण्यात अर्थ नाही.)
+\end{defish}
+
+\begin{defish}
+\emph{विभक्तीकरण-रूपबंध.}
+कोणत्याही सूत्र $\phi(x)$ साठी, ज्यात~``$S$'' येत नाही:
+\[
+\forall A \exists S \forall x(x \in S \liff (\phi(x) \land x \in A)),
+\]
+म्हणजे, $\Setabs{x \in A}{\phi(x)}$ हा कोणत्याही संच~$A$ साठी अस्तित्वात असतो.
+\end{defish}
+
+\begin{defish}
+\emph{प्रतिस्थापन-रूपबंध.} कोणत्याही सूत्र $\phi(x, y)$ साठी, ज्यात~``$B$'' येत नाही:
+\[
+\forall A((\forall x \in A)\lexists![y][\phi(x,y)] \lif \exists B \forall y (y \in B \liff (\exists x \in A)\phi(x,y))),
+\]
+म्हणजे, $\Setabs{y}{(\exists x \in A)\phi(x,y)}$ हा कोणत्याही $A$ साठी अस्तित्वात असतो, जर $\phi$ ``एकमूल्यी'' असेल.
+\end{defish}
+
+दोन्ही रूपबंधांत सूत्रांमध्ये प्राचले असू शकतात. किंबहुना,
+\olref[sth][][]{part} मध्ये सर्वत्र आपण असा संकेत पाळतो की कोणत्याही
+सूत्रात प्राचले असू शकतात. (सूत्रात प्राचले असू शकतात असे म्हणण्याचा अर्थ काय
+याची आठवण करून घेण्यासाठी \olref[sfr][infinite][induction]{sec}
+पाहा.)
+
+\begin{description}
+\item[$\Zminus$] म्हणजे विस्तारात्मकता, संयोग, जोड्या, घातसंच, अनंतता, विभक्तीकरण.
+\item[$\Z$] म्हणजे $\Zminus$ अधिक पायाभूतता.
+\item[$\ZFminus$] म्हणजे $\Z$ अधिक प्रतिस्थापन.
+\item[$\ZF$] म्हणजे $\ZFminus$ अधिक पायाभूतता.
+\item[$\ZFC$] म्हणजे $\ZF$ अधिक सुक्रमण.
+\end{description}
+
+\olimport*[set-theory/story]{story}
+
+\chapter{$\Z$ कडे वाटचाल}
+
+मागील प्रकरणात आपण संचांच्या क्रमिक संकल्पनेचा विचार
+केला. या प्रकरणात तिच्यातून आपण
+झर्मेलो यांच्या संच उपपत्तीची, म्हणजे~$\Z$ ची, बहुतेक स्वयंसिद्धके मिळवण्याचा प्रयत्न करू. ही पद्धत \emph{पूर्णपणे}
+\citet{Boolos1971}, \citet{Scott1974} आणि
+\citet{Shoenfield:AST} यांच्यापासून प्रेरित आहे.
+
+\olsetchapter{nosection}
+\olimport*[set-theory/z]{z}
+\olresetchapter
+
+\olimport*[set-theory/ordinals]{ordinals}
+
+\olimport*[set-theory/spine]{spine}
+
+\olimport*[set-theory/replacement]{replacement}
+
+\olimport*[set-theory/ord-arithmetic]{ord-arithmetic}
+
+\olimport*[set-theory/cardinals]{cardinals}
+
+\chapter{संचांकांचे अंकगणित}
+
+\olref[sth][cardinals][]{chap} मध्ये आपण संचांकांची उपपत्ती विकसित केली.
+आपली पुढची पायरी म्हणजे संचांकांच्या अंकगणिताच्या उपपत्तीची रूपरेषा मांडणे. या
+प्रकरणात काही प्राथमिक तथ्यांचा थोडक्यात सारांश दिला आहे, आणि मग
+काही अडचणींकडे लक्ष वेधले आहे, ज्या चित्तवेधक
+आणि तात्त्विकदृष्ट्या समृद्ध ठरतात.
+
+\olsetchapter{nosection}
+\olimport*[set-theory/card-arithmetic]{card-arithmetic}
+\olresetchapter
+
+\olimport*[set-theory/choice]{choice}
+
+\stopproblems
+\def\ifproblems#1{}
+
+\appendix
+\part*{परिशिष्ट}\addcontentsline{toc}{part}{परिशिष्ट}
+\def\figurename{आकृती}
+\setlength{\olphotowidth}{.45\textwidth}
+
+\chapter{चरित्रे}
+
+\olimport*[history/biographies]{georg-cantor}
+
+\olimport*[history/biographies]{kurt-goedel}
+
+\olimport*[history/biographies]{bertrand-russell}
+
+\olimport*[history/biographies]{alfred-tarski}
+
+\olimport*[history/biographies]{ernst-zermelo}
+
+\backmatter
+
+\clearpage
+
+\photocredits
+
+\bibliographystyle{\olpath/bib/natbib-oup}
+\bibliography{\olpath/bib/open-logic}
+
+\olimport*{\olpath/locale/\ollangid/content/open-logic-about}

@@ -12,10 +12,10 @@
 
 सामान्य मोडल तर्कशास्त्रांसाठी !!a{derivation}
 म्हणजे काय ते आधी ठरवू. साधारणपणे,
-!!a{derivation} म्हणजे !!{formula}s ची अशी क्रमिका
+!!a{derivation} म्हणजे \printtoken{oblique plural}{formula}ची अशी क्रमिका
 की तिच्यातील प्रत्येक !!{element} काही
 \emph{स्वयंसिद्धकांपैकी} एक (किंवा त्याचा आदेशन-दृष्टांत)
-असतो, किंवा आधीच्या !!{element}s पासून मोजक्या
+असतो, किंवा आधीच्या \printtoken{oblique plural}{element}पासून मोजक्या
 निगमन नियमांपैकी एखाद्याने मिळतो. सामान्य मोडल
 तर्कशास्त्रात सर्व सर्वतः सत्य सूत्रांचे दृष्टांत
 \iftag{prvDiamond}{, \Ax{K}, आणि~\Dual{}}{ आणि~\Ax{K}}
@@ -32,8 +32,8 @@
   आणि प्रत्येक $!C_i$ हा सर्वतः सत्य दृष्टांत,
   किंवा $\Ax{K}$,\iftag{prvDiamond}{ $\Dual$,}{}
   $!A_1$, \dots, $!A_n$ यांपैकी एखाद्याचा दृष्टांत,
-  किंवा आधीच्या !!{formula}s पासून \MP{} अथवा~\Nec{}
-  नियमाने मिळणारे सूत्र असेल, तर आणि तेव्हाच
+  किंवा आधीच्या \printtoken{oblique plural}{formula}पासून \MP{} अथवा~\Nec{}
+  नियमाने मिळणारे सूत्र असेल तेव्हा आणि केवळ तेव्हाच
   $!B$ हे $\Log{K} !A_1 \dots
   !A_n$ मध्ये \emph{!!{derivable}} आहे असे म्हणतो;
   संकेतात $\Log{K} !A_1 \dots !A_n \Proves !B$.
@@ -47,11 +47,11 @@
 \end{prop}
 
 \begin{proof}
-  !!{derivation}s च्या लांबीवर विगमन करून
+  \printtoken{oblique plural}{derivation}च्या लांबीवर विगमन करून
   $\Setabs{!B}{\Log{K} !A_1 \dots !A_n \Proves !B} \subseteq
   \Log{K} !A_1 \dots !A_n$ हे दाखवू.
 
-  $!B$ च्या !!{derivation} ची लांबी~$1$ असेल,
+  $!B$ च्या \printtoken{oblique}{derivation}ची लांबी~$1$ असेल,
   तर त्यात एकच !!{formula} असते. ते !!{formula} आधीच्या
   सूत्रांपासून \MP{} किंवा \Nec{} ने मिळालेले
   असू शकत नाही. म्हणून ते सर्वतः सत्य दृष्टांत,
@@ -61,9 +61,9 @@
   हे सर्व सामावते; म्हणून $!B \in \Log{K}!A_1
   \dots !A_n$.
 
-  $!B$ च्या !!{derivation} ची लांबी~$> 1$
-  असेल, तर आधीच्या प्रकरणांखेरीज !!{derivation}
-  मधील अंतिम ओळ नसलेल्या !!{formula}s पासून
+  $!B$ च्या \printtoken{oblique}{derivation}ची लांबी~$> 1$
+  असेल, तर आधीच्या प्रकरणांखेरीज \printtoken{oblique}{derivation}मधील
+  अंतिम ओळ नसलेल्या \printtoken{oblique plural}{formula}पासून
   \MP{} किंवा \Nec{} नेही
   $!B$ मिळू शकते. $!B$ हे $!C$ आणि
   $!C \lif !B$ यांपासून (\MP{} ने) मिळत असेल,
@@ -94,17 +94,17 @@
     \item $\Log{K}!A_1\dots!A_n \Proves !C$
       आणि $\Log{K}!A_1\dots!A_n \Proves !C \lif !B$
       असल्यास $\Log{K}!A_1\dots!A_n \Proves !B$:
-      $!C$ ची !!{derivation} आणि $!C \lif !B$
+      $!C$ ची आणि $!C \lif !B$
       ची !!{derivation} जोडून अंतिम ओळ~$!B$
       घाला. या ओळीला \MP{} चे समर्थन मिळते.
       म्हणून $\Sigma$ विध्यात्मक अनुमानाखाली बंद आहे.
     \item $!B$ ची !!a{derivation} असेल, तर
       $!B$ च्या प्रत्येक आदेशन-दृष्टांताचीही
-      !!a{derivation} असते: संपूर्ण !!{derivation}
-      मधील प्रत्येक !!{formula} वर तेच आदेशन लावा.
-      (सराव: !!{derivation}s च्या लांबीवर विगमन
-      करून परिणामी क्रमिकाही योग्य निष्पत्ती
-      आहे हे सिद्ध करा.) म्हणून $\Sigma$ एकरूप
+      !!a{derivation} असते: संपूर्ण \printtoken{oblique}{derivation}मधील
+      प्रत्येक \printtoken{oblique}{formula}वर तेच आदेशन लावा.
+      (सराव: \printtoken{oblique plural}{derivation}च्या लांबीवर विगमन
+      करून मिळणारा परिणामही योग्य !!{derivation}
+      असतो हे सिद्ध करा.) म्हणून $\Sigma$ एकरूप
       आदेशनाखाली बंद आहे. ($\Sigma$ मोडल तर्कशास्त्राच्या
       सर्व अटी पूर्ण करते, हे आता सिद्ध झाले.)
     \item $\Log{K}!A_1\dots!A_n \Proves \Ax{K}$;

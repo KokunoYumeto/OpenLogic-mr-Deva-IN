@@ -18,7 +18,7 @@
 उत्तरवर्ती फलन !!{lambda define} करणारे पद असे आहे:
 \begin{align*}
   \fn{Succ} & \ident \lambd[a][\lambd[fx][f ({a} f x)]].
-  \intertext{आपल्या संकेतनरूढीनुसार याचा पूर्ण अर्थ असा:}
+  \intertext{आपल्या चिन्हांकनरूढीनुसार याचा पूर्ण अर्थ असा:}
   \fn{Succ} & \ident \lambd[a][\lambd[f][\lambd[x][(f (({a} f) x))]]].
   \intertext{$\fn{Succ}$ हे~$a$ हा संख्यारूपी फलसाधक
     स्वीकारणारे फलन आहे आणि त्याचे मूल्य दुसरे फलन,
@@ -61,7 +61,7 @@
 \end{prop}
 
 \begin{proof}
-बेरीज पुढील पदांनी !!{lambda defined} होते:
+बेरीज पुढील पदांनी !!{lambda define}d होते:
 \begin{align*}
   \fn{Add} & \ident \lambd[{a}{b}][\lambd[fx][{a} f ({b} f x)]]
 \intertext{किंवा पर्यायाने,}
@@ -72,7 +72,7 @@
   मिळते. $a$ आणि $b$ हे चर्च अंक $\num{n}$ आणि
   $\num{m}$ असतील, तर त्याचे न्यूनीकरण $f^{n+m}(x)$
   मध्ये होते; ते $f^{n}(f^{m}(x))$ सारखेच आहे.
-  टप्प्याटप्प्याने पाहू:}
+  किंवा, सावकाशपणे:}
   (\lambd[{a}{b}][\lambd[fx][{a} f ({b} f x)]])\num n\,\num m & \redone
   \lambd[fx][\num{n}\, f (\num {m}\, f x)] \\
   & \redone \lambd[fx][\num{n}\, f (f^m x)] \\
@@ -124,7 +124,7 @@ $\eta$-न्यूनीकरणाने हे पद आणखी सोप
 \end{editorial}
 
 \begin{prop}\ollabel{prop:mult-exp-ld}
-गुणाकार आणि घातांक फलने पुढील पदांनी !!{lambda defined} होतात:
+गुणाकार आणि घातांक फलने पुढील पदांनी !!{lambda define}d होतात:
 \begin{align*}
   \fn{Mult}' & \ident \lambd[ab][a (\fn{Add}\, b) \num{0}] \text{ आणि}\\
   \fn{Exp}'  & \ident \lambd[be][e (\fn{Mult}\, b) \num{1}].
