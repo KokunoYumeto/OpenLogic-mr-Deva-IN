@@ -15,9 +15,9 @@
 \begin{explain}
 स्वयंसिद्धकीय निगमनासारखी !!^a{derivation} पद्धत
 \emph{निर्दोष} असते, जर ती प्रत्यक्षात सत्य नसलेली विधाने
-!!{derive} करू शकत नसेल. त्यामुळे निर्दोषता हा !!{derivation} पद्धतींसाठी
-हमी दिलेल्या सुरक्षिततेचा एक प्रकार आहे. कोणता सिद्धता-उपपत्तीय गुणधर्म
-विचारात आहे यावर अवलंबून, उदाहरणार्थ, आपल्याला पुढील गोष्टी हव्या असतात:
+!!{derive} करू शकत नसेल. त्यामुळे निर्दोषता हा !!{derivation} पद्धतींचा
+सुरक्षिततेची हमी देणारा एक प्रकारचा गुणधर्म आहे. कोणता सिद्धता-उपपत्तीय गुणधर्म
+विचारात आहे यावर अवलंबून, उदाहरणार्थ, आपल्याला पुढील गोष्टी खऱ्या आहेत हे जाणून घ्यायचे असते:
 \begin{enumerate}
 \item प्रत्येक !!{derivable}~$!A$ वैध असते;
 \item $!A$ हे इतर काही सूत्रे~$\Gamma$ यांच्यापासून !!{derivable} असेल,
@@ -57,12 +57,12 @@
 
 \begin{proof}
 $\Gamma$ पासून $!A$ च्या \printtoken{oblique}{derivation}च्या लांबीवर विगमन करू.
-निगमनांनी
+अनुमानांनी
 समर्थित कोणत्याही पायऱ्या नसतील, तर \printtoken{oblique}{derivation}मधील सर्व !!{formula}s
-ही स्वयंसिद्धकांची दृष्टांते असतात किंवा~$\Gamma$ मध्ये असतात. आधीच्या
+ही स्वयंसिद्धकांचे दृष्टांत असतात किंवा~$\Gamma$ मध्ये असतात. आधीच्या
 विधानानुसार सर्व स्वयंसिद्धके \iftag{FOL}{वैध}{सर्वतः सत्य सूत्रे} आहेत;
 म्हणून $!A$ हे स्वयंसिद्धक असेल, तर $\Gamma \Entails !A$. जर
-$!A \in \Gamma$, तर स्पष्टपणे $\Gamma \Entails !A$.
+$!A \in \Gamma$, तर आपोआपच $\Gamma \Entails !A$.
 
 जर~$!A$ च्या \printtoken{oblique}{derivation}मधील शेवटची पायरी विध्यात्मक अनुमानाने समर्थित
 असेल, तर त्या \printtoken{oblique}{derivation}मध्ये $!B$ आणि $!B \lif !A$ ही !!{formula}s
@@ -76,8 +76,8 @@ $\Gamma \Entails !B \lif !A$. मग
 नुसार $\Gamma \Entails !A$.
 
 \iftag{FOL}{आता शेवटची पायरी \QR{} ने समर्थित आहे असे समजा. मग त्या पायरीचे
-रूप $!C \lif \lforall[x][!B(x)]$ असते आणि तिच्याआधीची पायरी
-$!C \lif !B(c)$ असते; येथे $c$ हा $\Gamma$, $!C$ किंवा
+रूप $!C \lif \lforall[x][!B(x)]$ असते आणि तिच्या आधी कोठेतरी
+$!C \lif !B(c)$ ही पायरी असते; येथे $c$ हा $\Gamma$, $!C$ किंवा
 $\lforall[x][!B(x)]$ यांमध्ये येत नाही. विगमन गृहीतकानुसार
 $\Gamma \Entails !C \lif !B(c)$.
 \olref[syn][sem]{thm:sem-deduction} नुसार $\Gamma \cup \{!C\} \Entails
@@ -91,8 +91,8 @@ $\lforall[x][!B(x)]$ हे !!a{sentence} असल्यामुळे या�
 चर-मूल्यांकन~$s$ साठी $\Sat{M}{!B(x)}[s]$ दाखवायचे आहे
 (\olref[syn][ass]{prop:sat-quant}). $\Gamma \cup \{!C\}$ मध्ये केवळ
 वाक्ये असल्यामुळे \olref[syn][ass]{defn:sat} आणि \olref[syn][ass]{defn:satisfaction} नुसार प्रत्येक
-$!D \in \Gamma$ साठी $\Sat{M}{!D}[s]$. $\Struct{M'}$ ही
-$\Struct{M}$ सारखीच रचना असू द्या, फक्त $\Assign{c}{M'} = s(x)$.
+$!D \in \Gamma$ साठी $\Sat{M}{!D}[s]$. समजा, $\Struct{M'}$ ही
+$\Struct{M}$ सारखीच रचना आहे, फक्त $\Assign{c}{M'} = s(x)$.
 $c$ हा~$\Gamma$ किंवा~$!C$ मध्ये येत नसल्यामुळे
 \olref[syn][ext]{cor:extensionality-sent} नुसार
 $\Sat{M'}{\Gamma \cup \{!C\}}$. $\Gamma \cup \{!C\}
@@ -100,7 +100,7 @@ $\Sat{M'}{\Gamma \cup \{!C\}}$. $\Gamma \cup \{!C\}
 असल्यामुळे \olref[syn][ass]{prop:sentence-sat-true} नुसार
 $\Sat{M'}{!B(c)}[s]$. \olref[syn][ext]{prop:ext-formulas} नुसार
 $\Sat{M'}{!B(x)}[s]$ तेव्हा आणि केवळ तेव्हाच, जेव्हा
-$\Sat{M'}{!B(c)}[s]$ (लक्षात घ्या की $!B(c)$ म्हणजे
+$\Sat{M'}{!B(c)}[s]$ (आठवा की $!B(c)$ म्हणजे फक्त
 $\Subst{!B(x)}{c}{x}$). म्हणून $\Sat{M'}{!B(x)}[s]$. $c$ हा~$!B(x)$
 मध्ये येत नसल्यामुळे \olref[syn][ext]{prop:extensionality} नुसार
 $\Sat{M}{!B(x)}[s]$. पण $s$ हे स्वेच्छ चर-मूल्यांकन होते, म्हणून
@@ -132,14 +132,14 @@ $!A$ हे \QR{} ने समर्थित पण $\lexists[x][!B(x)] \lif !
 \begin{proof}
 प्रतिपरिवर्तित विधान सिद्ध करू. $\Gamma$ सुसंगत नाही असे समजा. मग
 $\Gamma \Proves \lfalse$, म्हणजे~$\Gamma$ पासून $\lfalse$ ची
-!!a{derivation} असते. \olref{thm:soundness} नुसार $\Gamma$ ची पूर्ति करणाऱ्या
+!!a{derivation} असते. \olref{thm:soundness} नुसार $\Gamma$ ची पूर्ती करणाऱ्या
 प्रत्येक
 \iftag{FOL}{!!{structure}~$\Struct{M}$}{!!{valuation}~$\pAssign{v}$}
-ने~$\lfalse$ ची पूर्ति केली पाहिजे. प्रत्येक
+ने~$\lfalse$ ची पूर्ती केली पाहिजे. प्रत्येक
 \iftag{FOL}{!!{structure}~$\Struct{M}$ साठी
   $\Sat/{M}{\lfalse}$}{!!{valuation}~$\pAssign{v}$ साठी
   $\pSat/{v}{\lfalse}$} असल्यामुळे \iftag{FOL}{कोणतीही}{कोणतेही}
-\iftag{FOL}{$\Struct{M}$}{$\pAssign{v}$} $\Gamma$ ची पूर्ति करू शकत नाही;
+\iftag{FOL}{$\Struct{M}$}{$\pAssign{v}$} $\Gamma$ ची पूर्ती करू शकत नाही;
 म्हणजे $\Gamma$ अपूर्ततायोग्य आहे.
 \end{proof}
 

@@ -21,7 +21,7 @@
 जशा आपण अनेक महत्त्वाच्या चिन्हार्थविषयक संकल्पना (वैधता, तार्किक निष्पन्नता,
 पूर्ततायोग्यता) परिभाषित केल्या आहेत, तशाच आता त्यांना अनुरूप
 \emph{सिद्धता-उपपत्तीय संकल्पना} परिभाषित करू. या संकल्पना \printtoken{oblique plural}{structure}मध्ये
-\printtoken{oblique plural}{sentence}ची पूर्ति होते की नाही याच्या आधारे परिभाषित केलेल्या नसून,
+\printtoken{oblique plural}{sentence}ची पूर्ती होते की नाही याच्या आधारे परिभाषित केलेल्या नसून,
 काही \printtoken{oblique plural}{sentence}ची इतरांपासूनची !!{derivability} किंवा
 !!{nonderivability} यांचा आधार घेऊन परिभाषित केल्या आहेत. या दोन प्रकारच्या
 संकल्पना एकमेकांशी जुळतात, हा एक महत्त्वाचा शोध होता. त्या जुळतात, हाच
@@ -31,7 +31,7 @@
 
 \begin{defn}[प्रमेये]
 एखादे !!{sentence}~$!A$ हे \emph{प्रमेय} असते, जर नैसर्गिक निगमनात $!A$ ची
-अशी !!a{derivation} असेल की तिच्यातील सर्व गृहीतके !!{discharged} आहेत.
+अशी !!a{derivation} असेल की तिच्यातील सर्व गृहीतके !!{discharged}s आहेत.
 $!A$ हे प्रमेय असेल तर आपण $\Proves !A$ लिहितो आणि ते प्रमेय नसेल तर
 $\Proves/ !A$ लिहितो.
 \end{defn}
@@ -80,9 +80,9 @@ $\Gamma \Proves !A$ आणि $\{!A\} \cup \Delta \Proves
 
 \begin{proof}
 $\Gamma \Proves !A$ असेल, तर $!A$ ची अशी !!a{derivation}~$\delta_0$ असते
-की तिच्यातील सर्व !!{undischarged} गृहीतके $\Gamma$ मध्ये असतात. $\{!A\}
+की तिच्यातील सर्व !!{undischarged}s गृहीतके $\Gamma$ मध्ये असतात. $\{!A\}
 \cup \Delta \Proves !B$ असेल, तर $!B$ ची अशी !!a{derivation}~$\delta_1$
-असते की तिच्यातील सर्व !!{undischarged} गृहीतके $\{!A\} \cup \Delta$ मध्ये
+असते की तिच्यातील सर्व !!{undischarged}s गृहीतके $\{!A\} \cup \Delta$ मध्ये
 असतात. आता पुढील रचना विचारात घ्या:
 \begin{prooftree}
   \AxiomC{$\Delta, \Discharge{!A}{1}$}
@@ -96,7 +96,7 @@ $\Gamma \Proves !A$ असेल, तर $!A$ ची अशी !!a{derivation}~$
   \RightLabel{\Elim{\lif}}
   \BinaryInfC{$!B$}
 \end{prooftree}
-आता सर्व !!{undischarged} गृहीतके $\Gamma \cup \Delta$ मध्ये आहेत; म्हणून
+आता सर्व !!{undischarged}s गृहीतके $\Gamma \cup \Delta$ मध्ये आहेत; म्हणून
 यावरून $\Gamma \cup \Delta \Proves !B$ हे दिसते.
 \end{proof}
 
@@ -112,7 +112,7 @@ $\{!A\} \Proves !B$ असा होतो.
 
 \begin{prop}
 \ollabel{prop:incons}
-पुढील विधाने समतुल्य आहेत.
+पुढील विधाने सममूल्य आहेत.
     \begin{enumerate}
       \item \( \Gamma \) विसंगत आहे.
       \item प्रत्येक !!{sentence}~\( {!A} \) साठी \( \Gamma \Proves {!A} \).
@@ -149,8 +149,8 @@ $\{!A\} \Proves !B$ असा होतो.
 \begin{proof}
   \begin{enumerate}
     \item $\Gamma \Proves !A$ असेल, तर $\Gamma$ पासून $!A$ ची
-      !!a{derivation}~$\delta$ असते. $\Gamma_0$ हा $\delta$ मधील
-      !!{undischarged} गृहीतकांचा संच असू द्या. प्रत्येक !!{derivation} सांत
+      !!a{derivation}~$\delta$ असते. समजा, $\Gamma_0$ हा $\delta$ मधील
+      मुक्त न केलेल्या गृहीतकांचा संच आहे. प्रत्येक !!{derivation} सांत
       असल्यामुळे $\Gamma_0$ मधील \printtoken{oblique plural}{sentence}ची संख्या सांतच असते.
       म्हणून $\delta$ ही सांत~$\Gamma_0 \subseteq \Gamma$ पासून $!A$ ची
       !!a{derivation} आहे.

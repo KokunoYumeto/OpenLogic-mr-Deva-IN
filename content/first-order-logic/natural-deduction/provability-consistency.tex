@@ -20,8 +20,8 @@
 \end{prop}
 
 \begin{proof}
-$\Gamma$ पासून $!A$ ची !!{derivation}~$\delta_1$ आणि $\Gamma \cup \{!A\}$
-पासून $\lfalse$ ची !!{derivation}~$\delta_2$ असू द्या. मग आपण पुढीलप्रमाणे
+समजा, $\Gamma$ पासून $!A$ ची !!{derivation}~$\delta_1$ आणि $\Gamma \cup \{!A\}$
+पासून $\lfalse$ ची !!{derivation}~$\delta_2$ आहे. मग आपण पुढीलप्रमाणे
 !!{derive} करू शकतो:
 \begin{prooftree}
 \AxiomC{$\Gamma, \Discharge{!A}{1}$}
@@ -47,7 +47,7 @@ $\Gamma \Proves !A$ तेव्हा आणि केवळ तेव्हा
 
 \begin{proof}
 प्रथम $\Gamma \Proves !A$ असे समजा; म्हणजे $\Gamma$ मधील
-!!{undischarged} गृहीतकांपासून $!A$ ची !!a{derivation}~$\delta_0$ असते.
+मुक्त न केलेल्या गृहीतकांपासून $!A$ ची !!a{derivation}~$\delta_0$ असते.
 पुढीलप्रमाणे $\Gamma \cup \{\lnot !A\}$ पासून $\lfalse$ ची
 !!a{derivation} मिळते:
 \begin{prooftree}
@@ -59,9 +59,9 @@ $\Gamma \Proves !A$ तेव्हा आणि केवळ तेव्हा
   \BinaryInfC{$\lfalse$}
 \end{prooftree}
 
-आता $\Gamma \cup \{\lnot !A\}$ विसंगत आहे असे समजा आणि $\Gamma \cup
-\{\lnot !A\}$ मधील !!{undischarged} गृहीतकांपासून $\lfalse$ ची संबंधित
-!!{derivation}~$\delta_1$ असू द्या. $\FalseCl$ वापरून पुढीलप्रमाणे केवळ
+आता $\Gamma \cup \{\lnot !A\}$ विसंगत आहे असे समजा आणि $\delta_1$ ही $\Gamma \cup
+\{\lnot !A\}$ मधील मुक्त न केलेल्या गृहीतकांपासून $\lfalse$ ची संबंधित
+!!{derivation} आहे असे समजा. $\FalseCl$ वापरून पुढीलप्रमाणे केवळ
 $\Gamma$ पासून $!A$ ची !!a{derivation} मिळते:
 \begin{prooftree}
   \AxiomC{$\Gamma, \Discharge{\lnot !A}{1}$}
@@ -95,7 +95,7 @@ $\Gamma \Proves \lnot !A$ तेव्हा आणि केवळ तेव्
     \RightLabel{\Elim{\lnot}}
     \BinaryInfC{$\lfalse$}
   \end{prooftree}
-  $\lnot !A \in \Gamma$ असल्यामुळे सर्व !!{undischarged} गृहीतके
+  $\lnot !A \in \Gamma$ असल्यामुळे सर्व !!{undischarged}s गृहीतके
   $\Gamma$ मध्ये आहेत. म्हणून यावरून $\Gamma \Proves \lfalse$ हे दिसते.
 \end{proof}
 
@@ -105,9 +105,9 @@ $\Gamma \Proves \lnot !A$ तेव्हा आणि केवळ तेव्
 \end{prop}
 
 \begin{proof}
-$\delta_1$ आणि $\delta_2$ या अनुक्रमे $\Gamma \cup \{ !A \}$ पासून
-$\lfalse$ ची आणि $\Gamma \cup \{ \lnot !A \}$ पासून $\lfalse$ ची
-!!{derivation}s असू द्या. मग आपण पुढीलप्रमाणे !!{derive} करू शकतो:
+अनुक्रमे $\Gamma \cup \{ !A \}$ पासून
+$\lfalse$ ची आणि $\Gamma \cup \{ \lnot !A \}$ पासून $\lfalse$ ची अशा
+$\delta_1$ आणि $\delta_2$ या !!{derivation}s असतात. मग आपण पुढीलप्रमाणे !!{derive} करू शकतो:
 \begin{prooftree}
 \AxiomC{$\Gamma, \Discharge{\lnot !A}{2}$}
 \RightLabel{$\delta_2$}
@@ -122,7 +122,7 @@ $\lfalse$ ची आणि $\Gamma \cup \{ \lnot !A \}$ पासून $\lfalse
 \RightLabel{\Elim{\lnot}}
 \BinaryInfC{$\lfalse$}
 \end{prooftree}
-$!A$ आणि $\lnot !A$ ही गृहीतके !!{discharged} असल्यामुळे ही केवळ
+$!A$ आणि $\lnot !A$ ही गृहीतके !!{discharged}s असल्यामुळे ही केवळ
 $\Gamma$ पासून $\lfalse$ ची !!a{derivation} आहे. म्हणून $\Gamma$ विसंगत
 आहे.
 \end{proof}

@@ -28,10 +28,10 @@
 
 \begin{proof}
 $\setrank{x} \in \alpha$ असेल, तर $x \subseteq V_{\setrank{x}} \in
-V_\alpha$; म्हणून $V_\alpha$ उपसंच-समावेशक असल्याने $x \in V_\alpha$ (येथे \olref[Valphabasic]{Valphabasicprops} अनेकदा वापरले आहे). उलट, $x \in V_\alpha$ असेल, तर $x \subseteq V_\alpha$ आणि त्यामुळे $\setrank{x} \leq \alpha$. आता सुलभ अनंतपार विगमनाने $x \notin V_\alpha$ हे दिसते.
+V_\alpha$; म्हणून $V_\alpha$ उपसंच-समावेशक असल्याने $x \in V_\alpha$ (येथे \olref[Valphabasic]{Valphabasicprops} अनेकदा वापरले आहे). उलट, $x \in V_\alpha$ असेल, तर $x \subseteq V_\alpha$ आणि त्यामुळे $\setrank{x} \leq \alpha$. आता सुलभ सांतातीत विगमनाने $x \notin V_\alpha$ हे दिसते.
 \end{proof}
 \begin{prob}
-	\olref[sth][spine][rank]{valphalowerrank} मध्ये उल्लेखलेले सुलभ अनंतपार विगमन पूर्ण करा.
+	\olref[sth][spine][rank]{valphalowerrank} मध्ये उल्लेखलेले सुलभ सांतातीत विगमन पूर्ण करा.
 \end{prob}
 
 \begin{prop}\ollabel{rankmemberslower}
@@ -54,11 +54,11 @@ $B \in A$ असेल, तर $\setrank{B} \in \setrank{A}$.
 
 \begin{proof}
 प्रतिपरिवर्तित रूप सिद्ध करू. $\lnot \forall A
-\phi(A)$ असे मानू. अनंतपार विगमनाने (\olref[ordinals][basic]{ordinductionschema}) $\phi$ ची पूर्ति न करणारा लघुतम संभाव्य प्रतांकाचा संच मिळतो; म्हणजे $\lnot \phi(A)$ आणि $\forall x(\setrank{x} \in \setrank{A}
+\phi(A)$ असे मानू. सांतातीत विगमनाने (\olref[ordinals][basic]{ordinductionschema}) $\phi$ ची पूर्ती न करणारा शक्य तितक्या लघुतम प्रतांकाचा संच मिळतो; म्हणजे $\lnot \phi(A)$ आणि $\forall x(\setrank{x} \in \setrank{A}
 \lif \phi(x))$ पूर्ण करणारा एखादा $A$. आता $x \in A$ असेल, तर \olref{rankmemberslower} वरून $\setrank{x} \in
 \setrank{A}$; म्हणून $\phi(x)$. म्हणजे $(\forall x \in
 A)\phi(x) \land \lnot \phi(A)$.
-\end{proof}\noindent या सामर्थ्यवान निष्कर्षाचा अनौपचारिक अर्थ असा सांगता येईल: $\phi$ हा गुणधर्म \emph{आनुवंशिक} असतो तेव्हा आणि केवळ तेव्हाच, जेव्हा कोणत्याही संचाचा प्रत्येक !!{element} $\phi$ ची पूर्ति करत असेल, तर तो संचही $\phi$ ची पूर्ति करतो. मग $\in$-विगमन सांगते: $\phi$ आनुवंशिक असेल, तर प्रत्येक संच $\phi$ ची पूर्ति करतो.
+\end{proof}\noindent या सामर्थ्यवान निष्कर्षाचा अनौपचारिक अर्थ असा सांगता येईल: $\phi$ हा गुणधर्म \emph{आनुवंशिक} असतो तेव्हा आणि केवळ तेव्हाच, जेव्हा कोणत्याही संचाचा प्रत्येक !!{element} $\phi$ ची पूर्ती करत असेल, तर तो संचही $\phi$ ची पूर्ती करतो. मग $\in$-विगमन सांगते: $\phi$ आनुवंशिक असेल, तर प्रत्येक संच $\phi$ ची पूर्ती करतो.
 
 प्रतांकांवरील चर्चा (सध्या तरी) पूर्ण करण्यासाठी याआधी काही वेळा सूचित केलेले काही दावे सिद्ध करू.
 
@@ -76,7 +76,7 @@ $\alpha = \supstrict_{x \in A}\setrank{x}$ ठेवू. \olref{rankmemberslower
 \end{cor}
 
 \begin{proof}
-अनंतपार विगमनासाठी सर्व $\beta \in \alpha$ साठी $\setrank{\beta} = \beta$ असे मानू. आता \olref{ranksupstrict} वरून $\setrank{\alpha} = \supstrict_{\beta \in
+सांतातीत विगमनासाठी सर्व $\beta \in \alpha$ साठी $\setrank{\beta} = \beta$ असे मानू. आता \olref{ranksupstrict} वरून $\setrank{\alpha} = \supstrict_{\beta \in
 \alpha}\setrank{\beta} = \supstrict_{\beta \in \alpha}\beta = \alpha$.
 %	First note that $\setrank{\alpha} \neq \beta$ for any $\beta \in
 %	\alpha$. For otherwise we would have $\beta = \setrank{\beta} \in
@@ -97,7 +97,7 @@ $\alpha = \supstrict_{x \in A}\setrank{x}$ ठेवू. \olref{rankmemberslower
 \end{prop}
 
 \begin{proof}
-$A \neq \emptyset$ निश्चित करू आणि त्या संचातील लघुतम संभाव्य प्रतांकाचा सदस्य $B \in A$ घेऊ. $c \in B$ असेल, तर \olref{rankmemberslower} वरून $\setrank{c} \in \setrank{B}$; म्हणून $B$ च्या निवडीवरून $c \notin A$.
+$A \neq \emptyset$ निश्चित करू आणि त्या संचातील शक्य तितक्या लघुतम प्रतांकाचा सदस्य $B \in A$ घेऊ. $c \in B$ असेल, तर \olref{rankmemberslower} वरून $\setrank{c} \in \setrank{B}$; म्हणून $B$ च्या निवडीवरून $c \notin A$.
 \end{proof}
 
 \end{document}

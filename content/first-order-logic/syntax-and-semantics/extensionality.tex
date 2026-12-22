@@ -12,7 +12,7 @@
 
 \begin{explain}
 विस्तारात्मकता, जिला कधीकधी संबद्धता म्हणतात, अनौपचारिकपणे पुढीलप्रमाणे
-व्यक्त करता येते: !!a{structure}~$\Struct M$ मध्ये !!{variable}-मूल्यांकन~$s$ च्या सापेक्ष !!{formula}~$!A$ ची पूर्ति होण्यावर परिणाम
+व्यक्त करता येते: !!a{structure}~$\Struct M$ मध्ये !!{variable}-मूल्यांकन~$s$ च्या सापेक्ष !!{formula}~$!A$ ची पूर्ती होण्यावर परिणाम
 करणारे घटक म्हणजे फक्त \printtoken{oblique}{domain}चा आकार आणि~$!A$ मध्ये प्रत्यक्ष
 येणाऱ्या भाषेच्या घटकांना~$\Struct M$ व~$s$ यांनी केलेल्या नेमणुका.
 
@@ -24,9 +24,9 @@ $\Struct M$ आणि~$\Struct M'$ यांचा प्रांत एकच 
 
 \begin{prop}[विस्तारात्मकता]
   \ollabel{prop:extensionality}
-  $!A$ हे !!a{formula}, $\Struct M_1$ व~$\Struct M_2$ या
+  समजा, $!A$ हे !!a{formula}, $\Struct M_1$ व~$\Struct M_2$ या
   $\Domain{M_1} = \Domain{M_2}$ असलेल्या !!{structure}s, आणि~$s$ हे
-  $\Domain{M_1} = \Domain{M_2}$ वरील चर-मूल्यांकन असू द्या. $!A$ मध्ये
+  $\Domain{M_1} = \Domain{M_2}$ वरील चर-मूल्यांकन आहे. $!A$ मध्ये
   येणारा प्रत्येक !!{constant}~$c$, येणारे प्रत्येक संबंधचिन्ह~$R$ आणि येणारे प्रत्येक !!{function}~$f$
   यांसाठी $\Assign{c}{M_1} = \Assign{c}{M_2}$,
   $\Assign{R}{M_1}=\Assign{R}{M_2}$ आणि
@@ -48,8 +48,8 @@ $\Struct M$ आणि~$\Struct M'$ यांचा प्रांत एकच 
 
 \begin{cor}[\printtoken{oblique plural}{sentence}साठी विस्तारात्मकता]
   \ollabel{cor:extensionality-sent}
-  $!A$ हे !!a{sentence} आणि $\Struct{M_1}$, $\Struct{M_2}$ या
-  \olref{prop:extensionality} मधीलप्रमाणे असू द्या. मग
+  समजा, $!A$ हे !!a{sentence} आहे आणि $\Struct{M_1}$, $\Struct{M_2}$ या
+  \olref{prop:extensionality} मधीलप्रमाणे आहेत. मग
   $\Sat{M_1}{!A}$ तेव्हा आणि केवळ तेव्हाच, जेव्हा $\Sat{M_2}{!A}$.
 \end{cor}
 
@@ -59,12 +59,12 @@ $\Struct M$ आणि~$\Struct M'$ यांचा प्रांत एकच 
 \end{proof}
 
 शिवाय, एखाद्या पदाचे मूल्य आणि एखादी !!{structure} एखाद्या
-\printtoken{oblique}{formula}ची पूर्ति करते की नाही, हे केवळ त्याच्या
+\printtoken{oblique}{formula}ची पूर्ती करते की नाही, हे केवळ त्याच्या
 उपपदांच्या मूल्यांवर अवलंबून असते.
 
 \begin{prop}\ollabel{prop:ext-terms}
-$\Struct M$ ही !!a{structure}, $t$ व~$t'$ ही पदे आणि $s$ हे
-चर-मूल्यांकन असू द्या. मग $\Value{\Subst{t}{t'}{x}}{M}[s] =
+समजा, $\Struct M$ ही !!a{structure}, $t$ व~$t'$ ही पदे आणि $s$ हे
+चर-मूल्यांकन आहे. मग $\Value{\Subst{t}{t'}{x}}{M}[s] =
 \Value{t}{M}[\Subst{s}{\Value{t'}{M}[s]}{x}]$.
 \end{prop}
 
@@ -105,9 +105,9 @@ $t$ वरील विगमनाने सिद्ध करू.
 \end{enumerate}
 \end{proof}
 
-\begin{prop}\ollabel{prop:ext-formulas} $\Struct M$ ही
+\begin{prop}\ollabel{prop:ext-formulas} समजा, $\Struct M$ ही
 !!a{structure}, $!A$ हे !!a{formula}, $t'$ हे पद आणि $s$ हे
-चर-मूल्यांकन असू द्या. मग
+चर-मूल्यांकन आहे. मग
 $\Sat{M}{\Subst{!A}{t'}{x}}[s]$ तेव्हा आणि केवळ तेव्हाच, जेव्हा
 $\Sat{M}{!A}[\Subst{s}{\Value{t'}{M}[s]}{x}]$.
 %
@@ -124,11 +124,11 @@ $\Sat{M}{!A}[\Subst{s}{\Value{t'}{M}[s]}{x}]$.
 \begin{explain}
   \zcref{fol:syn:ext:prop:ext-terms,fol:syn:ext:prop:ext-formulas} यांचा
   आशय पुढीलप्रमाणे आहे. आपल्याजवळ पद~$t$ किंवा !!a{formula}~$!A$ आणि
-  दुसरे पद~$t'$ असून, $\Subst{t}{t'}{x}$ चे मूल्य किंवा
+  एखादे पद~$t'$ असून, $\Subst{t}{t'}{x}$ चे मूल्य किंवा
   $\Subst{!A}{t'}{x}$ ची !!a{structure}~$\Struct M$ मध्ये
-  !!{variable}-मूल्यांकन~$s$ च्या सापेक्ष पूर्ति होते की नाही हे
+  !!{variable}-मूल्यांकन~$s$ च्या सापेक्ष पूर्ती होते की नाही हे
   जाणून घ्यायचे आहे असे समजा. मग आपण प्रथम आदेशन करून नंतर
-  $\Struct{M}$ आणि~$s$ यांच्या सापेक्ष मूल्य किंवा पूर्ति विचारात घेऊ
+  $\Struct{M}$ आणि~$s$ यांच्या सापेक्ष मूल्य किंवा पूर्ती विचारात घेऊ
   शकतो; किंवा प्रथम~$\Struct{M}$ मध्ये~$s$ च्या सापेक्ष~$t'$ चे
   मूल्य~$m = \Value{t'}{M}[s]$ ठरवून, !!{variable}-मूल्यांकन
   बदलून~$\Subst{s}{m}{x}$ करू शकतो, आणि नंतर~$\Struct{M}$ व

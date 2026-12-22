@@ -28,7 +28,7 @@ $\alpha$ बिंदू त्या रेषेचे अचूक दोन 
 \begin{enumerate}
 	\item \emph{अरिक्त, उचित}: $\emptyset \neq \alpha \subsetneq \Rat$
 	\item \emph{आरंभीचा}: सर्व $p,q \in \Rat$ साठी: $p < q \in \alpha$ असेल, तर $p \in \alpha$
-	\item \emph{महत्तम घटक नाही}: प्रत्येक $p \in \alpha$ साठी $p < q$ असे काही $q \in \alpha$ असते
+	\item \emph{महत्तम घटक नाही}: प्रत्येक $p \in \alpha$ साठी $p < q$ असे एखादे $q \in \alpha$ असते
 \end{enumerate}
 मग $\Real$ हा छेदांचा संच आहे.
 \end{defn}
@@ -53,7 +53,7 @@ $\lambda$ हा अशा छेदांपैकी लघुतम असत
 \end{thm}
 
 \begin{proof}
-$S$ हा ऊर्ध्वबंध असलेला छेदांचा कोणताही अरिक्त संच असू द्या. $\lambda
+$S$ हा ऊर्ध्वबंध असलेला छेदांचा कोणताही अरिक्त संच आहे असे समजा. $\lambda
 = \bigcup S$ असे ठरवू.
 %\Setabs{p \in \Rat}{(\exists \alpha \in S)p \in \alpha}$$
 प्रथम $\lambda$ हा छेद आहे असा दावा करू:
@@ -61,21 +61,21 @@ $S$ हा ऊर्ध्वबंध असलेला छेदांचा 
 \item $S$ अरिक्त असल्यामुळे $S$ मध्ये किमान एक छेद आहे, म्हणून
 $\emptyset \neq \lambda$. $S$ हा छेदांचा संच असल्यामुळे $\lambda
 \subseteq \Rat$. $S$ ला ऊर्ध्वबंध असल्यामुळे प्रत्येक $\alpha \in S$
-मधून अनुपस्थित असलेली अशी काही $p \in \Rat$ आहे. म्हणून $p\notin \lambda$,
+मधून अनुपस्थित असलेली अशी एखादी $p \in \Rat$ आहे. म्हणून $p\notin \lambda$,
 आणि परिणामी $\lambda \subsetneq \Rat$.
 %
-\item $p < q \in \lambda$ असे समजा. मग $q \in \alpha$ असे काही
+\item $p < q \in \lambda$ असे समजा. मग $q \in \alpha$ असे एखादे
 $\alpha \in S$ आहे. $\alpha$ हा छेद असल्यामुळे $p \in \alpha$.
 म्हणून $p \in \lambda$.
-\item $p \in \lambda$ असे समजा. मग $p \in \alpha$ असे काही
-$\alpha \in S$ आहे. $\alpha$ हा छेद असल्यामुळे $p < q$ असे काही
+\item $p \in \lambda$ असे समजा. मग $p \in \alpha$ असे एखादे
+$\alpha \in S$ आहे. $\alpha$ हा छेद असल्यामुळे $p < q$ असे एखादे
 $q \in \alpha$ आहे. म्हणून $q \in \lambda$.
 \end{enumerate}
 यावरून दावा सिद्ध होतो. शिवाय, स्पष्टपणे $(\forall \alpha \in S)\alpha
 \subseteq \bigcup S = \lambda$, म्हणजे $\lambda$ हा $S$ चा ऊर्ध्वबंध
 आहे. आता $\beta \in \mathbb{R}$ हाही ऊर्ध्वबंध आहे असे समजा, म्हणजे
 $(\forall \alpha \in S)\alpha \subseteq \beta$. कोणत्याही $p \in \Rat$
-साठी, $p \in \lambda$ असेल तर $p \in \alpha$ असे काही $\alpha \in S$
+साठी, $p \in \lambda$ असेल तर $p \in \alpha$ असे एखादे $\alpha \in S$
 आहे, आणि त्यामुळे $p \in \beta$. व्यापकीकरण केल्यास $\lambda
 \subseteq \beta$. म्हणून $\lambda$ हा $S$ चा \emph{लघुतम} ऊर्ध्वबंध आहे.
 \end{proof}
@@ -83,7 +83,7 @@ $(\forall \alpha \in S)\alpha \subseteq \beta$. कोणत्याही $p \
 म्हणून आपल्याकडे संपूर्णता गुणधर्म पूर्ण करणाऱ्या अनेक वस्तू आहेत.
 हे सांगण्याचा एक मार्ग असा: आपल्या छेदांमध्ये ``पोकळ्या'' नाहीत.
 (त्यामुळे परिमेय संख्यांऐवजी वास्तव संख्यांचे आणखी ``छेद'' घेतल्यास
-काही रोचक नवी वस्तू मिळणार नाही.)
+रोचक अशा नव्या वस्तू मिळणार नाहीत.)
 
 पुढे वास्तव संख्यांवरील काही क्रिया परिभाषित केल्या पाहिजेत. प्रत्येक
 $p \in \Rat$ साठी $p_\Real = \Setabs{q \in \Rat}{q < p}$ असे ठरवून

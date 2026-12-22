@@ -13,7 +13,7 @@
 मागील विभागात दिलेली पद-प्रतिमानाची रचना ही~$\eq$ नसलेल्या
 संच~$\Gamma$ साठी प्रथम-क्रम तर्कशास्त्राची संपूर्णता प्रस्थापित करण्यास
 पुरेशी आहे. पद-प्रतिमान हे~$\eq$ नसलेल्या प्रत्येक $!A \in \Gamma^*$
-ची पूर्ति करते (आणि म्हणून सर्व $!A \in \Gamma$ ची पूर्ति करते). पण~$\eq$
+ची पूर्ती करते (आणि म्हणून सर्व $!A \in \Gamma$ ची पूर्ती करते). पण~$\eq$
 उपस्थित असेल, तर ही रचना चालत नाही. कारण मग~$\Gamma^*$ मध्ये
 !!a{sentence}~$\eq[t][t']$ असू शकते, पण पद-प्रतिमानात कोणत्याही पदाचे
 मूल्य ते पद स्वतःच असते. म्हणून $t$ आणि $t'$ ही भिन्न पदे असतील, तर
@@ -23,8 +23,8 @@
 \end{explain}
 
 \begin{defn}
-  $\Gamma^*$ हा~$\Lang L$ मधील वाक्यांचा सुसंगत आणि !!{complete} संच
-  असू द्या. $\Lang L$ मधील बंद पदांच्या संचावर आपण~$\approx$ हा संबंध
+  समजा, $\Gamma^*$ हा~$\Lang L$ मधील वाक्यांचा सुसंगत आणि !!{complete} संच
+  आहे. $\Lang L$ मधील बंद पदांच्या संचावर आपण~$\approx$ हा संबंध
   पुढीलप्रमाणे परिभाषित करतो:
   \[
   t \approx t' \text{\quad तेव्हा आणि केवळ तेव्हाच \quad} \eq[t][t'] \in \Gamma^*
@@ -67,14 +67,14 @@ $\Gamma^*$ सुसंगत आणि !!{complete} असल्यामुळ
 \Gamma^* \Proves
 \eq[\Atom{f}{t_1,\dots,t_{i-1},t,t_{i+1},\dots,t_n}][\Atom{f}{t_1,\dots,t_{i-1},t',t_{i+1},\dots,t_n}]
 \]
-प्रत्येक $n$-स्थानी !!{function}~$f$ आणि बंद पदे $t_1$, \dots,
-$t_{i-1}$, $t_{i+1}$, \dots,~$t_n$ यांच्यासाठी.
+हे प्रत्येक $n$-स्थानी !!{function}~$f$ आणि बंद पदे $t_1$, \dots,
+$t_{i-1}$, $t_{i+1}$, \dots,~$t_n$ यांच्यासाठी लागू होते.
 \item $\Gamma^* \Proves \eq[t][t']$ आणि
 $\Gamma^* \Proves
 \Atom{R}{t_1,\dots,t_{i-1},t,t_{i+1},\dots,t_n}$ असेल, तर
 $\Gamma^* \Proves \Atom{R}{t_1,\dots,t_{i-1},t',t_{i+1},\dots,t_n}$
-प्रत्येक $n$-स्थानी !!{predicate}~$R$ आणि बंद पदे $t_1$, \dots,
-$t_{i-1}$, $t_{i+1}$, \dots,~$t_n$ यांच्यासाठी.
+हे प्रत्येक $n$-स्थानी !!{predicate}~$R$ आणि बंद पदे $t_1$, \dots,
+$t_{i-1}$, $t_{i+1}$, \dots,~$t_n$ यांच्यासाठी लागू होते.
 \end{enumerate}
 %
 \end{proof}
@@ -95,8 +95,8 @@ $t$ हे बंद पद आहे, आणि~$\approx$ हा मागी�
 
 \begin{defn}
 \ollabel{defn:term-model-factor}
-$\Struct M = \Struct M(\Gamma^*)$ हे \olref[mod]{defn:termmodel} मधील
-$\Gamma^*$ चे पद-प्रतिमान असू द्या. मग
+समजा, $\Struct M = \Struct M(\Gamma^*)$ हे \olref[mod]{defn:termmodel} मधील
+$\Gamma^*$ चे पद-प्रतिमान आहे. मग
 $\Struct{\equivclass{M}{\approx}}$ ही पुढील !!{structure} आहे:
 \begin{enumerate}
 \item $\Domain{\equivclass{M}{\approx}} = \equivclass{\Trm[L]}{\approx}$.
@@ -163,7 +163,7 @@ $\Struct{\equivclass{M}{\approx}}$ सुव्याख्यायित आ�
 
 \begin{lem}
 \ollabel{lem:val-in-termmodel-factored} $\Struct M = \Struct M
- (\Gamma^*)$ असू द्या; मग $\Value{t}{\equivclass{M}{\approx}} = \equivrep{t}
+ (\Gamma^*)$ असे समजा; मग $\Value{t}{\equivclass{M}{\approx}} = \equivrep{t}
  {\approx}$.
 \end{lem}
 \begin{proof}
@@ -200,7 +200,7 @@ $\equivrep{t}{\approx}$ असे फक्त सांत संख्ये�
 कोणतीही !!{structure} सांत असणे आवश्यक असते. उदाहरणार्थ,
 $\lforall[x][\lforall[y][x = y]]$ हे सुसंगत !!{sentence} आहे, पण ज्यांच्या
 \printtoken{oblique}{domain}मध्ये नेमका एकच !!{element} आहे अशाच \printtoken{oblique plural}{structure}मध्ये
-त्याची पूर्ति होते.
+त्याची पूर्ती होते.
 \end{digress}
 
 \end{document}

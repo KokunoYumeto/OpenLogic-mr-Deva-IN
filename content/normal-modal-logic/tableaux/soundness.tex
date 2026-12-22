@@ -29,7 +29,7 @@
   \]
   बंद !!{tableau} असेल, तर $!B_1, \dots, !B_n
   \Entails !A$ हे सिद्ध करावे लागेल. प्रतिपरिवर्तन सिद्ध
-  करणे सोपे आहे: एखाद्या $\mModel{M}$ मध्ये
+करणे अधिक सोपे आहे: एखाद्या $\mModel{M}$ मध्ये
   $w$ या जगात सर्व $i=1$, \dots,~$n$ साठी
   $\mSat{M}{!B_i}[w]$, पण $\mSat/{M}{!A}[w]$
   असेल, तर कोणताही !!{tableau} बंद होऊ शकत नाही.
@@ -49,9 +49,9 @@
 \end{explain}
 
 \begin{defn}
-  $P$ हा पूर्वचिन्हांचा एखादा संच असू द्या; म्हणजे
+  समजा, $P$ हा पूर्वचिन्हांचा एखादा संच आहे; म्हणजे
   $P \subseteq (\PosInt)^* \setminus
-  \{\emptyseq\}$. तसेच $\mModel{M}$ हे प्रतिमान असू द्या.
+  \{\emptyseq\}$. तसेच $\mModel{M}$ हे प्रतिमान आहे.
   $\sigma$ आणि $\sigma.n$ ही दोन्ही~$P$ मध्ये असताना
   नेहमी $Rf(\sigma)f(\sigma.n)$ असेल, तर
   $f\colon P \to W$ या फलनाला $\mModel{M}$
@@ -61,24 +61,24 @@
   संदर्भात पुढील व्याख्या करता येतात:
   \begin{enumerate}
   \item $\mModel{M}$ हे $\sFmla{\True}{!A}[\sigma]$
-    पूर्ण करते तेव्हा आणि केवळ तेव्हाच
+    ची पूर्ती करते तेव्हा आणि केवळ तेव्हाच, जेव्हा
     $\mSat{M}{!A}[f(\sigma)]$.
   \item $\mModel{M}$ हे $\sFmla{\False}{!A}[\sigma]$
-    पूर्ण करते तेव्हा आणि केवळ तेव्हाच
+    ची पूर्ती करते तेव्हा आणि केवळ तेव्हाच, जेव्हा
     $\mSat/{M}{!A}[f(\sigma)]$.
   \end{enumerate}
 \end{defn}
 
 \begin{defn}
-  $\Gamma$ हा पूर्वचिन्हयुक्त \printtoken{oblique plural}{formula}चा
-  संच असू द्या आणि त्यात येणाऱ्या पूर्वचिन्हांचा
-  संच $P(\Gamma)$ असू द्या. $f$ हे $\mModel{M}$
+  समजा, $\Gamma$ हा पूर्वचिन्हयुक्त \printtoken{oblique plural}{formula}चा
+  संच आहे आणि त्यात येणाऱ्या पूर्वचिन्हांचा
+  संच $P(\Gamma)$ आहे. $f$ हे $\mModel{M}$
   मधील~$P(\Gamma)$ चे अर्थनिर्धारण असेल, तर
   $\mModel{M}$ ने~$f$ च्या संदर्भात~$\Gamma$
-  पूर्ण करणे, म्हणजे $\mSat{M}{\Gamma}[f]$,
+  ची पूर्ती करणे, म्हणजे $\mSat{M}{\Gamma}[f]$,
   याचा अर्थ $\mModel{M}$ ने~$f$ च्या संदर्भात
-  $\Gamma$ मधील प्रत्येक पूर्वचिन्हयुक्त !!{formula}
-  पूर्ण करणे असा आहे. $\mSat{M}{\Gamma}[f]$
+  $\Gamma$ मधील प्रत्येक पूर्वचिन्हयुक्त \printtoken{oblique}{formula}ची
+  पूर्ती करणे असा आहे. $\mSat{M}{\Gamma}[f]$
   होईल असे एखादे प्रतिमान~$\mModel{M}$ आणि
   $P(\Gamma)$ चे अर्थनिर्धारण~$f$ अस्तित्वात असतात,
   तेव्हा आणि केवळ तेव्हाच $\Gamma$ हा संच \emph{पूर्ततायोग्य} असतो.
@@ -130,17 +130,17 @@
 \printtoken{oblique}{tableau}मध्येही ती पूर्ततायोग्य राहते; त्यामुळे विस्तारित टॅब्लो पूर्ततायोग्य असतो. म्हणून नियम पूर्ततायोग्य शाखेला लावला जातो त्या
 प्रकरणाचा विचार पुरेसा आहे.
 
-त्या शाखेवरील \printtoken{oblique plural}{signed formula}चा संच
-$\Gamma$ असू द्या आणि नियम
+समजा, त्या शाखेवरील \printtoken{oblique plural}{signed formula}चा संच
+$\Gamma$ आहे आणि नियम
 $\sFmla{S}{!A}[\sigma] \in \Gamma$ या
-\printtoken{oblique}{signed formula}ला लावला जातो असे समजू.
+\printtoken{oblique}{signed formula}ला लावला जातो.
 नियमाने शाखा फुटत नसेल, तर $\Gamma$ मध्ये
 नियमाचे निष्कर्ष जोडून मिळालेली विस्तारित
 शाखा अजूनही पूर्ततायोग्य आहे हे दाखवावे लागते.
 शाखा फुटत असेल, तर मिळणाऱ्या दोन शाखांपैकी
 किमान एक पूर्ततायोग्य आहे हे दाखवावे लागते.
 \tagfalse{prvDiamond}
-प्रथम फक्त एक आधारविधान असलेल्या संभाव्य अनुमानांचा विचार करू.
+प्रथम फक्त एक आधारविधान असलेल्या शक्य अनुमानांचा विचार करू.
 \begin{enumerate}
 \item $\sFmla{\True}{\lnot !B}[\sigma] \in \Gamma$
   याला
@@ -152,7 +152,7 @@ $\sFmla{S}{!A}[\sigma] \in \Gamma$ या
   $\mSat{M}{\lnot !B}[f(\sigma)]$; म्हणून
   $\mSat/{M}{!B}[f(\sigma)]$. म्हणजे
   $\mModel{M}$ हे~$f$ च्या संदर्भात
-  $\sFmla{\False}{!B}[\sigma]$ पूर्ण करते.
+  $\sFmla{\False}{!B}[\sigma]$ ची पूर्ती करते.
 \item $\sFmla{\False}{\lnot !B}[\sigma] \in \Gamma$
   याला
   $\TRule{\False}{\lnot}$ लावून शाखा विस्तारित
@@ -170,8 +170,8 @@ $\sFmla{S}{!A}[\sigma] \in \Gamma$ या
   $\mSat{M}{!C}[f(\sigma)]$. याचा अर्थ
   $\mModel{M}$ हे~$f$ च्या संदर्भात
   $\sFmla{\True}{!B}[\sigma]$ आणि
-  $\sFmla{\True}{!C}[\sigma]$ ही दोन्ही
-  पूर्ण करते.
+  $\sFmla{\True}{!C}[\sigma]$ या दोन्हींची
+  पूर्ती करते.
 \item $\sFmla{\False}{!B \lor !C} \in \Gamma$
   याला
   $\TRule{\False}{\lor}$ लावून शाखा विस्तारित
@@ -189,8 +189,8 @@ $\sFmla{S}{!A}[\sigma] \in \Gamma$ या
   $\mSat/{M}{!C}[f(\sigma)]$. याचा अर्थ
   $\mModel{M}, f$ हे
   $\sFmla{\True}{!B}[\sigma]$ आणि
-  $\sFmla{\False}{!C}[\sigma]$ ही दोन्ही
-  पूर्ण करते.
+  $\sFmla{\False}{!C}[\sigma]$ या दोन्हींची
+  पूर्ती करते.
 
 \iftag{prvBox}{%
 \item $\sFmla{\True}{\Box !B}[\sigma] \in \Gamma$
@@ -209,7 +209,7 @@ $\sFmla{S}{!A}[\sigma] \in \Gamma$ या
     म्हणून $Rf(\sigma)f(\sigma.n)$.
     त्यामुळे $\mSat{M}{!B}[f(\sigma.n)]$;
     म्हणजे $\mModel{M}, f$ हे
-    $\sFmla{\True}{!B}[\sigma.n]$ पूर्ण करते.}
+    $\sFmla{\True}{!B}[\sigma.n]$ ची पूर्ती करते.}
 
 \item $\sFmla{\False}{\Box !B}[\sigma] \in \Gamma$
   याला
@@ -234,7 +234,7 @@ $\sFmla{S}{!A}[\sigma] \in \Gamma$ या
   $\mSat/{M}{\Box !B}[f(\sigma)]$ असल्याने,
   $Rf(\sigma)w$ आणि $\mSat/{M}{!B}[w]$
   होईल असे $w \in W$ असते. $f'$ हे~$f$
-  प्रमाणेच असू द्या, फक्त
+  प्रमाणेच आहे असे समजा, फक्त
   $f'(\sigma.n) = w$ असे ठरवा.
   $f'(\sigma) = f(\sigma)$ आणि
   $Rf(\sigma)w$ असल्याने
@@ -246,7 +246,7 @@ $\sFmla{S}{!A}[\sigma] \in \Gamma$ या
   $f(\sigma') = f'(\sigma')$ असल्याने
   $\mSat{M}{\Gamma}[f']$. म्हणून
   $\mModel{M}, f'$ हे $\Gamma \cup
-  \{\sFmla{\False}{!B}[\sigma.n]\}$ पूर्ण करते.}
+  \{\sFmla{\False}{!B}[\sigma.n]\}$ ची पूर्ती करते.}
   }{}
 
 \iftag{prvDiamond}{%
@@ -273,7 +273,7 @@ $\sFmla{S}{!A}[\sigma] \in \Gamma$ या
   $\mSat{M}{\Diamond !B}[f(\sigma)]$ असल्याने,
   $Rf(\sigma)w$ आणि $\mSat{M}{!B}[w]$
   होईल असे $w \in W$ असते. $f'$ हे~$f$
-  प्रमाणेच असू द्या, फक्त
+  प्रमाणेच आहे असे समजा, फक्त
   $f'(\sigma.n) = w$ असे ठरवा.
   $f'(\sigma) = f(\sigma)$ आणि
   $Rf(\sigma)w$ असल्याने
@@ -285,7 +285,7 @@ $\sFmla{S}{!A}[\sigma] \in \Gamma$ या
   $f(\sigma') = f'(\sigma')$ असल्याने
   $\mSat{M}{\Gamma}[f']$. म्हणून
   $\mModel{M}, f'$ हे $\Gamma \cup
-  \{\sFmla{\True}{!B}[\sigma.n]\}$ पूर्ण करते.}
+  \{\sFmla{\True}{!B}[\sigma.n]\}$ ची पूर्ती करते.}
 \item $\sFmla{\False}{\Diamond !B}[\sigma] \in \Gamma$
   याला
   $\TRule{\False}{\Diamond}$ लावून शाखा विस्तारित
@@ -302,10 +302,10 @@ $\sFmla{S}{!A}[\sigma] \in \Gamma$ या
     म्हणून $Rf(\sigma)f(\sigma.n)$.
     त्यामुळे $\mSat/{M}{!B}[f(\sigma.n)]$;
     म्हणजे $\mModel{M}, f$ हे
-    $\sFmla{\False}{!B}[\sigma.n]$ पूर्ण करते.}
+    $\sFmla{\False}{!B}[\sigma.n]$ ची पूर्ती करते.}
   }{}
 \end{enumerate}
-आता दोन आधारविधाने असलेल्या संभाव्य अनुमानांचा विचार करू.
+आता दोन आधारविधाने असलेल्या शक्य अनुमानांचा विचार करू.
 \begin{enumerate}
 \item $\sFmla{\False}{!B \land !C}[\sigma] \in \Gamma$
   याला
@@ -319,10 +319,10 @@ $\sFmla{S}{!A}[\sigma] \in \Gamma$ या
   मग $\mSat/{M}{!B}[f(\sigma)]$ किंवा
   $\mSat/{M}{!C}[f(\sigma)]$.
   पहिल्या प्रकरणात $\mModel{M}, f$ हे
-  $\sFmla{\False}{!B}[\sigma]$ पूर्ण करते,
+  $\sFmla{\False}{!B}[\sigma]$ ची पूर्ती करते,
   म्हणून डावीकडची शाखा पूर्ततायोग्य असते.
   दुसऱ्या प्रकरणात $\mModel{M}, f$ हे
-  $\sFmla{\False}{!C}[\sigma]$ पूर्ण करते,
+  $\sFmla{\False}{!C}[\sigma]$ ची पूर्ती करते,
   म्हणून उजवीकडची शाखा पूर्ततायोग्य असते.
 \item $\sFmla{\True}{!B \lor !C}[\sigma] \in \Gamma$
   याला
@@ -361,7 +361,7 @@ $\Gamma \Entails !A$.
   असे ठेवा. मग $f$ हे~$\mModel{M}$ मधील
   $P(\Delta)$ चे अर्थनिर्धारण आहे आणि
   $\mModel{M}$ हे~$f$ च्या संदर्भात
-  $\Delta$ पूर्ण करते. पण
+  $\Delta$ ची पूर्ती करते. पण
   \olref{thm:tableau-soundness} नुसार
   $\Delta$ साठी बंद !!{tableau} असल्यामुळे
   तो अपूर्ततायोग्य आहे. हा व्याघात आहे.

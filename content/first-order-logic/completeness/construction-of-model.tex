@@ -36,14 +36,14 @@
 \iftag{FOL}{%
 \begin{defn}[पद-प्रतिमान]
 \ollabel{defn:termmodel}
-$\Gamma^*$ हा भाषा~$\Lang L$ मधील \printtoken{oblique plural}{sentence}चा !!a{complete},
-सुसंगत आणि संतृप्त संच असू द्या. $\Gamma^*$ चे
+समजा, $\Gamma^*$ हा भाषा~$\Lang L$ मधील \printtoken{oblique plural}{sentence}चा !!a{complete},
+सुसंगत आणि संतृप्त संच आहे. $\Gamma^*$ चे
 \emph{पद-प्रतिमान}~$\Struct M(\Gamma^*)$ ही पुढीलप्रमाणे परिभाषित केलेली
 !!{structure} आहे:
 \begin{enumerate}
 \item !!{domain}~$\Domain{M(\Gamma^*)}$ हा~$\Lang L$ मधील सर्व बंद
   पदांचा संच आहे.
-\item !!a{constant}~$c$ चा निर्वचनार्थ स्वतः~$c$ आहे:
+\item !!a{constant}~$c$ चे अर्थनिर्धारण स्वतः~$c$ आहे:
   $\Assign{c}{M(\Gamma^*)} = c$.
 \item !!{function}~$f$ ला असे फलन नेमले जाते की बंद पदे $t_1$, \dots,
   $t_n$ हे फलसाधक दिले असता त्याचे मूल्य बंद पद $f(t_1, \dots, t_n)$
@@ -77,8 +77,8 @@ $\Gamma^*$ हा \printtoken{oblique plural}{formula}चा संपूर्�
 आपल्याकडे खरोखरच $\Value{t}{M(\Gamma^*)} = t$ आहे, हे आता पडताळू.
 
 \begin{lem}
-\ollabel{lem:val-in-termmodel} \olref{defn:termmodel} मधील
-$\Struct M(\Gamma^*)$ हे पद-प्रतिमान असू द्या; मग
+\ollabel{lem:val-in-termmodel} समजा, $\Struct M(\Gamma^*)$ हे
+\olref{defn:termmodel} मधील पद-प्रतिमान आहे; मग
 $\Value{t}{M(\Gamma^*)} = t$.
 \end{lem}
 \begin{proof}
@@ -105,17 +105,17 @@ $\Value{t}{M(\Gamma^*)} = t$.
     असा कोणताही दृष्टांत~$!A(t)$ नसेल.}{}
   \iftag{prvAll}{एखादी !!^a{structure}~$\Struct{M}$ वैश्विक संख्यापित
     !!{sentence}~$\lforall[x][!A(x)]$ चे सर्व दृष्टांत~$!A(t)$ सत्य करू
-    शकते, पण~$\lforall[x][!A(x)]$ सत्य करणार नाही.}{} याचे कारण सामान्यतः
+    शकते, पण तरीही~$\lforall[x][!A(x)]$ सत्य करत नसेल.}{} याचे कारण सामान्यतः
   प्रांत~$\Domain{M}$ मधील प्रत्येक !!{element} हा एखाद्या बंद पदाचे
   मूल्य असतोच असे नाही ($\Struct{M}$ बंद पदांनी आच्छादित नसेल). म्हणूनच
-  पूर्ति-संबंधाची व्याख्या चर-मूल्यांकनांच्या साहाय्याने केली जाते. पण आपल्या
+  पूर्ती-संबंधाची व्याख्या चर-मूल्यांकनांच्या साहाय्याने केली जाते. पण आपल्या
   पद-प्रतिमान~$\Struct{M(\Gamma^*)}$ साठी त्याची आवश्यकता नसती---कारण
   ते आच्छादित आहे. पुढील निष्कर्षाचा आशय हाच आहे.
 \end{explain}
 
 \begin{prop}
 \ollabel{prop:quant-termmodel}
-\olref{defn:termmodel} मधील $\Struct M(\Gamma^*)$ हे पद-प्रतिमान असू द्या.
+समजा, $\Struct M(\Gamma^*)$ हे \olref{defn:termmodel} मधील पद-प्रतिमान आहे.
 \begin{tagenumerate}{prvEx,prvAll}
 \tagitem{prvEx}{$\Sat{M(\Gamma^*)}{\lexists[x][!A(x)]}$ तेव्हा आणि केवळ तेव्हाच,
   जेव्हा किमान एका बंद पद~$t$ साठी $\Sat{M(\Gamma^*)}{!A(t)}$.}{}
@@ -130,8 +130,8 @@ $\Value{t}{M(\Gamma^*)} = t$.
   \iftag{probEx}{सराव.}{\olref[syn][ass]{prop:sat-quant} नुसार
     $\Sat{M(\Gamma^*)}{\lexists[x][!A(x)]}$ तेव्हा आणि केवळ तेव्हाच,
     जेव्हा किमान एका चर-मूल्यांकन~$s$ साठी
-    $\Sat{M(\Gamma^*)}{!A(x)}[s]$. $\Domain{M(\Gamma^*)}$ मध्ये
-    $\Lang{L}$ मधील बंद पदे असल्यामुळे, हे तेव्हा आणि केवळ तेव्हाच लागू
+    $\Sat{M(\Gamma^*)}{!A(x)}[s]$. $\Domain{M(\Gamma^*)}$ हा
+    $\Lang{L}$ मधील बंद पदांचा बनलेला असल्यामुळे, हे तेव्हा आणि केवळ तेव्हाच लागू
     होते, जेव्हा असे किमान एक बंद पद~$t$ असते की $s(x) = t$ आणि
     $\Sat{M(\Gamma^*)}{!A(x)}[s]$. \olref[fol][syn][ext]{prop:ext-formulas}
     नुसार, $s(x) = t$ असेल तेथे $\Sat{M(\Gamma^*)}{!A(x)}[s]$ तेव्हा आणि
@@ -143,8 +143,8 @@ $\Value{t}{M(\Gamma^*)} = t$.
   \iftag{probAll}{सराव.}{\olref[syn][ass]{prop:sat-quant} नुसार
     $\Sat{M(\Gamma^*)}{\lforall[x][!A(x)]}$ तेव्हा आणि केवळ तेव्हाच,
     जेव्हा प्रत्येक चर-मूल्यांकन $s$ साठी
-    $\Sat{M(\Gamma^*)}{!A(x)}[s]$. लक्षात घ्या की
-    $\Domain{M(\Gamma^*)}$ मध्ये~$\Lang{L}$ मधील बंद पदे असतात. त्यामुळे
+    $\Sat{M(\Gamma^*)}{!A(x)}[s]$. $\Domain{M(\Gamma^*)}$ हा~$\Lang{L}$ मधील बंद पदांचा बनलेला असतो,
+    हे आठवा. त्यामुळे
     प्रत्येक बंद पद~$t$ साठी $s(x) = t$ हे असे चर-मूल्यांकन असते, आणि
     कोणत्याही चर-मूल्यांकनासाठी $s(x)$ हे एखादे बंद पद~$t$ असते.
     \olref[fol][syn][ext]{prop:ext-formulas} नुसार, $s(x) = t$ असेल तेथे

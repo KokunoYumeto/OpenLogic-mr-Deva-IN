@@ -25,10 +25,10 @@
 \begin{defn}
 \ollabel{defn:elem-equiv}
 एकाच $\Lang{L}$ या \printtoken{oblique}{language}साठीच्या दोन !!{structure}s $\Struct{M}$ आणि
-$\Struct M'$ दिलेल्या असताना, $\Lang{L}$ मधील $!A$ या प्रत्येक \printtoken{oblique}{sentence}साठी
-$\Sat{M}{!A}$ तेव्हा आणि केवळ तेव्हाच जेव्हा $\Sat{M'}{!A}$ असेल,
-तेव्हा आणि केवळ तेव्हाच $\Struct{M}$ ही $\Struct M'$ शी \emph{प्राथमिक सममूल्य} आहे असे म्हणतो
-आणि $\Struct{M} \equiv \Struct M'$ असे लिहितो.
+$\Struct M'$ दिलेल्या असताना, $\Struct{M}$ ही $\Struct M'$ शी \emph{प्राथमिक सममूल्य} आहे असे म्हणतो
+आणि $\Struct{M} \equiv \Struct M'$ असे लिहितो, तेव्हा आणि केवळ तेव्हाच जेव्हा
+$\Lang{L}$ मधील $!A$ या प्रत्येक \printtoken{oblique}{sentence}साठी ही अट पूर्ण होते:
+$\Sat{M}{!A}$ तेव्हा आणि केवळ तेव्हाच जेव्हा $\Sat{M'}{!A}$.
 \end{defn}
 
 \begin{defn}
@@ -64,7 +64,7 @@ $\Struct{M} \iso \Struct M'$ असेल, तर $\Struct{M} \elemequiv
 \end{thm}
 
 \begin{proof}
-$h$ हे $\Struct{M}$ पासून $\Struct M'$ वरचे समरूपण असू द्या. कोणत्याही
+समजा, $h$ हे $\Struct{M}$ पासून $\Struct M'$ वरचे समरूपण आहे. कोणत्याही
 चर-मूल्यांकन~$s$ साठी $h \circ s$ हे $h$ आणि $s$ यांचे संयोजन असते, म्हणजे
 ते $\Struct{M'}$ मधील असे चर-मूल्यांकन आहे की $(h \circ s)(x) = h(s(x))$.
 $t$ आणि $!A$ यांवरील विगमनाने पुढील अधिक सबळ दावे सिद्ध करता येतात:
@@ -123,7 +123,7 @@ $\Struct{M}$ या रचनेची \emph{स्वयंरूपता} म
 \end{defn}
 
 \begin{prob}
-कोणतीही रचना $\Struct{M}$ असू द्या. जर $X$ हा $\Struct{M}$ चा परिभाष्य
+समजा, $\Struct{M}$ ही कोणतीही रचना आहे. जर $X$ हा $\Struct{M}$ चा परिभाष्य
 उपसंच असेल आणि $h$ ही $\Struct{M}$ ची स्वयंरूपता असेल, तर $X
 = \Setabs{h(x)}{x \in X}$ हे दाखवा (म्हणजे $h$ अंतर्गत $X$ अपरिवर्तित
 राहतो).

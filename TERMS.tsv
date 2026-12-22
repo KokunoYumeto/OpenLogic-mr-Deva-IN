@@ -1,1662 +1,260 @@
-english	translation
-height	उंची
-hp	उंची
-depth	खोली
-language	भाषा
-formula	सूत्र
-subformula	उपसूत्र
-sentence	वाक्य
-variable	चर
-propositional variable	विधानीय चर
-constant symbol	स्थिरांक
-predicate symbol	विधेय
-function symbol	फलनचिन्ह
-logical operator	संकारक
-main operator	मुख्य संकारक
-free for	आदेशनासाठी मुक्त
-identity predicate	एकरूपता
-conditional	सशर्त
-biconditional	द्विसशर्त
-falsity	असत्यता
-truth	सत्यता
-structure	रचना
-valuation	सत्य-मूल्यांकन
-domain	प्रांत
-value	मूल्य
-relational model	संबंधी प्रतिमान
-derivation	निष्पत्ती
-derive	निष्पन्न
-derivable	निष्पन्न करता येण्याजोगे
-derivability	निष्पन्नता
-non-derivability	अनिष्पन्नता
-deriving	निष्पन्न करणे
-introduction	प्रवेशन
-elimination	विलोपन
-tableau	टॅब्लो
-signed formula	चिन्हांकित सूत्र
-complete	संपूर्ण
-axiomatizable	निर्णेय स्वयंसिद्धकसंचाने निरूपणयोग्य
-axiomatized	स्वयंसिद्धकांद्वारे निरूपित
-axiomatizability	निर्णेय स्वयंसिद्धकसंचाने निरूपणयोग्यता
-represents	निरूपण
-representable	निरूपणीय
-discharge	मुक्त
-discharged	मुक्त केलेले
-undischarged	मुक्त न केलेले
-enumerable	गणनीय
-non-enumerable	अगणनीय
-denumerable	गणनीय अनंत
-element	घटक
-injective	एकास-एक
-injection	एकास-एक फलन
-surjective	आच्छादक
-surjection	आच्छादन
-bijective	एकास-एक व आच्छादक
-bijection	एकास-एक आच्छादन
-decidable	निर्णेय
-computably enumerable	संगणनक्षमपणे प्रगणनीय
-c.e.\@	संगणनक्षमपणे प्रगणनीय
-argument	फलसाधक
-parameter	प्राचल
-$\lambd$-define	लॅम्डा-परिभाषित
-$\lambd$-defined	लॅम्डा-परिभाषित
-$\lambd$-definable	लॅम्डा-परिभाष्य
-red	लाल
-blue	निळा
-green	हिरवा
-set	संच
-element/member	घटक / सदस्य
-empty set	रिक्त संच
-extensionality	विस्तारात्मकता
-subset	उपसंच
-proper subset	उचित उपसंच
-power set	घातसंच
-natural numbers	नैसर्गिक संख्या
-formal validity	वैधता
-truth / truth value	सत्यता / सत्यतामूल्य
-syntax	विन्यासमीमांसा
-semantics	चिन्हार्थमीमांसा
-model (model theory)	प्रतिमान
-perfect number	परिपूर्ण संख्या
-proof	सिद्धता
-proof (as a proof-system term)	निष्पत्ती
-if and only if	तेव्हा आणि केवळ तेव्हाच
-union	संयोग
-intersection	छेद
-disjoint	विभक्त
-ordered pair	क्रमित जोडी
-Cartesian product	कार्तीय गुणाकार
-tuple	क्रमित घटकसमूह
-sequence/string/word	अनुक्रम / चिन्हमाला / शब्द
-set difference	संचांचा फरक
-comprehension	गुणधर्माधारित संचरचना
-contradiction/paradox	व्याघात / विरोधापत्ती
-mathematical / arithmetical induction	गणितीय विगमन / अंकगणितीय विगमन
-continuum	सांतत्य
-axiom	स्वयंसिद्धक
-relation / binary relation	संबंध / द्विपदी संबंध
-identity relation	एकरूपता संबंध
-reflexive / irreflexive	परावर्ती / अपरावर्ती
-transitive	संक्रमक
-symmetric / anti-symmetric / asymmetric	सममित / प्रतिसममित / असममित
-connected (relation)	संयोजित
-order / strict order	क्रम / काटेकोर क्रम
-equivalence relation / class / quotient	तुल्यता संबंध / तुल्यतावर्ग / भागाकारसंच
-metaphysical identity / set-theoretic reductionism	सत्तामीमांसक एकरूपता / संचसैद्धान्तिक न्यूनीकरणवाद
-preorder / partial order / linear order	पूर्वक्रम / अंशतः क्रम / रेषीय क्रम
-graph / directed graph / vertex / edge	आलेख / दिशित आलेख / शिखर / कड
-tree / root / branch / chain	वृक्ष / मूळ / शाखा / शृंखला
-least / well-ordered / predecessor / successor	लघुतम / सुक्रमित / पूर्ववर्ती / उत्तरवर्ती
-closure / inverse / restriction / relative product	संवरण / व्युत्क्रम / मर्यादन / सापेक्ष गुणाकार
-computability / formula / derivation	संगणनक्षमता / सूत्र / निष्पत्ती
-function / mapping	फलन / संगती
-domain / codomain / range	प्रांत / सहप्रांत / व्याप्ती
-argument / input / output / value	फलसाधक / आदान / प्रदान / मूल्य
-surjective / surjection	आच्छादक / आच्छादन
-injective / injection	एकास-एक / एकास-एक फलन
-bijective / bijection / one-to-one correspondence	एकास-एक व आच्छादक / एकास-एक आच्छादन / एकास-एक संगती
-identity / constant function	एकरूपता फलन / स्थिर फलन
-inverse / left inverse / right inverse	व्युत्क्रम / डावा व्युत्क्रम / उजवा व्युत्क्रम
-composition / partial / total function	संयोजन / अंशतः फलन / सर्वत्र परिभाषित फलन
-serial relation	प्रत्येक आदानाशी किमान एक प्रदान जोडणारा
-Axiom of Choice	निवडीचे स्वयंसिद्धक
-enumeration / enumerate	प्रगणन / प्रगणन करणे
-enumerable / countable / uncountable	गणनीय / गणनीय / अगणनीय
-size / cardinality / equinumerous	आकारमान / संचांक / तुल्यबल
-actual infinity	प्रत्यक्ष अस्तित्वातील अनंतता
-ceiling function	ऊर्ध्व पूर्णांक फलन
-recursive / recursively defined	पुनरावर्ती / पुनरावर्ती रीतीने परिभाषित
-initial segment	आरंभीचा खंड / सांत आरंभीचा खंड
-enumeration with/without repetitions; redundant enumeration	पुनरुक्ती असलेले / पुनरुक्ती नसलेले प्रगणन
-Cantor's zig-zag method	कँटर यांची नागमोडी पद्धत
-array / row / column / axis	सरणी / ओळ / स्तंभ / अक्ष
-rational number / non-negative rational number	परिमेय संख्या / ऋणेतर परिमेय संख्या
-pairing function / encode / code / decode	जोडीकरण फलन / सांकेतीकरण करणे / संकेतांक / विसांकेतीकरण करणे
-cofinite / complement	सांत-पूरक / पूरक संच
-truth table / truth function	सत्यताकोष्टक / सत्यता-फलन
-enumerable union of enumerable sets	गणनीय इतक्या गणनीय संचांचा संयोग
-triangular number	त्रिकोणी संख्या
-positive / odd / even / factor / power / exponent	धन / विषम / सम / गुणक / घात / घातांक
-Cantor's diagonal method / diagonalization / diagonal argument	कँटर यांची कर्णरेषीय पद्धत / कर्णीकरण / कर्णरेषीय युक्तिवाद
-reduction / reduce one problem to another	न्यूनीकरण / एक समस्या दुसऱ्या समस्येकडे न्यूनीत करणे
-no larger than / smaller than (cardinal comparison)	आकारमानाने मोठा नाही / आकारमानाने लहान
-Schröder–Bernstein theorem	श्रेडर--बर्नस्टाइन प्रमेय
-arithmetization	अंकगणितीकरण
-naive set theory	अनौपचारिक संचसिद्धान्त
-number system	संख्याप्रणाली
-integer / set of integers	पूर्णांक / पूर्णांकांचा संच
-stipulative definition / stipulate	संकेतजनक व्याख्या / अर्थ ठरवणे
-real number / real line	वास्तव संख्या / वास्तव संख्या-रेषा
-irrational number	अपरिमेय संख्या
-ordered field	क्रमित क्षेत्र
-Completeness Property / upper bound / least upper bound	संपूर्णता गुणधर्म / ऊर्ध्वबंध / लघुतम ऊर्ध्वबंध
-Dedekind cut / cut	डेडेकिंड छेद / छेद
-greatest lower bound	महत्तम निम्नबंध
-Cauchy sequence	कोशी क्रमिका
-ring / commutative ring / ordered ring	वलय / क्रमनिरपेक्ष वलय / क्रमित वलय
-associativity / commutativity / identity / additive inverse / distributivity / multiplicative inverse	सहचारिता / क्रमनिरपेक्षता / अविकारक / बेरीज व्यस्त / वितरणता / गुणाकार व्यस्त
-trichotomy / trichotomic property	त्रिपर्याय / त्रिपर्यायी गुणधर्म
-approximation / approximate	निकटन / निकटन करणे
-decimal expansion / decimal place	दशांश विस्तार / दशांश स्थान
-monotone / monotonically decreasing	एकस्वनिक / एकस्वनिक घटती
-limit / tends to zero	सीमा / सीमा शून्य आहे
-representative of an equivalence class	तुल्यतावर्गाचा प्रतिनिधी
-well-defined / independent of representatives	सुव्याख्यायित / प्रतिनिधीच्या निवडीपासून स्वतंत्र
-infinite set / infinite	अनंत संच / अनंत
-Dedekind infinite	डेडेकिंड-अनंत
-Dedekind algebra	डेडेकिंड बीजसंरचना
-closed under a function / f-closed	फलनाखाली बंद / f-बंद
-first-order logic	प्रथम-क्रम तर्कशास्त्र
-parameter (of a formula)	प्राचल
-free variable	मुक्त चर
-isomorphic / isomorphism	समरूपी / समरूपता
-structuralism / structuralist	संरचनावाद / संरचनावादी
-embed / embedding a theory	अंतःस्थापन करणे / अंतःस्थापन
-propositional logic	विधानीय तर्कशास्त्र
-proof system / proof	सिद्धता-पद्धती / सिद्धता
-logical completeness / completeness theorem / truth-functional completeness	संपूर्णता / संपूर्णता प्रमेय / सत्यता-फलनात्मक संपूर्णता
-valuation (propositional semantics)	सत्य-मूल्यांकन
-predicate / term / quantifier	विधेय / पद / संख्यापक
-classical logic / classical	अभिजात तर्कशास्त्र / अभिजात
-propositional variable	विधानीय चल
-propositional connective / logical connective	विधानीय संयोजक / तार्किक संयोजक
-truth-functional	सत्यता-फलनात्मक
-material conditional / material implication	वास्तविक अभिव्यंजन
-theory / metatheory	उपपत्ती / अधिउपपत्ती
-formation rule / inductive definition / uniquely readable	रचनानियम / विगमनाधारित व्याख्या / एकमेव रीतीने वाचनीय
-Polish notation / parenthesis-free notation	पोलिश संकेतपद्धती / कंसमुक्त चिन्हव्यवस्था
-satisfaction / satisfaction relation	पूर्ति / पूर्ति-संबंध
-tautology	सर्वतः सत्य सूत्र
-entailment / entails	तार्किक निष्पन्नता / तार्किकरीत्या निष्पन्न होणे
-satisfiable / satisfiability	पूर्ततायोग्य / पूर्ततायोग्यता
-necessary / contingent	अनिवार्य / परिस्थितीवश
-sentence / proposition / statement	वाक्य / विधान
-propositional constant	विधानीय स्थिर
-negation / conjunction / disjunction / conditional / biconditional	नकरण / संधियोग / विकल्पयोग / सशर्त (संकेतार्थक) / द्विसशर्त
-primitive symbol / defined symbol / defined operator	आदिम चिन्ह / परिभाषित चिन्ह / परिभाषित कारक
-abbreviation / abbreviates	संक्षेप / चा संक्षेप आहे
-atomic formula	आण्विक सूत्र
-two-place connective	द्विस्थानी संयोजक
-syntactic identity	विन्यासात्मक एकरूपता
-string / concatenation / substring	चिन्हमाला / जोडणी / उपचिन्हमाला
-preliminaries	पूर्वतयारी
-balanced formula	संतुलित सूत्र
-parsing / reading (of a formula)	रचनाविश्लेषण
-uniform substitution / simultaneous substitution	एकरूप आदेशन / एकाच वेळी केलेले आदेशन
-occurrence (of a variable or formula)	आस्थिति
-inductive hypothesis	विगमन गृहीतक
-formation sequence	रचनाक्रमिका
-junk / redundant formula	अडगळ / अनावश्यक सूत्र
-ordinary induction / strong induction	साधे विगमन / प्रबल विगमन
-finite sequence / proper initial subsequence	सांत क्रमिका / उचित आरंभीची उपक्रमिका
-evaluation / evaluation function	मूल्यन / मूल्यन फलन
-ternary connective	त्रिस्थानी संयोजक
-Local Determination	स्थानिक निर्धारण
-unsatisfiable / unsatisfiability	अपूर्ततायोग्य / अपूर्ततायोग्यता
-monotonicity (of semantic entailment)	एकस्वनिकता
-Semantic Deduction Theorem	चिन्हार्थविषयक निगमन प्रमेय
-axiomatic system / inference rule	स्वयंसिद्धकीय पद्धत / निगमन नियम
-natural deduction / sequent calculus	नैसर्गिक निगमन / क्रमवर्ती कलन
-truth tree / tableaux proof / resolution method and refutation	सत्यता-वृक्ष / टॅब्लो सिद्धता / निराकरण पद्धत व निराकरण-खंडन
-theorem	प्रमेय
-soundness / sound / unsound (of a proof system)	निर्दोषता / निर्दोष / सदोष
-consistency / inconsistency / consistent / inconsistent	सुसंगतता / विसंगतता / सुसंगत / विसंगत
-sequent (proof theory)	क्रमवर्ती
-proof by cases / indirect proof / conditional proof	प्रकरणांनुसार सिद्धता / अप्रत्यक्ष सिद्धता / सोपाधिक सिद्धता
-assumption / discharge / discharged / undischarged	गृहीतक / मुक्त करणे / मुक्त केलेले / मुक्त न केलेले
-introduction rule / elimination rule	प्रवेशन नियम / विलोपन नियम
-premise / conclusion / antecedent / consequent / disjunct	आधारविधान / निष्कर्ष / पूर्वांग / उत्तरांग / विकल्पघटक
-proof-theoretic semantics	सिद्धता-उपपत्तीय चिन्हार्थमीमांसा
-Gerhard Gentzen / Stanisław Jaśkowski / Dag Prawitz / Frederic Fitch	गरहार्ड गेंटझेन / स्टॅनिस्लॉ यास्कोव्हस्की / डॅग प्रावित्झ / फ्रेडरिक फिच
-tableau / tableau calculus / closed tableau / open branch	टॅब्लो / टॅब्लो कलन / बंद टॅब्लो / खुली शाखा
-signed formula / truth-value sign / immediate subformula	चिन्हांकित सूत्र / सत्यतामूल्याचे चिन्ह / तात्काळ उपसूत्र
-Evert Beth / Jaakko Hintikka / Raymond Smullyan	एव्हर्ट बेथ / याक्को हिंटिक्का / रेमंड स्मलियन
-axiomatic derivation / axiom schema / sentence schema	स्वयंसिद्धकीय निष्पत्ती / स्वयंसिद्धक-रूपबंध / वाक्य-रूपबंध
-justified / justification (of a derivation line)	समर्थित / समर्थन मिळणे
-modus ponens	विध्यात्मक अनुमान
-Gottlob Frege / Alfred North Whitehead / Bertrand Russell / David Hilbert; Frege system / Hilbert system	गोटलोप फ्रेग / ॲल्फ्रेड नॉर्थ व्हाइटहेड / बर्ट्रंड रसेल / डेव्हिड हिल्बर्ट; फ्रेग पद्धत / हिल्बर्ट पद्धत
-classical logic / classical first-order logic	अभिजात तर्कशास्त्र / अभिजात प्रथम-क्रम तर्कशास्त्र
-sequent antecedent / succedent / initial sequent	पूर्वांग / उत्तरांग / आरंभीची क्रमवर्ती
-logical rule / structural rule (sequent calculus)	तार्किक नियम / संरचनात्मक नियम
-closed term	बंद पद
-weakening / contraction / exchange / cut (sequent-calculus structural rules)	दुर्बलीकरण / आकुंचन / अदलाबदल / कट
-end-sequent	अंतिम क्रमवर्ती
-bound variable	बद्ध चर
-eigenvariable	आयगेन चर
-eigenvariable condition	आयगेन चराची अट
-Rules for [logical symbol] (heading construction)	[चिन्ह] साठीचे नियम
-compactness (proof-theoretic property)	संहतता
-proof-theoretic notions	सिद्धता-उपपत्तीय संकल्पना
-transitivity (of derivability)	संक्रमकता
-derivability / provability relation	सिद्धतायोग्यता / सिद्धतायोग्य
-intuitionistic logic	अंतःप्रज्ञावादी तर्कशास्त्र
-Deduction Theorem (proof-theoretic)	निगमन प्रमेय
-contraposition	प्रतिपरिवर्तन
-ex falso quodlibet / explosion	असत्यापासून काहीही / स्फोट
-double-negation elimination	द्विनकरण विलोपन
-saturated set of sentences / saturation	संतृप्त वाक्यसंच / संतृप्तता
-term model	पद-प्रतिमान
-complete set of sentences	संपूर्ण वाक्यसंच
-Henkin expansion / Henkin sentence	हेंकिन विस्तार / हेंकिन वाक्य
-witness / counterexample for a quantified sentence	साक्षी / प्रतिउदाहरण
-lemma	पूर्वप्रमेय
-covered structure	बंद पदांनी आच्छादित रचना
-Truth Lemma	सत्यता पूर्वप्रमेय
-corollary	अनुप्रमेय
-finitely satisfiable / finite satisfiability	सांततः पूर्ततायोग्य / सांततः पूर्ततायोग्यता
-infinitesimal (number)	अतिसूक्ष्म संख्या
-Löwenheim–Skolem Theorem / Skolem's Paradox	लोव्हेनहाइम--स्कोलेम प्रमेय / स्कोलेमची विरोधापत्ती
-formal language / formal derivation	आकारिक भाषा / आकारिक निष्पत्ती
-structural induction	संरचनात्मक विगमन
-variable assignment	चर-मूल्यांकन
-variable / constant / function (as language symbols)	चर / स्थिर / फलन
-logical symbol / non-logical symbol / standard language	तार्किक चिन्ह / अतार्किक चिन्ह / मानक भाषा
-n-place / arity	n-स्थानी / स्थानसंख्या
-universal quantifier / existential quantifier	वैश्विक संख्यापक / अस्तित्ववाची संख्यापक
-denumerable / countably infinite	गणनीय अनंत
-truth-functionally complete / expressively complete	सत्यता-फलनात्मकदृष्ट्या संपूर्ण / अभिव्यक्तीदृष्ट्या संपूर्ण
-main operator / main connective	मुख्य कारक / मुख्य संयोजक
-proper prefix (of a symbol string)	उचित पूर्वखंड
-subformula / immediate subformula / proper subformula	उपसूत्र / तात्काळ उपसूत्र / उचित उपसूत्र
-minimal formation sequence	न्यूनतम रचनाक्रमिका
-scope of a quantifier occurrence / binds an occurrence	संख्यापक-आस्थितीची व्याप्ती / आस्थिती बद्ध करणे
-substitution / free for substitution / variable capture	आदेशन / आदेशनासाठी मुक्त / चरग्रहण
-instance of a quantified formula	संख्यकीकृत सूत्राचा दृष्टांत
-structure / interpretation (model theory)	रचना / अर्थनिर्धारण
-free logic	मुक्त तर्कशास्त्र
-hereditarily finite set	आनुवंशिकदृष्ट्या सांत संच
-existential generalization	अस्तित्ववाची सामान्यीकरण
-x-variant (of a variable assignment)	x-पर्याय (चर-मूल्यांकनाचा)
-Skolem normal form	स्कोलेम सामान्य रूप
-logical truth	तार्किक सत्य
-axiomatized by / axiom system (a set of axioms)	स्वयंसिद्धकांद्वारे निरूपित / स्वयंसिद्धक-प्रणाली
-independence / redundant axiom	स्वयंसिद्धकांचे स्वातंत्र्य / अनावश्यक स्वयंसिद्धक
-definability / primitive concept	परिभाष्यता / आदिम संकल्पना
-closed under entailment / closure of a sentence set	तार्किक निष्पन्नतेखाली बंद / वाक्यसंचाचे संवरण
-expressible by sentences / structural property	वाक्यांनी व्यक्त करता येणारा / रचनात्मक गुणधर्म
-strict linear order	काटेकोर रेषीय क्रम
-group / group theory (algebra)	गट / गट सिद्धांत
-Peano arithmetic	पेआनो अंकगणित
-induction schema	विगमन-रूपबंध
-pure set / urelement	शुद्ध संच / मूलघटक
-naive comprehension scheme	अनौपचारिक गुणधर्माधारित संचरचना-रूपबंध
-mereology / parthood / proper and improper part	अवयवमीमांसा / अवयवत्व / उचित आणि अनुचित अवयव
-mereological sum / fusion	अवयवी संयोग
-definable relation / definable set in a structure	रचनेत परिभाष्य संबंध / परिभाष्य संच
-divides evenly / multiple / prime number	निःशेष भाग जाणे / पटीत संख्या / अविभाज्य संख्या
-Zermelo–Fraenkel set theory with Choice / ZFC	निवडीच्या स्वयंसिद्धकासह झर्मेलो--फ्रेंकेल संच उपपत्ती / ZFC
-separation principle / separation schema (set theory)	विभक्तीकरण तत्त्व / विभक्तीकरण-रूपबंध
-total relation / functional relation (function graph)	सर्वत्र परिभाषित संबंध / एकमूल्यी संबंध
-Cantor's theorem (no injection from a power set into its base set)	कँटरचे प्रमेय
-logicism / logicist tradition	तर्कमीमांसावाद / तर्कमीमांसावादी परंपरा
-second-order logic / higher-order logic / higher-type logic	द्वितीय-क्रम तर्कशास्त्र / उच्च-क्रम तर्कशास्त्र / उच्च-प्रकार तर्कशास्त्र
-ontology (philosophy)	सत्ताशास्त्र
-many-sorted logic / sort / typed by sorts / relativized quantifier	बहुवर्गीय तर्कशास्त्र / वर्ग / वर्गांनुसार प्रकारबद्ध / वर्गापुरता सापेक्ष संख्यापक
-second-order comprehension schema / relation comprehension	गुणधर्माधारित संबंधरचना-रूपबंध / गुणधर्माधारित संबंधरचना
-impredicative / predicative comprehension (local explanatory rendering)	स्वसमावेशक / स्वसमावेशरहित गुणधर्माधारित संबंधरचना
-full / weak second-order semantics; full structure	पूर्ण / दुर्बल द्वितीय-क्रम चिन्हार्थमीमांसा; पूर्ण रचना
-categorical description / categorical theory	समरूपतेपर्यंत एकमेव वर्णन / समरूपतेपर्यंत एकमेव प्रतिमान असलेली उपपत्ती
-homomorphism / structure-preserving map	रचनारक्षक प्रतिचित्रण
-finite type / function type / product type / application / projection	सांत प्रकार / फलन-प्रकार / गुणाकार-प्रकार / उपयोजन / प्रक्षेपण
-functional (higher-type function taking functions as input)	फलनक
-simple theory of types / Alonzo Church	प्रकारांची साधी उपपत्ती / ॲलोन्झो चर्च
-full / weak higher-type semantics	पूर्ण / दुर्बल उच्च-प्रकार चिन्हार्थमीमांसा
-constructive interpretation / constructive version (intuitionistic mathematics)	रचनाशील अर्थनिर्धारण / रचनाशील आवृत्ती
-Riemann hypothesis / prime number / composite number	रीमान गृहीतक / अविभाज्य संख्या / संयुक्त संख्या
-BHK interpretation / Brouwer / Heyting / Kolmogorov / Glivenko	BHK अर्थनिर्धारण / ब्रौवर / हीटिंग / कोल्मोगोरोव / ग्लिवेन्को
-Curry–Howard isomorphism / formulas-as-types paradigm / data type	करी--हॉवर्ड समरूपण / सूत्रे-हे-प्रकार प्रतिमान / दत्तांश-प्रकार
-law of excluded middle / double-negation translation	विमध्य सिद्धांत / द्विनकरण रूपांतरण
-Kripke semantics / Kripke structure / forcing relation / world / state of knowledge	क्रिप्के चिन्हार्थमीमांसा / क्रिप्के रचना / बलन-संबंध / जग / ज्ञानावस्था
-Brouwer's intuitionism / Bishop's constructivism	ब्रौवर यांचा अंतःप्रज्ञावाद / बिशप यांचा रचनाशीलतावाद
-modal logic / modality / necessity / possibility / possible world	मोडल तर्कशास्त्र / मोडलता / अनिवार्यता / संभाव्यता / संभाव्य जग
-accessibility relation / intensional logic / extensional logic	प्राप्यता संबंध / आशयात्मक तर्कशास्त्र / विस्तारात्मक तर्कशास्त्र
-provability logic / epistemic logic / temporal logic	सिद्धतायोग्यता तर्कशास्त्र / ज्ञानविषयक तर्कशास्त्र / कालिक तर्कशास्त्र
-S4 / S5 modal systems; universal accessibility relation	S4 / S5 मोडल प्रणाली; वैश्विक प्राप्यता संबंध
-fuzzy logic / probabilistic logic	अस्पष्ट तर्कशास्त्र / संभाव्यताधारित तर्कशास्त्र
-default logic / nonmonotonic logic / defeasible reasoning	पूर्वमान्य तर्कशास्त्र / अ-एकस्वनिक तर्कशास्त्र / खंडनीय तर्कविचार
-causal logic / deontic logic / mathematical logic / philosophical logic / artificial intelligence / cognitive science	कार्यकारणविषयक तर्कशास्त्र / कर्तव्यविषयक तर्कशास्त्र / गणितीय तर्कशास्त्र / तात्त्विक तर्कशास्त्र / कृत्रिम बुद्धिमत्ता / संज्ञानविज्ञान
-Gottfried Wilhelm Leibniz	गॉटफ्रीड विल्हेल्म लायप्निट्स / लायप्निट्स
-reduct / expansion (model theory)	न्यूनीकृत रचना / विस्तारित रचना
-substructure / extension (model theory)	उपरचना / वर्धित रचना
-overspill (arbitrarily large finite models imply an infinite model)	सांत मर्यादेपलीकडील प्रसरण
-elementary equivalence / elementarily equivalent	प्राथमिक सममूल्यता / प्राथमिक सममूल्य
-automorphism	स्वयंरूपता
-partial isomorphism / partially isomorphic / back-and-forth property	आंशिक समरूपण / आंशिकरीत्या समरूपी / पुढे-मागे गुणधर्म
-quantifier rank / n-equivalent	संख्यापक-प्रतांक / n-सममूल्य
-purely relational language	निव्वळ संबंधात्मक भाषा
-dense linear ordering without endpoints	अंतबिंदुविरहित सघन रेषीय क्रम
-standard / non-standard model, element or number	मानक / अमानक प्रतिमान, घटक किंवा संख्या
-standard numeral	मानक संख्यांक
-incompleteness / incompleteness phenomenon	अपूर्णता / अपूर्णता-घटना
-Gödel number	गोडेल संख्या
-block (successor/predecessor class in a non-standard arithmetic model)	खंड
-Vaught (surname, in Vaught's theorem)	वॉट
-computable / computable structure or function; decidable / decidable relation	संगणनक्षम / संगणनक्षम रचना किंवा फलन; निर्णेय / निर्णेय संबंध
-Turing machine / primitive recursion	ट्यूरिंग यंत्र / आदिम पुनरावर्तन
-Tennenbaum (surname, in Tennenbaum's theorem)	टेनेनबाउम
-interpolation theorem / interpolant (logic)	अंतर्वेशन प्रमेय / अंतर्वेशक वाक्य
-separates / separable / inseparable (sets of sentences)	विलग करते / विलगनीय / अविलगनीय
-Craig / Beth / Robinson; joint consistency theorem	क्रेग / बेथ / रॉबिन्सन; संयुक्त सुसंगतता प्रमेय
-explicitly defines / implicitly defines; explicit / implicit definition	स्पष्टपणे परिभाषित करते / अंतर्निहितपणे परिभाषित करते; स्पष्ट / अंतर्निहित परिभाषा
-maximally inseparable / maximally consistent	महत्तम अविलगनीय / महत्तम सुसंगत
-Lindström's theorem / characterization	लिंडस्ट्रॉमचे प्रमेय / लक्षणचित्रण
-abstract logic / normal abstract logic	अमूर्त तर्कशास्त्र / सामान्य अमूर्त तर्कशास्त्र
-at least as expressive / equivalent logics	किमान तितकेच अभिव्यक्तिक्षम / सममूल्य तर्कशास्त्रे
-normal-logic properties: L-monotonicity, expansion, isomorphism, renaming, Boolean, quantifier and relativization	L-एकस्वनिकता, विस्तार, समरूपता, पुनर्नामकरण, बूलीय, संख्यापक आणि सापेक्षीकरण गुणधर्म
-Compactness Property / Downward Löwenheim--Skolem Property	संहतता गुणधर्म / अधोगामी लोव्हेनहाइम--स्कोलेम गुणधर्म
-discrete linear ordering	विविक्त रेषीय क्रम
-characteristic function (of a set or relation)	जातिबोधक फल
-primitive recursive / partial recursive / general recursive function	आदिम पुनरावर्ती / आंशिक पुनरावर्ती / सामान्य पुनरावर्ती फलन
-unbounded search / total (everywhere defined)	अपरिबद्ध शोध / सर्वत्र परिभाषित
-lambda calculus / simulate a model of computation	लॅम्डा कलन / संगणन-प्रतिमानाचे अनुकरण करणे
-notation for a primitive recursive function; composition and recursion notation	आदिम पुनरावर्ती फलनाचे चिन्हांकन; संयोजन व पुनरावर्तन चिन्हांकन
-exponentiation function / predecessor function / factorial function	घातांक फलन / पूर्ववर्ती फलन / क्रमगुणित फलन
-truncated subtraction / distance / maximum / minimum	छाटलेली वजाबाकी / अंतर / महत्तम / लघुतम
-integer division / finite sum / finite product	पूर्णांक भागाकार / सांत बेरीज / सांत गुणाकार
-primitive recursive relation / Boolean operations / bounded quantification	आदिम पुनरावर्ती संबंध / बूलीय क्रिया / परिबद्ध संख्यकीकरण
-congruence modulo n / conditional function / definition by cases	भाजक n समशेषता / सशर्त फलन / प्रकरणांनुसार व्याख्या
-bounded minimization / least witness below a bound	परिबद्ध लघुतमीकरण / परिबंधाखालील लघुतम साक्षी
-finite sequence / numeric sequence code / empty sequence / length / append / concatenate / subsequence / sequence bound	सांत क्रमिका / क्रमिकेचा संख्यात्मक संकेतांक / रिकामी क्रमिका / लांबी / शेवटी जोडणे / जोडणी करणे / उपक्रमिका / क्रमिका-परिबंध
-Fundamental Theorem of Arithmetic / unique prime factorization / prime factor	अंकगणिताचे मूलभूत प्रमेय / अनन्य अविभाज्य अवयवीकरण / अविभाज्य अवयव
-rooted or labelled tree / node / root / immediate subtree / leaf node / level	मूळयुक्त किंवा नामांकित वृक्ष / गाठ / मूळ / तात्काळ उपवृक्ष / पर्णगाठ / स्तर
-simultaneous recursion / course-of-values recursion / changing parameters	एकसामयिक पुनरावर्तन / मूल्यक्रम पुनरावर्तन / बदलते प्राचल
-remainder function	शेष फल
-non-primitive-recursive function / effective diagonal argument / Ackermann–Péter function / grows faster than	आदिम पुनरावर्ती नसलेले फलन / प्रभावी कर्णरेषीय युक्तिवाद / ॲकरमन–पेटर फलन / याहून अधिक वेगाने वाढते
-Church–Turing thesis / unpack a code / notation evaluator	चर्च–ट्यूरिंग प्रबंध / संकेतांक उलगडणे / चिन्हांकनाचे मूल्य काढणारी प्रक्रिया
-defined or undefined at an input / partial equality / unbounded mu-search operator / non-halting computation	आदानावर परिभाषित किंवा अपरिभाषित / आंशिक समता / अपरिबद्ध μ-शोध परिकर्मी / न थांबणारे संगणन
-disjoint domains of chosen isomorphic copies / sufficient union construction	परस्पर विभक्त प्रांत / संयोगासाठी पुरेशी समरूपी प्रतींची निवड
-Kleene's Normal Form Theorem / index of a partial recursive function / computation code	क्लिनीचे प्रमाण रूप प्रमेय / आंशिक पुनरावर्ती फलनाचा निर्देशांक / संगणनाचा संकेतांक
-halting problem / halting function / total code numbering	थांबण्याची समस्या / थांबण्याचे फलन / प्रत्येक संकेतांकाचा आंशिक पुनरावर्ती फलनाशी निर्देशांक-संबंध
-regular function / general recursive function / total function	नियमित फलन / सामान्य पुनरावर्ती फलन / सर्वत्र परिभाषित फलन
-computability theory / relative computability / partial computable function / universal partial computable function	संगणनक्षमता सिद्धांत / सापेक्ष संगणनक्षमता / आंशिक संगणनक्षम फलन / सार्वत्रिक आंशिक संगणनक्षम फलन
-s-m-n theorem / program specialization / fixed and remaining inputs	s-m-n प्रमेय / कार्यक्रमाचे विशेषीकरण / निश्चित आदाने आणि उरलेली आदाने
-Russell's paradox / self-membership contradiction / noncomputable diagonal function	रसेलची विरोधापत्ती / स्वसदस्यत्वातील व्याघात / संगणनक्षम नसलेले विकर्ण फलन
-computably enumerable set / recursively enumerable set	संगणनक्षमपणे प्रगणनीय संच / पुनरावर्तीपणे प्रगणनीय संच
-semi-decidable set / partial computable domain / equivalent c.e. characterizations	अर्धनिर्णेय संच / आंशिक संगणनक्षम फलनाचे प्रांत / संगणनक्षमपणे प्रगणनीय असण्याची समतुल्य वैशिष्ट्ये
-many-one reduction / many-one reducible or equivalent / one-one reducible	अनेक-एक न्यूनीकरण / अनेक-एक न्यूनीकरणक्षम किंवा सममूल्य / एकास-एक न्यूनीकरणक्षम
-Turing reducibility / Karp reducibility / Cook reducibility	ट्यूरिंग न्यूनीकरणक्षमता / कार्प न्यूनीकरणक्षमता / कुक न्यूनीकरणक्षमता
-complete computably enumerable set / c.e.-complete under many-one reducibility	संपूर्ण संगणनक्षमपणे प्रगणनीय संच / अनेक-एक न्यूनीकरणक्षमतेखाली संपूर्ण संच
-oracle (answering a specified computation question) / fixed-input halting set K_1	ओरॅकल / स्थिर आदानावरील थांबण्याचा संच K_1
-totality of a partial computable function / index set Tot / arithmetical hierarchy	सर्वत्र परिभाषितता / निर्देशांकसंच Tot / अंकगणितीय पदानुक्रम
-Rice's theorem / index set / nontrivial extensional property of partial computable functions	राइसचे प्रमेय / निर्देशांकसंच / आंशिक संगणनक्षम फलनांचा अतुच्छ गुणधर्म
-fixed-point theorem / self-reference / diagonal-index transformation	स्थिरबिंदू प्रमेय / स्वसंदर्भ / विकर्ण निर्देशांक-रूपांतरण
-fixed-point combinator / beta-equivalence / Curry's combinator / Turing's combinator	स्थिरबिंदू संयोजक / बीटा-सममूल्यता / करीचा संयोजक / ट्यूरिंगचा संयोजक
-greatest common divisor (gcd) / Euclidean recursive definition	महत्तम साधारण विभाजक / यूक्लिडी पुनरावर्ती व्याख्या
-Turing-machine tape / square / read-write head / state / alphabet / transition function	ट्यूरिंग यंत्राची फीत / घर / वाचन-लेखन शीर्ष / अवस्था / वर्णमाला / संक्रमण फलन
-state diagram / machine configuration / machine table / doubler	अवस्था-आलेख / स्थितिवर्णन / यंत्र-सारणी / दुप्पट करणारे यंत्र
-unary representation of numbers / one-symbol stroke coding	संख्यांचे एकचिन्ही निरूपण / एकाच रेघेने सांकेतीकरण
-dedicated halting state / accepting state / rejecting state	खास थांबण्याची अवस्था / स्वीकार अवस्था / नकार अवस्था
-disciplined Turing machine / single terminal state and tape-boundary normal form	शिस्तबद्ध ट्यूरिंग यंत्र / एकच थांबण्याची अवस्था आणि फितीच्या टोकावरील नियम असलेले रूप
-sequential combination of Turing machines / transfer at a missing transition	ट्यूरिंग यंत्रांचे संयोजन / संक्रमण नसताना पुढील यंत्रात प्रवेश
-nondeterministic Turing machine / transition relation with multiple successors	अनिर्धारक ट्यूरिंग यंत्र / अनेक संभाव्य पुढील पायऱ्यांचा संक्रमण संबंध
-decision problem / first-order validity decision problem / Church–Turing theorem	निर्णय समस्या / प्रथम-क्रम वैधतेची निर्णय समस्या / चर्च–ट्यूरिंग प्रमेय
-standard Turing machine / renaming states and tape symbols by positive integers	मानक ट्यूरिंग यंत्र / अवस्था आणि फितीवरील चिन्हांचे धन पूर्णांकांनी पुनर्नामन
-universal Turing machine / simulation of an indexed machine / coded tape configuration	सार्वत्रिक ट्यूरिंग यंत्र / निर्देशांकित यंत्राचे अनुकरण / सांकेतिक फीतस्थिती
-three-stroke halting (3-Halt) problem / diagonal self-input halting test	तीन-रेघांची थांबण्याची (3-Halt) समस्या / स्वतःच्या निर्देशांकावरील थांबणे तपासणे
-first-order representation of a Turing-machine run / time-indexed state and tape-symbol predicates	ट्यूरिंग यंत्राच्या चालक्रमाचे प्रथम-क्रम निरूपण / पायरीक्रमांकासह अवस्था आणि फीत-चिन्ह विधेये
-tape frame condition A(x,y) / unchanged nonwritten squares	फितीवरील इतर घरे अपरिवर्तित ठेवण्याची अट / न लिहिलेल्या घरांची चिन्हे जशीच्या तशी राखणे
-finite-model satisfiability / finite validity / Trakhtenbrot's theorem	सांत प्रतिरूपात पूर्ततायोग्यता / सांत वैधता / ट्राख्टेनब्रोटचे प्रमेय
-representation of a computable function or decidable relation in an arithmetic theory	अंकगणितीय उपपत्तीत फलन किंवा संबंधाचे निरूपण
-axiomatizable theory / decidable axiom set	निर्णेय स्वयंसिद्धकसंचाने निरूपणयोग्य उपपत्ती / निर्णेय स्वयंसिद्धकसंच
-Gödel numbering / Gödel number	गोडेल क्रमांकन / गोडेल संख्या
-symbol code versus Gödel number of a symbol sequence	चिन्हसंकेतांक विरुद्ध चिन्हानुक्रमाची गोडेल संख्या
-relatively prime / coprime natural numbers	सापेक्षतः अविभाज्य / सहमूळ संख्या
-least common multiple / lcm	लघुतम साधारण विभाज्य / ल.सा.वि.
-Sunzi's Theorem / traditional Chinese Remainder Theorem	सुनझीचे प्रमेय / पारंपरिक चिनी शेष प्रमेय
-Q-representable / representability in Q (review of T352 after generic official headword)	$\Th{Q}$ मध्ये निरूपणीय / $\Th{Q}$ मधील निरूपणीयता
-basic projection function / zero and successor basis in Q	मूलभूत प्रक्षेपण फलन / शून्य आणि उत्तरवर्ती फलने
-modus ponens / conditional elimination in the Q inequality proof	अभिव्यंजन-निर्मूलन नियम
-regular minimization / unbounded least-zero search for a regular function	नियमित लघुतमीकरण / नियमित फलनावरील अपरिबद्ध लघुतम-शून्य शोध
-Zermelo–Fraenkel set theory (ZF, without adding Choice)	झर्मेलो--फ्रेंकेल संच उपपत्ती
-interpret Q in another theory / theory interpretability	उपपत्तीत $\Th{Q}$ चे औपचारिक अर्थनिर्धारण करता येणे
-undecidable theory / nonrecursive provability relation	अनिर्णेय उपपत्ती / पुनरावर्ती नसलेला सिद्धतायोग्यता संबंध
-omega-consistency of Q	$\omega$-सुसंगतता
-Sigma-1 completeness of Q / completeness for true Sigma-1 sentences	$\Sigma_1$ संपूर्णता / सत्य $\Sigma_1$ वाक्यांसाठी $\Th{Q}$ ची संपूर्णता
-bounded existential / bounded universal quantifier and formula	परिबद्ध अस्तित्ववाची / परिबद्ध वैश्विक संख्यापक व सूत्र
-universal computable binary relation (putative enumeration of every unary computable relation)	सार्वत्रिक संगणनक्षम द्विस्थानी संबंध
-true arithmetic (the theory of all sentences true in the standard natural-number interpretation)	सत्य अंकगणित
-complete theory (for each sentence A, proving A or its negation)	संपूर्ण उपपत्ती
-computably inseparable disjoint sets (no computable separator)	संगणनक्षमपणे अविलगनीय विभक्त संच
-Presburger (name in the decidability result for successor-and-addition arithmetic)	प्रेस्बर्गर
-lambda abstraction / application	लॅम्डा अमूर्तीकरण / उपयोजन
-untyped lambda calculus / typed lambda calculus	प्रकारविरहित लॅम्डा कलन / प्रकारयुक्त लॅम्डा कलन
-pure lambda calculus (lambda calculus without constants)	शुद्ध लॅम्डा कलन
-alpha-equivalent lambda terms (same up to bound-variable renaming)	अल्फा-सममूल्य पदे / अल्फा-सममूल्यता
-beta-contraction / redex / contractum in lambda calculus	बीटा-संकुचन / रेडेक्स / संकुचनफल
-beta-reduction / one-step beta-reduction / beta-irreducible or beta-normal lambda term	बीटा-न्यूनीकरण / एका पायरीतील बीटा-न्यूनीकरण / बीटा-अन्यूनीकरणीय किंवा बीटा-सामान्य पद
-Currying / curried function (encoding multiple arguments by nested unary functions)	करीकरण / करीकरण केलेले फलन
-Church numeral / iterator encoding a natural number	चर्च अंक / पुनरावर्तक
-lambda-definable partial function (Church numeral representation)	लॅम्डा-परिभाष्य आंशिक फलन
-minimization of a partial lambda-definable function / least-zero search	लघुतमीकरण / लघुतम-शून्य शोध
-environment of a lambda term (external assignment referenced by free variables)	परिसर
-alpha-conversion / change of bound variable	अल्फा-परिवर्तन / बद्ध चराचे नामांतर
-compatible relation on lambda terms (closed under abstraction and application contexts)	रचनांशी सुसंगत संबंध
-De Bruijn index / De Bruijn term	डी ब्रुइन निर्देशांक / डी ब्रुइन पद
-Lambda-term as an alpha-equivalence class of lambda terms / representative	लॅम्डा-वर्गपद / प्रतिनिधी
-beta-normal lambda term / normal form / natural leftmost reduction strategy	बीटा-सामान्य पद / सामान्य रूप / डावीकडील प्रथम रेडेक्स निवडणारी स्वाभाविक पद्धत
-Church--Rosser property of lambda beta-reduction	चर्च–रोसर गुणधर्म
-eta-contraction / eta-extension / beta-eta reduction and eta-equivalence	ईटा-संकुचन / ईटा-विस्तार / बीटा-ईटा न्यूनीकरण / ईटा-सममूल्यता
-parallel beta-reduction / beta-complete development	समांतर बीटा-न्यूनीकरण / बीटा-पूर्ण विकास
-parallel beta-eta reduction / beta-eta complete development	समांतर बीटा–ईटा न्यूनीकरण / बीटा–ईटा पूर्ण विकास
-many-valued logic / three-valued logic	बहुमूल्य तर्कशास्त्र / त्रिमूल्य तर्कशास्त्र
-designated truth value / set of designated values	निर्दिष्ट सत्यतामूल्य / निर्दिष्ट मूल्यांचा संच
-product logic (many-valued logic)	गुणाकार तर्कशास्त्र
-determinateness operator	निश्चितता कारक
-logical matrix for a many-valued logic	तार्किक मॅट्रिक्स / मॅट्रिक्स
-sublogic of classical logic (consequence-inclusion sense)	अभिजात तर्कशास्त्राचे उपतर्कशास्त्र
-strong / weak Kleene logic	प्रबळ / दुर्बल क्लिनी तर्कशास्त्र
-Undef as undefined / unknown / meaningless	अपरिभाषित / अज्ञात / अर्थहीन
-Bochvar external negation / is-undefined operator	बाह्य निषेधन / अपरिभाषित आहे परिकर्मी
-logic of paradox / Halldén's logic of nonsense	विरोधापत्तीचे तर्कशास्त्र / निरर्थकतेचे तर्कशास्त्र
-paraconsistent / principle of explosion	व्याघातसहिष्णु / स्फोटाचे तत्त्व
-three-valued R-Mingle	त्रिमूल्य R-Mingle
-infinite-valued logic	अनंतमूल्य तर्कशास्त्र
-Gödel--Dummett logic / LC	"G""odel--Dummett तर्कशास्त्र / LC"
-normal modal logic	सामान्य मोडल तर्कशास्त्र
-metatheory	अधिसिद्धांत
-classical correspondence theory (modal logic)	अभिजात अनुरूपता सिद्धांत
-state description (Carnap's modal semantics)	अवस्था-वर्णन
-relational structure	संबंधी रचना
-alethic modal logic / dynamic logic	सत्यविषयक मोडल तर्कशास्त्र / गतिशील तर्कशास्त्र
-relational model (modal logic)	संबंधी प्रतिमान
-vacuously true (box formula with no accessible successor)	रिक्तपणे सत्य
-characteristic formula of a modal schema	रूपबंधाचे वैशिष्ट्यदर्शक सूत्र
-modal frame / frame definability	मोडल चौकट / मोडल चौकटीची परिभाष्यता
-serial / Euclidean / partially functional / functional / weakly dense / weakly connected / weakly directed accessibility relation	सर्वत्र उत्तरवर्ती / यूक्लिडी / आंशिक फलनीय / फलनीय / दुर्बल सघन / दुर्बल संयोजित / दुर्बल दिशित प्राप्यता संबंध
-first-order definable class of frames	प्रथम-क्रमात परिभाष्य चौकटींचा वर्ग
-well-founded / converse well-founded relation	सुस्थापित / प्रतिलोम-सुस्थापित संबंध
-standard translation of modal formulas	मोडल सूत्रांचे मानक भाषांतर
-monadic second-order quantification / definability	एकस्थानी द्वितीय-क्रम संख्यापन / परिभाष्यता
-necessitation rule (from A infer Box A)	अनिवार्यीकरण नियम
-dual modal formula	द्वयी मोडल सूत्र
-canonical model (modal completeness)	कॅनॉनिकल प्रतिमान
-determination of a normal modal logic by a model	निर्धारण / प्रतिमानाने तर्कशास्त्राचे निर्धारण
-modal filtration / filtered model	मोडल निस्यंदन / निस्यंदित प्रतिमान
-finite model property (modal logic)	सांत प्रतिमान गुणधर्म
-closed under subformulas / modally closed formula set	उपसूत्रांखाली बंद / मोडलदृष्ट्या बंद सूत्रसंच
-finest / coarsest filtration	सर्वांत सूक्ष्म / सर्वांत स्थूल निस्यंदन
-prefix / prefixed signed formula (modal tableau world label)	पूर्वचिन्ह / पूर्वचिन्हयुक्त चिन्हांकित सूत्र
-hypersequent calculus	हायपरक्रमवर्ती कलन
-tense logic	काळवाचक तर्कशास्त्र
-future contingent	भविष्यविषयक परिस्थितीवश विधान
-Since / Until binary temporal operators	पासून / पर्यंत द्विस्थानी कालिक संकारक
-possible histories model / computational path / history-relative future	संभाव्य इतिहासांचे प्रतिमान / संगणकीय मार्ग / इतिहाससापेक्ष भविष्य
-bisimulation / bisimilar epistemic models	द्विअनुकरण / द्विअनुकरणसदृश ज्ञानविषयक प्रतिमाने
-group knowledge / everybody knows / common knowledge	समूहज्ञान / सर्वांना माहीत आहे / सामायिक ज्ञान
-epistemic closure / veridicality / positive introspection / negative introspection	ज्ञानाचे संवरण / ज्ञानाची सत्यता / सकारात्मक आत्मनिरीक्षण / नकारात्मक आत्मनिरीक्षण
-dynamic epistemic logic / informational event / update / public announcement logic	गतिशील ज्ञानविषयक तर्कशास्त्र / माहितीपर घटना / अद्यतन / सार्वजनिक घोषणा तर्कशास्त्र
-construction (BHK interpretation of intuitionistic connectives)	रचना
-topological semantics / topological space	सांस्थितिक चिन्हार्थमीमांसा / सांस्थितिक अवकाश
-open set (topology)	विवृत संच
-topology (open-subset collection) / topological model	संस्थिति / सांस्थितिक प्रतिमान
-interior of a set	संचाचा अंतर्भाग
-prime set of formulas (intuitionistic logic)	सूत्रांचा अभाज्य संच
-counterfactual / counterfactual conditional	प्रतिवास्तविक विधान / प्रतिवास्तविक सशर्त विधान
-strict conditional / strict implication	कठोर अभिव्यंजन
-indicative conditional / subjunctive conditional	निश्चयार्थी सशर्त विधान / संकेतार्थी सशर्त विधान
-sphere model / system of spheres	गोलक प्रतिमान / गोलकांची प्रणाली
-set theory	संच उपपत्ती
-iterative conception of set / cumulative-iterative approach	संचांची क्रमिक संकल्पना / संचयी-क्रमिक पद्धत
-predicative / impredicative definition; predicative comprehension	स्वसमावेशरहित / स्वसमावेशक व्याख्या; स्वसमावेशरहित गुणधर्माधारित संचरचना
-extension of a concept / Basic Law V (Frege)	संकल्पनेचा विस्तार / मूलनियम पाच
-infinite stage (no immediate predecessor, not first)	अनंत टप्पा
-Zermelo set theory minus Foundation (Z-minus)	झर्मेलो संच उपपत्तीचे $\Zminus$ रूप
-ordinal / transfinite ordinal	क्रमसूचक संख्या / अनंतपार क्रमसूचक संख्या
-order-isomorphic / order-isomorphism	क्रम-समरूपी / क्रम-समरूपण
-order type	क्रमप्रकार
-transitive set	संक्रमक संच
-transfinite induction	अनंतपार विगमन
-Axiom/Scheme of Replacement	प्रतिस्थापनाचे स्वयंसिद्धक / प्रतिस्थापन-रूपबंध
-term (logical syntax)	पद
-Zermelo-Fraenkel set theory minus Foundation (ZF-minus)	झर्मेलो--फ्रेंकेल संच उपपत्तीचे $\ZFminus$ रूप
-limit ordinal	सीमा क्रमसूचक संख्या
-least strict upper bound (lsub)	लघुतम काटेकोर ऊर्ध्वबंध
-rank of a set	संचाचा प्रतांक
-transfinite recursion	अनंतपार पुनरावर्तन
-alpha-approximation for a recursion term	$\alpha$-निकटन
-potent set (Button's nonstandard label)	उपसंच-समावेशक संच
-Axiom of Foundation	पायाभूततेचे स्वयंसिद्धक
-Regularity (every set lies within some V-alpha)	नियमितता
-transitive closure	संक्रमक आवरण
-Zermelo set theory with Foundation (Z)	पायाभूततेसह झर्मेलो संच उपपत्ती / $\Z$
-membership induction / epsilon-induction scheme	$\in$-विगमन रूपबंध
-extrinsic / intrinsic justification of an axiom	बाह्य / आंतरिक समर्थन
-Level Theory (LT)	स्तर उपपत्ती / $\LT$
-Zr (LT plus Infinity and Powersets, with ranks)	$\Zr$ / प्रतांक असलेली झर्मेलो-सामर्थ्याची स्तर उपपत्ती
-limitation-of-size (principle)	आकारमानाच्या मर्यादेचे तत्त्व / आकारमानाची मर्यादा
-absolute infinity / stages are inexhaustible	निरपेक्ष अनंतता / टप्पे संपवता येत नाहीत
-cofinal (with a hierarchy)	सहअंतिम
-Reflection Schema / Reflection	प्रतिबिंबन रूपबंध / प्रतिबिंबन
-Weak-Reflection	दुर्बल प्रतिबिंबन
-absolute formula for a transitive set	निरपेक्ष सूत्र
-finite axiomatizability	सांत स्वयंसिद्धकीकरणीयता
-ordinal arithmetic	क्रमसूचक अंकगणित
-disjoint sum	विभक्त बेरीज
-reverse lexicographic order	उलट शब्दकोशीय क्रम
-synthetic / recursive definitions of ordinal operations	संश्लेषणात्मक / पुनरावर्ती व्याख्या
-ordinal addition	क्रमसूचक बेरीज
-ordinal multiplication	क्रमसूचक गुणाकार
-ordinal exponentiation	क्रमसूचक घातांकन
-cardinal / cardinal number	संचांक
-Cantor's Principle	कँटरचे तत्त्व
-Hume's Principle	ह्यूमचे तत्त्व
-Well-Ordering Axiom	सुक्रमणाचे स्वयंसिद्धक
-neo-Fregean logicists	नव-फ्रेगेवादी तर्कमीमांसावादी
-cardinal arithmetic	संचांकांचे अंकगणित
-cardinal addition	संचांक बेरीज
-cardinal multiplication	संचांक गुणाकार
-cardinal exponentiation	संचांक घातांकन
-canonical ordering of ordinal pairs	कॅनॉनिकल क्रम
-successor cardinal	उत्तरवर्ती संचांक
-aleph and beth sequences	अलेफ / बेथ अनुक्रम
-Continuum Hypothesis / Generalized Continuum Hypothesis	सांतत्य गृहीतक / सामान्यीकृत सांतत्य गृहीतक
-cofinality	सहअंतिमता
-aleph-fixed point / beth-fixed point	अलेफ-स्थिरबिंदू / बेथ-स्थिरबिंदू
-Tarski--Scott trick	टार्स्की--स्कॉटची युक्ती
-TS-cardinality / TS-cardinal	TS-संचांक
-comparability of cardinalities	आकारमानांची तुलनाक्षमता
-Hartogs' lemma	हार्टोग्सचे पूर्वप्रमेय
-choice function	निवडफलन
-Countable Choice	गणनीय निवड
-supertask	सांत वेळेत अनंत क्रियांचा क्रम
-choice set	निवडसंच
-Banach--Tarski Paradox	बानाख--टार्स्की विरोधाभास
-measurable / measure	मापनीय / माप
-rigid motion / rotation / translation	दृढ गती / घूर्णन / स्थानांतरण
-solid ball (positive radius in three-dimensional space)	घनगोल
-Vitali's Paradox	वितालीचा विरोधाभास
-abelian group	अबेली (क्रमनिरपेक्ष) गट
-generating set (the source's informal group basis)	जनक संच
-free group on two generators	दोन जनकांवरील मुक्त गट
-sigma-algebra / countable additivity	सिग्मा-बीजगणित / गणनीय योगशीलता
-unit circle / sphere surface	एकक वर्तुळ / गोलकाचा पृष्ठभाग
-Hausdorff's Paradox	हाउसडॉर्फचा विरोधाभास
-methods / proof-writing methodology	पद्धती / सिद्धता-लेखन
-hypotheses of a proposition or theorem	गृहीतके
-Zorn's Lemma	झोर्नचे पूर्वप्रमेय
-definiendum / definiens	व्याख्येय / व्याख्यापक
-inference patterns	अनुमानाचे नमुने
-proof by contradiction	व्याघाताने सिद्धता
-absorption law (set union/intersection)	शोषणाचा नियम
-induction basis / induction step	विगमनाचा आधार / विगमनाची पायरी
-vacuous quantification (empty restricted universal domain)	रिक्त संख्यापन
-nice terms / supernice terms (toy grammar)	नीटस पदे / अतिनीटस पदे
-subterm relation	उपपद संबंध
-depth of nested brackets	आतल्या आत असलेल्या कंस-जोड्यांची खोली
-bracketless terms	कंसविरहित पदे
-History part / Biographies chapter	इतिहास / चरित्रे
-Georg Cantor	गेऑर्ग कँटर
-Stephen Kleene / Barkley Rosser	स्टीफन क्लिनी / बार्कली रोसर
-structural proof theory	संरचनात्मक सिद्धता उपपत्ती
-Kurt Gödel	कुर्ट गोडेल
-Vienna Circle	व्हिएन्ना मंडळ
-Emmy Noether / Noetherian	एमी नोएथर / नोएथरियन
-ascending chain condition / descending chain condition / Noetherian induction	आरोही साखळी अट / अवरोही साखळी अट / नोएथरियन विगमन
-Rózsa Péter	रोझा पेटर
-recursion theory / recursive function theory	पुनरावर्तन उपपत्ती / पुनरावर्ती फलनांची उपपत्ती
-Julia Bowman Robinson	ज्युलिया बोमन रॉबिन्सन
-Hilbert's tenth problem / Diophantine problem / MRDP theorem	हिल्बर्ट यांची दहावी समस्या / डायोफँटाइन समस्या / MRDP प्रमेय
-analytic philosophy	विश्लेषणात्मक तत्त्वज्ञान
-Alfred Tarski	ॲल्फ्रेड टार्स्की
-logical consequence / logical truth	तार्किक परिणाम / तार्किक सत्य
-Alan Turing	ॲलन ट्यूरिंग
-theoretical computer science	सैद्धांतिक संगणकशास्त्र
-Ernst Zermelo	एर्न्स्ट झर्मेलो
-differentiation / derivative	अवकलन / अवकलज
-gradient / slope (of a one-variable graph)	उतार
-absolute value / absolute magnitude	निरपेक्ष मूल्य
-continuity / continuous / differentiable	सातत्य / सतत / अवकलनीय
-pathologies (historical mathematics rhetoric)	विलक्षण रचना
-space-filling curve	अवकाश भरणारा वक्र
-binary notation / binary expansion of a real	द्विमान निरूपण / द्विमान विस्तार
-pointwise limit / uniform convergence	बिंदुनिहाय सीमा / समसमान अभिसरण
-Reference (appendix part heading)	संदर्भसामग्री
-Greek alphabet	ग्रीक वर्णमाला
-Fraktur alphabet	फ्राक्टूर वर्णमाला
-generalization / weak and strong generalization on constants	व्यापकीकरण / स्थिरांकांवरील दुर्बल व प्रबळ व्यापकीकरण
-proposition defined by a formula in an intuitionistic relational model	विधानसंच
-right fold / accumulator function for a lambda-encoded list	उजवी घडी / संचायक फलन
-cut rank (depth of the cut formula)	कट-कोटी
-cut elimination	कट-निर्मूलन
-cut height (sum of proof heights of the two cut premisses)	कट-उंची
-Maehara's lemma	माएहाराचे उपप्रमेय
-midsequent / midsequent theorem	मध्य-क्रमवर्ती / मध्य-क्रमवर्ती प्रमेय
-prenex formula / prenex form	अग्र-संख्यापक सूत्र / अग्र-संख्यापक रूप
-Herbrand's theorem / Herbrand disjunction	एरब्राँचे प्रमेय / एरब्राँचा विकल्पयोग
-order of a quantifier inference (number of propositional inferences below it)	संख्यापक अनुमानाचे क्रममान
-grafting proofs onto assumptions	सिद्धतांचे कलम-संयोजन
-normalization theorem (natural deduction)	सामान्यरूपीकरण प्रमेय
-minimal logic (natural deduction without both absurdity rules)	किमान तर्कशास्त्र
-regular natural-deduction proof	नियमित नैसर्गिक-निगमन सिद्धता
-clean / dirty eigenvariable inference	स्वच्छ / अस्वच्छ आयगेन-चर अनुमान
-principal formula / major and minor premises	मुख्य सूत्र / प्रमुख आणि गौण आधारविधाने
-height of a natural-deduction proof	सिद्धतेची उंची
-labelled-formula context of an N2 sequent	खूण लावलेल्या सूत्रांचा संदर्भ
-multiset / multiplicity of a formula in a sequent antecedent	बहुसंच / सूत्राच्या प्रतींची संख्या
-a labelled-formula set corresponds to a formula multiset	खूण लावलेल्या सूत्रांचा संच बहुसंचाशी अनुरूप असणे
-detour (introduction immediately followed by elimination)	वळसा
-normal proof / proof in normal form	सामान्यरूप सिद्धता / सामान्य रूपातील सिद्धता
-cut segment (natural-deduction normalization)	कट-खंड
-cut length (sum of lengths of all maximal cut segments)	कट-लांबी
-permutation conversion / reduction conversion	क्रमपरिवर्तन रूपांतरण / न्यूनीकरण रूपांतरण
-main branch of an N2 proof	मुख्य शाखा
-proof-search algorithm	सिद्धता-शोध अल्गोरिदम
-failure branch of an unsuccessful proof search	अपयश-शाखा
-König's lemma	क्योनिगचे उपप्रमेय
-finitely branching infinite tree	सांत-शाखित अनंत वृक्ष
-fairness of indexed proof search	न्याय्यता
-maximal index of an indexed sequent	कमाल निर्देशांक
-signed tableau / signed formula (true or false)	चिन्हांकित टॅब्लो / चिन्हांकित सूत्र
-proof theory	सिद्धता उपपत्ती
-Turing complete (of a computation model)	ट्यूरिंग-संपूर्ण
-Curry--Howard / proofs-as-programs / propositions-as-types correspondence	करी--हॉवर्ड / सिद्धता म्हणजे कार्यक्रम / विधाने म्हणजे प्रकार अनुरूपता
-normalization property / strong normalization	सामान्यीकरणाचा गुणधर्म / प्रबळ सामान्यीकरण
-confluent / weak Church--Rosser property	संगमशील / दुर्बल चर्च–रोसर गुणधर्म
-Newman's Lemma	न्यूमनची प्रमेयिका
-proof term	सिद्धता-पद
-constructor / destructor (proof-term rule symbols)	रचनाकार / विघटक
-term-labelled natural deduction system	पद-चिन्हांकित नैसर्गिक निगमन पद्धती
-type assignment system	प्रकार-निर्देशन पद्धती
-sequent natural deduction	क्रमवर्ती-रूप नैसर्गिक निगमन
-type preservation under beta reduction	प्रकार-संरक्षण
-progress (a well-typed non-normal term can reduce)	प्रगती
-typing context for a proof term	संदर्भ
-well-typed lambda/proof term	योग्य प्रकाराचे पद
-admissible inference rule	अनुज्ञेय नियम
-derivable inference rule	व्युत्पाद्य नियम
-height-preserving admissible rule	उंची जपून अनुज्ञेय नियम
-exclusive or / XOR	अनन्य किंवा
-conjunctive normal form	संयुक्त सामान्य रूप
-context-sharing inference rule	संदर्भ सामायिक करणारा नियम
-invertible sequent rule	व्युत्क्रमणीय नियम
-height-preserving invertibility / inversion lemma	उंची जपून व्युत्क्रमणीयता / व्युत्क्रमण पूर्वप्रमेय
-schematic proof	रूपरेषात्मक सिद्धता
-formula depth	सूत्राची खोली
-regular proof (eigenvariable discipline)	नियमित सिद्धता
-multi-conclusion sequent system	बहुनिष्कर्षी क्रमवर्ती-प्रणाली
-side/context formula; active/auxiliary formula	बाजूचे/संदर्भातील सूत्र; सक्रिय/सहायक सूत्र
-subproof; immediate subproof	उपसिद्धता; लगेचची उपसिद्धता
-proof transformation between sequent calculi	क्रमवर्ती कलनांतील सिद्धतांचे रूपांतर
-deductively closed set of formulas	निगमनतः बंद सूत्रसंच
-second-order relation variable / function variable	द्वितीय-क्रम संबंधचल / फलनचल
-property preserved under a function	फलनाखाली जपला जाणारा गुणधर्म
-formula-building function	सूत्ररचना-फलन
-formal meta-logic	औपचारिक अधितर्कशास्त्र
-formal methods	औपचारिक पद्धती
-element; member (set membership)	घटक
-truth value	सत्यतामूल्य
-sequence (ordered mathematical family)	क्रमिका
-string; word (formal symbol sequence)	चिन्हमाला
-contradiction	व्याघात
-paradox	विरोधापत्ती
-mathematical induction	गणितीय विगमन
-arithmetical induction	अंकगणितीय विगमन
-relation	संबंध
-binary relation	द्विपदी संबंध
-reflexive	परावर्ती
-irreflexive	अपरावर्ती
-symmetric	सममित
-anti-symmetric	प्रतिसममित
-asymmetric	असममित
-order	क्रम
-strict order	काटेकोर क्रम
-equivalence relation	तुल्यता संबंध
-equivalence class	तुल्यतावर्ग
-quotient set	भागाकारसंच
-metaphysical identity	सत्तामीमांसक एकरूपता
-set-theoretic reductionism	संचसैद्धान्तिक न्यूनीकरणवाद
-preorder	पूर्वक्रम
-partial order	अंशतः क्रम
-linear order	रेषीय क्रम
-graph	आलेख
-directed graph	दिशित आलेख
-vertex	शिखर
-edge	कड
-tree	वृक्ष
-root	मूळ
-branch	शाखा
-chain	शृंखला
-least	लघुतम
-well-ordered	सुक्रमित
-predecessor	पूर्ववर्ती
-successor	उत्तरवर्ती
-closure	संवरण
-inverse	व्युत्क्रम
-restriction	मर्यादन
-relative product	सापेक्ष गुणाकार
-computability	संगणनक्षमता
-function	फलन
-mapping	संगती
-codomain	सहप्रांत
-range	व्याप्ती
-input	आदान
-output	प्रदान
-one-to-one correspondence	एकास-एक संगती
-identity function	एकरूपता फलन
-constant function	स्थिर फलन
-left inverse	डावा व्युत्क्रम
-right inverse	उजवा व्युत्क्रम
-composition	संयोजन
-partial function	आंशिक फलन
-total function	सर्वत्र परिभाषित फलन
-serial relation	सर्वत्र उत्तरवर्ती संबंध
-enumeration	प्रगणन
-enumerate	प्रगणन करणे
-countable	गणनीय
-uncountable	अगणनीय
-size	आकारमान
-cardinality	संचांक
-equinumerous	तुल्यबल
-recursive	पुनरावर्ती
-recursively defined	पुनरावर्ती रीतीने परिभाषित
-initial segment	आरंभीचा खंड
-finite initial segment	सांत आरंभीचा खंड
-enumeration with repetitions; redundant enumeration	पुनरुक्ती असलेले प्रगणन
-enumeration without repetitions	पुनरुक्ती नसलेले प्रगणन
-array	सरणी
-row	ओळ
-column	स्तंभ
-axis	अक्ष
-rational number	परिमेय संख्या
-non-negative rational number	ऋणेतर परिमेय संख्या
-pairing function	जोडीकरण फलन
-encode	सांकेतीकरण करणे
-code	संकेतांक
-decode	विसांकेतीकरण करणे
-cofinite	सांत-पूरक
-complement	पूरक संच
-truth table	सत्यताकोष्टक
-truth function	सत्यता-फलन
-positive	धन
-odd	विषम
-even	सम
-factor	गुणक
-power	घात
-exponent	घातांक
-Cantor's diagonal method	कँटर यांची कर्णरेषीय पद्धत
-diagonalization	कर्णीकरण
-diagonal argument	कर्णरेषीय युक्तिवाद
-reduction	न्यूनीकरण
-reduce one problem to another	एक समस्या दुसऱ्या समस्येकडे न्यूनीत करणे
-no larger than	आकारमानाने मोठा नाही
-smaller than (cardinal comparison)	आकारमानाने लहान
-naive set theory	अनौपचारिक संच उपपत्ती
-integer	पूर्णांक
-set of integers	पूर्णांकांचा संच
-stipulative definition	संकेतजनक व्याख्या
-stipulate	अर्थ ठरवणे
-real number	वास्तव संख्या
-real line	वास्तव संख्या-रेषा
-Completeness Property	संपूर्णता गुणधर्म
-upper bound	ऊर्ध्वबंध
-least upper bound	लघुतम ऊर्ध्वबंध
-Dedekind cut	डेडेकिंड छेद
-cut	छेद
-ring	वलय
-commutative ring	क्रमनिरपेक्ष वलय
-ordered ring	क्रमित वलय
-associativity	सहचारिता
-commutativity	क्रमनिरपेक्षता
-identity (algebraic neutral element)	अविकारक
-additive inverse	बेरीज व्यस्त
-distributivity	वितरणता
-multiplicative inverse	गुणाकार व्यस्त
-trichotomy	त्रिपर्याय
-trichotomic property	त्रिपर्यायी गुणधर्म
-approximation	निकटन
-approximate	निकटन करणे
-decimal expansion	दशांश विस्तार
-decimal place	दशांश स्थान
-monotone	एकस्वनिक
-monotonically decreasing	एकस्वनिक घटती
-limit	सीमा
-tends to zero	सीमा शून्य आहे
-well-defined	सुव्याख्यायित
-independent of representatives	प्रतिनिधीच्या निवडीपासून स्वतंत्र
-infinite set	अनंत संच
-infinite	अनंत
-closed under a function	फलनाखाली बंद
-f-closed	f-बंद
-isomorphic	समरूपी
-isomorphism	समरूपता
-structuralism	संरचनावाद
-structuralist	संरचनावादी
-embed	अंतःस्थापन करणे
-embedding a theory	अंतःस्थापन
-proof system	सिद्धता-पद्धती
-logical completeness	संपूर्णता
-completeness theorem	संपूर्णता प्रमेय
-truth-functional completeness	सत्यता-फलनात्मक संपूर्णता
-predicate	विधेय
-term	पद
-quantifier	संख्यापक
-classical logic	अभिजात तर्कशास्त्र
-classical	अभिजात
-propositional connective	विधानीय संयोजक
-logical connective	तार्किक संयोजक
-theory	उपपत्ती
-metatheory	अधिउपपत्ती
-formation rule	रचनानियम
-inductive definition	विगमनाधारित व्याख्या
-uniquely readable	एकमेव रीतीने वाचनीय
-Polish notation	पोलिश संकेतपद्धती
-parenthesis-free notation	कंसमुक्त चिन्हव्यवस्था
-satisfaction	पूर्ति
-satisfaction relation	पूर्ति-संबंध
-entailment; logical consequence (semantic relation)	तार्किक निष्पन्नता
-entailed (formula or sentence)	तार्किकदृष्ट्या निष्पन्न
-satisfiable	पूर्ततायोग्य
-satisfiability	पूर्ततायोग्यता
-necessary	अनिवार्य
-contingent	परिस्थितीवश
-sentence (logical syntax)	वाक्य
-proposition; statement	विधान
-negation	नकरण
-conjunction	संधियोग
-disjunction	विकल्पयोग
-conditional (connective)	सशर्त
-primitive symbol	आदिम चिन्ह
-defined symbol	परिभाषित चिन्ह
-defined operator	परिभाषित संकारक
-abbreviation	संक्षेप
-abbreviates	चा संक्षेप आहे
-string	चिन्हमाला
-concatenation	जोडणी
-substring	उपचिन्हमाला
-uniform substitution	एकरूप आदेशन
-simultaneous substitution	एकाच वेळी केलेले आदेशन
-occurrence (of a variable or formula)	आस्थिती
-junk	अडगळ
-redundant formula	अनावश्यक सूत्र
-ordinary induction	साधे विगमन
-strong induction	प्रबळ विगमन
-finite sequence	सांत क्रमिका
-proper initial subsequence	उचित आरंभीची उपक्रमिका
-evaluation	मूल्यन
-evaluation function	मूल्यन फलन
-unsatisfiable	अपूर्ततायोग्य
-unsatisfiability	अपूर्ततायोग्यता
-axiomatic system	स्वयंसिद्धकीय पद्धत
-inference rule	निगमन नियम
-natural deduction	नैसर्गिक निगमन
-sequent calculus	क्रमवर्ती कलन
-truth tree (synonym of tableau; ordinary method references)	टॅब्लो
-tableaux proof	टॅब्लो सिद्धता
-resolution method and refutation	निराकरण पद्धत व निराकरण-खंडन
-soundness	निर्दोषता
-sound	निर्दोष
-unsound (of a proof system)	सदोष
-consistency	सुसंगतता
-inconsistency	विसंगतता
-consistent	सुसंगत
-inconsistent	विसंगत
-proof by cases	प्रकरणांनुसार सिद्धता
-indirect proof	अप्रत्यक्ष सिद्धता
-conditional proof	सशर्त सिद्धता
-assumption	गृहीतक
-discharge	मुक्त करणे
-introduction rule	प्रवेशन नियम
-elimination rule	विलोपन नियम
-premise	आधारविधान
-conclusion	निष्कर्ष
-antecedent	पूर्वांग
-consequent	उत्तरांग
-disjunct	विकल्पघटक
-Gerhard Gentzen	गरहार्ड गेंटझेन
-Stanisław Jaśkowski	स्टॅनिस्लॉ यास्कोव्हस्की
-Dag Prawitz	डॅग प्रावित्झ
-Frederic Fitch	फ्रेडरिक फिच
-tableau calculus	टॅब्लो कलन
-closed tableau	बंद टॅब्लो
-open branch	खुली शाखा
-truth-value sign	सत्यतामूल्याचे चिन्ह
-immediate subformula	तात्काळ उपसूत्र
-Evert Beth	एव्हर्ट बेथ
-Jaakko Hintikka	याक्को हिंटिक्का
-Raymond Smullyan	रेमंड स्मलियन
-axiomatic derivation	स्वयंसिद्धकीय निष्पत्ती
-axiom schema	स्वयंसिद्धक-रूपबंध
-sentence schema	वाक्य-रूपबंध
-justified	समर्थित
-justification (of a derivation line)	समर्थन मिळणे
-Gottlob Frege	गोटलोप फ्रेग
-Alfred North Whitehead	ॲल्फ्रेड नॉर्थ व्हाइटहेड
-Bertrand Russell	बर्ट्रंड रसेल
-David Hilbert	डेव्हिड हिल्बर्ट
-Frege system	फ्रेग पद्धत
-Hilbert system	हिल्बर्ट पद्धत
-classical first-order logic	अभिजात प्रथम-क्रम तर्कशास्त्र
-sequent antecedent	पूर्वांग
-succedent	उत्तरांग
-initial sequent	आरंभीची क्रमवर्ती
-logical rule	तार्किक नियम
-structural rule (sequent calculus)	संरचनात्मक नियम
-weakening	दुर्बलीकरण
-contraction	आकुंचन
-exchange	अदलाबदल
-cut (sequent-calculus structural rules)	कट
-derivability (formal calculus)	निष्पन्नता
-provability (existence of a proof)	सिद्धतायोग्यता
-ex falso quodlibet	असत्यापासून काहीही
-explosion	स्फोट
-saturated set of sentences	संतृप्त वाक्यसंच
-saturation	संतृप्तता
-Henkin expansion	हेंकिन विस्तार
-Henkin sentence	हेंकिन वाक्य
-witness	साक्षी
-counterexample for a quantified sentence	प्रतिउदाहरण
-finitely satisfiable	सांततः पूर्ततायोग्य
-finite satisfiability	सांततः पूर्ततायोग्यता
-Löwenheim–Skolem Theorem	लोव्हेनहाइम--स्कोलेम प्रमेय
-Skolem's Paradox	स्कोलेमची विरोधापत्ती
-formal language	आकारिक भाषा
-formal derivation	आकारिक निष्पत्ती
-variable (logical language)	चर
-logical symbol	तार्किक चिन्ह
-non-logical symbol	अतार्किक चिन्ह
-standard language	मानक भाषा
-n-place	n-स्थानी
-arity	स्थानसंख्या
-universal quantifier	वैश्विक संख्यापक
-existential quantifier	अस्तित्ववाची संख्यापक
-truth-functionally complete	सत्यता-फलनात्मकदृष्ट्या संपूर्ण
-expressively complete	अभिव्यक्तीदृष्ट्या संपूर्ण
-main connective	मुख्य संयोजक
-proper subformula	उचित उपसूत्र
-scope of a quantifier occurrence	संख्यापक-आस्थितीची व्याप्ती
-binds an occurrence	आस्थिती बद्ध करणे
-substitution	आदेशन
-free for substitution	आदेशनासाठी मुक्त
-variable capture	चरग्रहण
-instance of a quantified formula	संख्यापित सूत्राचा दृष्टांत
-interpretation (model theory)	अर्थनिर्धारण
-existential generalization	अस्तित्ववाची व्यापकीकरण
-Skolem normal form	स्कोलेम प्रमाण रूप
-axiomatized by	स्वयंसिद्धकांद्वारे निरूपित
-axiom system (a set of axioms)	स्वयंसिद्धक-प्रणाली
-independence	स्वयंसिद्धकांचे स्वातंत्र्य
-redundant axiom	अनावश्यक स्वयंसिद्धक
-definability	परिभाष्यता
-primitive concept	आदिम संकल्पना
-closed under entailment	तार्किक निष्पन्नतेखाली बंद
-closure of a sentence set	वाक्यसंचाचे संवरण
-expressible by sentences	वाक्यांनी व्यक्त करता येणारा
-structural property	रचनात्मक गुणधर्म
-group	गट
-group theory (algebra)	गट सिद्धान्त
-pure set	शुद्ध संच
-urelement	मूलघटक
-mereology	अवयवमीमांसा
-parthood	अवयवत्व
-proper and improper part	उचित आणि अनुचित अवयव
-definable relation	रचनेत परिभाष्य संबंध
-definable set in a structure	परिभाष्य संच
-divides evenly	निःशेष भाग जाणे
-multiple	पटीत संख्या
-prime number	अविभाज्य संख्या
-Zermelo–Fraenkel set theory with Choice	निवडीच्या स्वयंसिद्धकासह झर्मेलो--फ्रेंकेल संच उपपत्ती
-ZFC	ZFC
-separation principle	विभक्तीकरण तत्त्व
-separation schema (set theory)	विभक्तीकरण-रूपबंध
-total relation	सर्वत्र परिभाषित संबंध
-functional relation (function graph)	एकमूल्यी संबंध
-logicism	तर्कमीमांसावाद
-logicist tradition	तर्कमीमांसावादी परंपरा
-second-order logic	द्वितीय-क्रम तर्कशास्त्र
-higher-order logic	उच्च-क्रम तर्कशास्त्र
-higher-type logic	उच्च-प्रकार तर्कशास्त्र
-many-sorted logic	बहुवर्गीय तर्कशास्त्र
-sort	वर्ग
-typed by sorts	वर्गांनुसार प्रकारबद्ध
-relativized quantifier	वर्गापुरता सापेक्ष संख्यापक
-second-order comprehension schema	गुणधर्माधारित संबंधरचना-रूपबंध
-relation comprehension	गुणधर्माधारित संबंधरचना
-impredicative comprehension (second-order)	स्वसमावेशक गुणधर्माधारित संबंधरचना
-predicative comprehension (second-order)	स्वसमावेशरहित गुणधर्माधारित संबंधरचना
-full second-order semantics	पूर्ण द्वितीय-क्रम चिन्हार्थमीमांसा
-weak second-order semantics	दुर्बल द्वितीय-क्रम चिन्हार्थमीमांसा
-full structure	पूर्ण रचना
-categorical description	समरूपतेपर्यंत एकमेव वर्णन
-categorical theory	समरूपतेपर्यंत एकमेव प्रतिमान असलेली उपपत्ती
-finite type	सांत प्रकार
-function type	फलन-प्रकार
-product type	गुणाकार-प्रकार
-application	उपयोजन
-projection	प्रक्षेपण
-simple theory of types	प्रकारांची साधी उपपत्ती
-Alonzo Church	ॲलोन्झो चर्च
-full higher-type semantics	पूर्ण उच्च-प्रकार चिन्हार्थमीमांसा
-weak higher-type semantics	दुर्बल उच्च-प्रकार चिन्हार्थमीमांसा
-constructive interpretation	रचनाशील अर्थनिर्धारण
-constructive version (intuitionistic mathematics)	रचनाशील आवृत्ती
-Riemann hypothesis	रीमान गृहीतक
-composite number	संयुक्त संख्या
-BHK interpretation	BHK अर्थनिर्धारण
-Brouwer	ब्रौवर
-Heyting	हीटिंग
-Kolmogorov	कोल्मोगोरोव
-Glivenko	ग्लिवेन्को
-Curry–Howard isomorphism	करी--हॉवर्ड समरूपण
-formulas-as-types paradigm	सूत्रे-हे-प्रकार प्रतिमान
-data type	दत्तांश-प्रकार
-law of excluded middle	विमध्य सिद्धान्त
-double-negation translation	द्विनकरण रूपांतरण
-Kripke semantics	क्रिप्के चिन्हार्थमीमांसा
-Kripke structure	क्रिप्के रचना
-forcing relation	बलन-संबंध
-world	जग
-state of knowledge	ज्ञानावस्था
-Brouwer's intuitionism	ब्रौवर यांचा अंतःप्रज्ञावाद
-Bishop's constructivism	बिशप यांचा रचनाशीलतावाद
-modal logic	मोडल तर्कशास्त्र
-modality	मोडलता
-necessity	अनिवार्यता
-possibility	संभाव्यता
-possible world	संभाव्य जग
-accessibility relation	प्राप्यता संबंध
-intensional logic	आशयात्मक तर्कशास्त्र
-extensional logic	विस्तारात्मक तर्कशास्त्र
-provability logic	सिद्धतायोग्यता तर्कशास्त्र
-epistemic logic	ज्ञानविषयक तर्कशास्त्र
-temporal logic	कालिक तर्कशास्त्र
-S4	S4
-S5 modal systems	S5 मोडल प्रणाली
-universal accessibility relation	वैश्विक प्राप्यता संबंध
-fuzzy logic	अस्पष्ट तर्कशास्त्र
-probabilistic logic	संभाव्यताधारित तर्कशास्त्र
-default logic	पूर्वमान्य तर्कशास्त्र
-nonmonotonic logic	अ-एकस्वनिक तर्कशास्त्र
-defeasible reasoning	खंडनीय तर्कविचार
-causal logic	कार्यकारणविषयक तर्कशास्त्र
-deontic logic	कर्तव्यविषयक तर्कशास्त्र
-mathematical logic	गणितीय तर्कशास्त्र
-philosophical logic	तात्त्विक तर्कशास्त्र
-artificial intelligence	कृत्रिम बुद्धिमत्ता
-cognitive science	संज्ञानविज्ञान
-Gottfried Wilhelm Leibniz	गॉटफ्रीड विल्हेल्म लायप्निट्स
-Leibniz (surname)	लायप्निट्स
-reduct	न्यूनीकृत रचना
-expansion (model theory)	विस्तारित रचना
-substructure	उपरचना
-extension (model theory)	वर्धित रचना
-elementary equivalence	प्राथमिक सममूल्यता
-elementarily equivalent	प्राथमिक सममूल्य
-partial isomorphism	आंशिक समरूपण
-partially isomorphic	आंशिकरीत्या समरूपी
-back-and-forth property	पुढे-मागे गुणधर्म
-quantifier rank	संख्यापक-प्रतांक
-n-equivalent	n-सममूल्य
-standard (model, element, or number)	मानक
-non-standard (model, element, or number)	अमानक
-incompleteness	अपूर्णता
-incompleteness phenomenon	अपूर्णता-घटना
-computable	संगणनक्षम
-computable structure or function	संगणनक्षम रचना किंवा फलन
-decidable relation	निर्णेय संबंध
-Turing machine	ट्यूरिंग यंत्र
-primitive recursion	आदिम पुनरावर्तन
-interpolation theorem	अंतर्वेशन प्रमेय
-interpolant (logic)	अंतर्वेशक वाक्य
-separates	विलग करते
-separable	विलगनीय
-inseparable (sets of sentences)	अविलगनीय
-Craig	क्रेग
-Beth	बेथ
-Robinson	रॉबिन्सन
-joint consistency theorem	संयुक्त सुसंगतता प्रमेय
-explicitly defines	स्पष्टपणे परिभाषित करते
-implicitly defines	अंतर्निहितपणे परिभाषित करते
-explicit	स्पष्ट
-implicit definition	अंतर्निहित परिभाषा
-maximally inseparable	महत्तम अविलगनीय
-maximally consistent	महत्तम सुसंगत
-Lindström's theorem	लिंडस्ट्रॉमचे प्रमेय
-characterization	लक्षणचित्रण
-abstract logic	अमूर्त तर्कशास्त्र
-normal abstract logic	सामान्य अमूर्त तर्कशास्त्र
-at least as expressive	किमान तितकेच अभिव्यक्तिक्षम
-equivalent logics	सममूल्य तर्कशास्त्रे
-Compactness Property	संहतता गुणधर्म
-Downward Löwenheim--Skolem Property	अधोगामी लोव्हेनहाइम--स्कोलेम गुणधर्म
-primitive recursive function	आदिम पुनरावर्ती फलन
-partial recursive function	आंशिक पुनरावर्ती फलन
-general recursive function	सामान्य पुनरावर्ती फलन
-unbounded search	अपरिबद्ध शोध
-total (everywhere defined)	सर्वत्र परिभाषित
-lambda calculus	लॅम्डा कलन
-simulate a model of computation	संगणन-प्रतिमानाचे अनुकरण करणे
-notation for a primitive recursive function	आदिम पुनरावर्ती फलनाचे चिन्हांकन
-composition and recursion notation	संयोजन व पुनरावर्तन चिन्हांकन
-exponentiation function	घातांक फलन
-predecessor function	पूर्ववर्ती फलन
-factorial function	क्रमगुणित फलन
-truncated subtraction	छाटलेली वजाबाकी
-distance	अंतर
-maximum	महत्तम
-minimum	लघुतम
-integer division	पूर्णांक भागाकार
-finite sum	सांत बेरीज
-finite product	सांत गुणाकार
-primitive recursive relation	आदिम पुनरावर्ती संबंध
-Boolean operations	बूलीय क्रिया
-bounded quantification	परिबद्ध संख्यापन
-congruence modulo n	भाजक n समशेषता
-conditional function	सशर्त फलन
-definition by cases	प्रकरणांनुसार व्याख्या
-bounded minimization	परिबद्ध लघुतमीकरण
-least witness below a bound	परिबंधाखालील लघुतम साक्षी
-numeric sequence code	क्रमिकेचा संख्यात्मक संकेतांक
-empty sequence	रिकामी क्रमिका
-length	लांबी
-append	शेवटी जोडणे
-concatenate	जोडणी करणे
-subsequence	उपक्रमिका
-sequence bound	क्रमिका-परिबंध
-Fundamental Theorem of Arithmetic	अंकगणिताचे मूलभूत प्रमेय
-unique prime factorization	अनन्य अविभाज्य अवयवीकरण
-prime factor	अविभाज्य अवयव
-rooted or labelled tree	मूळयुक्त किंवा नामांकित वृक्ष
-node	गाठ
-immediate subtree	तात्काळ उपवृक्ष
-leaf node	पर्णगाठ
-level	स्तर
-simultaneous recursion	एकसामयिक पुनरावर्तन
-course-of-values recursion	मूल्यक्रम पुनरावर्तन
-changing parameters	बदलते प्राचल
-non-primitive-recursive function	आदिम पुनरावर्ती नसलेले फलन
-effective diagonal argument	प्रभावी कर्णरेषीय युक्तिवाद
-Ackermann–Péter function	ॲकरमन–पेटर फलन
-grows faster than	याहून अधिक वेगाने वाढते
-Church–Turing thesis	चर्च–ट्यूरिंग प्रबंध
-unpack a code	संकेतांक उलगडणे
-notation evaluator	चिन्हांकनाचे मूल्य काढणारी प्रक्रिया
-defined or undefined at an input	आदानावर परिभाषित किंवा अपरिभाषित
-partial equality	आंशिक समता
-unbounded mu-search operator	अपरिबद्ध μ-शोध संकारक
-non-halting computation	न थांबणारे संगणन
-disjoint domains of chosen isomorphic copies	परस्पर विभक्त प्रांत
-sufficient union construction	संयोगासाठी पुरेशी समरूपी प्रतींची निवड
-Kleene's Normal Form Theorem	क्लिनीचे प्रमाण रूप प्रमेय
-index of a partial recursive function	आंशिक पुनरावर्ती फलनाचा निर्देशांक
-computation code	संगणनाचा संकेतांक
-halting problem	थांबण्याची समस्या
-halting function	थांबण्याचे फलन
-total code numbering	प्रत्येक संकेतांकाचा आंशिक पुनरावर्ती फलनाशी निर्देशांक-संबंध
-regular function	नियमित फलन
-computability theory	संगणनक्षमता सिद्धान्त
-relative computability	सापेक्ष संगणनक्षमता
-partial computable function	आंशिक संगणनक्षम फलन
-universal partial computable function	सार्वत्रिक आंशिक संगणनक्षम फलन
-s-m-n theorem	s-m-n प्रमेय
-program specialization	कार्यक्रमाचे विशेषीकरण
-fixed and remaining inputs	निश्चित आदाने आणि उरलेली आदाने
-Russell's paradox	रसेलची विरोधापत्ती
-self-membership contradiction	स्वसदस्यत्वातील व्याघात
-noncomputable diagonal function	संगणनक्षम नसलेले कर्णीकरण फलन
-computably enumerable set	संगणनक्षमपणे प्रगणनीय संच
-recursively enumerable set	पुनरावर्तीपणे प्रगणनीय संच
-semi-decidable set	अर्धनिर्णेय संच
-domain of a partial computable function	आंशिक संगणनक्षम फलनाचा प्रांत
-equivalent c.e. characterizations	संगणनक्षमपणे प्रगणनीय असण्याची समतुल्य वैशिष्ट्ये
-many-one reduction	अनेक-एक न्यूनीकरण
-many-one reducible or equivalent	अनेक-एक न्यूनीकरणक्षम किंवा सममूल्य
-one-one reducible	एकास-एक न्यूनीकरणक्षम
-Turing reducibility	ट्यूरिंग न्यूनीकरणक्षमता
-Karp reducibility	कार्प न्यूनीकरणक्षमता
-Cook reducibility	कुक न्यूनीकरणक्षमता
-complete computably enumerable set	संपूर्ण संगणनक्षमपणे प्रगणनीय संच
-c.e.-complete under many-one reducibility	अनेक-एक न्यूनीकरणक्षमतेखाली संपूर्ण संच
-oracle (answering a specified computation question)	ओरॅकल
-fixed-input halting set K_1	स्थिर आदानावरील थांबण्याचा संच K_1
-totality of a partial computable function	सर्वत्र परिभाषितता
-index set Tot	निर्देशांकसंच Tot
-arithmetical hierarchy	अंकगणितीय पदानुक्रम
-Rice's theorem	राइसचे प्रमेय
-index set	निर्देशांकसंच
-nontrivial extensional property of partial computable functions	आंशिक संगणनक्षम फलनांचा अतुच्छ गुणधर्म
-fixed-point theorem	स्थिरबिंदू प्रमेय
-self-reference	स्वसंदर्भ
-diagonal-index transformation	कर्णीकरणाधारित निर्देशांक-रूपांतरण
-fixed-point combinator	स्थिरबिंदू संयोजक
-beta-equivalence	बीटा-सममूल्यता
-Curry's combinator	करीचा संयोजक
-Turing's combinator	ट्यूरिंगचा संयोजक
-greatest common divisor (gcd)	महत्तम साधारण विभाजक
-Euclidean recursive definition	यूक्लिडी पुनरावर्ती व्याख्या
-Turing-machine tape	ट्यूरिंग यंत्राची फीत
-square	घर
-read-write head	वाचन-लेखन शीर्ष
-state	अवस्था
-alphabet	वर्णमाला
-transition function	संक्रमण फलन
-state diagram	अवस्था-आलेख
-machine configuration	स्थितिवर्णन
-machine table	यंत्र-सारणी
-doubler	दुप्पट करणारे यंत्र
-unary representation of numbers	संख्यांचे एकचिन्ही निरूपण
-one-symbol stroke coding	एकाच रेघेने सांकेतीकरण
-dedicated halting state	खास थांबण्याची अवस्था
-accepting state	स्वीकार अवस्था
-rejecting state	नकार अवस्था
-disciplined Turing machine	शिस्तबद्ध ट्यूरिंग यंत्र
-single terminal state and tape-boundary normal form	एकच थांबण्याची अवस्था आणि फितीच्या टोकावरील नियम असलेले रूप
-sequential combination of Turing machines	ट्यूरिंग यंत्रांचे संयोजन
-transfer at a missing transition	संक्रमण नसताना पुढील यंत्रात प्रवेश
-nondeterministic Turing machine	अनिर्धारक ट्यूरिंग यंत्र
-transition relation with multiple successors	अनेक संभाव्य पुढील पायऱ्यांचा संक्रमण संबंध
-decision problem	निर्णय समस्या
-first-order validity decision problem	प्रथम-क्रम वैधतेची निर्णय समस्या
-Church–Turing theorem	चर्च–ट्यूरिंग प्रमेय
-standard Turing machine	मानक ट्यूरिंग यंत्र
-renaming states and tape symbols by positive integers	अवस्था आणि फितीवरील चिन्हांचे धन पूर्णांकांनी पुनर्नामन
-universal Turing machine	सार्वत्रिक ट्यूरिंग यंत्र
-simulation of an indexed machine	निर्देशांकित यंत्राचे अनुकरण
-coded tape configuration	सांकेतिक फीतस्थिती
-three-stroke halting (3-Halt) problem	तीन-रेघांची थांबण्याची (3-Halt) समस्या
-diagonal self-input halting test	स्वतःच्या निर्देशांकावरील थांबणे तपासणे
-first-order representation of a Turing-machine run	ट्यूरिंग यंत्राच्या चालक्रमाचे प्रथम-क्रम निरूपण
-time-indexed state and tape-symbol predicates	पायरीक्रमांकासह अवस्था आणि फीत-चिन्ह विधेये
-tape frame condition A(x,y)	फितीवरील इतर घरे अपरिवर्तित ठेवण्याची अट
-unchanged nonwritten squares	न लिहिलेल्या घरांची चिन्हे जशीच्या तशी राखणे
-finite-model satisfiability	सांत प्रतिमानात पूर्ततायोग्यता
-finite validity	सांत वैधता
-Trakhtenbrot's theorem	ट्राख्टेनब्रोटचे प्रमेय
-axiomatizable theory	निर्णेय स्वयंसिद्धकसंचाने निरूपणयोग्य उपपत्ती
-decidable axiom set	निर्णेय स्वयंसिद्धकसंच
-Gödel numbering	गोडेल क्रमांकन
-relatively prime	सापेक्षतः अविभाज्य
-coprime natural numbers	सहमूळ संख्या
-least common multiple	लघुतम साधारण विभाज्य
-lcm	ल.सा.वि.
-Sunzi's Theorem	सुनझीचे प्रमेय
-traditional Chinese Remainder Theorem	पारंपरिक चिनी शेष प्रमेय
-Q-representable	$\Th{Q}$ मध्ये निरूपणीय
-representability in Q (review of T352 after generic official headword)	$\Th{Q}$ मधील निरूपणीयता
-basic projection function	मूलभूत प्रक्षेपण फलन
-zero and successor basis in Q	शून्य आणि उत्तरवर्ती फलने
-modus ponens (conditional elimination)	विध्यात्मक अनुमान
-regular minimization	नियमित लघुतमीकरण
-unbounded least-zero search for a regular function	नियमित फलनावरील अपरिबद्ध लघुतम-शून्य शोध
-interpret Q in another theory	उपपत्तीत $\Th{Q}$ चे आकारिक अर्थनिर्धारण करणे
-theory interpretability	उपपत्तीची अर्थनिर्धारणयोग्यता
-undecidable theory	अनिर्णेय उपपत्ती
-nonrecursive provability relation	पुनरावर्ती नसलेला सिद्धतायोग्यता संबंध
-Sigma-1 completeness of Q	$\Sigma_1$ संपूर्णता
-completeness for true Sigma-1 sentences	सत्य $\Sigma_1$ वाक्यांसाठी $\Th{Q}$ ची संपूर्णता
-bounded existential quantifier	परिबद्ध अस्तित्ववाची संख्यापक
-bounded universal quantifier	परिबद्ध वैश्विक संख्यापक
-lambda abstraction	लॅम्डा अमूर्तीकरण
-untyped lambda calculus	प्रकारविरहित लॅम्डा कलन
-typed lambda calculus	प्रकारयुक्त लॅम्डा कलन
-alpha-equivalent lambda terms	अल्फा-सममूल्य पदे
-alpha-equivalence	अल्फा-सममूल्यता
-beta-contraction	बीटा-संकुचन
-redex	रेडेक्स
-contractum in lambda calculus	संकुचनफल
-beta-reduction	बीटा-न्यूनीकरण
-one-step beta-reduction	एका पायरीतील बीटा-न्यूनीकरण
-beta-irreducible or beta-normal lambda term	बीटा-अन्यूनीकरणीय किंवा बीटा-प्रमाणरूप पद
-Currying	करीकरण
-curried function (encoding multiple arguments by nested unary functions)	करीकरण केलेले फलन
-Church numeral	चर्च अंक
-iterator encoding a natural number	पुनरावर्तक
-minimization of a partial lambda-definable function	लघुतमीकरण
-least-zero search	लघुतम-शून्य शोध
-alpha-conversion	अल्फा-परिवर्तन
-change of bound variable	बद्ध चराचे नामांतर
-De Bruijn index	डी ब्रुइन निर्देशांक
-De Bruijn term	डी ब्रुइन पद
-Lambda-term as an alpha-equivalence class of lambda terms	लॅम्डा-वर्गपद
-representative	प्रतिनिधी
-beta-normal lambda term	बीटा-प्रमाणरूप पद
-normal form	प्रमाण रूप
-natural leftmost reduction strategy	डावीकडील प्रथम रेडेक्स निवडणारी स्वाभाविक पद्धत
-eta-contraction	ईटा-संकुचन
-eta-extension	ईटा-विस्तार
-beta-eta reduction	बीटा-ईटा न्यूनीकरण
-eta-equivalence	ईटा-सममूल्यता
-parallel beta-reduction	समांतर बीटा-न्यूनीकरण
-beta-complete development	बीटा-पूर्ण विकास
-parallel beta-eta reduction	समांतर बीटा–ईटा न्यूनीकरण
-beta-eta complete development	बीटा–ईटा पूर्ण विकास
-many-valued logic	बहुमूल्य तर्कशास्त्र
-three-valued logic	त्रिमूल्य तर्कशास्त्र
-designated truth value	निर्दिष्ट सत्यतामूल्य
-set of designated values	निर्दिष्ट मूल्यांचा संच
-determinateness operator	निश्चितता संकारक
-logical matrix (many-valued logic)	तार्किक मॅट्रिक्स
-strong Kleene logic	प्रबळ क्लिनी तर्कशास्त्र
-weak Kleene logic	दुर्बल क्लिनी तर्कशास्त्र
-Undef as undefined	अपरिभाषित
-unknown	अज्ञात
-meaningless	अर्थहीन
-Bochvar external negation	बाह्य नकरण
-is-undefined operator	अपरिभाषित आहे संकारक
-logic of paradox	विरोधापत्तीचे तर्कशास्त्र
-Halldén's logic of nonsense	निरर्थकतेचे तर्कशास्त्र
-paraconsistent	व्याघातसहिष्णु
-principle of explosion	स्फोटाचे तत्त्व
-Gödel–Dummett logic	गोडेल--डमेट तर्कशास्त्र
-LC (system abbreviation)	LC
-classical correspondence theory (modal logic)	अभिजात अनुरूपता सिद्धान्त
-alethic modal logic	सत्यविषयक मोडल तर्कशास्त्र
-dynamic logic	गतिशील तर्कशास्त्र
-modal frame	मोडल चौकट
-frame definability	मोडल चौकटीची परिभाष्यता
-serial accessibility relation	सर्वत्र उत्तरवर्ती प्राप्यता संबंध
-Euclidean accessibility relation	यूक्लिडी प्राप्यता संबंध
-partially functional accessibility relation	आंशिक फलनीय प्राप्यता संबंध
-functional accessibility relation	फलनीय प्राप्यता संबंध
-weakly dense accessibility relation	दुर्बल सघन प्राप्यता संबंध
-weakly connected accessibility relation	दुर्बल संयोजित प्राप्यता संबंध
-weakly directed accessibility relation	दुर्बल दिशित प्राप्यता संबंध
-well-founded relation	सुस्थापित संबंध
-converse well-founded relation	प्रतिलोम-सुस्थापित संबंध
-monadic second-order quantification	एकस्थानी द्वितीय-क्रम संख्यापन
-determination of a normal modal logic by a model	प्रतिमानाने तर्कशास्त्राचे निर्धारण
-modal filtration	मोडल निस्यंदन
-filtered model	निस्यंदित प्रतिमान
-closed under subformulas	उपसूत्रांखाली बंद
-modally closed formula set	मोडलदृष्ट्या बंद सूत्रसंच
-finest filtration	सर्वांत सूक्ष्म निस्यंदन
-coarsest filtration	सर्वांत स्थूल निस्यंदन
-prefix	पूर्वचिन्ह
-prefixed signed formula (modal tableau world label)	पूर्वचिन्हयुक्त चिन्हांकित सूत्र
-Since (temporal operator)	पासून
-Until (temporal operator)	पर्यंत
-possible histories model	संभाव्य इतिहासांचे प्रतिमान
-computational path	संगणकीय मार्ग
-history-relative future	इतिहाससापेक्ष भविष्य
-bisimulation	द्विअनुकरण
-bisimilar epistemic models	द्विअनुकरणसदृश ज्ञानविषयक प्रतिमाने
-group knowledge	समूहज्ञान
-everybody knows	सर्वांना माहीत आहे
-common knowledge	सामायिक ज्ञान
-epistemic closure	ज्ञानाचे संवरण
-veridicality	ज्ञानाची सत्यता
-positive introspection	सकारात्मक आत्मनिरीक्षण
-negative introspection	नकारात्मक आत्मनिरीक्षण
-dynamic epistemic logic	गतिशील ज्ञानविषयक तर्कशास्त्र
-informational event	माहितीपर घटना
-update	अद्यतन
-public announcement logic	सार्वजनिक घोषणा तर्कशास्त्र
-topological semantics	सांस्थितिक चिन्हार्थमीमांसा
-topological space	सांस्थितिक अवकाश
-topology (open-subset collection)	संस्थिति
-topological model	सांस्थितिक प्रतिमान
-counterfactual	प्रतिवास्तविक विधान
-counterfactual conditional	प्रतिवास्तविक सशर्त विधान
-indicative conditional	निश्चयार्थी सशर्त विधान
-subjunctive conditional	संकेतार्थी सशर्त विधान
-sphere model	गोलक प्रतिमान
-system of spheres	गोलकांची प्रणाली
-iterative conception of set	संचांची क्रमिक संकल्पना
-cumulative-iterative approach	संचयी-क्रमिक पद्धत
-predicative definition	स्वसमावेशरहित व्याख्या
-impredicative definition	स्वसमावेशक व्याख्या
-predicative comprehension (sets)	स्वसमावेशरहित गुणधर्माधारित संचरचना
-extension of a concept	संकल्पनेचा विस्तार
-Basic Law V (Frege)	मूलनियम पाच
-ordinal	क्रमसूचक संख्या
-transfinite ordinal	अनंतपार क्रमसूचक संख्या
-order-isomorphic	क्रम-समरूपी
-order-isomorphism	क्रम-समरूपण
-Axiom of Replacement	प्रतिस्थापनाचे स्वयंसिद्धक
-Replacement Schema	प्रतिस्थापन-रूपबंध
-transitive closure	संक्रमक संवरण
-Zermelo set theory with Foundation (Z)	पायाभूततेसह झर्मेलो संच उपपत्ती
-extrinsic justification of an axiom	बाह्य समर्थन
-intrinsic justification of an axiom	आंतरिक समर्थन
-Level Theory (LT)	स्तर उपपत्ती
-Zr (LT plus Infinity and Powersets, with ranks)	प्रतांक असलेली झर्मेलो-सामर्थ्याची स्तर उपपत्ती
-limitation-of-size principle	आकारमानाच्या मर्यादेचे तत्त्व
-absolute infinity	निरपेक्ष अनंतता
-stages are inexhaustible	टप्पे संपवता येत नाहीत
-Reflection Schema	प्रतिबिंबन रूपबंध
-Reflection	प्रतिबिंबन
-synthetic definition of ordinal operations	संश्लेषणात्मक व्याख्या
-recursive definition of ordinal operations	पुनरावर्ती व्याख्या
-aleph sequence	अलेफ क्रमिका
-beth sequence	बेथ क्रमिका
-Continuum Hypothesis	सांतत्य गृहीतक
-Generalized Continuum Hypothesis	सामान्यीकृत सांतत्य गृहीतक
-aleph-fixed point	अलेफ-स्थिरबिंदू
-beth-fixed point	बेथ-स्थिरबिंदू
-Banach–Tarski Paradox	बानाख--टार्स्की विरोधापत्ती
-measurable	मापनीय
-measure	माप
-rigid motion	दृढ गती
-rotation	घूर्णन
-translation	स्थानांतरण
-Vitali’s Paradox	वितालीची विरोधापत्ती
-sigma-algebra	सिग्मा-बीजगणित
-countable additivity	गणनीय योगशीलता
-unit circle	एकक वर्तुळ
-sphere surface	गोलकाचा पृष्ठभाग
-Hausdorff’s Paradox	हाउसडॉर्फची विरोधापत्ती
-methods	पद्धती
-proof-writing methodology	सिद्धता-लेखन
-definiendum	व्याख्येय
-definiens	व्याख्यापक
-induction basis	विगमनाचा आधार
-induction step	विगमनाची पायरी
-nice terms	नीटस पदे
-supernice terms (toy grammar)	अतिनीटस पदे
-History part	इतिहास
-Biographies chapter	चरित्रे
-Stephen Kleene	स्टीफन क्लिनी
-Barkley Rosser	बार्कली रोसर
-Emmy Noether	एमी नोएथर
-Noetherian	नोएथरियन
-ascending chain condition	आरोही साखळी अट
-descending chain condition	अवरोही साखळी अट
-Noetherian induction	नोएथरियन विगमन
-recursion theory (research field)	पुनरावर्तन सिद्धान्त
-recursive function theory (research field)	पुनरावर्ती फलनांचा सिद्धान्त
-Hilbert's tenth problem	हिल्बर्ट यांची दहावी समस्या
-Diophantine problem	डायोफँटाइन समस्या
-MRDP theorem	MRDP प्रमेय
-logical consequence (semantic relation)	तार्किक निष्पन्नता
-differentiation	अवकलन
-derivative	अवकलज
-continuity	सातत्य
-continuous	सतत
-differentiable	अवकलनीय
-binary notation	द्विमान निरूपण
-binary expansion of a real	द्विमान विस्तार
-pointwise limit	बिंदुनिहाय सीमा
-uniform convergence	समसमान अभिसरण
-generalization	व्यापकीकरण
-weak and strong generalization on constants	स्थिरांकांवरील दुर्बल व प्रबळ व्यापकीकरण
-right fold	उजवी घडी
-accumulator function for a lambda-encoded list	संचायक फलन
-Maehara’s lemma	माएहाराचे पूर्वप्रमेय
-midsequent	मध्य-क्रमवर्ती
-midsequent theorem	मध्य-क्रमवर्ती प्रमेय
-prenex formula	अग्र-संख्यापक सूत्र
-prenex form	अग्र-संख्यापक रूप
-Herbrand's theorem	एरब्राँचे प्रमेय
-Herbrand disjunction	एरब्राँचा विकल्पयोग
-normalization theorem (natural deduction)	प्रमाणरूपीकरण प्रमेय
-clean eigenvariable inference	स्वच्छ आयगेन-चर अनुमान
-dirty eigenvariable inference	अस्वच्छ आयगेन-चर अनुमान
-principal formula	मुख्य सूत्र
-major and minor premises	प्रमुख आणि गौण आधारविधाने
-multiset	बहुसंच
-multiplicity of a formula in a sequent antecedent	सूत्राच्या प्रतींची संख्या
-normal proof; formal derivation in normal form	प्रमाणरूप निष्पत्ती
-permutation conversion	क्रमपरिवर्तन रूपांतरण
-reduction conversion	न्यूनीकरण रूपांतरण
-König’s lemma	क्योनिगचे पूर्वप्रमेय
-signed tableau	चिन्हांकित टॅब्लो
-signed formula (true or false)	चिन्हांकित सूत्र
-Curry--Howard	करी--हॉवर्ड
-proofs-as-programs	सिद्धता म्हणजे कार्यक्रम
-propositions-as-types correspondence	विधाने म्हणजे प्रकार अनुरूपता
-normalization property	प्रमाणरूपीकरणाचा गुणधर्म
-strong normalization	प्रबळ प्रमाणरूपीकरण
-confluent	संगमशील
-weak Church--Rosser property	दुर्बल चर्च–रोसर गुणधर्म
-Newman’s lemma	न्यूमनचे पूर्वप्रमेय
-constructor	रचनाकार
-destructor (proof-term rule symbols)	विघटक
-conjunctive normal form	संधियोगीय प्रमाण रूप
-height-preserving invertibility	उंची जपून व्युत्क्रमणीयता
-inversion lemma	व्युत्क्रमण पूर्वप्रमेय
-side formula; context formula	संदर्भातील सूत्र
-active formula; auxiliary formula	सक्रिय सूत्र
-subproof (formal derivation subtree)	उपनिष्पत्ती
-immediate subproof (formal derivation subtree)	तात्काळ उपनिष्पत्ती
-second-order relation variable	द्वितीय-क्रम संबंधचर
-function variable	फलनचर
-formal meta-logic	आकारिक अधितर्कशास्त्र
-formal methods	आकारिक पद्धती
-!!{axiomatizability} (configured term token)	निर्णेय स्वयंसिद्धकसंचाने निरूपणयोग्यता
-!!{axiomatizable} (configured term token)	निर्णेय स्वयंसिद्धकसंचाने निरूपणयोग्य
-!!{axiomatized} (configured term token)	स्वयंसिद्धकांद्वारे निरूपित
-!!{biconditional} (configured term token)	द्विसशर्त
-!!{bijection} (configured term token)	एकास-एक आच्छादन
-!!{bijective} (configured term token)	एकास-एक व आच्छादक
-!!{c.e.} (configured term token)	संगणनक्षमपणे प्रगणनीय
-!!{colorC} (configured term token)	लाल
-!!{colorD} (configured term token)	निळा
-!!{colorE} (configured term token)	हिरवा
-!!{complete} (configured term token)	संपूर्ण
-!!{computably enumerable} (configured term token)	संगणनक्षमपणे प्रगणनीय
-!!{conditional} (configured term token)	सशर्त
-!!{constant} (configured term token)	स्थिरांक
-!!{decidable} (configured term token)	निर्णेय
-!!{denumerable} (configured term token)	गणनीय अनंत
-!!{depth} (configured term token)	खोली
-!!{derivability} (configured term token)	निष्पन्नता
-!!{derivable} (configured term token)	निष्पन्न करता येण्याजोगे
-!!{derivation} (configured term token)	निष्पत्ती
-!!{derive} (configured term token)	निष्पन्न
-!!{discharge} (configured term token)	मुक्त
-!!{discharged} (configured term token)	मुक्त केलेले
-!!{domain} (configured term token)	प्रांत
-!!{element} (configured term token)	घटक
-!!{elimination} (configured term token)	विलोपन
-!!{enumerable} (configured term token)	गणनीय
-!!{falsity} (configured term token)	असत्यता
-!!{formula} (configured term token)	सूत्र
-!!{free for} (configured term token)	आदेशनासाठी मुक्त
-!!{function} (configured term token)	फलनचिन्ह
-!!{height} (configured term token)	उंची
-!!{hp} (configured term token)	उंची
-!!{identity} (configured term token)	एकरूपता
-!!{injection} (configured term token)	एकास-एक फलन
-!!{injective} (configured term token)	एकास-एक
-!!{introduction} (configured term token)	प्रवेशन
-!!{lambda definable} (configured term token)	लॅम्डा-परिभाष्य
-!!{lambda define} (configured term token)	लॅम्डा-परिभाषित
-!!{lambda defined} (configured term token)	लॅम्डा-परिभाषित
-!!{language} (configured term token)	भाषा
-!!{main operator} (configured term token)	मुख्य संकारक
-!!{nonderivability} (configured term token)	अनिष्पन्नता
-!!{nonenumerable} (configured term token)	अगणनीय
-!!{operator} (configured term token)	संकारक
-!!{parameter} (configured term token)	प्राचल
-!!{predicate} (configured term token)	विधेय
-!!{proof} (configured term token)	निष्पत्ती
-!!{propositional variable} (configured term token)	विधानीय चर
-!!{provable} (configured term token)	निष्पन्न करता येण्याजोगे
-!!{prove} (configured term token)	निष्पन्न
-!!{proving} (configured term token)	निष्पन्न करणे
-!!{relational model} (configured term token)	संबंधी प्रतिमान
-!!{represents} (configured term token)	निरूपण
-!!{sentence} (configured term token)	वाक्य
-!!{sentences} (configured term token)	वाक्ये
-!!{signed formula} (configured term token)	चिन्हांकित सूत्र
-!!{structure} (configured term token)	रचना
-!!{subformula} (configured term token)	उपसूत्र
-!!{surjection} (configured term token)	आच्छादन
-!!{surjective} (configured term token)	आच्छादक
-!!{tableau} (configured term token)	टॅब्लो
-!!{truth} (configured term token)	सत्यता
-!!{undischarged} (configured term token)	मुक्त न केलेले
-!!{valuation} (configured term token)	सत्य-मूल्यांकन
-!!{value} (configured term token)	मूल्य
-!!{variable} (configured term token)	चर
-conjunct	संधियोगघटक
-conjunction elimination	संधियोग विलोपन
-conjunction introduction	संधियोग प्रवेशन
-disjunctive normal form	विकल्पयोगीय प्रमाण रूप
-undecidable	अनिर्णेय
-expression (formal syntax)	अभिव्यक्ती
-computational complexity	संगणकीय गुंतागुंत
-effective procedure	प्रभावी प्रक्रिया
-pseudo-code	छद्म-संकेतलेखन
-reflexivity	परावर्तिता
-graph theory	आलेख सिद्धान्त
-syllogism	संवाक्य
-combinatorial	संयोजनात्मक
-substitutability of identicals	एकरूप वस्तूंची आदेशनयोग्यता
-diagonalization (syntactic self-application)	कर्णीकरण
-diagonalized formula or sentence	कर्णीकरणाने मिळालेले सूत्र किंवा वाक्य
-label (proof assumption or inference marker)	खूण
-coding; encoding	सांकेतीकरण
-number theory (discipline)	संख्या सिद्धान्त
-alpha-equivalence class	अल्फा-तुल्यतावर्ग
-universal accessibility relation or frame	वैश्विक संबंध किंवा चौकट
-model theory (discipline)	प्रतिमान सिद्धान्त
-isomorphism (witnessing map)	समरूपण
-predicate-application argument	फलसाधक
-metavariable	अधिचर
-non-vacuously true	रिक्त नसलेल्या अर्थाने सत्य
-diagonal halting set	कर्णरेषीय थांबण्याचा संच
-vacuous substitution	रिक्त आदेशन
-inference (single formal inference step)	अनुमान
-proof search	सिद्धता-शोध
-tautological implication	सर्वतः सत्य अभिव्यंजन
-universal relation (the whole Cartesian square)	वैश्विक संबंध
-definition (display heading)	व्याख्या
-example (display heading)	उदाहरण
-proposition (named mathematical statement; display heading)	विधान
-exercise or problem (display heading)	सराव
-premise sequent	आधारक्रमवर्ती
-Stages-are-key	टप्पे मूलभूत आहेत
-Stages-are-ordered	टप्पे क्रमित आहेत
-Stages-accumulate	टप्प्यांत संचय होतो
-Stages-keep-going	टप्पे पुढे चालू राहतात
-Stages-hit-infinity	टप्पे अनंततेपर्यंत पोहोचतात
-Limitation-of-size	आकारमानाच्या मर्यादेचे तत्त्व
-Stages-are-inexhaustible	टप्पे संपवता येत नाहीत
-Stages-are-super-cofinal	संचाने निर्देशांकित प्रत्येक टप्पा-कुटुंबापुढे टप्पा असतो
-is atomic	$#3$ हे अणुसूत्र आहे.
-exercise.	हा भाग सरावासाठी.
-equation	समीकरण
-nonderivability	अनिष्पन्नता
-prove	निष्पन्न
-proving	निष्पन्न करणे
-provable	निष्पन्न करता येण्याजोगे
-provability	निष्पन्नता
-nonprovability	अनिष्पन्नता
-nonenumerable	अगणनीय
-c.e.	संगणनक्षमपणे प्रगणनीय
-lambda define	लॅम्डा-परिभाषित
-lambda defined	लॅम्डा-परिभाषित
-lambda definable	लॅम्डा-परिभाष्य
-colorC	लाल
-colorD	निळा
-colorE	हिरवा
+english	translation	source
+constant	स्थिरांक	मराठी विश्वकोश परिभाषा
+formula	सूत्र	गणितशास्त्र परिभाषा कोश (Directorate of Languages, Maharashtra); मराठी विश्वकोश परिभाषा
+subformula	उपसूत्र	
+sentence	वाक्य	मराठी विश्वकोश परिभाषा
+signed formula	चिन्हांकित सूत्र	
+variable	चर	मराठी विश्वकोश परिभाषा
+propositional variable	विधानीय चर	
+parameter	प्राचल	गणितशास्त्र परिभाषा कोश (Directorate of Languages, Maharashtra)
+argument	फलसाधक	
+predicate	विधेय	मराठी विश्वकोश परिभाषा
+function (symbol)	फलनचिन्ह	
+identity	एकरूपता	
+operator	संकारक	
+main operator	मुख्य संकारक	
+conditional	सशर्त	गणितशास्त्र परिभाषा कोश (Directorate of Languages, Maharashtra); मराठी विश्वकोश परिभाषा
+biconditional	द्विसशर्त	
+falsity	असत्यता	
+truth	सत्यता	गणितशास्त्र परिभाषा कोश (Directorate of Languages, Maharashtra); मराठी विश्वकोश परिभाषा
+language	भाषा	मराठी विश्वकोश परिभाषा
+structure	रचना	मराठी विश्वकोश परिभाषा
+domain	प्रांत	मराठी विश्वकोश परिभाषा
+value	मूल्य	गणितशास्त्र परिभाषा कोश (Directorate of Languages, Maharashtra); मराठी विश्वकोश परिभाषा
+valuation	सत्य-मूल्यांकन	
+relational model	संबंधी प्रतिमान	
+derivation	निष्पत्ती	
+derive	निष्पन्न	
+derivable	निष्पन्न करता येण्याजोगे	
+derivability	निष्पन्नता	
+nonderivability	अनिष्पन्नता	
+proof	निष्पत्ती	
+prove	निष्पन्न	
+provable	निष्पन्न करता येण्याजोगे	
+tableau	टॅब्लो	
+introduction	प्रवेशन	
+elimination	विलोपन	मराठी विश्वकोश परिभाषा
+discharge	मुक्त	मराठी विश्वकोश परिभाषा
+discharged	मुक्त केलेले	
+undischarged	मुक्त न केलेले	
+complete	संपूर्ण	गणितशास्त्र परिभाषा कोश (Directorate of Languages, Maharashtra)
+axiomatized	स्वयंसिद्धकांद्वारे निरूपित	
+axiomatizable	निर्णेय स्वयंसिद्धकसंचाने निरूपणयोग्य	
+axiomatizability	निर्णेय स्वयंसिद्धकसंचाने निरूपणयोग्यता	
+represents	निरूपण	
+decidable	निर्णेय	गणितशास्त्र परिभाषा कोश (Directorate of Languages, Maharashtra)
+enumerable	गणनीय	गणितशास्त्र परिभाषा कोश (Directorate of Languages, Maharashtra); मराठी विश्वकोश परिभाषा
+nonenumerable	अगणनीय	
+denumerable	गणनीय अनंत	
+computably enumerable	संगणनक्षमपणे प्रगणनीय	
+element	घटक	गणितशास्त्र परिभाषा कोश (Directorate of Languages, Maharashtra); मराठी विश्वकोश परिभाषा
+injective	एकास-एक	
+injection	एकास-एक फलन	
+surjective	आच्छादक	
+surjection	आच्छादन	
+bijective	एकास-एक व आच्छादक	
+bijection	एकास-एक आच्छादन	
+height	उंची	गणितशास्त्र परिभाषा कोश (Directorate of Languages, Maharashtra)
+depth	खोली	
+lambda definable	लॅम्डा-परिभाष्य	
+set	संच	मराठी विश्वकोश परिभाषा
+set theory	संच उपपत्ती	
+subset	उपसंच	मराठी विश्वकोश परिभाषा
+proper subset	उचित उपसंच	गणितशास्त्र परिभाषा कोश (Directorate of Languages, Maharashtra)
+empty set	रिक्त संच	गणितशास्त्र परिभाषा कोश (Directorate of Languages, Maharashtra)
+union	संयोग	गणितशास्त्र परिभाषा कोश (Directorate of Languages, Maharashtra)
+intersection	छेद	गणितशास्त्र परिभाषा कोश (Directorate of Languages, Maharashtra); मराठी विश्वकोश परिभाषा
+disjoint	विभक्त	गणितशास्त्र परिभाषा कोश (Directorate of Languages, Maharashtra)
+difference	फरक	गणितशास्त्र परिभाषा कोश (Directorate of Languages, Maharashtra)
+power set	घातसंच	गणितशास्त्र परिभाषा कोश (Directorate of Languages, Maharashtra)
+Cartesian product	कार्तीय गुणाकार	
+ordered pair	क्रमित जोडी	गणितशास्त्र परिभाषा कोश (Directorate of Languages, Maharashtra)
+finite	सांत	गणितशास्त्र परिभाषा कोश (Directorate of Languages, Maharashtra)
+infinite	अनंत	गणितशास्त्र परिभाषा कोश (Directorate of Languages, Maharashtra); मराठी विश्वकोश परिभाषा
+transfinite	सांतातीत	गणितशास्त्र परिभाषा कोश (Directorate of Languages, Maharashtra); मराठी विश्वकोश परिभाषा
+countable	गणनीय	गणितशास्त्र परिभाषा कोश (Directorate of Languages, Maharashtra); मराठी विश्वकोश परिभाषा
+class	वर्ग	गणितशास्त्र परिभाषा कोश (Directorate of Languages, Maharashtra); मराठी विश्वकोश परिभाषा
+collection	संग्रह	
+relation	संबंध	गणितशास्त्र परिभाषा कोश (Directorate of Languages, Maharashtra); मराठी विश्वकोश परिभाषा
+binary relation	द्विस्थानी संबंध	
+reflexive	परावर्ती	मराठी विश्वकोश परिभाषा
+symmetric	सममित	मराठी विश्वकोश परिभाषा
+antisymmetric	प्रतिसममित	गणितशास्त्र परिभाषा कोश (Directorate of Languages, Maharashtra); मराठी विश्वकोश परिभाषा
+transitive	संक्रमक	
+equivalence relation	तुल्यता संबंध	मराठी विश्वकोश परिभाषा
+equivalence class	तुल्यतावर्ग	
+equivalent	सममूल्य	गणितशास्त्र परिभाषा कोश (Directorate of Languages, Maharashtra); मराठी विश्वकोश परिभाषा
+partial order	आंशिक क्रम	गणितशास्त्र परिभाषा कोश (Directorate of Languages, Maharashtra)
+linear order	रेषीय क्रम	गणितशास्त्र परिभाषा कोश (Directorate of Languages, Maharashtra)
+well-ordering	सुक्रमण	
+well-founded	सुस्थापित	
+function (of mathematics)	फलन	मराठी विश्वकोश परिभाषा
+codomain	सहप्रांत	मराठी विश्वकोश परिभाषा
+range	व्याप्ती	मराठी विश्वकोश परिभाषा
+inverse	व्युत्क्रम	मराठी विश्वकोश परिभाषा
+composition	संयोजन	मराठी विश्वकोश परिभाषा
+partial function	आंशिक फलन	
+sequence	क्रमिका	गणितशास्त्र परिभाषा कोश (Directorate of Languages, Maharashtra)
+string of symbols	चिन्हमाला	
+symbol	चिन्ह	मराठी विश्वकोश परिभाषा
+natural number	नैसर्गिक संख्या	गणितशास्त्र परिभाषा कोश (Directorate of Languages, Maharashtra)
+integer	पूर्णांक	गणितशास्त्र परिभाषा कोश (Directorate of Languages, Maharashtra); मराठी विश्वकोश परिभाषा
+rational number	परिमेय संख्या	गणितशास्त्र परिभाषा कोश (Directorate of Languages, Maharashtra)
+irrational	अपरिमेय	गणितशास्त्र परिभाषा कोश (Directorate of Languages, Maharashtra); मराठी विश्वकोश परिभाषा
+real number	वास्तव संख्या	गणितशास्त्र परिभाषा कोश (Directorate of Languages, Maharashtra)
+limit	सीमा	गणितशास्त्र परिभाषा कोश (Directorate of Languages, Maharashtra); मराठी विश्वकोश परिभाषा
+ring	वलय	गणितशास्त्र परिभाषा कोश (Directorate of Languages, Maharashtra); मराठी विश्वकोश परिभाषा
+field	क्षेत्र	गणितशास्त्र परिभाषा कोश (Directorate of Languages, Maharashtra)
+least upper bound	लघुतम ऊर्ध्वबंध	मराठी विश्वकोश परिभाषा
+commutative	क्रमनिरपेक्ष	गणितशास्त्र परिभाषा कोश (Directorate of Languages, Maharashtra); मराठी विश्वकोश परिभाषा
+associative	सहचारी	
+prime	अविभाज्य	गणितशास्त्र परिभाषा कोश (Directorate of Languages, Maharashtra); मराठी विश्वकोश परिभाषा
+ordinal	क्रमसूचक संख्या	
+cardinal	संचांक	
+order type	क्रमप्रकार	
+choice (axiom)	निवड	गणितशास्त्र परिभाषा कोश (Directorate of Languages, Maharashtra)
+separation (axiom)	विभक्तीकरण	मराठी विश्वकोश परिभाषा
+replacement (axiom)	प्रतिस्थापन	गणितशास्त्र परिभाषा कोश (Directorate of Languages, Maharashtra); मराठी विश्वकोश परिभाषा
+foundation (axiom)	पायाभूतता	
+infinity (axiom)	अनंतता	गणितशास्त्र परिभाषा कोश (Directorate of Languages, Maharashtra); मराठी विश्वकोश परिभाषा
+extensionality	विस्तारात्मकता	
+cumulative-iterative	संचयी-क्रमिक	
+stage	टप्पा	मराठी विश्वकोश परिभाषा
+hierarchy	पदानुक्रम	
+urelement	मूलघटक	
+logic	तर्कशास्त्र	गणितशास्त्र परिभाषा कोश (Directorate of Languages, Maharashtra); मराठी विश्वकोश परिभाषा
+propositional logic	विधानीय तर्कशास्त्र	
+first-order logic	प्रथम-क्रम तर्कशास्त्र	
+second-order logic	द्वितीय-क्रम तर्कशास्त्र	
+modal logic	मोडल तर्कशास्त्र	
+intuitionism	अंतःप्रज्ञावाद	मराठी विश्वकोश परिभाषा
+classical	अभिजात	
+many-valued	बहुमूल्य	
+proposition; statement	विधान	गणितशास्त्र परिभाषा कोश (Directorate of Languages, Maharashtra); मराठी विश्वकोश परिभाषा
+atomic	आण्विक	
+negation	नकरण	गणितशास्त्र परिभाषा कोश (Directorate of Languages, Maharashtra)
+conjunction	संधियोग	
+disjunction	विकल्पयोग	
+connective	संयोजक	मराठी विश्वकोश परिभाषा
+quantifier	संख्यापक	
+universal quantifier	वैश्विक संख्यापक	
+existential quantifier	अस्तित्ववाची संख्यापक	
+free variable	मुक्त चर	
+bound variable	बद्ध चर	
+scope	व्याप्ती	
+substitution	आदेशन	
+term	पद	गणितशास्त्र परिभाषा कोश (Directorate of Languages, Maharashtra); मराठी विश्वकोश परिभाषा
+expression	अभिव्यक्ती	मराठी विश्वकोश परिभाषा
+syntax	विन्यासमीमांसा	
+semantics	चिन्हार्थमीमांसा	
+truth value	सत्यतामूल्य	गणितशास्त्र परिभाषा कोश (Directorate of Languages, Maharashtra)
+truth table	सत्यताकोष्टक	गणितशास्त्र परिभाषा कोश (Directorate of Languages, Maharashtra)
+truth-functional	सत्यता-फलनात्मक	
+tautology	सर्वतः सत्य	
+law of excluded middle	विमध्य सिद्धान्त	
+paradox	विरोधापत्ती	मराठी विश्वकोश परिभाषा
+contradiction	व्याघात	मराठी विश्वकोश परिभाषा
+valid	वैध	मराठी विश्वकोश परिभाषा
+validity	वैधता	
+logical consequence	तार्किक निष्पन्नता	
+satisfiable	पूर्ततायोग्य	
+satisfaction	पूर्ती	
+model	प्रतिमान	गणितशास्त्र परिभाषा कोश (Directorate of Languages, Maharashtra); मराठी विश्वकोश परिभाषा
+standard model	मानक प्रतिमान	
+non-standard	अमानक	
+interpretation	अर्थनिर्धारण	
+variable assignment	चर-मूल्यांकन	
+isomorphism	समरूपण	मराठी विश्वकोश परिभाषा
+consistent	सुसंगत	गणितशास्त्र परिभाषा कोश (Directorate of Languages, Maharashtra); मराठी विश्वकोश परिभाषा
+inconsistent	विसंगत	गणितशास्त्र परिभाषा कोश (Directorate of Languages, Maharashtra)
+soundness	निर्दोषता	
+completeness	संपूर्णता	गणितशास्त्र परिभाषा कोश (Directorate of Languages, Maharashtra)
+compactness	संहतता	गणितशास्त्र परिभाषा कोश (Directorate of Languages, Maharashtra)
+incompleteness	अपूर्णता	
+undecidable	अनिर्णेय	
+theory	उपपत्ती	गणितशास्त्र परिभाषा कोश (Directorate of Languages, Maharashtra); मराठी विश्वकोश परिभाषा
+axiom	स्वयंसिद्धक	मराठी विश्वकोश परिभाषा
+axiom schema	स्वयंसिद्धक-रूपबंध	
+theorem	प्रमेय	मराठी विश्वकोश परिभाषा
+lemma	पूर्वप्रमेय	मराठी विश्वकोश परिभाषा
+corollary	अनुप्रमेय	
+definition	व्याख्या	गणितशास्त्र परिभाषा कोश (Directorate of Languages, Maharashtra); मराठी विश्वकोश परिभाषा
+proof (in the text)	सिद्धता	गणितशास्त्र परिभाषा कोश (Directorate of Languages, Maharashtra); मराठी विश्वकोश परिभाषा
+inference	अनुमान	गणितशास्त्र परिभाषा कोश (Directorate of Languages, Maharashtra); मराठी विश्वकोश परिभाषा
+argument (reasoning)	युक्तिवाद	गणितशास्त्र परिभाषा कोश (Directorate of Languages, Maharashtra); मराठी विश्वकोश परिभाषा
+premise	आधारविधान	मराठी विश्वकोश परिभाषा
+conclusion	निष्कर्ष	गणितशास्त्र परिभाषा कोश (Directorate of Languages, Maharashtra); मराठी विश्वकोश परिभाषा
+assumption, hypothesis	गृहीतक	मराठी विश्वकोश परिभाषा
+natural deduction	नैसर्गिक निगमन	
+deduction	निगमन	गणितशास्त्र परिभाषा कोश (Directorate of Languages, Maharashtra); मराठी विश्वकोश परिभाषा
+sequent	क्रमवर्ती	
+sequent calculus	क्रमवर्ती कलन	
+antecedent	पूर्वांग	मराठी विश्वकोश परिभाषा
+succedent	उत्तरांग	
+weakening	दुर्बलीकरण	
+contraction	आकुंचन	गणितशास्त्र परिभाषा कोश (Directorate of Languages, Maharashtra); मराठी विश्वकोश परिभाषा
+exchange	अदलाबदल	
+cut elimination	कट-निर्मूलन	
+structural rule	संरचनात्मक नियम	
+eigenvariable	आयगेन चर	
+normal form	प्रसामान्य रूप	गणितशास्त्र परिभाषा कोश (Directorate of Languages, Maharashtra)
+normalization	प्रसामान्यीकरण	मराठी विश्वकोश परिभाषा
+normal modal logic	प्रसामान्य मोडल तर्कशास्त्र	
+induction	विगमन	गणितशास्त्र परिभाषा कोश (Directorate of Languages, Maharashtra); मराठी विश्वकोश परिभाषा
+induction hypothesis	विगमन गृहीतक	
+recursion	पुनरावर्तन	
+primitive recursive	आदिम पुनरावर्ती	
+minimization	लघुतमीकरण	मराठी विश्वकोश परिभाषा
+computable	संगणनक्षम	गणितशास्त्र परिभाषा कोश (Directorate of Languages, Maharashtra)
+computation	संगणन	गणितशास्त्र परिभाषा कोश (Directorate of Languages, Maharashtra); मराठी विश्वकोश परिभाषा
+algorithm	अल्गोरिदम	
+effective	प्रभावी	मराठी विश्वकोश परिभाषा
+Turing machine	ट्यूरिंग यंत्र	
+halting problem	थांबण्याची समस्या	
+Church–Turing thesis	चर्च--ट्यूरिंग प्रबंध	
+input	आदान	मराठी विश्वकोश परिभाषा
+output	प्रदान	मराठी विश्वकोश परिभाषा
+state	अवस्था	मराठी विश्वकोश परिभाषा
+tape	फीत	
+lambda calculus	लॅम्डा कलन	
+abstraction	अमूर्तीकरण	मराठी विश्वकोश परिभाषा
+application	उपयोजन	गणितशास्त्र परिभाषा कोश (Directorate of Languages, Maharashtra); मराठी विश्वकोश परिभाषा
+reduction	न्यूनीकरण	मराठी विश्वकोश परिभाषा
+redex	रेडेक्स	
+type	प्रकार	मराठी विश्वकोश परिभाषा
+arithmetic	अंकगणित	मराठी विश्वकोश परिभाषा
+arithmetization	अंकगणितीकरण	मराठी विश्वकोश परिभाषा
+numeral	संख्यांक	
+representable	निरूपणीय	
+fixed point	स्थिरबिंदू	
+successor	उत्तरवर्ती	
+exponentiation	घातांकन	
+possible world	शक्य जग	
+accessibility relation	प्राप्यता संबंध	
+frame	चौकट	गणितशास्त्र परिभाषा कोश (Directorate of Languages, Maharashtra); मराठी विश्वकोश परिभाषा
+filtration	निस्यंदन	
+bisimulation	द्विअनुकरण	
+counterfactual	प्रतिवास्तविक	
+epistemic	ज्ञानविषयक	
+temporal	कालिक	
+designated	निर्दिष्ट	
+initial segment	आरंभीचा खंड	
+unique readability	एकमेव वाचनीयता	
+counterexample	प्रतिउदाहरण	
+closed under	खाली बंद	
+impredicative	स्वसमावेशक	
+diagonal argument	कर्णरेषीय	
+tree	वृक्ष	मराठी विश्वकोश परिभाषा
+branch	शाखा	गणितशास्त्र परिभाषा कोश (Directorate of Languages, Maharashtra); मराठी विश्वकोश परिभाषा
+graph	आलेख	गणितशास्त्र परिभाषा कोश (Directorate of Languages, Maharashtra); मराठी विश्वकोश परिभाषा
+interpolation	अंतर्वेशन	गणितशास्त्र परिभाषा कोश (Directorate of Languages, Maharashtra); मराठी विश्वकोश परिभाषा
+definability	परिभाष्यता	
+reduct	न्यूनीकृत रचना	
+expansion, extension	विस्तार	गणितशास्त्र परिभाषा कोश (Directorate of Languages, Maharashtra); मराठी विश्वकोश परिभाषा
+saturated	संतृप्त	मराठी विश्वकोश परिभाषा
+instance	दृष्टांत	
+arbitrary	स्वेच्छ	मराठी विश्वकोश परिभाषा
+unique	एकमेव	गणितशास्त्र परिभाषा कोश (Directorate of Languages, Maharashtra)
+trivial	क्षुल्लक	गणितशास्त्र परिभाषा कोश (Directorate of Languages, Maharashtra)
+property	गुणधर्म	गणितशास्त्र परिभाषा कोश (Directorate of Languages, Maharashtra); मराठी विश्वकोश परिभाषा
+metatheory	अधिउपपत्ती	

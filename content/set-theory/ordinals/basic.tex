@@ -28,9 +28,9 @@ $b$ संक्रमक आहे हे पाहण्यासाठी $x 
 \olref{ordmemberord} वरून थेट मिळते.
 \end{proof}
 
-पुढील दोन मुख्य निष्कर्षांचा, \olref{ordinductionschema} आणि \olref{ordtrichotomy} यांचा, साधारण आशय असा की क्रमसूचक संख्याच सदस्यत्वाने सुक्रमित होतात:
+पुढील दोन मुख्य निष्कर्षांचा, \olref{ordinductionschema} आणि \olref{ordtrichotomy} यांचा, साधारण आशय असा की क्रमसूचक संख्या स्वतःच सदस्यत्वाने सुक्रमित होतात:
 
-\begin{thm}[अनंतपार विगमन]\ollabel{ordinductionschema}
+\begin{thm}[सांतातीत विगमन]\ollabel{ordinductionschema}
 कोणत्याही सूत्र $\phi(x)$ साठी:
 \[
 	\text{जर }\exists \alpha \phi(\alpha)\text{, तर }\exists \alpha(\phi(\alpha)
@@ -42,7 +42,7 @@ $b$ संक्रमक आहे हे पाहण्यासाठी $x 
 \begin{proof}
 %\olref{ordinductionschema1}.
 एखाद्या क्रमसूचक संख्या $\alpha$ साठी $\phi(\alpha)$ मानू. $ (\forall \beta
-\in \alpha) \lnot \phi(\beta)$ असेल, तर सिद्धता झाली. अन्यथा, $\alpha$ ही क्रमसूचक संख्या असल्याने तिच्यात $\phi$ ची पूर्ति करणारा $\in$-लघुतम !!{element} मिळतो; \olref{ordmemberord} वरून तोही क्रमसूचक संख्या आहे.
+\in \alpha) \lnot \phi(\beta)$ असेल, तर सिद्धता झाली. अन्यथा, $\alpha$ ही क्रमसूचक संख्या असल्याने तिच्यात $\phi$ ची पूर्ती करणारा $\in$-लघुतम !!{element} मिळतो; \olref{ordmemberord} वरून तोही क्रमसूचक संख्या आहे.
 %\olref{ordinductionschema2}. Suppose there is some ordinal
 %	$\gamma$ such that $\lnot\phi(\gamma)$. Then by
 %	\olref{ordinductionschema1}, there is an $\in$-minimal ordinal
@@ -54,7 +54,7 @@ $b$ संक्रमक आहे हे पाहण्यासाठी $x 
 \text{जर }\forall \alpha((\forall \beta \in \alpha)\phi(\beta) \lif
 \phi(\alpha))\text{, तर }\forall \alpha\phi(\alpha)
 \]
-यासाठी \olref{ordinductionschema} मध्ये $\lnot\phi(\alpha)$ घेऊन प्राथमिक तार्किक रूपांतरे करावी लागतात.
+यासाठी \olref{ordinductionschema} मध्ये $\lnot\phi(\alpha)$ घेऊन प्राथमिक तार्किक रूपांतरे केली की पुरे.
 
 \begin{thm}[त्रिपर्याय]\ollabel{ordtrichotomy}
 कोणत्याही क्रमसूचक संख्या $\alpha$ आणि $\beta$ साठी $\alpha \in \beta \lor \alpha = \beta \lor \beta \in \alpha$.
@@ -114,8 +114,8 @@ $A$ ही क्रमसूचक संख्या असते तेव्
 \noindent
 हा निष्कर्ष \citeauthor{Burali-Forti1897} यांच्या नावाने ओळखला जातो. परंतु सर्व क्रमसूचक संख्यांचा संच आहे असे मानल्यास \emph{व्याघात} निर्माण होतो, हे 1899 मध्ये डेडेकिंड यांना लिहिलेल्या पत्रात प्रथम स्पष्टपणे कँटर यांच्या लक्षात आले. व्हान हायेनूर्ट यांनी सांगितल्याप्रमाणे:
 \begin{quote}
-  बुराली-फोर्ती यांनी स्वतः या व्याघातातून \emph{व्याघाताने सिद्धता करून} असा निष्कर्ष काढला की क्रमसूचक संख्यांचा नैसर्गिक क्रम हा केवळ अंशतः क्रम आहे.
-  \citep[p.~105]{Heijenoort1967}
+  बुराली-फोर्ती यांनी स्वतः या व्याघातातून \emph{व्याघाताने सिद्धता करून} असा निष्कर्ष काढला की क्रमसूचक संख्यांचा नैसर्गिक क्रम हा केवळ आंशिक क्रम आहे.
+  \citep[पृ.~105]{Heijenoort1967}
 \end{quote}
 बुराली-फोर्ती यांची चूक बाजूला ठेवून आतापर्यंतचे निष्कर्ष असे सांगता येतील: क्रमसूचक संख्या या प्रत्येकी सदस्यत्वाने सुक्रमित संच असतात आणि एकत्रितपणेही सदस्यत्वाने सुक्रमित असतात; मात्र त्या एकत्रितपणे संच बनवत नाहीत.
 
@@ -126,7 +126,7 @@ $A$ ही क्रमसूचक संख्या असते तेव्
 \end{prop}
 
 \begin{proof}
-क्रमसूचक संख्यांची अनंत काटेकोरपणे उतरणारी क्रमिका $\alpha_0 > \alpha_1 > \alpha_2 > \ldots$ असती, तर तिच्या सदस्यांत $<$-लघुतम सदस्य नसता; हे \olref{ordinductionschema} शी विसंगत आहे.
+क्रमसूचक संख्यांची अनंत काटेकोरपणे उतरणारी क्रमिका $\alpha_0 > \alpha_1 > \alpha_2 > \ldots$ असती, तर तिच्या सदस्यांत $<$-न्यूनतम सदस्य नसता; हे \olref{ordinductionschema} शी विसंगत आहे.
 \end{proof}
 
 \begin{prop}\ollabel{ordinalsaresubsets}

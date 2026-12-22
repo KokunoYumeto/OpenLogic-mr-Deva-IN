@@ -16,15 +16,14 @@
 $!A \Entails !B$ असेल, तर असे !!a{sentence}~$!C$
 असते (त्याला \emph{अंतर्वेशक} म्हणतात) की
 $!A \Entails !C$ आणि $!C \Entails !B$.
-विशेष म्हणजे, $!C$ मधील सर्व !!{constant}s आणि
+महत्त्वाचे म्हणजे, $!C$ मधील सर्व !!{constant}s आणि
 !!{predicate}s हे $!A$ व $!B$ या दोन्हींमध्ये येतील
 असे $!C$ निवडता येते. (येथे कोणतीही !!{function}s
 नाहीत असे गृहीत धरतो.) ही अट नसेल, तर
 $!A$ आणि $!B$ हेच सहजपणे अंतर्वेशक ठरतील.
 
 अंतर्वेशन प्रमेय अभिजात प्रथम-क्रम तर्कशास्त्राला लागू होते.
-त्याचा शोध प्रथम-क्रम तर्कशास्त्राचा ``शेवटचा महत्त्वाचा गुणधर्म''
-शोधला गेल्याप्रमाणे वर्णिला गेला आहे.
+शोधला गेलेला ``प्रथम-क्रम तर्कशास्त्राचा शेवटचा महत्त्वाचा गुणधर्म'' असे त्याचे वर्णन केले गेले आहे.
 प्रतिमान सिद्धान्त आणि स्वयंचलित तर्कपद्धती यांत त्याचे
 महत्त्वाचे उपयोग आहेत. त्यामागील मूळ प्रेरणा आणि
 उपयोग विज्ञानाच्या तत्त्वज्ञानात होता: एखाद्या उपपत्तीचे
@@ -45,14 +44,12 @@ $!A \Entails !B$ याच्या \printtoken{oblique}{proof}पासून
 मधील !!a{proof} वापरता येते.
 
 $!A$ मधील !!{constant}s आणि !!{predicate}s
-यांचा संच $\Lang L(!A)$ असू द्या आणि
-$\Lang L(\Gamma) = \bigcup \Setabs{\Lang L(!A)}{!A \in
-\Gamma}$ असू द्या. या संपूर्ण विभागात
+यांचा संच $\Lang L(!A)$ आहे आणि $\Lang L(\Gamma) = \bigcup \Setabs{\Lang L(!A)}{!A \in \Gamma}$ आहे असे समजा. या संपूर्ण विभागात
 !!{function}s नसलेली !!{formula}s आपण विचारात घेतो.
 
 \begin{thm}[क्रेगचे अंतर्वेशन प्रमेय]\ollabel{thm:interpolation}
 $!A$ ची !!{language} $\Lang L(!A)$ आणि
-$!B$ ची $\Lang L(!B)$ असू द्या.
+$!B$ ची $\Lang L(!B)$ आहे असे समजा.
 $\Log{G3c} \Proves !A \Sequent !B$ असेल, तर
 $\Lang L(!C) \subseteq \Lang L(!A) \cap \Lang L(!B)$
 या \printtoken{oblique}{language}मधील असे !!a{formula}~$!C$ असते की
@@ -168,8 +165,7 @@ $\Log{G3c} \Proves !C,
       \maeh{\Delta_1}{\Delta_2, \lnot !A}$
     \DisplayProof
     \]
-    मुख्य !!{formula}~$\lnot !A$ पहिल्या
-    भागात असेल, तर आधारविधानातील सक्रिय
+    लक्षात घ्या की मुख्य !!{formula}~$\lnot !A$ पहिल्या भागात असेल, तर आधारविधानातील सक्रिय
     !!{formula}~$!A$ देखील आपण पहिल्या
     भागातच ठेवले आहे. ही निवड आपल्याला
     करता येते. सक्रिय सूत्र दुसऱ्या भागात
@@ -338,10 +334,10 @@ $\Log{G3c} \Proves !C,
     \Lang L(\Gamma_1, \Delta_1, !A) \cap \Lang L(\Gamma_2, \Delta_2) &\text{आणि}\\
     \Lang L(!C_2) & \subseteq
     \Lang L(!B, \Gamma_1, \Delta_1) \cap \Lang L(\Gamma_2, \Delta_2)
-    \intertext{कारण}
+    \intertext{आता}
     \Lang L(!A) & \subseteq \Lang L(!A \lif !B) &\text{आणि}\\
     \Lang L(!B) & \subseteq \Lang L(!A \lif !B)
-    \intertext{म्हणून या दोन्ही अटी मिळतात}
+    \intertext{असल्याने पुढील दोन्ही मिळतात}
     \Lang L(!C_1) & \subseteq
     \Lang L(\Gamma_1, \Delta_1, !A \lif !B) \cap \Lang L(\Gamma_2, \Delta_2) &\text{आणि}\\
     \Lang L(!C_2) & \subseteq
@@ -365,8 +361,7 @@ $\Log{G3c} \Proves !C,
     !C_2, !B, \Gamma_2 & \Sequent \Delta_2 && \text{(4)}
     \end{align*}
     आता (2) आणि (4) या क्रमवर्ती,
-    काही !!{formula}s दुर्बल करून
-    जोडल्यावर,~\LeftR{\lif}
+    दुर्बलीकरणाने काही !!{formula}s जोडल्यावर,~\LeftR{\lif}
     ची आधारविधाने ठरतात:
     \[
     \AxiomC{}
@@ -601,7 +596,7 @@ $\lnand$ हा संयोजक पुढील नियमांसह
 \UnaryInf$\Gamma \fCenter \Delta, !A \lnand !B$
 \DisplayProof
 \]
-ज्या प्रसंगात $\pi$ चा शेवट
+ज्या प्रसंगांत $\pi$ चा शेवट
 यांपैकी एखाद्या नियमाने होतो,
 ते \olref{lem:maehara} च्या सिद्धतेत
 पूर्ण करून माएहाराचे पूर्वप्रमेय
@@ -622,10 +617,7 @@ $\lnand$ हा संयोजक पुढील नियमांसह
   \Sequent !B$.
 \end{proof}
 
-$\Gamma$ ही \printtoken{oblique plural}{sentence}चा संच असलेली
-उपपत्ती, !!a{language}~$\Lang L$ मध्ये आहे
-आणि त्यात $n$-स्थानी {विधेय}~$R$ आहे
-असे समजा. पुढील अट पूर्ण असेल, तेव्हा
+$\Gamma$ ही, $n$-स्थानी {विधेय}~$R$ असलेल्या \printtoken{oblique}{language}~$\Lang L$ मधील, उपपत्ती (\printtoken{oblique plural}{sentence}चा संच) आहे असे समजा. पुढील अट पूर्ण असेल, तेव्हा
 आणि केवळ तेव्हाच, $\Gamma$ ही
 $R$ ला \emph{अंतर्निहितपणे परिभाषित करते}:
 \begin{align*}
@@ -657,12 +649,12 @@ $!A(x_1, \dots, x_n)$ असते की}
   परिभाषित करते असे समजा. वरीलप्रमाणे
   $R'$ आणि $\Gamma'$ घ्या;
   $\Lang L' = \Lang L(\Gamma') = \Lang L \setminus \{R\}
-  \cup \{R'\}$ असू द्या. गृहीतकानुसार
+  \cup \{R'\}$ आहे असे समजा. गृहीतकानुसार
   \begin{align*}
     \Gamma, \Gamma' &
     \Sequent \lforall[x_1][\dots\lforall[x_n][(R(x_1,\dots,x_n)
     \liff R'(x_1, \dots, x_n))]]
-  \intertext{$c_1$, \dots,~$c_n$ हे $\Gamma$ मध्ये न येणारे !!{constant}s असू द्या. व्युत्क्रमणीयतेच्या पूर्वप्रमेयाने मिळते:}
+  \intertext{$c_1$, \dots,~$c_n$ हे $\Gamma$ मध्ये न येणारे !!{constant}s आहेत असे समजा. व्युत्क्रमण पूर्वप्रमेयाने मिळते:}
     \Gamma, \Gamma', R(c_1,\dots,c_n) & \Sequent  R'(c_1, \dots, c_n)
   \intertext{माएहाराचे पूर्वप्रमेय पुढील क्रमवर्तीला लावा:}
     \maeh{\Gamma, R(c_1,\dots,c_n)}{\Gamma'} & \Sequent
@@ -687,7 +679,7 @@ $!A(x_1, \dots, x_n)$ असते की}
   परिभाषित करते.
 \end{proof}
 
-अंतर्वेशनाशी समतुल्य असलेला
+अंतर्वेशनाशी सममूल्य असलेला
 आणि त्याप्रमाणेच माएहाराचे पूर्वप्रमेय वापरून
 सिद्ध करता येणारा तिसरा निष्कर्ष असा:
 दोन सुसंगत उपपत्ती~$\Gamma_1$ आणि
@@ -699,7 +691,7 @@ $\Gamma_2$ यांत $\Lang L(\Gamma) \subseteq \Lang L(\Gamma_1)
 संपूर्ण उपपत्ती म्हणजे तिच्या भाषेतील
 प्रत्येक !!{sentence}~$!A$ साठी
 $\Gamma \Proves !A$ किंवा
-$\Gamma \Proves \lnot !A$ सिद्ध होणारी उपपत्ती,
+$\Gamma \Proves \lnot !A$ असणारी उपपत्ती,
 हे आठवा. $\Gamma_1$ आणि~$\Gamma_2$ हे $\Gamma$ चे सुसंगत विस्तार असल्याने $\Gamma$ सुसंगतच असली पाहिजे.
 म्हणून $!A$ हे
 $\Lang L(\Gamma_1) \cap \Lang
@@ -737,7 +729,7 @@ $\Gamma_2 \Entails \lnot !A$,
 
 \begin{thm}[रॉबिन्सनचे संयुक्त सुसंगतता प्रमेय]
 $\Gamma_1$ आणि $\Gamma_2$
-या सुसंगत उपपत्ती असू द्या.
+या सुसंगत उपपत्ती आहेत असे समजा.
 $\Lang L(\Gamma_1) \cap \Lang L(\Gamma_2)$
 या \printtoken{oblique}{language}मधील कोणत्याही वाक्य~$!A$
 साठी $\Gamma_1 \Entails !A$

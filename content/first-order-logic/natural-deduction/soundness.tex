@@ -14,7 +14,7 @@
 
 \begin{explain}
 नैसर्गिक निगमनासारखी !!^a{derivation} पद्धत \emph{निर्दोष} असते, जर ती
-प्रत्यक्षात निष्पन्न न होणाऱ्या गोष्टी !!{derive} करू शकत नसेल. त्यामुळे
+प्रत्यक्षात तार्किकरीत्या निष्पन्न न होणाऱ्या गोष्टी !!{derive} करू शकत नसेल. त्यामुळे
 निर्दोषता हा !!{derivation} पद्धतींसाठी हमी दिलेल्या सुरक्षिततेचा एक प्रकार
 आहे. कोणता सिद्धता-उपपत्तीय गुणधर्म विचारात आहे यावर अवलंबून, उदाहरणार्थ,
 आपल्याला पुढील गोष्टी हव्या असतात:
@@ -37,27 +37,27 @@ $\Gamma \Entails !A$.
 \end{thm}
 
 \begin{proof}
-$\delta$ ही $!A$ ची !!a{derivation} असू द्या. $\delta$ मधील अनुमानांच्या
+समजा, $\delta$ ही $!A$ ची !!a{derivation} आहे. $\delta$ मधील अनुमानांच्या
 संख्येवर विगमनाने पुढे जाऊ.
 
 विगमनाच्या आधारपायरीसाठी अनुमानांची संख्या~$0$ असेल तेव्हा दावा सिद्ध करू.
 या प्रकरणात $\delta$ मध्ये फक्त एकच !!{sentence}~$!A$, म्हणजे एक गृहीतक,
 असते. ते गृहीतक !!{undischarged} असते, कारण गृहीतके फक्त अनुमानांद्वारे
 !!{discharge} होऊ शकतात आणि येथे कोणतेही अनुमान नाही. म्हणून सिद्धतेतील
-सर्व मुक्त न केलेल्या गृहीतकांची पूर्ति
-\iftag{FOL}{!!{structure}~$\Struct{M}$}{!!{valuation}~$\pAssign{v}$}
-करत असेल, तर त्याद्वारे $!A$ चीही पूर्ति होते.
+सर्व मुक्त न केलेल्या गृहीतकांची पूर्ती
+\iftag{FOL}{करणारी कोणतीही !!{structure}~$\Struct{M}$}{करणारे कोणतेही !!{valuation}~$\pAssign{v}$}
+$!A$ चीही पूर्ती करते.
 
 आता विगमन पायरी पाहू. $\delta$ मध्ये $n$ अनुमाने आहेत असे समजा. सर्वांत
 खालच्या अनुमानाची आधारविधाने अशा उप-!!{derivation}s वापरून !!{derive} केली
 आहेत की प्रत्येकामध्ये $n$ पेक्षा कमी अनुमाने आहेत. विगमन गृहीतक असे धरू:
 सर्वांत खालच्या अनुमानाची आधारविधाने, त्या आधारविधानांवर संपणाऱ्या
-उप-\printtoken{oblique plural}{derivation}च्या मुक्त न केलेल्या गृहीतकांपासून निष्पन्न होतात. संपूर्ण
-सिद्धतेच्या मुक्त न केलेल्या गृहीतकांपासून निष्कर्ष~$!A$ निष्पन्न होतो, हे
+उप-\printtoken{oblique plural}{derivation}च्या मुक्त न केलेल्या गृहीतकांपासून तार्किकरीत्या निष्पन्न होतात. संपूर्ण
+सिद्धतेच्या मुक्त न केलेल्या गृहीतकांपासून निष्कर्ष~$!A$ तार्किकरीत्या निष्पन्न होतो, हे
 आपल्याला दाखवायचे आहे.
 
 सर्वांत खालच्या अनुमानाच्या प्रकारानुसार प्रकरणे वेगळी करू. प्रथम एकच
-आधारविधान असलेली संभाव्य अनुमाने पाहू.
+आधारविधान असलेली शक्य अनुमाने पाहू.
 
 \begin{enumerate}
 \item शेवटचे अनुमान \Intro{\lnot} आहे असे समजा: \printtoken{oblique}{derivation}चे रूप
@@ -70,7 +70,7 @@ $\delta$ ही $!A$ ची !!a{derivation} असू द्या. $\delta$ म
     \UnaryInfC{$\lnot !A$}
   \end{prooftree}
   विगमन गृहीतकानुसार $\delta_1$ ची !!{undischarged}s
-  गृहीतके $\Gamma \cup \{!A\}$ यांच्यापासून $\lfalse$ निष्पन्न होते. एक
+  गृहीतके $\Gamma \cup \{!A\}$ यांच्यापासून $\lfalse$ तार्किकरीत्या निष्पन्न होते. एक
   \iftag{FOL}{!!a{structure}~$\Struct{M}$}{!!a{valuation}~$\pAssign{v}$}
   विचारात घ्या. जर $\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma}$, तर
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{\lnot !A}$, हे दाखवायचे आहे.
@@ -93,7 +93,7 @@ $\delta$ ही $!A$ ची !!a{derivation} असू द्या. $\delta$ म
     \UnaryInfC{$!A$}
   \end{prooftree}
   विगमन गृहीतकानुसार $\delta_1$ ची !!{undischarged}s
-  गृहीतके~$\Gamma$ यांच्यापासून $!A \land !B$ निष्पन्न होते. एक
+  गृहीतके~$\Gamma$ यांच्यापासून $!A \land !B$ तार्किकरीत्या निष्पन्न होते. एक
   !!a{structure}~\iftag{FOL}{$\Struct{M}$}{$\pAssign{v}$} विचारात घ्या.
   जर $\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma}$, तर
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$, हे दाखवायचे आहे.
@@ -116,7 +116,7 @@ $\delta$ ही $!A$ ची !!a{derivation} असू द्या. $\delta$ म
     \UnaryInfC{$!A \lor !B$}
   \end{prooftree}
   विगमन गृहीतकानुसार $\delta_1$ ची !!{undischarged}s
-  गृहीतके~$\Gamma$ यांच्यापासून $!A$ निष्पन्न होते. एक
+  गृहीतके~$\Gamma$ यांच्यापासून $!A$ तार्किकरीत्या निष्पन्न होते. एक
   \iftag{FOL}{!!a{structure}~$\Struct{M}$}{!!a{valuation}~$\pAssign{v}$}
   विचारात घ्या. जर $\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma}$, तर
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A \lor !B}$, हे दाखवायचे आहे.
@@ -136,7 +136,7 @@ $\delta$ ही $!A$ ची !!a{derivation} असू द्या. $\delta$ म
     \UnaryInfC{$!A \lif !B$}
   \end{prooftree}
   विगमन गृहीतकानुसार $!B$ हे $\delta_1$ च्या मुक्त न केलेल्या
-  गृहीतकांपासून निष्पन्न होते, म्हणजे $\Gamma \cup \{!A\} \Entails !B$.
+  गृहीतकांपासून तार्किकरीत्या निष्पन्न होते, म्हणजे $\Gamma \cup \{!A\} \Entails !B$.
   एक
   \iftag{FOL}{!!a{structure}~$\Struct{M}$}{!!a{valuation}~$\pAssign{v}$}
   विचारात घ्या. शेवटच्या अनुमानात $!A$ मुक्त केल्यामुळे $\delta$
@@ -187,7 +187,7 @@ $\delta$ ही $!A$ ची !!a{derivation} असू द्या. $\delta$ म
   $\Sat{M}{!A(x)}[s]$ दाखवायचे आहे
   (\olref[syn][ass]{prop:sat-quant}). $\Gamma$ मध्ये केवळ वाक्ये असल्यामुळे
   \olref[syn][sat]{defn:satisfaction} नुसार प्रत्येक $!B \in \Gamma$ साठी
-  $\Sat{M}{!B}[s]$. $\Struct{M'}$ ही $\Struct{M}$ सारखीच रचना असू द्या,
+  $\Sat{M}{!B}[s]$. समजा, $\Struct{M'}$ ही $\Struct{M}$ सारखीच रचना आहे,
   फक्त $\Assign{a}{M'} = s(x)$. $a$ हा $\Gamma$ मध्ये येत नसल्यामुळे
   \olref[syn][ext]{cor:extensionality-sent} नुसार
   $\Sat{M'}{\Gamma}$. $\Gamma \Entails !A(a)$ असल्यामुळे
@@ -195,8 +195,8 @@ $\delta$ ही $!A$ ची !!a{derivation} असू द्या. $\delta$ म
   \olref[syn][ass]{prop:sentence-sat-true} नुसार
   $\Sat{M'}{!A(a)}[s]$. \olref[syn][ext]{prop:ext-formulas} नुसार
   $\Sat{M'}{!A(x)}[s]$ तेव्हा आणि केवळ तेव्हाच, जेव्हा
-  $\Sat{M'}{!A(a)}$ (लक्षात घ्या की $!A(a)$ म्हणजे
-  $\Subst{!A(x)}{a}{x}$). म्हणून $\Sat{M'}{!A(x)}[s]$. $a$ हा $!A(x)$
+  $\Sat{M'}{!A(a)}$ (आठवा की $!A(a)$ म्हणजे
+  $\Subst{!A(x)}{a}{x}$ च). म्हणून $\Sat{M'}{!A(x)}[s]$. $a$ हा $!A(x)$
   मध्ये येत नसल्यामुळे \olref[syn][ext]{prop:extensionality} नुसार
   $\Sat{M}{!A(x)}[s]$. पण $s$ हे स्वेच्छ चर-मूल्यांकन होते, म्हणून
   $\Sat{M}{\lforall[x][!A(x)]}$.
@@ -207,7 +207,7 @@ $\delta$ ही $!A$ ची !!a{derivation} असू द्या. $\delta$ म
 }{}
 \end{enumerate}
 
-आता अनेक आधारविधाने असलेली संभाव्य अनुमाने पाहू:
+आता अनेक आधारविधाने असलेली शक्य अनुमाने पाहू:
 \Elim{\lor}, \Intro{\land}, \iftag{FOL}{\Elim{\lif} आणि
   \Elim{\lexists}}{आणि \Elim{\lif}}.
 \begin{enumerate}
@@ -225,8 +225,8 @@ $\delta$ ही $!A$ ची !!a{derivation} असू द्या. $\delta$ म
     \BinaryInfC{$!A \land !B$}
   \end{prooftree}
   विगमन गृहीतकानुसार $\delta_1$ ची !!{undischarged}s गृहीतके~$\Gamma_1$
-  यांच्यापासून $!A$ निष्पन्न होते आणि $\delta_2$ ची !!{undischarged}s गृहीतके~$\Gamma_2$
-  यांच्यापासून $!B$ निष्पन्न होते. $\delta$ ची
+  यांच्यापासून $!A$ तार्किकरीत्या निष्पन्न होते आणि $\delta_2$ ची !!{undischarged}s गृहीतके~$\Gamma_2$
+  यांच्यापासून $!B$ तार्किकरीत्या निष्पन्न होते. $\delta$ ची
   !!{undischarged}s गृहीतके $\Gamma_1 \cup \Gamma_2$ आहेत; म्हणून
   $\Gamma_1 \cup \Gamma_2 \Entails !A \land !B$ हे दाखवायचे आहे.
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma_1 \cup \Gamma_2}$ \iftag{FOL}{असलेली}{असलेले} एक
@@ -255,8 +255,8 @@ $\delta$ ही $!A$ ची !!a{derivation} असू द्या. $\delta$ म
     \BinaryInfC{$!B$}
   \end{prooftree}
   विगमन गृहीतकानुसार $\delta_1$ ची !!{undischarged}s गृहीतके~$\Gamma_1$
-  यांच्यापासून $!A \lif !B$ निष्पन्न होते आणि $\delta_2$ ची !!{undischarged}s
-  गृहीतके~$\Gamma_2$ यांच्यापासून $!A$ निष्पन्न होते. एक
+  यांच्यापासून $!A \lif !B$ तार्किकरीत्या निष्पन्न होते आणि $\delta_2$ ची !!{undischarged}s
+  गृहीतके~$\Gamma_2$ यांच्यापासून $!A$ तार्किकरीत्या निष्पन्न होते. एक
   \iftag{FOL}{!!a{structure}~$\Struct{M}$}{!!a{valuation}~$\pAssign{v}$}
   विचारात घ्या. जर $\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma_1 \cup
     \Gamma_2}$, तर $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!B}$, हे दाखवायचे आहे.
@@ -303,11 +303,11 @@ $\delta$ ही $!A$ ची !!a{derivation} असू द्या. $\delta$ म
 प्रतिपरिवर्तनाने सिद्ध करू. $\Gamma$ सुसंगत नाही असे समजा. मग
 $\Gamma \Proves \lfalse$, म्हणजे $\Gamma$ मधील मुक्त न केलेल्या
 गृहीतकांपासून $\lfalse$ ची !!a{derivation} आहे. \olref{thm:soundness}
-नुसार $\Gamma$ ची पूर्ति
+नुसार $\Gamma$ ची पूर्ती
+\iftag{FOL}{करणाऱ्या कोणत्याही !!{structure}~$\Struct{M}$}{करणाऱ्या कोणत्याही !!{valuation}~$\pAssign{v}$}
+ने $\lfalse$ चीही पूर्ती केली पाहिजे. प्रत्येक
 \iftag{FOL}{!!{structure}~$\Struct{M}$}{!!{valuation}~$\pAssign{v}$}
-करत असेल, तर त्याद्वारे $\lfalse$ चीही पूर्ति झाली पाहिजे. प्रत्येक
-\iftag{FOL}{!!{structure}~$\Struct{M}$}{!!{valuation}~$\pAssign{v}$}
-साठी $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{\lfalse}$ असल्यामुळे \iftag{FOL}{$\Struct{M}$}{$\pAssign{v}$} यांपैकी कोणाकडूनही $\Gamma$ ची पूर्ति होऊ शकत नाही,
+साठी $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{\lfalse}$ असल्यामुळे \iftag{FOL}{कोणतीही $\Struct{M}$}{कोणतेही $\pAssign{v}$} $\Gamma$ ची पूर्ती करू शकत नाही,
 म्हणजे $\Gamma$ पूर्ततायोग्य नाही.
 \end{proof}
 

@@ -14,7 +14,7 @@
 जशा आपण अनेक महत्त्वाच्या चिन्हार्थविषयक संकल्पना (वैधता, तार्किक निष्पन्नता,
 पूर्ततायोग्यता) परिभाषित केल्या आहेत, तशाच त्यांना अनुरूप
 \emph{सिद्धता-उपपत्तीय संकल्पना} आता परिभाषित करू. \printtoken{oblique plural}{structure}मध्ये
-\printtoken{oblique plural}{sentence}ची पूर्ति होते की नाही, याचा आधार घेऊन या संकल्पना परिभाषित
+\printtoken{oblique plural}{sentence}ची पूर्ती होते की नाही, याचा आधार घेऊन या संकल्पना परिभाषित
 केल्या जात नाहीत; त्याऐवजी ठरावीक क्रमवर्तींची !!{derivability} किंवा
 !!{nonderivability} यांचा आधार घेतला जातो. या दोन प्रकारच्या संकल्पना
 एकमेकांशी जुळतात, हा एक महत्त्वाचा शोध होता. त्या जुळतात, हाच
@@ -38,13 +38,13 @@ $\Gamma_0' \Sequent !A$ हे !!{derive}s करते. $!A$ हे $\Gamma$ �
 
 आकुंचन, दुर्बलीकरण आणि अदलाबदल नियमांमुळे $\Gamma_0'$ मधील
 \printtoken{oblique plural}{sentence}चा क्रम आणि त्यांची संख्या महत्त्वाची नसते:
-$\Gamma_0' \Sequent !A$ ही क्रमवर्ती !!{derivable} असेल, तर
+$\Gamma_0' \Sequent !A$ ही क्रमवर्ती निष्पन्न करता येत असेल, तर
 $\Gamma_0'$ मध्ये असलेली तीच !!{sentence}s असणाऱ्या कोणत्याही
 $\Gamma_0''$ साठी $\Gamma_0'' \Sequent !A$ ही क्रमवर्तीसुद्धा निष्पन्न करता
 येते. उदाहरणार्थ, $\Gamma_0 = \{!B, !C\}$ असेल, तर
 $\Gamma_0' = \tuple{!B, !B, !C}$ आणि $\Gamma_0'' =
 \tuple{!C, !C, !B}$ या दोन्ही क्रमिकांमध्ये $\Gamma_0$ मधीलच
-!!{sentence}s आहेत. यांपैकी एक क्रमिका असणारी क्रमवर्ती !!{derivable} असेल,
+!!{sentence}s आहेत. यांपैकी एक क्रमिका असणारी क्रमवर्ती निष्पन्न करता येत असेल,
 तर दुसरी असणारी क्रमवर्तीसुद्धा निष्पन्न करता येते; उदा.:
 \begin{prooftree}
   \AxiomC{}
@@ -76,7 +76,7 @@ $!A \in \Gamma$ असेल, तर $\Gamma \Proves !A$.
 \end{prop}
 
 \begin{proof}
-$!A \Sequent !A$ ही आरंभीची क्रमवर्ती !!{derivable} आहे आणि $\{!A\}
+$!A \Sequent !A$ ही आरंभीची क्रमवर्ती निष्पन्न करता येते आणि $\{!A\}
 \subseteq \Gamma$.
 \end{proof}
 
@@ -89,7 +89,7 @@ $\Gamma \subseteq \Delta$ आणि $\Gamma \Proves !A$ असेल, तर $\D
 \begin{proof}
 $\Gamma \Proves !A$ असे समजा; म्हणजे, एखादा सांत $\Gamma_0
 \subseteq \Gamma$ असा आहे की $\Gamma_0 \Sequent !A$ ही क्रमवर्ती
-!!{derivable} आहे. $\Gamma \subseteq \Delta$ असल्यामुळे $\Gamma_0$ हा
+निष्पन्न करता येते. $\Gamma \subseteq \Delta$ असल्यामुळे $\Gamma_0$ हा
 $\Delta$ चासुद्धा सांत उपसंच आहे. म्हणून $\Gamma_0 \Sequent !A$ ची
 !!{derivation} ही $\Delta \Proves !A$ हेसुद्धा दाखवते.
 \end{proof}
@@ -103,8 +103,8 @@ $\Gamma \Proves !A$ आणि $\{!A\} \cup \Delta \Proves
 \begin{proof}
 $\Gamma \Proves !A$ असेल, तर एखादा सांत $\Gamma_0 \subseteq \Gamma$
 आणि $\Gamma_0 \Sequent !A$ ची !!a{derivation}~$\pi_0$ असते.
-$\{!A\} \cup \Delta \Proves !B$ असेल, तर एखाद्या सांत उपसंचासाठी
-$\Delta_0 \subseteq \Delta$, $!A, \Delta_0 \Sequent !B$ ची
+$\{!A\} \cup \Delta \Proves !B$ असेल, तर एखाद्या सांत उपसंच
+$\Delta_0 \subseteq \Delta$ साठी $!A, \Delta_0 \Sequent !B$ ची
 !!a{derivation}~$\pi_1$ असते. पुढील !!{derivation} विचारात घ्या:
 \begin{prooftree}
   \AxiomC{}

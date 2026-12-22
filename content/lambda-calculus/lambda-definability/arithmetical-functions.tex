@@ -61,7 +61,7 @@
 \end{prop}
 
 \begin{proof}
-बेरीज पुढील पदांनी !!{lambda define}d होते:
+बेरीज पुढील पदांनी !!{lambda defined} होते:
 \begin{align*}
   \fn{Add} & \ident \lambd[{a}{b}][\lambd[fx][{a} f ({b} f x)]]
 \intertext{किंवा पर्यायाने,}
@@ -77,7 +77,7 @@
   \lambd[fx][\num{n}\, f (\num {m}\, f x)] \\
   & \redone \lambd[fx][\num{n}\, f (f^m x)] \\
   & \redone \lambd[fx][f^n (f^m x)] \ident \num {n+m}.
-\intertext{बेरीजचे दुसरे निरूपण $\fn{Add'}$ वेगळे कार्य
+\intertext{बेरजेचे दुसरे निरूपण $\fn{Add'}$ वेगळे कार्य
   करते: ते चर्च अंक $\num{n}$ आणि $\num{m}$ यांना
   लागू केल्यास,}
 \fn{Add}' \num n \,\num m
@@ -101,8 +101,7 @@ $\num{n+m}$ मध्ये न्यूनीकरण होते.
 \end{prop}
 
 \begin{proof}
-  हे कसे कार्य करते ते पाहण्यासाठी $\fn{Mult}$ ला
-  चर्च अंक $\num{n}$ आणि $\num{m}$ लागू करू.
+  हे कसे कार्य करते ते पाहण्यासाठी $\fn{Mult}$ हे चर्च अंक $\num{n}$ आणि $\num{m}$ यांना लागू केले असे समजा.
   $\fn{Mult} \, \num{n} \, \num{m}$ चे न्यूनीकरण
   $\lambd[fx][\num{n}(\num{m}\, f)x]$ मध्ये होते.
   पद $\num{m} f$ हे आपल्या फलसाधकाला $f$ हे
@@ -110,7 +109,7 @@ $\num{n+m}$ मध्ये न्यूनीकरण होते.
   परिणामी, $\num{n} (\num{m} f) x$ हे
   ``$f$ हे $m$ वेळा लागू करा'' या फलनालाच~$x$ वर
   $n$ वेळा लागू करते. म्हणजे $f$ हे $x$ वर
-  $n\cdot m$ वेळा लागू होते. मिळणारे प्रमाणरूप पद
+  $n\cdot m$ वेळा लागू होते. मिळणारे प्रसामान्य पद
   म्हणजे नेमका चर्च अंक $\num{nm}$.
 \end{proof}
 
@@ -124,7 +123,7 @@ $\num{n+m}$ मध्ये न्यूनीकरण होते.
 \end{editorial}
 
 \begin{prop}\ollabel{prop:mult-exp-ld}
-गुणाकार आणि घातांक फलने पुढील पदांनी !!{lambda define}d होतात:
+गुणाकार आणि घातांक फलने पुढील पदांनी !!{lambda defined} होतात:
 \begin{align*}
   \fn{Mult}' & \ident \lambd[ab][a (\fn{Add}\, b) \num{0}] \text{ आणि}\\
   \fn{Exp}'  & \ident \lambd[be][e (\fn{Mult}\, b) \num{1}].

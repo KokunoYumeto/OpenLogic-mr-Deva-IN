@@ -45,10 +45,10 @@
 \end{explain}
 
 \begin{defn}
-  $P$ हा पूर्वचिन्हांचा एखादा संच असू द्या,
+  समजा, $P$ हा पूर्वचिन्हांचा एखादा संच आहे,
   म्हणजे $P \subseteq (\PosInt)^*
   \setminus \{\emptyseq\}$; तसेच
-  $\mModel{M}$ हे प्रतिमान असू द्या.
+  $\mModel{M}$ हे प्रतिमान आहे.
   $f\colon P \to W$ हे फलन,
   $\sigma$ आणि $\sigma.n$ ही दोन्ही
   $P$ मध्ये असताना $Rf(\sigma)f(\sigma.n)$
@@ -59,36 +59,34 @@
   संदर्भात पुढील व्याख्या करता येतात:
   \begin{enumerate}
   \item $\mModel{M}$ हे $\sFmla{\True}{!A}[\sigma]$
-    याची पूर्ति करते तेव्हा आणि केवळ तेव्हाच
+    याची पूर्ती करते तेव्हा आणि केवळ तेव्हाच
     $\mSat{M}{!A}[f(\sigma)]$.
   \item $\mModel{M}$ हे $\sFmla{\False}{!A}[\sigma]$
-    याची पूर्ति करते तेव्हा आणि केवळ तेव्हाच
+    याची पूर्ती करते तेव्हा आणि केवळ तेव्हाच
     $\mSat/{M}{!A}[f(\sigma)]$.
   \end{enumerate}
 \end{defn}
 
 %
-$R$ हा परावर्ती आणि संक्रमणशील असल्याने,
+$R$ हा परावर्ती आणि संक्रमक असल्याने,
 आणि $\sigma.{*}$ हे $\sigma$,
 $\sigma.n_1$, $\sigma.n_1.n_2$, \dots
 यांपैकी कोणतेही पूर्वचिन्ह दर्शवत
 असल्याने, $Rf(\sigma)f(\sigma.{*})$ हेही मिळते, हे लक्षात घ्या.
 
 \begin{defn}
-  $\Gamma$ हा पूर्वचिन्हयुक्त \printtoken{oblique plural}{formula}चा
-  संच असू द्या आणि त्यात आलेल्या
-  पूर्वचिन्हांचा संच $P(\Gamma)$ असू द्या.
+  समजा, $\Gamma$ हा पूर्वचिन्हयुक्त \printtoken{oblique plural}{formula}चा संच आहे आणि त्यात आलेल्या पूर्वचिन्हांचा संच $P(\Gamma)$ आहे.
   $f$ हे $P(\Gamma)$ चे
   $\mModel{M}$ मधील अर्थनिर्धारण
   असेल, तर $\mModel{M}$ हे
   $f$ च्या संदर्भात $\Gamma$
-  ची पूर्ति करते, म्हणजे
+  ची पूर्ती करते, म्हणजे
   $\mSat{M}{\Gamma}[f]$, असे
   तेव्हा म्हणतो जेव्हा
   $\mModel{M}$ हे $\Gamma$ मधील
   प्रत्येक पूर्वचिन्हयुक्त
   \printtoken{oblique}{formula}ची~$f$ च्या संदर्भात
-  पूर्ति करते. $\mModel{M}$ असे
+  पूर्ती करते. $\mModel{M}$ असे
   प्रतिमान आणि $P(\Gamma)$ चे
   $f$ असे अर्थनिर्धारण अस्तित्वात
   असतील की $\mSat{M}{\Gamma}[f]$,
@@ -166,12 +164,7 @@ $\sigma.n_1$, $\sigma.n_1.n_2$, \dots
 त्यामुळे पूर्ततायोग्य शाखेला नियम
 लावल्याचेच प्रकरण पाहावे लागते.
 
-त्या शाखेवरील \printtoken{oblique plural}{signed formula}चा
-संच $\Gamma$ असू द्या आणि
-नियम ज्या \printtoken{oblique}{signed formula}ला
-लावतो ते
-$\sFmla{S}{!A}[\sigma] \in \Gamma$
-असू द्या. नियमामुळे शाखा फुटत
+समजा, त्या शाखेवरील \printtoken{oblique plural}{signed formula}चा संच $\Gamma$ आहे आणि नियम ज्या \printtoken{oblique}{signed formula}ला लावतो ते $\sFmla{S}{!A}[\sigma] \in \Gamma$ आहे. नियमामुळे शाखा फुटत
 नसेल, तर नियमाच्या निष्कर्षांसह
 $\Gamma$ असलेली विस्तारित शाखा
 अजूनही पूर्ततायोग्य आहे हे
@@ -195,7 +188,7 @@ $\Gamma$ असलेली विस्तारित शाखा
   $f(\sigma.{*})$ सुद्धा येते.
   त्यामुळे $\mModel{M}$ हे
   $\sFmla{\False}{!B}[\sigma.{*}]$
-  याची $f$ च्या संदर्भात पूर्ति करते.
+  याची $f$ च्या संदर्भात पूर्ती करते.
 \item $\sFmla{\False}{\lnot !B}[\sigma] \in \Gamma$
   याला $\TRule{\False}{\lnot}$
   लावून शाखा वाढवण्याचे प्रकरण:
@@ -216,7 +209,7 @@ $\Gamma$ असलेली विस्तारित शाखा
   $\sFmla{\True}{!B}[\sigma]$
   आणि $\sFmla{\True}{!C}[\sigma]$
   या दोन्हींची~$f$ च्या संदर्भात
-  पूर्ति करते.
+  पूर्ती करते.
 \item $\sFmla{\False}{!B \lor !C} \in \Gamma$
   याला $\TRule{\False}{\lor}$
   लावण्याचे प्रकरण: सरावासाठी.
@@ -254,9 +247,9 @@ $\Gamma$ असलेली विस्तारित शाखा
   $f'(\sigma.n) = w$
   असे ठरवू. $f'(\sigma) = f(\sigma)$
   आणि $Rf(\sigma)w$ असल्याने $Rf'(\sigma)f'(\sigma.n)$;
-  म्हणून $f'$ ही
+  म्हणून $f'$ हे
   $P(\Gamma)\cup\{\sigma.n\}$ चे अर्थनिर्धारण आहे.
-  तसेच $\mSat{M}{!B}[f'(\sigma.n)]$
+  उघडच $\mSat{M}{!B}[f'(\sigma.n)]$
   आणि $\mSat/{M}{!C}[f'(\sigma.n)]$.
   सर्व पूर्वचिन्हे
   $\sigma' \in P(\Gamma)$ साठी
@@ -265,10 +258,10 @@ $\Gamma$ असलेली विस्तारित शाखा
   $\mSat{M}{\Gamma}[f']$.
   म्हणून $\mModel{M}, f'$ हे
   $\Gamma \cup \{\sFmla{\False}{!B \lif !C}[\sigma.n]\}$
-  या संचाची पूर्ति करते.
+  या संचाची पूर्ती करते.
 \end{enumerate}
 आता दोन आधारविधाने असलेली
-संभाव्य अनुमाने पाहू.
+शक्य अनुमाने पाहू.
 \begin{enumerate}
 \item $\sFmla{\False}{!B \land !C}[\sigma] \in \Gamma$
   याला $\TRule{\False}{\land}$
@@ -285,12 +278,12 @@ $\Gamma$ असलेली विस्तारित शाखा
   पहिल्या प्रकरणात
   $\mModel{M}, f$ हे
   $\sFmla{\False}{!B}[\sigma]$
-  याची पूर्ति करते; म्हणजे डावी
+  याची पूर्ती करते; म्हणजे डावी
   शाखा पूर्ततायोग्य आहे.
   दुसऱ्या प्रकरणात
   $\mModel{M}, f$ हे
   $\sFmla{\False}{!C}[\sigma]$
-  याची पूर्ति करते; म्हणजे उजवी
+  याची पूर्ती करते; म्हणजे उजवी
   शाखा पूर्ततायोग्य आहे.
 \item $\sFmla{\True}{!B \lor !C}[\sigma] \in \Gamma$
   याला $\TRule{\True}{\lor}$
@@ -335,12 +328,12 @@ $\Gamma \Proves !A$ असेल,
   अर्थनिर्धारण आहे आणि
   $\mModel{M}$ हे
   $\Delta$ ची~$f$ च्या
-  संदर्भात पूर्ति करते.
+  संदर्भात पूर्ती करते.
   पण \olref{thm:tableau-soundness}
   नुसार, बंद !!{tableau}
   असल्याने $\Delta$
   अपूर्ततायोग्य आहे; हा
-  व्याघात आहे. म्हणून शेवटी $\Gamma \Proves !A$ असलेच पाहिजे.
+  व्याघात आहे. म्हणून प्रत्यक्षात $\Gamma \Proves !A$ असलेच पाहिजे.
 \end{proof}
 
 \begin{cor}

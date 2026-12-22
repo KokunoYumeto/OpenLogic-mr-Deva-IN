@@ -10,9 +10,9 @@
 
 \olsection{अतिरिक्त नियमांची निर्दोषता}
 
-प्रतिमानांच्या एखाद्या वर्गातील एका प्रतिमानात
-\printtoken{oblique}{tableau}ची शाखा पूर्ततायोग्य असेल, तेव्हा
-नियम लावल्यावर मिळणारी शाखाही त्या वर्गातील
+\printtoken{oblique}{tableau}ची शाखा प्रतिमानांच्या एखाद्या
+वर्गातील एखाद्या प्रतिमानात जेव्हा जेव्हा पूर्ततायोग्य असते,
+तेव्हा तेव्हा नियम लावल्यावर मिळणारी शाखाही त्या वर्गातील
 एखाद्या प्रतिमानात पूर्ततायोग्य असेल, तर तो नियम त्या
 वर्गासाठी निर्दोष आहे असे म्हणतो.
 
@@ -37,7 +37,7 @@
     $Rf(\sigma)f(\sigma)$. म्हणून
     $\mSat{M}{!B}[f(\sigma)]$; म्हणजे
     $\mModel{M}, f$ हे
-    $\sFmla{\True}{!B}[\sigma]$ पूर्ण करते.}}{}
+    $\sFmla{\True}{!B}[\sigma]$ ची पूर्ती करते.}}{}
 \tagitem{prvDiamond}{$\sFmla{\False}{\Diamond !B}[\sigma] \in \Gamma$
   याला T$\Diamond$ लावून शाखा विस्तारित केली:
   \iftag{probDiamond}{सरावासाठी.}{शाखेवर
@@ -48,7 +48,7 @@
     $Rf(\sigma)f(\sigma)$. म्हणून
     $\mSat/{M}{!B}[f(\sigma)]$; म्हणजे
     $\mModel{M}, f$ हे
-    $\sFmla{\False}{!B}[\sigma]$ पूर्ण करते.}}{}
+    $\sFmla{\False}{!B}[\sigma]$ ची पूर्ती करते.}}{}
 \end{tagenumerate}
 \end{proof}
 
@@ -82,7 +82,7 @@
     \in W$ असते. मग $\mSat{M}{!B}[w]$,
     आणि म्हणून $\mSat{M}{\Diamond !B}[f(\sigma)]$.
     त्यामुळे $\mModel{M}, f$ हे
-    $\sFmla{\True}{\Diamond!B}[\sigma]$ पूर्ण करते.}}{}
+    $\sFmla{\True}{\Diamond!B}[\sigma]$ ची पूर्ती करते.}}{}
 \tagitem{prvDiamond}{$\sFmla{\False}{\Diamond !B}[\sigma] \in \Gamma$
   याला D$\Diamond$ लावून शाखा विस्तारित केली:
   \iftag{probDiamond}{सरावासाठी.}{शाखेवर
@@ -96,7 +96,7 @@
     \in W$ असते. मग $\mSat/{M}{!B}[w]$,
     आणि म्हणून $\mSat/{M}{\Box !B}[f(\sigma)]$.
     त्यामुळे $\mModel{M}, f$ हे
-    $\sFmla{\False}{\Box!B}[\sigma]$ पूर्ण करते.}}{}
+    $\sFmla{\False}{\Box!B}[\sigma]$ ची पूर्ती करते.}}{}
 \end{tagenumerate}
 \end{proof}
 
@@ -132,7 +132,7 @@
     $\mSat{M}{\Box !B}[f(\sigma.n)]$
     असल्यामुळे $\mSat{M}{!B}[f(\sigma)]$.
     म्हणून $\mModel{M}, f$ हे
-    $\sFmla{\True}{!B}[\sigma]$ पूर्ण करते.}}{}
+    $\sFmla{\True}{!B}[\sigma]$ ची पूर्ती करते.}}{}
 \tagitem{prvDiamond}{$\sFmla{\False}{\Diamond !B}[\sigma.n] \in \Gamma$
   याला B$\Diamond$ लावून शाखा विस्तारित केली:
   \iftag{probDiamond}{सरावासाठी.}{शाखेवर
@@ -148,7 +148,7 @@
     $\mSat/{M}{\Diamond !B}[f(\sigma.n)]$
     असल्यामुळे $\mSat/{M}{!B}[f(\sigma)]$.
     म्हणून $\mModel{M}, f$ हे
-    $\sFmla{\False}{!B}[\sigma]$ पूर्ण करते.}}{}
+    $\sFmla{\False}{!B}[\sigma]$ ची पूर्ती करते.}}{}
 \end{tagenumerate}
 \end{proof}
 
@@ -188,7 +188,7 @@
     असल्यामुळे $\mSat{M}{!B}[w]$.
     म्हणून $\mSat{M}{\Box !B}[f(\sigma.n)]$
     आणि $\mModel{M}, f$ हे
-    $\sFmla{\True}{\Box !B}[\sigma.n]$ पूर्ण करते.}}{}
+    $\sFmla{\True}{\Box !B}[\sigma.n]$ ची पूर्ती करते.}}{}
 \tagitem{prvDiamond}{$\sFmla{\False}{\Diamond !B}[\sigma] \in \Gamma$
   याला 4$\Diamond$ लावून शाखा विस्तारित केली:
   \iftag{probDiamond}{सरावासाठी.}{शाखेवर
@@ -208,7 +208,7 @@
     असल्यामुळे $\mSat/{M}{!B}[w]$.
     म्हणून $\mSat/{M}{\Diamond !B}[f(\sigma.n)]$
     आणि $\mModel{M}, f$ हे
-    $\sFmla{\False}{\Diamond !B}[\sigma.n]$ पूर्ण करते.}}{}
+    $\sFmla{\False}{\Diamond !B}[\sigma.n]$ ची पूर्ती करते.}}{}
 \end{tagenumerate}
 \end{proof}
 
@@ -247,7 +247,7 @@
     असल्याने $\mSat{M}{!B}[w]$.
     म्हणून $\mSat{M}{\Box !B}[f(\sigma)]$;
     आणि $\mModel{M}, f$ हे
-    $\sFmla{\True}{\Box !B}[\sigma]$ पूर्ण करते.}}{}
+    $\sFmla{\True}{\Box !B}[\sigma]$ ची पूर्ती करते.}}{}
 \tagitem{prvDiamond}{$\sFmla{\False}{\Diamond !B}[\sigma.n] \in \Gamma$
   याला 4r$\Diamond$ लावून शाखा विस्तारित केली:
   \iftag{probDiamond}{सरावासाठी.}{शाखेवर
@@ -266,7 +266,7 @@
     असल्याने $\mSat/{M}{!B}[w]$.
     म्हणून $\mSat/{M}{\Diamond !B}[f(\sigma)]$;
     आणि $\mModel{M}, f$ हे
-    $\sFmla{\False}{\Diamond !B}[\sigma]$ पूर्ण करते.}}{}
+    $\sFmla{\False}{\Diamond !B}[\sigma]$ ची पूर्ती करते.}}{}
 \end{tagenumerate}
 \end{proof}
 

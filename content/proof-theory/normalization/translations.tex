@@ -11,12 +11,12 @@
 
 \olfileid[mr]{pt}{nor}{tr}
 
-\olsection{प्रमाणरूप \Log{N2i}-\usetoken{P}{proof} आणि \Log{G2i} यांतील रूपांतरे}
+\olsection{प्रसामान्य \Log{N2i}-\usetoken{P}{proof} आणि \Log{G2i} यांतील रूपांतरे}
 
 \Log{N2i} मधील \printtoken{oblique plural}{proof}चे \Log{G2i} मधील \printtoken{oblique plural}{proof}मध्ये
 आणि उलट दिशेने रूपांतर करता येते. प्रथम,
 कट-विरहित \Log{2i} \printtoken{oblique plural}{proof}चे रूपांतर केल्यावर
-प्रमाणरूप \Log{N2i}-!!{proof}s मिळतात.
+प्रसामान्य \Log{N2i}-!!{proof}s मिळतात.
 
 हा निष्कर्ष मांडण्यासाठी~\Log{N2i} आणि~\Log{G2i}
 यांतील क्रमवर्तींचे पूर्वांग अधिक सहज जोडणारी काही परिभाषा हवी.
@@ -28,7 +28,7 @@ $x : !A$ या रूपातील \printtoken{oblique plural}{element}ची
 
 \begin{cor}
 $\Log{G2i} \Proves \Gamma \Sequent \Delta$ असेल, तर
-$\Gamma' \Sequent !C$ ची प्रमाणरूप
+$\Gamma' \Sequent !C$ ची प्रसामान्य
 \Log{N2c}-!!{proof}~$\delta$ असते; येथे खूण लावलेल्या
 \printtoken{oblique plural}{formula}चा संच~$\Gamma'$ हा बहुसंच~$\Gamma$ शी अनुरूप असतो.
 म्हणजे, प्रत्येक !!{formula}~$!A$ साठी~$\Gamma'$ मधील
@@ -67,8 +67,7 @@ $x:!A \Sequent !A$ स्वयंसिद्धक हे !!a{elimination}
 \Elim{\land}, \Elim{\lif}, \Elim{\lnot},
 \Elim{\lforall} यांचे रूपांतर परिणामी~\Log{G2i}
 \printtoken{oblique}{proof}मध्ये~\Cut{} अनुमाने निर्माण करते.
-पण ज्या~\Log{N2i}-\printtoken{oblique}{proof}पासून आपण सुरुवात करतो ती जर,
-तर असे कट टाळता येतात.
+पण ज्या~\Log{N2i}-\printtoken{oblique}{proof}पासून आपण सुरुवात करतो ती प्रसामान्य असेल, तर असे कट टाळता येतात.
 
 \Log{N2i}-!!{proof}~$\delta$ मधील
 क्रमवर्तींच्या आस्थितींच्या $S_1$, \dots,~$S_n$
@@ -85,7 +84,7 @@ $\delta$ मध्ये खाली जात क्रमवर्तीं�
 ला दोन असतात).
 
 \begin{prop}\ollabel{prop:normal-N2i-to-G2i}
-$\delta$ ही~$\Gamma \Sequent !A$ ची प्रमाणरूप
+$\delta$ ही~$\Gamma \Sequent !A$ ची प्रसामान्य
 $\Log{N2c}$ किंवा~$\Log{N2i}$-!!{proof} असेल,
 तर~$\Gamma' \Sequent \Delta$ ची कट-विरहित
 $\Log{G2c}$-!!{proof} (अनुक्रमे~$\Log{G2i}$-!!{proof})~$\pi$
@@ -116,7 +115,7 @@ $\delta$ चा शेवट निगमन नियमात होत अस
     !!{introduction} नियमातून जात नाही; अन्यथा त्या
     शाखेवर !!a{introduction} नियम किंवा~\FalseInt{}
     यानंतर !!a{elimination} नियम येईल आणि~$\delta$
-    प्रमाणरूप राहणार नाही.
+    प्रसामान्य राहणार नाही.
     \item $\delta$ च्या मुख्य शाखांवर
     !!{introduction} नियम नसल्याने एकच मुख्य शाखा
     असते. (फक्त~\Intro{\land} ला दोन प्रमुख
@@ -128,7 +127,7 @@ $\delta$ चा शेवट निगमन नियमात होत अस
     शाखेत~\Elim{\lor} किंवा~\Elim{\lexists}
     चा निष्कर्ष !!a{elimination} नियमाचे प्रमुख
     आधारविधान होईल; क्रमपरिवर्तन रूपांतरण शक्य असल्यामुळे
-    सिद्धता प्रमाणरूप राहणार नाही.)
+    सिद्धता प्रसामान्य राहणार नाही.)
   \item \Elim{\lor} आणि~\Elim{\lexists} यांखेरीज
   कोणताही !!{elimination} नियम गृहीतके मुक्त करत नाही,
   म्हणजे क्रमवर्तींचा डावा संदर्भ बदलत नाही.
@@ -141,8 +140,7 @@ $\delta$ चा शेवट निगमन नियमात होत अस
   तर~$S_i$ हे प्रमुख आधारविधान असलेल्या अनुमानाच्या
   निष्कर्ष~$S_{i+1}$ चा संदर्भ~$\Gamma_1' \supseteq \Gamma_1$
   असतो.
-  \item म्हणून मुख्य शाखेतील सर्वांत वरचा
-  क्रमवर्ती~$S_1$ हा~$x: !C \Sequent !C$
+  \item म्हणून मुख्य शाखेतील सर्वांत वरची क्रमवर्ती~$S_1$ ही~$x: !C \Sequent !C$
   असेल, तर~$x:!C \in \Gamma$.
   \end{enumerate}
   आता~$!C$ च्या रूपानुसार प्रसंग वेगळे पाहू.
@@ -178,7 +176,7 @@ $\delta$ चा शेवट निगमन नियमात होत अस
   \UnaryInf$x:!D \land !E \fCenter !D$
   \Deduce$x:!D \land !E, \Gamma_1 \fCenter !A$
   \DisplayProof
-  \quad\text{ यात }\quad
+  \quad\text{ चे रूपांतर }\quad
   \bottomAlignProof
   \Axiom$x:!D \fCenter !D$
   \Deduce$x:!D, \Gamma_1 \fCenter !A$
@@ -303,7 +301,7 @@ $\delta$ चा शेवट निगमन नियमात होत अस
   \RightLabel{$\delta_2$}
   \Deduce$x:!D \lif !E, \Gamma_1, \Gamma_2 \fCenter !A$
   \DisplayProof
-  \quad\text{ यात }\quad
+  \quad\text{ चे रूपांतर }\quad
   \bottomAlignProof
   \Axiom$x:!E \fCenter !E$
   \RightLabel{$\delta_2'$}
@@ -358,13 +356,13 @@ $\delta$ चा शेवट निगमन नियमात होत अस
 \end{proof}
 
 \begin{cor}
-प्रमाणरूप~\Log{N1i} किंवा~\Log{N2i}-\printtoken{oblique}{proof}मध्ये येणारे प्रत्येक
+प्रसामान्य~\Log{N1i} किंवा~\Log{N2i}-\printtoken{oblique}{proof}मध्ये येणारे प्रत्येक
 !!{formula} हे अंतिम \printtoken{oblique}{formula}चे किंवा अंतिम क्रमवर्तीचे
 उप-!!{formula} असते.
 \end{cor}
 
 \begin{proof}
-  \olref{prop:normal-N2i-to-G2i} नुसार प्रत्येक प्रमाणरूप
+  \olref{prop:normal-N2i-to-G2i} नुसार प्रत्येक प्रसामान्य
   \Log{N2i}-\printtoken{oblique}{proof}चे \Log{G2i}-\printtoken{oblique}{proof}मध्ये रूपांतर
   करता येते. सिद्धता तपासल्यास \Log{N2i}-\printtoken{oblique}{proof}मध्ये
   येणारे प्रत्येक !!{formula} हे \Log{G2i}-\printtoken{oblique}{proof}मध्येही येते
