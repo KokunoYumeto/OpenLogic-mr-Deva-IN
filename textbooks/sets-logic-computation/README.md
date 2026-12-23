@@ -12,6 +12,7 @@ _[Sets, Logic, Computation](https://slc.openlogicproject.org/)_ या पुस
 
 - [पडद्यावर वाचण्यासाठी (PDF)](https://github.com/KokunoYumeto/OpenLogic-mr-Deva-IN/releases/latest/download/slc-screen-mr.pdf)
 - [छपाईसाठी (PDF)](https://github.com/KokunoYumeto/OpenLogic-mr-Deva-IN/releases/latest/download/slc-print-mr.pdf)
+- [EPUB](https://github.com/KokunoYumeto/OpenLogic-mr-Deva-IN/releases/latest/download/slc-mr.epub)
 - [मुखपृष्ठ (PDF)](https://github.com/KokunoYumeto/OpenLogic-mr-Deva-IN/releases/latest/download/slc-print-cover-mr.pdf)
 
 हे भाषांतर कृत्रिम बुद्धिमत्तेने केले आहे; कोणत्याही माणसाने त्याचे परीक्षण केलेले नाही.
