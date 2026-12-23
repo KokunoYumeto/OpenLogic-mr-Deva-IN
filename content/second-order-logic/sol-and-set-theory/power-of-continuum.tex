@@ -78,7 +78,7 @@ $R$-सांकेतीकरण करू शकतो. असे तेव�
   \fn{Pow}(Y, R, X) \ident \\
   \lforall[Z][(Z \subseteq X \lif \lexists[x][(Y(x) \land
     \fn{Codes}(x, R, Z))])] \land {} \\ \lforall[x][(Y(x) \lif
-  \lforall[Z][(\fn{Codes}(x, R, Z) \lif Z \subseteq X)]]
+  \lforall[Z][(\fn{Codes}(x, R, Z) \lif Z \subseteq X)])]
 \end{multline*}
 हे $s(Y)$ हा $s(R)$ द्वारे~$s(X)$ च्या
 घातसंचाचे सांकेतीकरण करतो, असे व्यक्त करते;
@@ -118,8 +118,7 @@ $\Pow{\Nat}$ च्या आकारमानाला ``सांतत्य
 !!a{denumerable} संचाचा घातसंच सांकेतिक
 करण्याइतका !!{domain} मोठा असेल, तर एखादा
 संच सांतत्याच्या आकारमानाचा आहे हे असे
-मांडता येते: तो~$\aleph_0$ आकारमानाच्या संच~$X$
-चा घातसंच सांकेतिक करणाऱ्या कोणत्याही संच~$Y$ शी तुल्यबल आहे. (प्रांत पुरेसा मोठा
+मांडता येते: ज्यातील कोणतेही दोन !!{element}s तोच संच सांकेतिक करत नाहीत आणि जो~$\aleph_0$ आकारमानाच्या एखाद्या संच~$X$ चा घातसंच सांकेतिक करतो, अशा कोणत्याही संच~$Y$ शी तो तुल्यबल आहे. (प्रांत पुरेसा मोठा
 नसेल, म्हणजे त्यात~$\Real$ शी तुल्यबल
 उपसंचच नसेल, तर~$\Pow{X}$ चे सांकेतीकरण
 करणारा संबंधही असू शकत नाही.)
@@ -147,15 +146,15 @@ $\cardle{\Real}{\Domain{M}}$ असेल, तर पुढील
   (जर $s(Y)$ चे अनेक घटक~$X$ चा तोच उपसंच
   सांकेतिक करत असतील). शेवटचा संधियोगघटक
   ही शक्यता वगळतो: $s(R)$ द्वारे $s(Y)$ चे घटक आणि
-  $s(Z)$ चे उपसंच यांच्यातील संगती
+  $s(X)$ चे उपसंच यांच्यातील संगती
   !!{injective} असावी, अशी त्याची अट आहे.
 \end{proof}
 
 \begin{prop}
 $\cardeq{\Domain{M}}{\Real}$ तेव्हा आणि केवळ तेव्हाच
 \begin{multline*}
-  \Sat{M}{\lexists[X][\lexists[Y][\lexists[R][(\fn{Aleph}_0(X) \land \fn{Pow}(Y, R, X) \land \\
-          \lexists[u][(\lforall[x][\lforall[y][(\eq[u(x)][u(y)] \lif \eq[x][y])]] \land {} \\\lforall[y][(Y(y) \lif \lexists[x][\eq[y][u(x)]])])])]]]}.
+  \Sat{M}{\lexists[Y][(\fn{Cont}(Y) \land {} \\
+          \lexists[u][(\lforall[x][\lforall[y][(\eq[u(x)][u(y)] \lif \eq[x][y])]] \land \lforall[x][Y(u(x))])])]}.
         \end{multline*}
   \end{prop}
 

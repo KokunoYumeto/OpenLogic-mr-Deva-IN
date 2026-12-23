@@ -128,6 +128,8 @@ first-order logic	प्रथम-क्रम तर्कशास्त्र
 second-order logic	द्वितीय-क्रम तर्कशास्त्र	
 modal logic	मोडल तर्कशास्त्र	
 intuitionism	अंतःप्रज्ञावाद	मराठी विश्वकोश परिभाषा
+intuitive	सहज	
+intuition	अंतर्ज्ञान	
 classical	अभिजात	
 many-valued	बहुमूल्य	
 proposition; statement	विधान	गणितशास्त्र परिभाषा कोश (Directorate of Languages, Maharashtra); मराठी विश्वकोश परिभाषा
@@ -164,6 +166,7 @@ standard model	मानक प्रतिमान
 non-standard	अमानक	
 interpretation	अर्थनिर्धारण	
 variable assignment	चर-मूल्यांकन	
+isomorphic	समरूपी	
 isomorphism	समरूपण	मराठी विश्वकोश परिभाषा
 consistent	सुसंगत	गणितशास्त्र परिभाषा कोश (Directorate of Languages, Maharashtra); मराठी विश्वकोश परिभाषा
 inconsistent	विसंगत	गणितशास्त्र परिभाषा कोश (Directorate of Languages, Maharashtra)
@@ -258,3 +261,5 @@ unique	एकमेव	गणितशास्त्र परिभाषा �
 trivial	क्षुल्लक	गणितशास्त्र परिभाषा कोश (Directorate of Languages, Maharashtra)
 property	गुणधर्म	गणितशास्त्र परिभाषा कोश (Directorate of Languages, Maharashtra); मराठी विश्वकोश परिभाषा
 metatheory	अधिउपपत्ती	
+program (computer)	प्रोग्राम	
+analogue	प्रतिरूप	

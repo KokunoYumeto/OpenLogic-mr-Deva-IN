@@ -32,6 +32,10 @@
 
 \renewcommand*{\OLPtitlecoverfont}{\fontsize{50pt}{54pt}\sffamily\bfseries}
 
+% the two names on the spine in a size at which they stay clear of the title
+\usepackage{etoolbox}
+\patchcmd{\OLPprintcover}{\OLPauthor\hfil}{{\fontsize{13.5pt}{19pt}\selectfont\OLPauthor}\hfil}{}{\PackageError{OpenLogic}{The spine has another form}{}}
+
 \begin{document}
 
 \OLPprintcover{\centerline{\includegraphics[width=.3\textwidth]{\olpath/assets/portraits/cantor-circle.pdf}

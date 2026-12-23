@@ -120,8 +120,7 @@ $n \le m$. पुढील सूत्र पाहू:
 \[
 !B(x, Y) \ident Y(x) \land \lforall[y][(Y(y) \lif Y(y'))]
 \]
-स्पष्टच, संच $Y \subseteq \Nat$ कडून $!B(\num n, Y)$ ची
-पूर्ती होते तेव्हा आणि केवळ तेव्हाच $\Setabs{m}{n \le m} \subseteq Y$ असते. म्हणून
+संच $Y \subseteq \Nat$ कडून $!B(\num n, Y)$ ची पूर्ती होत असेल, तर $\Setabs{m}{n \le m} \subseteq Y$ असते. संख्यांची ही शेपटी स्वतःही $!B(\num n, Y)$ ची पूर्ती करते; म्हणून
 $!A_\le(x, y) \ident
 \lforall[Y][(!B(x, Y) \lif Y(y))]$ असे घेता येते.
 
@@ -131,8 +130,8 @@ $!A_\le(x, y) \ident
 या सममूल्यतेवरून $\Th{PA^{2\dagger}}$ मध्ये पुढील
 सूत्राद्वारे बेरीज परिभाषित करता येते:
 \[
-!A_+(x,y,z) \ident \lexists[u][(u(\Obj 0)=x \land \lforall[w][u(x')=u
- (x)'] \land u(y)=z)]
+!A_+(x,y,z) \ident \lexists[u][(u(\Obj 0)=x \land \lforall[w][u(w')=u
+ (w)'] \land u(y)=z)]
 \]
 हे स्पष्ट असायला हवे की $\Sat{N}{!A_+(\num k, \num l, \num m)}$
 तेव्हा आणि केवळ तेव्हाच $k+l=m$.

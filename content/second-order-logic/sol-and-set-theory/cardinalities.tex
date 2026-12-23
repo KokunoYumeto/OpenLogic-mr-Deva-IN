@@ -22,9 +22,9 @@
 %
 सूत्र $\fn{Inf}(X) \ident$
 \begin{multline*}
-\lexists[u][(\lforall[x][\lforall[y][(\eq[u(x)][u(y)] \lif 
+\lexists[u][(\lforall[x][(X(x) \lif X(u(x)))] \land {} \\\lforall[x][\lforall[y][(\eq[u(x)][u(y)] \lif
       \eq[x][y])]] \land {} \\\lexists[y][(X(y) \land \lforall[x][(X(x)
-      \lif \eq/[y][u(x)])]])]
+      \lif \eq/[y][u(x)])])])]
 \end{multline*}
 याची चर-मूल्यांकन~$s$ नुसार पूर्ती होईल, तेव्हा आणि
 केवळ तेव्हाच $s(X)$ अनंत असेल.
@@ -33,9 +33,10 @@
 \begin{prop}
 सूत्र $\fn{Count}(X) \ident $
 \begin{multline*}
-\lexists[z][\lexists[u][(X(z) \land 
+\lforall[x][\lnot X(x)] \lor {} \\
+\lexists[z][\lexists[u][(X(z) \land
     \lforall[x][(X(x) \lif X(u(x)))] \land {} \\ \lforall[Y][((Y(z) \land
-      \lforall[x][(Y(x) \lif Y(u(x)))]) \lif X = Y])]])
+      \lforall[x][(Y(x) \lif Y(u(x)))]) \lif X \subseteq Y)])]]
 \end{multline*}
 याची चर-मूल्यांकन~$s$ नुसार पूर्ती होईल, तेव्हा आणि
 केवळ तेव्हाच $s(X)$ !!{enumerable} असेल.
@@ -56,11 +57,9 @@
 $\aleph_0$ आहे'' याची व्याख्या
 $\fn{Aleph}_0(X) \liff \fn{Inf}(X) \land \fn{Count}(X)$
 अशी करता येते. $X$ चे आकारमान $\aleph_1$
-असेल तेव्हा आणि केवळ तेव्हाच त्याचे सर्व उपसंच सांत किंवा~$\aleph_0$
-आकारमानाचे असतील आणि तो स्वतः~$\aleph_0$ आकारमानाचा
-नसेल. म्हणून हे पुढील सूत्राने व्यक्त करता येते: $\fn{Aleph_1}(X) \ident \lforall[Y][(Y \subseteq X \lif
-  (\lnot\fn{Inf}(Y) \lor \fn{Aleph}_0(Y)))] \land \lnot
-\fn{Aleph}_0(X)$. $\aleph_2$ आकारमानाची
+असेल तेव्हा आणि केवळ तेव्हाच तो अनंत असेल, $\aleph_0$ आकारमानाचा नसेल, आणि त्याच्याशी तुल्यबल नसलेला त्याचा प्रत्येक उपसंच सांत किंवा~$\aleph_0$ आकारमानाचा असेल. म्हणून हे पुढील सूत्राने व्यक्त करता येते: $\fn{Aleph_1}(X) \ident \fn{Inf}(X) \land \lnot\fn{Aleph}_0(X) \land
+\lforall[Y][((Y \subseteq X \land \lnot\cardeq{X}{Y}) \lif
+  (\lnot\fn{Inf}(Y) \lor \fn{Aleph}_0(Y)))]$. $\aleph_2$ आकारमानाची
 व्याख्याही अशाच प्रकारे करता येते; पुढील संचांकांसाठीही तसेच.
 
 एक विशेष महत्त्वाचे आकारमान म्हणजे तथाकथित

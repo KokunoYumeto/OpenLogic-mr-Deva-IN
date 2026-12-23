@@ -26,3 +26,6 @@ sub olgloss {
 
 # With biblatex, a text needs a few more passes than the default of 5
 $max_repeat = 8;
+
+# biber must not cut a letter of a non-Latin script in two
+$biber = 'biber --output-safechars --output-encoding=UTF-8 %O %S';
