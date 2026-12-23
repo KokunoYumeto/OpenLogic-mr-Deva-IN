@@ -103,11 +103,15 @@ $\{!A\} \cup \Delta \Proves !B$ असेल, तर $\Delta_0 =
 \{\sFmla{\False}{!B}, & \sFmla{\True}{!A}, \sFmla{\True}{!C_1},
 \dots, \sFmla{\True}{!C_n}\}
 \intertext{बंद !!{tableau} असतो. जर $\Gamma \Proves !A$ असेल, तर
-  $!D_1$, \dots, $!D_m \subseteq \Gamma$ असे असतात आणि पुढील संचासाठीही}
-\{\sFmla{\False}{!A}, & \sFmla{\True}{!D_1},
-\dots, \sFmla{\True}{!D_m}\}
+  $!D_1$, \dots, $!D_m \in \Gamma$ असे असतात आणि पुढील संचासाठीही}
+\{\sFmla{\False}{!A}, & \sFmla{\True}{!D_1}, \dots, \sFmla{\True}{!D_m}\}
 \end{align*}
-बंद !!{tableau} असतो.
+बंद !!{tableau} असतो. \iftag{FOL}{यांपैकी एका
+\printtoken{oblique}{tableau}मध्ये आयगेन चर म्हणून वापरलेला कोणताही
+!!{constant} दुसऱ्याच्या गृहीतकांत येत नाही, असे आपण गृहीत धरू शकतो. (येत असेल,
+तर त्याच्या स्वतःच्या \printtoken{oblique}{tableau}मध्ये त्याच्या जागी सर्वत्र
+नवा स्थिरांक घाला. त्या \printtoken{oblique}{tableau}ची गृहीतके बदलत नाहीत, कारण
+आयगेन चराच्या अटीनुसार तो स्थिरांक त्यांत येत नाही.)}{}
 
 आता पुढील गृहीतके असलेला !!{tableau} विचारात घ्या:
 \[

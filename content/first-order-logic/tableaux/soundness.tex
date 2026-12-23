@@ -32,9 +32,11 @@
 हे सर्व सिद्धता-उपपत्तीय गुणधर्म कोणत्या ना कोणत्या प्रकारच्या बंद
 \printtoken{oblique plural}{tableau}द्वारे परिभाषित केलेले असल्यामुळे, वरील (1)--(3) सिद्ध करण्यासाठी
 बंद \printtoken{oblique plural}{tableau}च्या चिन्हार्थविषयक गुणधर्मांबद्दल काहीतरी सिद्ध करावे लागते.
-प्रथम एखाद्या \printtoken{oblique}{signed
-  formula}ची रचनेत पूर्ती होणे म्हणजे काय ते
-परिभाषित करू; मग !!{tableau} बंद असेल, तर त्याच्या सर्व गृहीतकांची पूर्ती करणारी कोणतीही रचना नसते, हे दाखवू. त्यानंतर (1)--(3) या परिणामाचे अनुप्रमेय म्हणून
+प्रथम एखाद्या \printtoken{oblique}{signed formula}ची
+\iftag{FOL}{\printtoken{oblique}{structure}}{\printtoken{oblique}{valuation}}मध्ये
+पूर्ती होणे म्हणजे काय ते परिभाषित करू; मग !!{tableau} बंद असेल, तर त्याच्या
+सर्व गृहीतकांची पूर्ती \iftag{FOL}{करणारी कोणतीही !!{structure}
+नसते}{करणारे कोणतेही !!{valuation} नसते}, हे दाखवू. त्यानंतर (1)--(3) या परिणामाचे अनुप्रमेय म्हणून
 मिळतील.
 \end{explain}
 
@@ -64,9 +66,11 @@ $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!A}$. $\iftag{FOL}{\Struct{M}}{\pAssign{v}}$
 यावरून प्रमेय सिद्ध होईल: केवळ $\Gamma$ मधील गृहीतके असलेल्या \printtoken{oblique}{tableau}ला
 निगमन नियम लावून कोणताही बंद !!{tableau} मिळतो. म्हणून $\Gamma$
 पूर्ततायोग्य असता, तर त्याच्यासाठीचा कोणताही !!{tableau} पूर्ततायोग्य असता.
-पण बंद !!{tableau} स्पष्टपणे पूर्ततायोग्य नसतो: प्रत्येक शाखेत
-$\sFmla{\True}{!A}$ आणि $\sFmla{\False}{!A}$ ही दोन्ही असतात, आणि
-$!A$ ची पूर्ती करणारी आणि त्याच वेळी ती न करणारी कोणतीही रचना असू शकत नाही.
+पण बंद !!{tableau} स्पष्टपणे पूर्ततायोग्य नसतो: $\sFmla{\True}{!A}$ आणि $\sFmla{\False}{!A}$ या दोन्हींची पूर्ती
+\iftag{FOL}{करणारी कोणतीही !!{structure}}{करणारे कोणतेही !!{valuation}} असू शकत
+नाही. \iftag{prvTrue}{$\sFmla{\False}{\ltrue}$ चीही पूर्ती होऊ शकत नाही.}{}
+\iftag{prvFalse}{$\sFmla{\True}{\lfalse}$ चीही पूर्ती होऊ शकत नाही.}{} म्हणून
+प्रत्येक बंद शाखा अपूर्ततायोग्य असते.
 
 आपल्याकडे पूर्ततायोग्य !!{tableau}, म्हणजे किमान एक पूर्ततायोग्य शाखा असलेला
 !!a{tableau}, आहे असे समजा. निगमन नियम लावल्यावर एकतर शाखेत
@@ -76,8 +80,7 @@ $!A$ ची पूर्ती करणारी आणि त्याच व�
 विस्तारित टॅब्लोसुद्धा पूर्ततायोग्य असतो. त्यामुळे पूर्ततायोग्य शाखेलाच नियम
 लावला जातो ते प्रकरण पाहणे पुरेसे आहे.
 
-समजा, त्या शाखेवरील \printtoken{oblique plural}{signed formula}चा संच~$\Gamma$ आहे, आणि ज्या
-\printtoken{oblique}{signed formula}ला नियम लावला जातो ते $\sFmla{S}{!A} \in \Gamma$ आहे. नियम लावल्यावर शाखा विभागली जात नसेल, तर विस्तारित शाखा, म्हणजे
+समजा, त्या शाखेवरील \printtoken{oblique plural}{signed formula}चा संच~$\Gamma$ आहे, आणि, \Cut{} वगळता, ज्या \printtoken{oblique}{signed formula}ला नियम लावला जातो ते $\sFmla{S}{!A} \in \Gamma$ आहे. नियम लावल्यावर शाखा विभागली जात नसेल, तर विस्तारित शाखा, म्हणजे
 $\Gamma$ आणि नियमाचे निष्कर्ष मिळून बनलेला संच, अजूनही पूर्ततायोग्य आहे हे
 दाखवावे लागेल. नियम लावल्यावर शाखा विभागली जात असेल, तर मिळणाऱ्या दोन
 शाखांपैकी किमान एक पूर्ततायोग्य आहे हे दाखवावे लागेल.
@@ -121,19 +124,19 @@ $\Gamma$ आणि नियमाचे निष्कर्ष मिळू�
 \iftag{FOL}{%
 \item $\sFmla{\True}{\lforall[x][!B(x)]} \in \Gamma$ ला
   $\TRule{\True}{\lforall}$ लावून शाखेचा विस्तार केला आहे. यामुळे शाखेवर
-  नवीन !!{signed formula}~$\sFmla{\True}{!A(t)}$ मिळते.
+  नवीन !!{signed formula}~$\sFmla{\True}{!B(t)}$ मिळते.
   समजा $\Sat{M}{\Gamma}$; विशेषतः,
-  $\Sat{M}{\lforall[x][!A(x)]}$.
-  \olref[syn][sem]{prop:quant-terms} नुसार $\Sat{M}{!A(t)}$. परिणामी,
-  $\Struct{M}$ ही $\sFmla{\True}{!A(t)}$ ची पूर्ती करते.
+  $\Sat{M}{\lforall[x][!B(x)]}$.
+  \olref[syn][sem]{prop:quant-terms} नुसार $\Sat{M}{!B(t)}$. परिणामी,
+  $\Struct{M}$ ही $\sFmla{\True}{!B(t)}$ ची पूर्ती करते.
 
 \item $\sFmla{\False}{\lforall[x][!B(x)]} \in \Gamma$ ला
   $\TRule{\False}{\lforall}$ लावून शाखेचा विस्तार केला आहे. यामुळे शाखेवर
-  नवीन !!{signed formula}~$\sFmla{\False}{!A(a)}$ मिळते, जेथे $a$ हा
+  नवीन !!{signed formula}~$\sFmla{\False}{!B(a)}$ मिळते, जेथे $a$ हा
   $\Gamma$ मध्ये न येणारा !!a{constant} आहे. $\Gamma$ पूर्ततायोग्य असल्यामुळे
   $\Sat{M}{\Gamma}$ अशी एखादी $\Struct{M}$ असते; विशेषतः,
   $\Sat/{M}{\lforall[x][!B(x)]}$. आता
-  $\Gamma \cup \{\sFmla{\False}{!A(a)}\}$ पूर्ततायोग्य आहे हे दाखवायचे आहे.
+  $\Gamma \cup \{\sFmla{\False}{!B(a)}\}$ पूर्ततायोग्य आहे हे दाखवायचे आहे.
   त्यासाठी पुढीलप्रमाणे योग्य~$\Struct{M'}$ परिभाषित करू.
 
   \olref[syn][ass]{prop:sat-quant} नुसार,
@@ -144,11 +147,11 @@ $\Gamma$ आणि नियमाचे निष्कर्ष मिळू�
   $\sFmla{\True}{!C} \in \Gamma$ साठी $\Sat{M'}{!C}$, आणि कोणत्याही
   $\sFmla{\False}{!C} \in \Gamma$ साठी $\Sat/{M'}{!C}$.
 
-  \olref[syn][ext]{prop:extensionality} नुसार $\Sat/{M'}{!A(x)}[s]$.
-  \olref[syn][ext]{prop:ext-formulas} नुसार $\Sat/{M'}{!A(a)}[s]$.
-  $!A(a)$ हे !!a{sentence} असल्यामुळे,
-  \olref[syn][ass]{prop:sentence-sat-true} नुसार $\Sat/{M'}{!A(a)}$;
-  म्हणजे $\Struct{M'}$ ही $\sFmla{\False}{!A(a)}$ ची पूर्ती करते.
+  \olref[syn][ext]{prop:extensionality} नुसार $\Sat/{M'}{!B(x)}[s]$.
+  \olref[syn][ext]{prop:ext-formulas} नुसार $\Sat/{M'}{!B(a)}[s]$.
+  $!B(a)$ हे !!a{sentence} असल्यामुळे,
+  \olref[syn][ass]{prop:sentence-sat-true} नुसार $\Sat/{M'}{!B(a)}$;
+  म्हणजे $\Struct{M'}$ ही $\sFmla{\False}{!B(a)}$ ची पूर्ती करते.
 \item $\sFmla{\True}{\lexists[x][!B(x)]} \in \Gamma$ ला
   $\TRule{\True}{\lexists}$ लावून शाखेचा विस्तार केला आहे: सराव.
 \item $\sFmla{\False}{\lexists[x][!B(x)]} \in \Gamma$ ला

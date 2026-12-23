@@ -26,11 +26,12 @@ $\sFmla{S_1}{!A_1}$, \dots, $\sFmla{S_n}{!A_n}$ या गृहीतकां�
 \begin{enumerate}
 \item वृक्षातील सर्वांत वरची $n$ !!{signed formula}s म्हणजे एकाखाली एक
   असलेली $\sFmla{S_i}{!A_i}$ ही सूत्रे होत.
-\item वृक्षातील गृहीतक नसलेले प्रत्येक !!{signed formula} त्याच्या वरच्या
-  शाखेतील \printtoken{oblique}{signed formula}ला निगमन नियम योग्य रीतीने लावल्याने मिळते.
+\item वृक्षातील गृहीतक नसलेले प्रत्येक !!{signed formula} त्याच्या वरच्या शाखेला निगमन नियम योग्य रीतीने लावल्याने मिळते; नियम शाखा
+  फोडत असेल, तर त्यातून मिळणाऱ्या दोन्ही शाखा वृक्षात असतात.
 \end{enumerate}
-\printtoken{oblique}{tableau}ची एखादी शाखा $\sFmla{\True}{!A}$ आणि
-$\sFmla{\False}{!A}$ ही दोन्ही सूत्रे धारण करत असेल तेव्हा आणि केवळ तेव्हाच ती
+\printtoken{oblique}{tableau}ची एखादी शाखा $\sFmla{\True}{!A}$ आणि $\sFmla{\False}{!A}$ ही दोन्ही सूत्रे\iftag{prvTrue}{, किंवा
+$\sFmla{\False}{\ltrue}$}{}\iftag{prvFalse}{, किंवा
+$\sFmla{\True}{\lfalse}$}{} धारण करत असेल तेव्हा आणि केवळ तेव्हाच ती
 \emph{बंद} असते; अन्यथा ती \emph{खुली} असते. ज्याची प्रत्येक शाखा बंद
 असते तो !!^a{tableau} (त्याच्या गृहीतकांच्या संचासाठीचा)
 \emph{बंद !!{tableau}} असतो. !!a{tableau} बंद नसेल, म्हणजे त्यात किमान
@@ -40,11 +41,13 @@ $\sFmla{\False}{!A}$ ही दोन्ही सूत्रे धारण �
 \begin{ex}
   गृहीतकांचा प्रत्येक संच स्वतःच !!a{tableau} असतो, परंतु साधारणतः तो बंद
   नसतो. (स्पष्टपणे, तो बंद असेल तर गृहीतकांत $\sFmla{\True}{!A}$ आणि
-  $\sFmla{\False}{!A}$ ही \printtoken{oblique plural}{signed formula}ची जोडी आधीच असली पाहिजे.)
+  $\sFmla{\False}{!A}$ ही \printtoken{oblique plural}{signed formula}ची जोडी\iftag{prvTrue}{, किंवा
+$\sFmla{\False}{\ltrue}$}{}\iftag{prvFalse}{, किंवा
+$\sFmla{\True}{\lfalse}$}{} आधीच असली पाहिजे.)
 
   एखाद्या \printtoken{oblique}{tableau}मधील !!a{signed formula}~$\sFmla{S}{!A}$ ला निगमन नियमांपैकी
   एक नियम लावून त्या टॅब्लोपासून (तो खुला असो वा बंद) नवा आणि अधिक मोठा
-  टॅब्लो मिळवता येतो. नियम लागू केलेली~$!A$ ची आस्थिती ज्या ज्या शाखेत
+  टॅब्लो मिळवता येतो. नियम लागू केलेली~$\sFmla{S}{!A}$ ची आस्थिती ज्या ज्या शाखेत
   आहे, त्या प्रत्येक शाखेच्या शेवटी तो नियम एक किंवा अधिक
   !!{signed formula}s जोडतो.
 

@@ -93,8 +93,8 @@ $!A$ चीही पूर्ती करते.
     \UnaryInfC{$!A$}
   \end{prooftree}
   विगमन गृहीतकानुसार $\delta_1$ ची !!{undischarged}s
-  गृहीतके~$\Gamma$ यांच्यापासून $!A \land !B$ तार्किकरीत्या निष्पन्न होते. एक
-  !!a{structure}~\iftag{FOL}{$\Struct{M}$}{$\pAssign{v}$} विचारात घ्या.
+  गृहीतके~$\Gamma$ यांच्यापासून $!A \land !B$ तार्किकरीत्या निष्पन्न होते. एक \iftag{FOL}{!!a{structure}~$\Struct{M}$}{!!a{valuation}~$\pAssign{v}$}
+विचारात घ्या.
   जर $\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma}$, तर
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$, हे दाखवायचे आहे.
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma}$ असे समजा. आपल्या विगमन
@@ -186,7 +186,7 @@ $!A$ चीही पूर्ती करते.
   $\lforall[x][!A(x)]$ हे !!a{sentence} असल्यामुळे प्रत्येक चर-मूल्यांकन~$s$ साठी
   $\Sat{M}{!A(x)}[s]$ दाखवायचे आहे
   (\olref[syn][ass]{prop:sat-quant}). $\Gamma$ मध्ये केवळ वाक्ये असल्यामुळे
-  \olref[syn][sat]{defn:satisfaction} नुसार प्रत्येक $!B \in \Gamma$ साठी
+  \olref[syn][ass]{defn:sat} आणि \olref[syn][ass]{defn:satisfaction} नुसार प्रत्येक $!B \in \Gamma$ साठी
   $\Sat{M}{!B}[s]$. समजा, $\Struct{M'}$ ही $\Struct{M}$ सारखीच रचना आहे,
   फक्त $\Assign{a}{M'} = s(x)$. $a$ हा $\Gamma$ मध्ये येत नसल्यामुळे
   \olref[syn][ext]{cor:extensionality-sent} नुसार
@@ -208,7 +208,7 @@ $!A$ चीही पूर्ती करते.
 \end{enumerate}
 
 आता अनेक आधारविधाने असलेली शक्य अनुमाने पाहू:
-\Elim{\lor}, \Intro{\land}, \iftag{FOL}{\Elim{\lif} आणि
+\Elim{\lor}, \Intro{\land}, \Elim{\lnot}, \iftag{FOL}{\Elim{\lif} आणि
   \Elim{\lexists}}{आणि \Elim{\lif}}.
 \begin{enumerate}
 

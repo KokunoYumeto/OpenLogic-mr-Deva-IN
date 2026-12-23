@@ -12,7 +12,9 @@
 
 \olsection{नियम आणि \usetoken{P}{tableau}}
 
-!!^a{tableau} म्हणजे !!a{sentence} \printtoken{oblique}{structure}मध्ये ज्या शक्य प्रकारे
+!!^a{tableau} म्हणजे !!a{sentence}
+\iftag{FOL}{\printtoken{oblique}{structure}}{\printtoken{oblique}{valuation}}मध्ये
+ज्या शक्य प्रकारे
 सत्य अथवा असत्य असू शकते त्यांचा पद्धतशीर आढावा होय. टॅब्लोचे मूलभूत
 घटक !!{signed formula}s असतात: !!{sentence}s सोबत सत्यतामूल्याचे
 ``चिन्ह,'' म्हणजे $\True$ किंवा~$\False$. ही चिन्हांकित !!{formula}s
@@ -28,7 +30,8 @@
 
 सहज अर्थानुसार, $\sFmla{\True}{!A}$ चे वाचन आपण ``$!A$ सत्य असू
 शकते'' आणि $\sFmla{\False}{!A}$ चे वाचन ``$!A$ असत्य असू शकते''
-(एखाद्या \printtoken{oblique}{structure}मध्ये) असे करू शकतो.
+(एखाद्या
+\iftag{FOL}{\printtoken{oblique}{structure}}{\printtoken{oblique}{valuation}}मध्ये) असे करू शकतो.
 
 वृक्षातील प्रत्येक !!{signed formula} एकतर \emph{गृहीतक} असते (ती
 वृक्षाच्या अगदी वरच्या टोकाला नोंदवलेली असतात), किंवा त्याच्या वर असलेल्या
@@ -41,19 +44,22 @@
 स्थानापर्यंतच्या शाखेतील कोणत्याही \printtoken{oblique}{signed formula}वर तो लागू करता येतो
 (आणि अनेकदा आधीच्या एखाद्यावर लावावाच लागतो).
 
-एखाद्या शाखेत $\sFmla{\True}{!A}$ आणि $\sFmla{\False}{!A}$ ही दोन्ही
-असतील तेव्हा ती शाखा \emph{बंद} असते. ज्याची प्रत्येक शाखा बंद असते तो
+एखाद्या शाखेत $\sFmla{\True}{!A}$ आणि $\sFmla{\False}{!A}$ ही दोन्ही\iftag{prvTrue}{, किंवा
+$\sFmla{\False}{\ltrue}$}{}\iftag{prvFalse}{, किंवा
+$\sFmla{\True}{\lfalse}$}{} असतील तेव्हा ती शाखा \emph{बंद} असते. ज्याची प्रत्येक शाखा बंद असते तो
 !!{tableau} बंद असतो. सहज अर्थानुसार, कोणतीही शाखा एक संयुक्त शक्यता
-वर्णन करते; परंतु $\sFmla{\True}{!A}$ आणि $\sFmla{\False}{!A}$ एकाच वेळी
-शक्य नाहीत. दुसऱ्या शब्दांत, एखादी शाखा बंद असेल तर तिने वर्णन केलेली शक्यता
+वर्णन करते; परंतु $\sFmla{\True}{!A}$ आणि $\sFmla{\False}{!A}$ एकाच वेळी शक्य नाहीत\iftag{prvFalse}{, आणि
+$\lfalse$ सत्य असू शकत नाही}{}\iftag{prvTrue}{, आणि $\ltrue$ असत्य असू शकत
+नाही}{}. दुसऱ्या शब्दांत, एखादी शाखा बंद असेल तर तिने वर्णन केलेली शक्यता
 बाद होते. विशेषतः याचा अर्थ असा की, बंद !!{tableau} हा
 $\sFmla{\True}{!A}$ स्वरूपाचे प्रत्येक गृहीतक सत्य आणि
 $\sFmla{\False}{!A}$ स्वरूपाचे प्रत्येक गृहीतक असत्य एकाच वेळी करणाऱ्या सर्व शक्यता
 बाद करतो.
 
-\emph{$!A$ साठीचा} बंद !!{tableau} म्हणजे ज्याचे
-मूळ~$\sFmla{\False}{!A}$ आहे असा बंद !!{tableau}. असा बंद !!{tableau}
+\emph{$!A$ साठीचा} बंद !!{tableau} म्हणजे ज्याचे एकमेव गृहीतक~$\sFmla{\False}{!A}$ आहे असा बंद !!{tableau}. असा बंद !!{tableau}
 अस्तित्वात असल्यास, $!A$ असत्य असण्याच्या सर्व शक्यता बाद होतात; म्हणजेच
-$!A$ प्रत्येक \printtoken{oblique}{structure}मध्ये सत्य असले पाहिजे.
+$!A$ प्रत्येक
+\iftag{FOL}{\printtoken{oblique}{structure}}{\printtoken{oblique}{valuation}}मध्ये
+सत्य असले पाहिजे.
 
 \end{document}

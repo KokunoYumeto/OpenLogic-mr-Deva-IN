@@ -47,14 +47,13 @@ $\Gamma \Proves !A$ तेव्हा आणि केवळ तेव्हा
 \end{prop}
 
 \begin{proof}
-प्रथम $\Gamma \Proves !A$ असे गृहीत धरा, म्हणजे
-$\Gamma \Sequent !A$ ची !!a{derivation}~$\pi_0$ आहे. $\LeftR{\lnot}$ नियम जोडल्यावर आपल्याला
-$\lnot !A, \Gamma
-\Sequent \quad$ ची !!a{derivation} मिळते; म्हणजे $\Gamma \cup \{\lnot !A\}$
+प्रथम $\Gamma \Proves !A$ असे गृहीत धरा, म्हणजे एखाद्या सांत $\Gamma_0 \subseteq \Gamma$ साठी $\Gamma_0 \Sequent !A$ ची
+!!a{derivation}~$\pi_0$ आहे. $\LeftR{\lnot}$ नियम जोडल्यावर आपल्याला
+$\lnot !A, \Gamma_0 \Sequent \quad$ ची !!a{derivation} मिळते; म्हणजे $\Gamma \cup \{\lnot !A\}$
 विसंगत आहे.
 
-जर $\Gamma \cup \{\lnot !A\}$ विसंगत असेल, तर $\lnot !A, \Gamma
-\Sequent \quad$ ची !!a{derivation}~$\pi_1$ असते. खालील $\Gamma \Sequent !A$
+जर $\Gamma \cup \{\lnot !A\}$ विसंगत असेल, तर एखाद्या सांत $\Gamma_0 \subseteq \Gamma$ साठी
+$\lnot !A, \Gamma_0 \Sequent \quad$ ची !!a{derivation}~$\pi_1$ असते. खालील $\Gamma_0 \Sequent !A$
 ची !!a{derivation} आहे:
 \begin{prooftree}
   \Axiom$!A \fCenter !A$
@@ -62,9 +61,9 @@ $\lnot !A, \Gamma
   \UnaryInf$\fCenter !A, \lnot !A$
   \AxiomC{}
   \RightLabel{$\pi_1$}
-  \Deduce$\lnot !A, \Gamma \fCenter$
+  \Deduce$\lnot !A, \Gamma_0 \fCenter$
   \RightLabel{\Cut}
-  \BinaryInf$\Gamma \fCenter !A$
+  \BinaryInf$\Gamma_0 \fCenter !A$
 \end{prooftree}
 \end{proof}
 
