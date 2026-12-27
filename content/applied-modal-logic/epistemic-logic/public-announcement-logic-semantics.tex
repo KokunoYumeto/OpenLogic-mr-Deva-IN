@@ -133,13 +133,17 @@ $\mSat{M}{[p]\CKnows_{\{a,b\}} p}[w_1]$ असते.
 शक्य आहे, आणि घोषणेनंतर ती सत्य राहत नाहीत.
 उदाहरणार्थ, \olref{fig:announcement-example} मधील
 $w_1$ येथे $p \land \lnot \Knows_b p$ ची घोषणा
-केल्याचा परिणाम पाहा. प्रत्यक्षात $\mModel M \mid p$
-आणि $\mModel M \mid (p \land \lnot \Knows_b p)$
-ही दोन्ही एकच प्रतिमान आहेत. मात्र आधी पाहिल्याप्रमाणे
-$\mSat{M \mid p}{\Knows_b
-p}[w'_1]$ असते. म्हणून
-$\mSat{M \mid (p \land \lnot \Knows_b p)}{\lnot
-(p \land \lnot \Knows_b p)}[w'_1]$ असते. म्हणजे
+केल्याचा परिणाम पाहा. $\mSat{M}{\Knows_b p}[w_3]$ असल्यामुळे
+$\mModel M \mid (p \land \lnot \Knows_b p)$ हे प्रतिमान म्हणजे
+$w'_3$ वगळून उरलेले $\mModel M \mid p$ होय. या दोन्ही प्रतिमानांत
+$w'_1$ पासून $b$-प्राप्य असलेले एकमेव जग $w'_1$ हेच आहे; म्हणून
+जसे $\mSat{M \mid p}{\Knows_b p}[w'_1]$ असते, तसेच
+$\mSat{M \mid (p \land \lnot \Knows_b p)}{\Knows_b p}[w'_1]$ हेही असते.
+यावरून पुढील गोष्ट मिळते:
+\[
+\mSat{M \mid (p \land \lnot \Knows_b p)}{\lnot (p \land \lnot \Knows_b p)}[w'_1],
+\]
+म्हणजे
 घोषणा केल्यावर असत्य होणारे हे !!a{formula} आहे.
 
 \end{document}

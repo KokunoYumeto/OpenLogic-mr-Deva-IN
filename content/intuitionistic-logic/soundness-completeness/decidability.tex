@@ -29,11 +29,11 @@ $\mSat{M}{!A}$ हे सिद्ध करणे पुरेसे आहे.
 
 \begin{proof}
   $\mModel{M}=\tuple{W,R,V}$ हे $\mSat/{M}{!A}$
-  असे प्रतिमान आहे, आणि $P$ हा~$!A$ मध्ये
-  येणाऱ्या \printtoken{oblique plural}{propositional variable}चा संच आहे असे गृहीत धरा.
+  असे प्रतिमान आहे, आणि $\Sigma$ हा~$!A$ च्या
+  \printtoken{oblique plural}{subformula}चा संच आहे असे गृहीत धरा.
   $W' = \Setabs{[w]}{w\in W}$
   ठेवून, जेथे
-  $[w]=\Setabs{p \in P}{w \in V(p)}$,
+  $[w] = \Setabs{!B \in \Sigma}{\mSat{M}{!B}[w]}$,
   $R'$ हा उपसंच-संबंध आणि
   $V'(p)=\Setabs{[w]}{p \in [w]}$
   असे घेऊन
@@ -44,23 +44,20 @@ $\mSat{M}{!A}$ हे सिद्ध करणे पुरेसे आहे.
   !!a{relational model} आहे, हे स्पष्ट असायला हवे.
 
 %
-    $!A$ वर विगमन करून पुढील गोष्ट दाखवता येते:
+    $!B$ वर विगमन करून पुढील गोष्ट दाखवता येते:
   \[
-    \mSat{M}{!A}[w] \text{ तेव्हा आणि केवळ तेव्हाच } \mSat{M'}{!A}[{[w]}]
+    \mSat{M}{!B}[w] \text{ तेव्हा आणि केवळ तेव्हाच } \mSat{M'}{!B}[{[w]}]
   \]
-  $P$ मधीलच !!{propositional variable}s
-  असलेल्या सर्व !!{formula}s~$!A$
-  साठी. हे वाचकासाठी सराव म्हणून
+  सर्व $!B \in \Sigma$ साठी. हे वाचकासाठी सराव म्हणून
   ठेवले आहे.
 \end{proof}
 
 \begin{prob}
 \olref[int][sc][dec]{thm:decidability}
 ची सिद्धता पूर्ण करा:
-फक्त~$P$ मधील विधानीय चरे असलेल्या
-सर्व !!{formula}s~$!A$ साठी
-$\mSat{M,w}{!A}$ तेव्हा आणि केवळ
-तेव्हाच $\mSat{M',[w]}{!A}$,
+सर्व $!B \in \Sigma$ साठी
+$\mSat{M,w}{!B}$ तेव्हा आणि केवळ
+तेव्हाच $\mSat{M',[w]}{!B}$,
 हे दाखवा.
 \end{prob}
 

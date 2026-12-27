@@ -92,7 +92,7 @@ $!E(M, w)$ सत्य आहे.
 स्थितिवर्णनांनी ठरेल.
 उदाहरणार्थ,
 $\Sat{M}{\Obj Q_q(\num{m}, \num{n})}$
-तेव्हा आणि केवळ तेव्हाच, जेव्हा $T$ हे
+तेव्हा आणि केवळ तेव्हाच, जेव्हा $M$ हे
 आदान~$w$ वर $n$ पायऱ्या
 चालवल्यानंतर अवस्था~$q$
 मध्ये असून घर~$m$
@@ -128,11 +128,11 @@ $n$ या वेळी $M$ घर~$m$
 $0 \le i \le k$
 साठी घर~$i$ मध्ये
 चिन्ह~$\sigma_i$ आहे,
-आणि $k$ हा $0$ या
-वेळी फितीवरील सर्वांत उजवीकडील अरिक्त
-घराचा क्रमांक किंवा $n$ पायऱ्यांपर्यंत
+आणि $k$ ही संपूर्ण आदान-शब्द~$w$
+ची लांबी आणि $n$ या वेळेपर्यंत
+(आरंभीचे स्थान~$1$ धरून)
 शीर्षाने भेट दिलेल्या सर्वांत उजव्या
-घराचा क्रमांक, यांपैकी अधिक मोठा क्रमांक आहे.
+घराचा क्रमांक, यांपैकी मोठी संख्या आहे.
 %
 \end{defn}
 
@@ -169,10 +169,10 @@ $!E(M, w)$ हे वाक्य मिळते:
 \lexists[x][\lexists[y][(\bigvee_{\tuple{q, \sigma} \in
       X}(\Obj Q_q(x, y) \land \Obj S_\sigma(x, y)))]]
 \]
-$\tuple{q',\sigma'} \in X$ असल्याने पुढील तार्किक निष्पन्नता मिळते.
-$\Obj Q_{q'}(\num{m}, \num{n}) \land S_{\sigma'}(\num{m}, \num{n})
-  \Entails \bigvee_{\tuple{q, \sigma} \in X}
-  (\Obj Q_q(\num{m}, \num{n}) \land \Obj S_{\sigma}(\num{m}, \num{n}))$.
+$\tuple{q,\sigma} \in X$ असल्याने पुढील तार्किक निष्पन्नता मिळते.
+$\Obj Q_q(\num{m}, \num{n}) \land \Obj S_\sigma(\num{m},
+\num{n}) \Entails \bigvee_{\tuple{q', \sigma'} \in X} (\Obj Q_{q'}(\num{m},
+\num{n}) \land \Obj S_{\sigma'}(\num{m}, \num{n}))$.
 %
 \end{proof}
 
@@ -190,7 +190,7 @@ $!T(M, w) \Entails !C(M, w, n)$
 \begin{lem}
 \ollabel{lem:config}
 प्रत्येक $n$ साठी,
-$M$ हे $n$ पायऱ्यांनंतर
+$M$ हे $n$ व्या पायरीपूर्वी
 थांबलेले नसेल, तर
 $!T(M, w)
 \Entails !C(M, w, n)$.
@@ -199,10 +199,18 @@ $!T(M, w)
 
 \begin{proof}
 विगमनाची आरंभीची पायरी:
-$n = 0$ असेल, तर
+$n = 0$ असेल आणि $w$ रिक्त नसेल, तर
 $!C(M, w, 0)$ मधील संधियोगघटक
 $!T(M, w)$ चेही संधियोगघटक आहेत;
 म्हणून त्यावरून ते निष्पन्न होतात.
+$w$ रिक्त असेल, तर $!C(M, w, 0)$ मध्ये
+$\Obj S_\TMblank(\num{1}, \num{0})$ आणि
+$\lforall[x][(\num{1} < x \lif \Obj S_\TMblank(x, \num{0}))]$
+असतात, तर $!T(M, w)$ मध्ये
+$\lforall[x][(\num{0} < x \lif \Obj S_\TMblank(x, \num{0}))]$
+असते. या शेवटच्या वाक्यावरून आधीची दोन्ही निष्पन्न होतात;
+कारण~$<$ च्या स्वयंसिद्धकांवरून $\num{0} < \num{1}$, आणि
+$\num{1} < x$ असेल तेव्हा नेहमी $\num{0} < x$, हे मिळते.
 
 विगमनाचे गृहीतक:
 $n$-व्या पायरीपूर्वी $M$
@@ -214,8 +222,7 @@ $!T(M,w) \Entails !C(M, w, n)$.
 !C(M, w, n+1)$ हे
 दाखवायचे आहे.
 
-समजा, $n > 0$ आहे
-आणि आदान $w$ वर
+समजा, आदान $w$ वर
 सुरू केलेले $M$ हे
 $n$ पायऱ्यांनंतर
 अवस्था~$q$ मध्ये असून
@@ -350,10 +357,10 @@ $\lforall[x][(\num{k}' < x \lif \Obj
 & \lforall[x][\lforall[y][((\Obj Q_{q}(x', y) \land \Obj
     S_{\sigma}(x', y)) \lif {}]]\\
 & \qquad (\Obj Q_{q'}(x, y') \land \Obj
-  S_{\sigma'}(x', y') \land !A(x, y))) \land {}\\
-& \lforall[y][((\Obj Q_{q_i}(\num{0}, y) \land \Obj S_{\sigma}(\num{0},
+  S_{\sigma'}(x', y') \land !A(x', y))) \land {}\\
+& \lforall[y][((\Obj Q_q(\num{0}, y) \land \Obj S_{\sigma}(\num{0},
     y)) \lif {}]\\
-& \qquad (\Obj Q_{q_j}(\num{0}, y') \land \Obj S_{\sigma'}(\num{0}, y')
+& \qquad (\Obj Q_{q'}(\num{0}, y') \land \Obj S_{\sigma'}(\num{0}, y')
   \land !A(\num{0}, y)))
 \intertext{हा $!T(M,w)$ चा एक
   संधियोगघटक आहे. $m>0$
@@ -366,13 +373,13 @@ $\lforall[x][(\num{k}' < x \lif \Obj
 & (\Obj Q_{q}(\num{l}', \num{n}) \land \Obj S_{\sigma}(\num{l}', \num{n}))
 \lif {} \\
 & \qquad (\Obj Q_{q'}(\num{l}, \num{n}') \land \Obj S_{\sigma'}(\num{l}',
-\num{n}') \land !A(\num{l}, \num{n}))
+\num{n}') \land !A(\num{l}', \num{n}))
 \intertext{अन्यथा $l = m = 0$
   असे घ्या आणि दुसऱ्या
   संधियोगघटकावरून निष्पन्न
   होणारे पुढील !!{sentence} पाहा:}
-& ((\Obj Q_{q_i}(\num{0}, \num{n}) \land \Obj S_{\sigma}(\num{0}, \num{n})) \lif {}\\
-& \qquad   (\Obj Q_{q_j}(\num{0}, \num{n}') \land \Obj S_{\sigma'}(\num{0}, \num{n}') \land
+& ((\Obj Q_q(\num{0}, \num{n}) \land \Obj S_{\sigma}(\num{0}, \num{n})) \lif {}\\
+& \qquad   (\Obj Q_{q'}(\num{0}, \num{n}') \land \Obj S_{\sigma'}(\num{0}, \num{n}') \land
 !A(\num{0}, \num{n}))) 
 \intertext{दोन्हीपैकी कोणत्याही वाक्यावरून पुढील मिळते:}
 &  \Obj Q_{q'}(\num{l}, \num{n}') \land \Obj S_{\sigma'}(\num{m},
@@ -410,7 +417,8 @@ $\num{l} \ident \num{0}$
 
 \begin{prob}
 $\Obj S_{\sigma_i}(\num{i}, \num{n})$
-आणि $!A(m, n)$ यांवरून
+आणि $!A(\num{m}, \num{n})$, तसेच
+$!T(M, w)$ मधील~$<$ ची स्वयंसिद्धके, यांवरून
 $\Obj S_{\sigma_i}(\num{i}, \num{n}')$
 ची !!{derivation} द्या
 ($i \neq

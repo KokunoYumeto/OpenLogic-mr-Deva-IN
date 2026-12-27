@@ -121,6 +121,8 @@ $\lexists[x][!A(x)]$ ची सिद्धता म्हणजे $x$ चे 
 (!A \land !B)^N & \ident (!A^N \land !B^N) \\
 (!A \lor !B)^N & \ident  \lnot\lnot (!A^N \lor !B^N) \\
 (!A \lif !B)^N & \ident (!A^N \lif !B^N) \\
+(\lnot !A)^N & \ident \lnot !A^N \\
+(!A \liff !B)^N & \ident ((!A^N \lif !B^N) \land (!B^N \lif !A^N)) \\
 (\lforall[x][!A])^N & \ident \lforall[x][!A^N] \\
 (\lexists[x][!A])^N & \ident \lnot\lnot\lexists[x][!A^N]
 \end{align*}
@@ -191,6 +193,9 @@ $\mSat{M}{!A}[w]$ मग हा संबंध भाषेतील कोण�
 \item $\mSat{M}{(!A \lif !B)}[w]$ तेव्हा आणि केवळ तेव्हाच, जेव्हा
   $w' \geq w$ आणि $\mSat{M}{!A}[w']$ असताना नेहमी $\mSat{M}{!B}[w']$.
 \end{enumerate}
+($\lnot !A$, $\ltrue$ आणि $!A \liff !B$ यांच्या जागी अनुक्रमे
+$!A \lif \lfalse$, $\lfalse \lif \lfalse$ आणि
+$(!A \lif !B) \land (!B \lif !A)$ असे वाचा.)
 प्रतिउदाहरण देणारी क्रिप्के !!{structure} रचून $\lnot (p \land q) \lif
 (\lnot p \lor \lnot q)$ हे अंतःप्रज्ञावादी रीतीने वैध नाही हे दाखवण्याचा
 प्रयत्न करणे हा चांगला सराव आहे.

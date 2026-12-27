@@ -88,7 +88,7 @@ $\eq[t_1][t_2]$. शेवटच्या दोन बाबतींत आप
     \]
     $i = 1$, \dots,~$k$ साठी \olref{prop:valindep} नुसार
     $\Value{t_i}{M}[s_1] = \Value{t_i}{M}[s_2]$. म्हणून आपल्याकडे
-    $\langle \Value{t_i}{M}[s_2], \ldots, \Value{t_k}{M}[s_2] \rangle
+    $\langle \Value{t_1}{M}[s_2], \ldots, \Value{t_k}{M}[s_2] \rangle
     \in \Assign{R}{M}$ हेसुद्धा आहे; आणि म्हणून
     $\Sat{M}{\indfrm}[s_2]$.
     }%
@@ -107,6 +107,7 @@ $\eq[t_1][t_2]$. शेवटच्या दोन बाबतींत आप
 \end{enumerate}
 
 आता~$!A$ पेक्षा कमी गुंतागुंतीच्या $!B$ या सर्व \printtoken{oblique plural}{formula}साठी
+आणि~$!B$ च्या मुक्त चरांवर एकमत असलेल्या $s_1$ व~$s_2$ या सर्व चर-मूल्यांकनांसाठी
 $\Sat{M}{!B}[s_1]$ तेव्हा आणि केवळ तेव्हाच, जेव्हा $\Sat{M}{!B}[s_2]$,
 असे गृहीत धरू. विगमनाची पायरी~$!A$ च्या मुख्य संकारकाने
 ठरणाऱ्या बाबींनुसार पुढे जाते. प्रत्येक बाबतीत आपण \printtoken{oblique}{biconditional}ची
@@ -184,8 +185,8 @@ $\Sat{M}{!B}[s_1]$ तेव्हा आणि केवळ तेव्हा�
       $\Sat{M}{!B}[\Subst{s_1}{m}{x}]$. प्रत्येक
       $m \in \Domain{M}$ साठी $\Sat{M}{!B}[\Subst{s_2}{m}{x}]$
       हेसुद्धा दाखवायचे आहे. म्हणून मनमाना $m \in \Domain{M}$ घेऊन
-      $s_1' = \Subst{s}{m}{x}$ आणि $s_2' =
-      \Subst{s}{m}{x}$ विचारात घ्या. आपल्याकडे
+      $s_1' = \Subst{s_1}{m}{x}$ आणि $s_2' =
+      \Subst{s_2}{m}{x}$ विचारात घ्या. आपल्याकडे
       $\Sat{M}{!B}[s_1']$. $!B$ ची मुक्त चरे $x_1$, \dots, $x_n$
       आणि~$x$ यांपैकी आहेत. $s_1'$ आणि~$s_2'$ हे अनुक्रमे $s_1$
       व~$s_2$ यांचे $x$-पर्याय असल्यामुळे आणि गृहीतकानुसार
@@ -291,7 +292,7 @@ $\Sat{M}{!A}$.
 
 \begin{prob}
 \DeclareRobustCommand{\VDash}{\mathrel{||}\joinrel\Relbar}
-$\Lang L$ ही !!{function}s नसलेली भाषा आहे असे समजा. !!{structure}~$\Struct M$,
+$\Lang L$ ही अनंत !!{constant}s असलेली, पण !!{function}s नसलेली भाषा आहे असे समजा. !!{structure}~$\Struct M$,
 !!a{constant}~$c$ आणि $a \in \Domain M$ दिले असता, $\Struct M[a/c]$
 ही~$\Struct M$ सारखीच !!{structure} आहे, फक्त
 $\Assign{c}{M[a/c]} = a$, अशी व्याख्या करा. \printtoken{oblique plural}{sentence}साठी ($!A$)
@@ -350,7 +351,7 @@ $\Struct M \VDash !A$ ची पुढीलप्रमाणे व्या�
   येत नसेल.}}{}
 \end{enumerate}
 समजा, $x_1$, \dots, $x_n$ ही~$!A$ मधील सर्व मुक्त !!{variable}s,
-$c_1$, \dots, $c_n$ हे~$!A$ मध्ये नसलेले स्थिरांक,
+$c_1$, \dots, $c_n$ हे~$!A$ मध्ये नसलेले, परस्परांपासून भिन्न स्थिरांक,
 $a_1$, \dots, $a_n \in \Domain M$ आणि $s(x_i) = a_i$ आहे.
 
 $\Sat{M}{!A}[s]$ तेव्हा आणि केवळ तेव्हाच, जेव्हा

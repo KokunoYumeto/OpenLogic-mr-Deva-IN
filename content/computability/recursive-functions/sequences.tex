@@ -146,7 +146,10 @@ $\fn{concat}(s,t)$ ऐवजी आपण $s \concat t$ असे लिहू.
 अविभाज्य अवयवीकरणात प्रत्येकाचा घातांक जास्तीत जास्त $x+1$ असतो. दुसऱ्या
 शब्दांत, आपण
 \[
-\fn{sequenceBound}(x,k) = p_{k-1}^{k \cdot (x+1)},
+\fn{sequenceBound}(x,k) = \begin{cases}
+1 & \text{जर $k=0$ असेल तर},\\
+p_{k-1}^{k \cdot (x+1)} & \text{जर $k>0$ असेल तर},
+\end{cases}
 \]
 अशी व्याख्या केली, तर वर वर्णन केलेल्या क्रमिका~$s$ चा संख्यात्मक संकेतांक
 जास्तीत जास्त~$\fn{sequenceBound}(x,k)$ असतो.
@@ -160,8 +163,9 @@ $\fn{concat}(s,t)$ ऐवजी आपण $s \concat t$ असे लिहू.
   \fn{concat}(s,t) = {} & \bmin{v < \fn{sequenceBound}(s+t,\len{s} +
     \len{t})}{} \\
   & \quad(\len{v} = \len{s} + \len{t} \land {}\\
-    & \qquad \bforall{i < \len{s}}{((v)_i = (s)_i) \land {} \\
-      & \qquad \bforall{j < \len{t}}{((v)_{\len{s}+j} = (t)_j)})}
+    & \qquad \bforall{i < \len{v}}{(p_i \mid v)} \land {} \\
+    & \qquad \bforall{i < \len{s}}{((v)_i = (s)_i)} \land {} \\
+      & \qquad \bforall{j < \len{t}}{((v)_{\len{s}+j} = (t)_j)})
 \end{align*}
 
 \begin{prob}
@@ -183,8 +187,8 @@ $\fn{concat}(s,t)$ ऐवजी आपण $s \concat t$ असे लिहू.
 
 \begin{prop}
   \ollabel{prop:subseq}
-  $s$ च्या $i$ व्या घटकापासून सुरू होणारी आणि लांबी~$n$ असलेली उपक्रमिका
-  परत करणारे $\fn{subseq}(s, i, n)$ हे फलन आदिम पुनरावर्ती आहे.
+  $s$ च्या $i$ व्या घटकापासून सुरू होणारी आणि लांबी~$n$ असलेली उपक्रमिका,
+  किंवा अशी उपक्रमिका नसल्यास $0$, परत करणारे $\fn{subseq}(s, i, n)$ हे फलन आदिम पुनरावर्ती आहे.
 \end{prop}
 
 \begin{proof}

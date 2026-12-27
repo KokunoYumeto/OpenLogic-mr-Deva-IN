@@ -88,7 +88,9 @@
   एखाद्या !!{formula}~$!A$ आणि पूर्वचिन्ह~$\sigma$
   यांसाठी $\Gamma$ मध्ये
   $\sFmla{\True}{!A}[\sigma]$ आणि
-  $\sFmla{\False}{!A}[\sigma]$ ही दोन्ही असतील,
+  $\sFmla{\False}{!A}[\sigma]$ ही दोन्ही असतील\iftag{prvFalse}{, किंवा
+  त्यात $\sFmla{\True}{\lfalse}[\sigma]$ असेल}{}\iftag{prvTrue}{, किंवा
+  त्यात $\sFmla{\False}{\ltrue}[\sigma]$ असेल}{},
   तर $\Gamma$ अपूर्ततायोग्य आहे.
 \end{prop}
 
@@ -96,7 +98,11 @@
   $\mSat{M}{!A}[f(\sigma)]$ आणि
   $\mSat/{M}{!A}[f(\sigma)]$ ही दोन्ही सत्य होतील
   असे प्रतिमान~$\mModel{M}$ आणि $P(\Gamma)$ चे
-  अर्थनिर्धारण~$f$ असू शकत नाही.
+  अर्थनिर्धारण~$f$ असू शकत नाही.\iftag{prvFalse}{ नेहमीच
+  $\mSat/{M}{\lfalse}[f(\sigma)]$ असते; म्हणून $\mModel{M}$ हे
+  $\sFmla{\True}{\lfalse}[\sigma]$ ची पूर्तीही करू शकत नाही.}{}\iftag{prvTrue}{ नेहमीच
+  $\mSat{M}{\ltrue}[f(\sigma)]$ असते; म्हणून $\mModel{M}$ हे
+  $\sFmla{\False}{\ltrue}[\sigma]$ ची पूर्तीही करू शकत नाही.}{}
 \end{proof}
 
 \begin{thm}[निर्दोषता]
@@ -139,8 +145,7 @@ $\sFmla{S}{!A}[\sigma] \in \Gamma$ या
 शाखा अजूनही पूर्ततायोग्य आहे हे दाखवावे लागते.
 शाखा फुटत असेल, तर मिळणाऱ्या दोन शाखांपैकी
 किमान एक पूर्ततायोग्य आहे हे दाखवावे लागते.
-\tagfalse{prvDiamond}
-प्रथम फक्त एक आधारविधान असलेल्या शक्य अनुमानांचा विचार करू.
+प्रथम शाखा न फोडणाऱ्या नियमांचा विचार करू.
 \begin{enumerate}
 \item $\sFmla{\True}{\lnot !B}[\sigma] \in \Gamma$
   याला
@@ -172,7 +177,7 @@ $\sFmla{S}{!A}[\sigma] \in \Gamma$ या
   $\sFmla{\True}{!B}[\sigma]$ आणि
   $\sFmla{\True}{!C}[\sigma]$ या दोन्हींची
   पूर्ती करते.
-\item $\sFmla{\False}{!B \lor !C} \in \Gamma$
+\item $\sFmla{\False}{!B \lor !C}[\sigma] \in \Gamma$
   याला
   $\TRule{\False}{\lor}$ लावून शाखा विस्तारित
   केली: सरावासाठी.
@@ -215,7 +220,7 @@ $\sFmla{S}{!A}[\sigma] \in \Gamma$ या
   याला
   $\TRule{\False}{\Box}$ लावून शाखा विस्तारित केली:
   \iftag{probBox}{सरावासाठी.}{शाखेवर
-    $\sFmla{\False}{!A}[\sigma.n]$ हे नवे
+    $\sFmla{\False}{!B}[\sigma.n]$ हे नवे
     !!{signed
       formula} मिळते. येथे
     $\sigma.n$ हे शाखेवरील नवे पूर्वचिन्ह,
@@ -254,7 +259,7 @@ $\sFmla{S}{!A}[\sigma] \in \Gamma$ या
   याला
   $\TRule{\True}{\Diamond}$ लावून शाखा विस्तारित
   केली: \iftag{probDiamond}{सरावासाठी.}{शाखेवर
-    $\sFmla{\True}{!A}[\sigma.n]$ हे नवे
+    $\sFmla{\True}{!B}[\sigma.n]$ हे नवे
     !!{signed
       formula} मिळते. येथे
     $\sigma.n$ हे शाखेवरील नवे पूर्वचिन्ह,
@@ -305,7 +310,7 @@ $\sFmla{S}{!A}[\sigma] \in \Gamma$ या
     $\sFmla{\False}{!B}[\sigma.n]$ ची पूर्ती करते.}
   }{}
 \end{enumerate}
-आता दोन आधारविधाने असलेल्या शक्य अनुमानांचा विचार करू.
+आता शाखा फोडणाऱ्या नियमांचा विचार करू.
 \begin{enumerate}
 \item $\sFmla{\False}{!B \land !C}[\sigma] \in \Gamma$
   याला
@@ -365,7 +370,7 @@ $\Gamma \Entails !A$.
   \olref{thm:tableau-soundness} नुसार
   $\Delta$ साठी बंद !!{tableau} असल्यामुळे
   तो अपूर्ततायोग्य आहे. हा व्याघात आहे.
-  म्हणून $\Gamma \Proves !A$.
+  म्हणून $\Gamma \Entails !A$.
 \end{proof}
 
 \begin{cor}

@@ -61,33 +61,34 @@
 
 \begin{explain}
 उदाहरणार्थ, संपूर्ण शाखेवर
-$\sFmla{\True}{!B \land !C}$
+$\sFmla{\True}{!B
+  \land !C}[\sigma]$
 असेल, तर $\sFmla{\True}{!B}[\sigma]$
 आणि $\sFmla{\True}{!C}[\sigma]$
 ही दोन्ही असतात. तिच्यावर
 $\sFmla{\True}{!B \lor !C}[\sigma]$
-असेल, तर $\sFmla{\False}{!B}[\sigma]$
+असेल, तर $\sFmla{\True}{!B}[\sigma]$
 आणि $\sFmla{\True}{!C}[\sigma]$
 यांपैकी किमान एक असते.
 शाखेवर \iftag{prvBox}
-{$\sFmla{\False}{\Box}[\sigma]$}
-{$\sFmla{\True}{\Diamond}[\sigma]$}
+{$\sFmla{\False}{\Box !B}[\sigma]$}
+{$\sFmla{\True}{\Diamond !B}[\sigma]$}
 असेल, तर किमान एका~$n$ साठी
-\iftag{prvBox}{$\sFmla{\False}{\Box}[\sigma.n]$}
-{$\sFmla{\True}{\Diamond}[\sigma.n]$}
+\iftag{prvBox}{$\sFmla{\False}{!B}[\sigma.n]$}
+{$\sFmla{\True}{!B}[\sigma.n]$}
 हेही असते. आणि शाखेवर
-\iftag{prvBox}{$\sFmla{\True}{\Box}[\sigma]$}
-{$\sFmla{\False}{\Diamond}[\sigma]$}
+\iftag{prvBox}{$\sFmla{\True}{\Box !B}[\sigma]$}
+{$\sFmla{\False}{\Diamond !B}[\sigma]$}
 असेल, तर शाखेवर $\sigma.n$ वापरलेले
 असेल अशा प्रत्येक~$n$ साठी
-\iftag{prvBox}{$\sFmla{\True}{\Box}[\sigma.n]$}
-{$\sFmla{\False}{\Diamond}[\sigma.n]$}
+\iftag{prvBox}{$\sFmla{\True}{!B}[\sigma.n]$}
+{$\sFmla{\False}{!B}[\sigma.n]$}
 हेही असते.
 \end{explain}
 
 \begin{prop}\ollabel{prop:complete-tableau}
   प्रत्येक सांत $\Gamma$ साठी असा !!a{tableau}
-  असतो की त्याची प्रत्येक शाखा संपूर्ण असते.
+  असतो की त्याची प्रत्येक शाखा बंद किंवा संपूर्ण असते.
 \end{prop}
 
 \begin{proof}
@@ -108,21 +109,20 @@ $\sFmla{\True}{!B \lor !C}[\sigma]$
   या प्रक्रियेतून मूळ शाखेपासून पुढे जाणाऱ्या
   (कदाचित अनेक) शाखा अखेरीस मिळतात. त्यांपैकी
   प्रत्येकावर ही प्रक्रिया लावा, आणि असेच पुन्हा करत राहा.
-  पण रचनेनुसार प्रत्येक शाखा बंद असते.
+  रचनेनुसार, खुली राहणारी प्रत्येक शाखा संपूर्ण असते.
 \end{proof}
 
 \begin{thm}[संपूर्णता]
   \ollabel{thm:tableau-completeness}
-  $\Gamma$ साठी बंद !!{tableau} नसेल,
+  $\Gamma$ सांत असेल आणि त्याच्यासाठी बंद !!{tableau} नसेल,
   तर $\Gamma$ पूर्ततायोग्य आहे.
 \end{thm}
 
 \begin{proof}
 वरील विधानानुसार, $\Gamma$ साठी असा
 !!a{tableau} असतो की त्याची प्रत्येक शाखा
-संपूर्ण असते. त्यासाठी बंद !!{tableau} नसल्याने,
-असा !!a{tableau} असतो की त्यातील किमान एक शाखा
-खुली आणि संपूर्ण असते. समजा, त्या शाखेवरील
+बंद किंवा संपूर्ण असते. $\Gamma$ साठी बंद !!{tableau} नसल्याने,
+वरील \printtoken{oblique}{tableau}मधील किमान एक शाखा खुली आणि संपूर्ण असते. समजा, त्या शाखेवरील
 पूर्वचिन्हयुक्त \printtoken{oblique plural}{formula}चा संच
 $\Delta$ आणि त्यात आलेल्या पूर्वचिन्हांचा
 संच $P(\Delta)$ आहे.
@@ -146,6 +146,12 @@ $\sFmla{\False}{!A}[\sigma] \in \Delta$
 असेल, तर $\mSat/{M(\Delta)}{!A}[\sigma]$.
 
 \begin{enumerate}
+  \tagitem{prvFalse}{\indcase{!A}{\lfalse}{$\sFmla{\True}{\indfrm}[\sigma] \notin \Delta$,
+    कारण अन्यथा शाखा बंद असती. आणि व्याख्येनुसार
+    $\mSat/{M(\Delta)}{\indfrm}[\sigma]$.}}{}
+  \tagitem{prvTrue}{\indcase{!A}{\ltrue}{$\sFmla{\False}{\indfrm}[\sigma] \notin \Delta$,
+    कारण अन्यथा शाखा बंद असती. आणि व्याख्येनुसार
+    $\mSat{M(\Delta)}{\indfrm}[\sigma]$.}}{}
   \item \indcase{!A}{p}{$\sFmla{\True}{\indfrm}[\sigma] \in \Delta$
     असेल, तर~$V$ च्या व्याख्येनुसार
     $\sigma \in V(p)$; म्हणून
@@ -186,7 +192,7 @@ $\sFmla{\False}{!A}[\sigma] \in \Delta$
       किंवा $\sFmla{\False}{!C}[\sigma] \in \Delta$.
       विगमन गृहीतकानुसार
       $\mSat/{M(\Delta)}{!B}[\sigma]$ किंवा
-      $\mSat/{M(\Delta)}{!B}[\sigma]$.
+      $\mSat/{M(\Delta)}{!C}[\sigma]$.
       म्हणून $\mSat/{M(\Delta)}{\indfrm}[\sigma]$.}}
   \item \indcase{!A}{!B \lor !C}{\iftag{probOr}{सरावासाठी.}{जर
       $\sFmla{\True}{\indfrm}[\sigma] \in \Delta$,
@@ -204,7 +210,7 @@ $\sFmla{\False}{!A}[\sigma] \in \Delta$
       आणि $\sFmla{\False}{!C}[\sigma] \in \Delta$
       ही दोन्ही विधाने सत्य असतात. विगमन गृहीतकानुसार
       $\mSat/{M(\Delta)}{!B}[\sigma]$ आणि
-      $\mSat/{M(\Delta)}{!B}[\sigma]$.
+      $\mSat/{M(\Delta)}{!C}[\sigma]$.
       म्हणून $\mSat/{M(\Delta)}{\indfrm}[\sigma]$.}}
   \item \indcase{!A}{!B \lif !C}{\iftag{probIf}{सरावासाठी.}{जर
       $\sFmla{\True}{\indfrm}[\sigma] \in \Delta$,
@@ -222,7 +228,7 @@ $\sFmla{\False}{!A}[\sigma] \in \Delta$
       आणि $\sFmla{\False}{!C}[\sigma] \in \Delta$
       ही दोन्ही विधाने सत्य असतात. विगमन गृहीतकानुसार
       $\mSat{M(\Delta)}{!B}[\sigma]$ आणि
-      $\mSat/{M(\Delta)}{!B}[\sigma]$.
+      $\mSat/{M(\Delta)}{!C}[\sigma]$.
       म्हणून $\mSat/{M(\Delta)}{\indfrm}[\sigma]$.}}
   \item \indcase{!A}{\Box !B}{\iftag{probBox}{सरावासाठी.}{जर
       $\sFmla{\True}{\indfrm}[\sigma] \in \Delta$,
@@ -282,7 +288,7 @@ $\mSat{M(\Delta)}{\Gamma}$.
 
 \begin{cor}
 \ollabel{cor:entailment-completeness}
-$\Gamma \Entails !A$ असेल, तर
+$\Gamma$ सांत असेल आणि $\Gamma \Entails !A$ असेल, तर
 $\Gamma \Proves !A$.
 \end{cor}
 

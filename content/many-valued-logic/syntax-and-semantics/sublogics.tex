@@ -36,7 +36,10 @@ $\{\True,\False\}$ वर त्यांचे मर्यादन केल�
     जेव्हा $x, y \in \{\True, \False\}$.
   \end{enumerate}
   मग $V$ मध्ये जाणाऱ्या कोणत्याही सत्य-मूल्यांकन~$\pAssign v$
-  साठी, $\pAssign v(p) \in \{\True,\False\}$ असल्यास,
+  साठी, प्रत्येक !!{propositional variable}~$p$ बाबत
+  $\pAssign v(p) \in \{\True,\False\}$ असल्यास,
+  \printtoken{oblique plural}{propositional variable}पासून फक्त याच संयोजकांनी
+  बनलेल्या प्रत्येक !!{formula}~$!A$ बाबत
   $\pValue v[\Log L](!A) = \pValue v[\LogCL](!A)$.
 \end{prop}
 
@@ -91,9 +94,8 @@ $!A \ident (!B \lor !C)$ आणि $!A \ident (!B \lif !C)$
   $\pValue v[\Log L](!A) = \True$ आणि
   $\pValue v[\Log L](!B) = \False$.
   $\True \in V^+$ आणि $\False \notin V^+$ असल्याने
-  $\pAssign v
-  \Entails[\Log L] \Gamma$ आणि
-  $\pAssign v \Entails/[\Log L] !B$; म्हणजे
+  $\pSat{v}{\Gamma}[\Log L]$ आणि
+  $\pSat/{v}{!B}[\Log L]$; म्हणजे
   $\Gamma \Entails/[\Log L] !B$.
 \end{proof}
 \end{document}

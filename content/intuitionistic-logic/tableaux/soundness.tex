@@ -37,9 +37,9 @@
   \printtoken{oblique}{tableau}मध्ये किमान एक खुली शाखा
   असलीच पाहिजे.
 
-  ही युक्ती मोडल प्रकरणात
+  ही युक्ती अंतःप्रज्ञावादी प्रकरणात
   वापरण्यासाठी ``पूर्ततायोग्य'' या संकल्पनेची
-  व्याख्या संबंध आणि पूर्वचिन्हे
+  व्याख्या संबंधी प्रतिमाने आणि पूर्वचिन्हे
   यांना सामावून घेईल अशी वाढवावी लागते.
   पण एकदा ती हाती आली, की सिद्धता सरळ आहे.
 \end{explain}
@@ -50,8 +50,8 @@
   \setminus \{\emptyseq\}$; तसेच
   $\mModel{M}$ हे प्रतिमान आहे.
   $f\colon P \to W$ हे फलन,
-  $\sigma$ आणि $\sigma.n$ ही दोन्ही
-  $P$ मध्ये असताना $Rf(\sigma)f(\sigma.n)$
+  $\sigma$ आणि $\sigma'$ ही दोन्ही
+  $P$ मध्ये असून $\sigma'$ हे $\sigma$ चा विस्तार असताना नेहमी $Rf(\sigma)f(\sigma')$
   असेल, तर $\mModel{M}$ मधील
   $P$ चे \emph{अर्थनिर्धारण} आहे.
 
@@ -68,11 +68,9 @@
 \end{defn}
 
 %
-$R$ हा परावर्ती आणि संक्रमक असल्याने,
-आणि $\sigma.{*}$ हे $\sigma$,
-$\sigma.n_1$, $\sigma.n_1.n_2$, \dots
-यांपैकी कोणतेही पूर्वचिन्ह दर्शवत
-असल्याने, $Rf(\sigma)f(\sigma.{*})$ हेही मिळते, हे लक्षात घ्या.
+म्हणून $\sigma$ आणि $\sigma.{*}$ ही~$P$ मध्ये असतात तेव्हा नेहमी
+$Rf(\sigma)f(\sigma.{*})$; विस्तार रिक्त असण्याचे प्रकरण~$R$ च्या
+परावर्तितेवरूनही मिळते.
 
 \begin{defn}
   समजा, $\Gamma$ हा पूर्वचिन्हयुक्त \printtoken{oblique plural}{formula}चा संच आहे आणि त्यात आलेल्या पूर्वचिन्हांचा संच $P(\Gamma)$ आहे.
@@ -106,14 +104,15 @@ $\sigma.n_1$, $\sigma.n_1.n_2$, \dots
 
 \begin{proof}
   नेहमीच $\mSat/{M}{\lfalse}[f(\sigma)]$
-  असल्याने, $\sFmla{\True}{\lfalse}$
+  असल्याने, $\sFmla{\True}{\lfalse}[\sigma]$
   असलेला $\Gamma$ अपूर्ततायोग्य असतो.
 
-  तसेच असे $\mModel{M}$ प्रतिमान आणि $P(\Gamma)$ चे असे $f$ अर्थनिर्धारण असू शकत नाही की ज्यासाठी दोन्ही. $\mSat{M}{!A}[f(\sigma)]$ असेल, तर
+  तसेच असे $\mModel{M}$ प्रतिमान आणि $P(\Gamma)$ चे असे $f$ अर्थनिर्धारण असू शकत नाही की ज्यासाठी
+$\mSat{M}{!A}[f(\sigma)]$ आणि $\mSat/{M}{!A}[f(\sigma.{*})]$ ही दोन्ही असतील. $\mSat{M}{!A}[f(\sigma)]$ असेल, तर
   \olref[sem][rel]{prop:true-monotonic}
-  आणि $Rf(\sigma)(\sigma.{*})$
+  आणि $Rf(\sigma)f(\sigma.{*})$
   यांवरून
-  $\mSat{M}{!A}[f(\sigma)]$
+  $\mSat{M}{!A}[f(\sigma.{*})]$
   मिळते. म्हणून
   $\mSat{M}{!A}[f(\sigma)]$ आणि
   $\mSat/{M}{!A}[f(\sigma.{*})]$
@@ -210,7 +209,7 @@ $\Gamma$ असलेली विस्तारित शाखा
   आणि $\sFmla{\True}{!C}[\sigma]$
   या दोन्हींची~$f$ च्या संदर्भात
   पूर्ती करते.
-\item $\sFmla{\False}{!B \lor !C} \in \Gamma$
+\item $\sFmla{\False}{!B \lor !C}[\sigma] \in \Gamma$
   याला $\TRule{\False}{\lor}$
   लावण्याचे प्रकरण: सरावासाठी.
 \item $\sFmla{\False}{!B \lif !C}[\sigma] \in \Gamma$
@@ -231,8 +230,8 @@ $\Gamma$ असलेली विस्तारित शाखा
   $\mSat/{M}{!B \lif !C}[f(\sigma)]$.
   पुढील संच पूर्ततायोग्य आहे हे
   दाखवावे लागेल:
-  $\Gamma \cup
-  \{\sFmla{\False}{!B \lif !C}[\sigma.n]\}$.
+  $\Gamma \cup \{\sFmla{\True}{!B}[\sigma.n],
+  \sFmla{\False}{!C}[\sigma.n]\}$.
   त्यासाठी $P(\Gamma)
   \cup \{\sigma.n\}$
   याचे अर्थनिर्धारण पुढीलप्रमाणे
@@ -246,7 +245,13 @@ $\Gamma$ असलेली विस्तारित शाखा
   $f'$ हे $f$ सारखेच, फक्त
   $f'(\sigma.n) = w$
   असे ठरवू. $f'(\sigma) = f(\sigma)$
-  आणि $Rf(\sigma)w$ असल्याने $Rf'(\sigma)f'(\sigma.n)$;
+  आणि $Rf(\sigma)w$ असल्याने $Rf'(\sigma)f'(\sigma.n)$.
+  $\sigma$ हे एखाद्या $\sigma' \in P(\Gamma)$ चा विस्तार असेल, तर
+  $Rf(\sigma')f(\sigma)$; आणि $R$ संक्रमक असल्याने
+  $Rf'(\sigma')f'(\sigma.n)$ हेही मिळते. $P(\Gamma)$ मधील कोणतेही
+  पूर्वचिन्ह~$\sigma.n$ चा विस्तार नाही: सर्व गृहीतकांचे पूर्वचिन्ह एकच
+  असल्याने, $\sigma.n.k$ हे पूर्वचिन्ह फक्त अशाच शाखेवर आणता येते जिच्यावर
+  $\sigma.n$ आधीच आलेले असते; पण $\sigma.n$ नवे आहे.
   म्हणून $f'$ हे
   $P(\Gamma)\cup\{\sigma.n\}$ चे अर्थनिर्धारण आहे.
   उघडच $\mSat{M}{!B}[f'(\sigma.n)]$
@@ -257,10 +262,10 @@ $\Gamma$ असलेली विस्तारित शाखा
   असल्याने
   $\mSat{M}{\Gamma}[f']$.
   म्हणून $\mModel{M}, f'$ हे
-  $\Gamma \cup \{\sFmla{\False}{!B \lif !C}[\sigma.n]\}$
+  $\Gamma \cup \{\sFmla{\True}{!B}[\sigma.n], \sFmla{\False}{!C}[\sigma.n]\}$
   या संचाची पूर्ती करते.
 \end{enumerate}
-आता दोन आधारविधाने असलेली
+आता एका शाखेच्या दोन शाखा करणारी
 शक्य अनुमाने पाहू.
 \begin{enumerate}
 \item $\sFmla{\False}{!B \land !C}[\sigma] \in \Gamma$
@@ -333,7 +338,7 @@ $\Gamma \Proves !A$ असेल,
   नुसार, बंद !!{tableau}
   असल्याने $\Delta$
   अपूर्ततायोग्य आहे; हा
-  व्याघात आहे. म्हणून प्रत्यक्षात $\Gamma \Proves !A$ असलेच पाहिजे.
+  व्याघात आहे. म्हणून प्रत्यक्षात $\Gamma \Entails !A$ असलेच पाहिजे.
 \end{proof}
 
 \begin{cor}
