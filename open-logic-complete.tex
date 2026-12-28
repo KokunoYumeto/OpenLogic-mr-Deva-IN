@@ -228,60 +228,7 @@
 \endgroup
 \AtBeginDocument{\ifx\href@split\OLP@hrefsplit@old\let\href@split\OLP@hrefsplit@new
   \else\PackageWarning{OpenLogic}{fitting: link texts are left as they are (hyperref's \string\href@split\space differs)}\fi}
-% align* and multline*: a display too wide is set as aligned or gathered and scaled down to the line. An
-% align* with \intertext keeps its common alignment unless one of its parts is too wide; then each part is set on
-% its own, with the text between them. (In right-to-left books babel ends every align* with an empty \tag*{};
-% \tag@true below keeps that hook for the inner align* only.)
-\newif\ifOLP@wide
-\expandafter\let\expandafter\OLP@alignstar\csname align*\endcsname
-\expandafter\let\expandafter\OLP@endalignstar\csname endalign*\endcsname
-\renewenvironment{align*}{\collect@body\OLP@align}{\ignorespacesafterend}
-\long\def\OLP@align#1{\OLP@in{\intertext}{#1}%
-  \ifin@
-    \global\OLP@widefalse
-    \OLP@measure#1\intertext{}\OLP@end
-    \ifOLP@wide\OLP@splitalign#1\intertext{}\OLP@end\else\OLP@origalign{#1}\fi
-  \else\OLP@alignpart{#1}\fi
-  \tag@true}
-\long\def\OLP@measure#1\intertext#2#3\OLP@end{%
-  \ifblank{#1}{}{\OLP@checkplain{#1}%
-    \ifOLP@plain\sbox\OLP@fitbox{$\displaystyle\begin{aligned}#1\end{aligned}$}%
-      \ifdim\wd\OLP@fitbox>\linewidth\global\OLP@widetrue\fi\fi}%
-  \ifblank{#3}{}{\OLP@measure#3\OLP@end}}
-\long\def\OLP@splitalign#1\intertext#2#3\OLP@end{%
-  \OLP@alignpart{#1}#2%
-  \ifblank{#3}{}{\OLP@splitalign#3\OLP@end}}
-\long\def\OLP@alignpart#1{\ifblank{#1}{}{\OLP@alignpart@{#1}}}
-\long\def\OLP@alignpart@#1{\OLP@checkplain{#1}%
-  \ifOLP@plain\sbox\OLP@fitbox{$\displaystyle\begin{aligned}#1\end{aligned}$}\fi
-  \ifOLP@plain\ifdim\wd\OLP@fitbox>\linewidth\else\OLP@plainfalse\fi\fi
-  \ifOLP@plain\wlog{OLPfit: display scaled from \the\wd\OLP@fitbox\space to \the\linewidth}%
-    \begin{equation*}\resizebox{\linewidth}{!}{\usebox\OLP@fitbox}\end{equation*}%
-  \else\OLP@origalign{#1}\fi}
-\long\def\OLP@origalign#1{\begingroup
-    \expandafter\let\csname align*\endcsname\OLP@alignstar
-    \expandafter\let\csname endalign*\endcsname\OLP@endalignstar
-    \begin{align*}#1\end{align*}%
-  \endgroup}
-\expandafter\let\expandafter\OLP@multlinestar\csname multline*\endcsname
-\expandafter\let\expandafter\OLP@endmultlinestar\csname endmultline*\endcsname
-\renewenvironment{multline*}{\collect@body\OLP@multline}{\ignorespacesafterend}
-\long\def\OLP@multline#1{\OLP@checkplain{#1}%
-  \ifOLP@plain\sbox\OLP@fitbox{$\displaystyle\begin{gathered}#1\end{gathered}$}\fi
-  \ifOLP@plain\ifdim\wd\OLP@fitbox>\linewidth\else\OLP@plainfalse
-    % it fits the line, but multline* sets its first line \multlinegap from the left margin and its last line
-    % \multlinegap from the right one: a smaller gap for this display, so that its widest line fits
-    \ifdim\wd\OLP@fitbox>\dimexpr\linewidth-\multlinegap\relax
-      \multlinegap=\dimexpr\linewidth-\wd\OLP@fitbox\relax
-      \wlog{OLPfit: multline gap set to \the\multlinegap}%
-    \fi\fi\fi
-  \ifOLP@plain\wlog{OLPfit: display scaled from \the\wd\OLP@fitbox\space to \the\linewidth}%
-    \begin{equation*}\resizebox{\linewidth}{!}{\usebox\OLP@fitbox}\end{equation*}%
-  \else\begingroup
-    \expandafter\let\csname multline*\endcsname\OLP@multlinestar
-    \expandafter\let\csname endmultline*\endcsname\OLP@endmultlinestar
-    \begin{multline*}#1\end{multline*}%
-  \endgroup\fi}
+% align* and multline*: open-logic-config.sty fits them to the line
 % the contents: the page numbers in a box as wide as four digits of their font (memoir sets 1.55em)
 \AtBeginDocument{%
   \settowidth{\OLP@fitwd}{\normalfont\bfseries 0000}%

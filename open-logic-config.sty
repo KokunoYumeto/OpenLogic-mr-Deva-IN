@@ -386,28 +386,60 @@
 % align* with \intertext keeps its common alignment unless one of its parts is too wide; then each part is set on
 % its own, with the text between them. (In right-to-left books babel ends every align* with an empty \tag*{};
 % \tag@true below keeps that hook for the inner align* only.)
+% keytheorems counts the displays of a proof at their ends, to set the end-of-proof mark in the last line of a display
+% that ends the proof. The outer align* or multline* ends after the inner one; it must not count as one more display
+% (\OLP@locnocount). A display that leaves no room for the mark is counted, or an earlier display would get the mark, but
+% it does not take the mark; nor does one in a book set from right to left, where the mark stands at the left edge. The
+% mark then has a line of its own below the display, and no page break comes between the two when the proof ends there
+% (\OLP@locownline; \OLP@localignpeek and \OLP@locmultlinepeek look whether \end follows the display).
+\newif\ifOLP@loclast
+\ExplSyntaxOn
+\cs_new_protected:Npn \OLP@locnocount
+  { \bool_if_exist:NT \l__keythms_thmmarks_qedthm_bool { \bool_set_false:N \l__keythms_thmmarks_qedthm_bool } }
+\cs_new_protected:Npn \OLP@locownline
+  {
+    \bool_if_exist:NT \l__keythms_thmmarks_qedthm_bool
+      {
+        \bool_if:NT \l__keythms_thmmarks_qedthm_bool
+          {
+            \int_gincr:N \g__keythms_thmmarks_envwithin_int
+            \ifOLP@loclast \postdisplaypenalty \@M \fi
+          }
+      }
+    \OLP@locnocount
+  }
+\ExplSyntaxOff
+% #1: the room the mark needs (for a centred align*, on both sides)
+\newsavebox\OLP@locqedbox
+\def\OLP@locroom#1{\ifdefined\pardirection\ifnum\pardirection=\@ne\OLP@locownline\fi\fi
+  \ifOLP@locplain\sbox\OLP@locqedbox{\quad\qedsymbol}%
+    \ifdim\dimexpr\wd\OLP@locfitbox+#1\relax>\linewidth\OLP@locownline\fi\fi}
+\long\def\OLP@localignpeek#1\end#2{\@ifnextchar\end
+  {\OLP@loclasttrue\OLP@localign{#1}\end{#2}}{\OLP@loclastfalse\OLP@localign{#1}\end{#2}}}
+\long\def\OLP@locmultlinepeek#1\end#2{\@ifnextchar\end
+  {\OLP@loclasttrue\OLP@locmultline{#1}\end{#2}}{\OLP@loclastfalse\OLP@locmultline{#1}\end{#2}}}
 \newif\ifOLP@locwide
 \expandafter\let\expandafter\OLP@localignstar\csname align*\endcsname
 \expandafter\let\expandafter\OLP@locendalignstar\csname endalign*\endcsname
-\renewenvironment{align*}{\collect@body\OLP@localign}{}
+\renewenvironment{align*}{\collect@body\OLP@localignpeek}{}
 \long\def\OLP@localign#1{\OLP@locin{\intertext}{#1}%
   \ifin@
     \global\OLP@locwidefalse
     \OLP@locmeasure#1\intertext{}\OLP@locend\OLP@locmeasureall{#1}
-    \ifOLP@locwide\OLP@locsplitalign#1\intertext{}\OLP@locend\else\OLP@locorigalign{#1}\fi
+    \ifOLP@locwide\OLP@locsplitalign#1\intertext{}\OLP@locend\else\OLP@locroom{2\wd\OLP@locqedbox}\OLP@locorigalign{#1}\fi
   \else\OLP@localignpart{#1}\fi
-  \tag@true}
+  \tag@true\OLP@locnocount}
 \long\def\OLP@locmeasure#1\intertext#2#3\OLP@locend{%
   \ifblank{#1}{}{\OLP@loccheckplain{#1}%
     \ifOLP@locplain\sbox\OLP@locfitbox{$\displaystyle\begin{aligned}#1\end{aligned}$}%
       \ifdim\wd\OLP@locfitbox>\linewidth\global\OLP@locwidetrue\fi\fi}%
   \ifblank{#3}{}{\OLP@locmeasure#3\OLP@locend}}
 \long\def\OLP@locsplitalign#1\intertext#2#3\OLP@locend{%
-  \OLP@localignpart{#1}#2%
+  \begingroup\ifblank{#3}{}{\OLP@loclastfalse}\OLP@localignpart{#1}\endgroup#2%
   \ifblank{#3}{}{\OLP@locsplitalign#3\OLP@locend}}
-\long\def\OLP@localignpart#1{\ifblank{#1}{}{\OLP@localignpart@{#1}}}
+\long\def\OLP@localignpart#1{\ifblank{#1}{}{\begingroup\OLP@localignpart@{#1}\endgroup}}
 \long\def\OLP@localignpart@#1{\OLP@loccheckplain{#1}%
-  \ifOLP@locplain\sbox\OLP@locfitbox{$\displaystyle\begin{aligned}#1\end{aligned}$}\fi
+  \ifOLP@locplain\sbox\OLP@locfitbox{$\displaystyle\begin{aligned}#1\end{aligned}$}\fi\OLP@locroom{2\wd\OLP@locqedbox}%
   \ifOLP@locplain\ifdim\wd\OLP@locfitbox>\linewidth\else\OLP@locplainfalse\fi\fi
   \ifOLP@locplain\wlog{OLPlocfit: display scaled from \the\wd\OLP@locfitbox\space to \the\linewidth}%
     \begin{equation*}\resizebox{\linewidth}{!}{\usebox\OLP@locfitbox}\end{equation*}%
@@ -419,9 +451,9 @@
   \endgroup}
 \expandafter\let\expandafter\OLP@locmultlinestar\csname multline*\endcsname
 \expandafter\let\expandafter\OLP@locendmultlinestar\csname endmultline*\endcsname
-\renewenvironment{multline*}{\collect@body\OLP@locmultline}{}
+\renewenvironment{multline*}{\collect@body\OLP@locmultlinepeek}{}
 \long\def\OLP@locmultline#1{\OLP@loccheckplain{#1}%
-  \ifOLP@locplain\sbox\OLP@locfitbox{$\displaystyle\begin{gathered}#1\end{gathered}$}\fi
+  \ifOLP@locplain\sbox\OLP@locfitbox{$\displaystyle\begin{gathered}#1\end{gathered}$}\fi\OLP@locroom{\multlinegap+\wd\OLP@locqedbox}%
   \ifOLP@locplain\ifdim\wd\OLP@locfitbox>\linewidth\else\OLP@locplainfalse
     % it fits the line, but multline* sets its first line \multlinegap from the left margin and its last line
     % \multlinegap from the right one: a smaller gap for this display, so that its widest line fits
@@ -435,7 +467,7 @@
     \expandafter\let\csname multline*\endcsname\OLP@locmultlinestar
     \expandafter\let\csname endmultline*\endcsname\OLP@locendmultlinestar
     \begin{multline*}#1\end{multline*}%
-  \endgroup\fi}
+  \endgroup\fi\OLP@locnocount}
 % (for the six textbooks, 21 Dec 2026) the material that Sets, Logic, Computation does not have:
 % with \intertext, the parts of an align* share their columns, so the whole is measured too
 \long\def\OLP@locmeasureall#1{\OLP@locplaintrue
