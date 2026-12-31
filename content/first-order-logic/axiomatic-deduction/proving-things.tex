@@ -12,6 +12,9 @@
 
 \olsection{\usetoken{P}{derivation}: उदाहरणे}
 
+स्वयंसिद्धकीय !!{derivation}s शोधणे फार कठीण असते, हे सर्वश्रुत आहे. त्यासाठी
+कोणत्याही बिनचूक ठरावीक पद्धती नाहीत, पण आपण काही उदाहरणे पाहू.
+
 
 \begin{ex}
 आपल्याला $(\lnot !D \lor !E) \lif (!D \lif
@@ -31,11 +34,11 @@ $\lnot !D$, $!B$ म्हणून $!E$ आणि $!C$ म्हणून $!D \
 \olref[prp]{ax:lif1} चा दृष्टांत आहे, हे सहज दिसते. म्हणून आपली
 !!{derivation} अशी आहे:
 \begin{derivation}
-  1. &  $\lnot !D \lif (!D \lif !E)$ & \olref[prp]{ax:lnot2} \\
-  2. & $(\lnot !D \lif (!D \lif !E)) \lif {}$\\
+  1. &  $\lnot !D \lif (!D \lif !E)$ & \olref[prp]{ax:lnot2} \\*
+  2. & $(\lnot !D \lif (!D \lif !E)) \lif {}$\\*
   &\qquad $((!E \lif (!D \lif !E)) \lif ((\lnot !D \lor !E) \lif (!D \lif !E)))$ & \olref[prp]{ax:lor3}\\
   3. & $(!E \lif (!D \lif !E)) \lif ((\lnot !D \lor !E) \lif (!D \lif !E))$ & 1, 2, \MP\\
-  4. & $!E \lif (!D \lif !E)$ & \olref[prp]{ax:lif1}\\
+  4. & $!E \lif (!D \lif !E)$ & \olref[prp]{ax:lif1}\\*
   5. & $(\lnot !D \lor !E) \lif (!D \lif !E)$ & 3, 4, \MP
 \end{derivation}
 \end{ex}
@@ -70,11 +73,11 @@ $!D \lif (!B \lif !D)$ आणि $!D \lif !B$, ही दोन्हीही !
 $(!D \lif !D)$ असेल, तर $!D \lif !B$ हे \olref[prp]{ax:lif1} चा आणखी
 एक दृष्टांत असेल. म्हणून आपली !!{derivation} अशी आहे:
 \begin{derivation}
-  1. & $!D \lif ((!D \lif !D) \lif !D)$ & \olref[prp]{ax:lif1}\\
-  2. & $(!D \lif ((!D \lif !D) \lif !D)) \lif {}$\\
+  1. & $!D \lif ((!D \lif !D) \lif !D)$ & \olref[prp]{ax:lif1}\\*
+  2. & $(!D \lif ((!D \lif !D) \lif !D)) \lif {}$\\*
   & \qquad $((!D \lif (!D \lif !D)) \lif (!D \lif !D))$ & \olref[prp]{ax:lif2}\\
   3. & $(!D \lif (!D \lif !D)) \lif (!D \lif !D)$ & 1, 2, \MP\\
-  4. & $!D \lif (!D \lif !D)$ & \olref[prp]{ax:lif1}\\
+  4. & $!D \lif (!D \lif !D)$ & \olref[prp]{ax:lif1}\\*
   5. & $!D \lif !D$ & 3, 4, \MP
 \end{derivation}
 \end{ex}
@@ -85,13 +88,13 @@ $(!D \lif !D)$ असेल, तर $!D \lif !B$ हे \olref[prp]{ax:lif1} च
 $\Gamma = \{!A \lif !B, !B \lif !C\}$ पासून $!A \lif !C$ हे
 !!{derive} करता येते, हे दाखवू.
 \begin{derivation}
-  1. & $!A \lif !B$ & \Hyp\\
+  1. & $!A \lif !B$ & \Hyp\\*
   2. & $!B \lif !C$ & \Hyp\\
   3. & $(!B \lif !C) \lif (!A \lif (!B \lif !C))$ & \olref[prp]{ax:lif1} \\
   4. & $!A \lif (!B \lif !C)$ & 2, 3, \MP\\
-  5. & $(!A \lif (!B \lif !C)) \lif {}$\\
+  5. & $(!A \lif (!B \lif !C)) \lif {}$\\*
   & \qquad $((!A \lif !B) \lif (!A \lif !C))$ & \olref[prp]{ax:lif2}\\
-  6. & $((!A \lif !B) \lif (!A \lif !C))$ & 4, 5, \MP\\
+  6. & $((!A \lif !B) \lif (!A \lif !C))$ & 4, 5, \MP\\*
   7. & $!A \lif !C$ & 1, 6, \MP
 \end{derivation}
 ``\Hyp'' (``hypothesis'', म्हणजे गृहीतक) अशी खूण असलेल्या ओळी

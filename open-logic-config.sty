@@ -477,8 +477,21 @@
   \OLP@locin{\label}{#1}\ifin@\OLP@locplainfalse\fi
   \ifOLP@locplain\sbox\OLP@locfitbox{$\displaystyle\def\intertext##1{\\}\def\shortintertext##1{\\}\begin{aligned}#1\end{aligned}$}%
     \ifdim\wd\OLP@locfitbox>\linewidth\global\OLP@locwidetrue\fi\fi}
-% derivations are tables too: scaled down to the line, and no taller than the page leaves room for
-\AtBeginEnvironment{derivation}{\OLP@locintabletrue}
+% derivations (since 31 December 2026 a longtable that may break across pages): measured first; one wider than
+% the line is set in a smaller size, so that it fits and can still break
+\long\def\OLP@locderivsize#1#2{% #1: how often it may be made smaller still
+  \sbox\OLP@locfitbox{\begin{tabular}{@{}rll@{}}#2\end{tabular}}%
+  \ifdim\wd\OLP@locfitbox>\linewidth\ifnum#1>\z@
+    \wlog{OLPlocfit: derivation set smaller, from \the\wd\OLP@locfitbox\space to \the\linewidth}%
+    \edef\OLP@loctmp{\the\dimexpr\f@size pt*\number\linewidth/\number\wd\OLP@locfitbox*99/100\relax}%
+    \tabcolsep=\dimexpr\tabcolsep*\number\linewidth/\number\wd\OLP@locfitbox\relax
+    \fontsize{\OLP@loctmp}{\dimexpr\OLP@loctmp*12/10\relax}\selectfont
+    \OLP@locderivsize{\numexpr#1-1\relax}{#2}%
+  \fi\fi}
+\long\def\OLP@locderivfit#1{\begingroup\OLP@locderivsize{6}{#1}\OLP@locderivation#1\OLP@locendderivation\endgroup}
+\AddToHook{begindocument/before}{%
+  \let\OLP@locderivation\derivation\let\OLP@locendderivation\endderivation
+  \renewenvironment{derivation}{\collect@body\OLP@locderivfit}{\ignorespacesafterend}}
 % tableaux (oltableau): set in a box first; one wider than the line is scaled down to it
 \newsavebox\OLP@loctabbox
 \renewenvironment{oltableau}
@@ -572,3 +585,14 @@
   \else\OLP@locnumalignorig{#1}\fi
   \OLP@locnumwraptrue}
 \OLPlocfitrestoreat
+
+% His \problemsperchapter (31 December 2026) writes the heading of the problems into the .prb file with \problemsname
+% expanded; in a language that babel provides that is an internal command with @, which cannot be read back. The name
+% itself is written instead. Nothing happens here when his file does so already.
+\AddToHook{begindocument/before}{%
+  \patchcmd\problemsperchapter{*{\problemsname}}{*{\string\problemsname}}{}{}%
+  \patchcmd\problemsperchapter{{section}{\problemsname}}{{section}{\string\problemsname}}{}{}%
+  \patchcmd\memendofchapterhook{*{\problemsname}}{*{\string\problemsname}}{}{}% already set in the complete text
+  \patchcmd\memendofchapterhook{{section}{\problemsname}}{{section}{\string\problemsname}}{}{}}
+% The main file began to read this file with @ as a letter and goes on to open-logic-envs.sty, which needs it so.
+\makeatletter

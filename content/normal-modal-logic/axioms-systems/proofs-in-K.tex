@@ -21,11 +21,12 @@
 \end{prop}
 
 \begin{proof}
+  एक निष्पत्ती पुढे दिली आहे:
   \begin{derivation}
-    1. & $!A \lif (!B \lif !A)$ & \Taut \\
+    1. & $!A \lif (!B \lif !A)$ & \Taut \\*
     2. & $\Box(!A \lif (!B \lif !A))$ & \Nec, 1 \\
     3. & $\Box(!A \lif (!B \lif !A)) \lif
-    (\Box!A \lif \Box(!B \lif !A))$ & \Ax{K}\\
+    (\Box!A \lif \Box(!B \lif !A))$ & \Ax{K}\\*
     4. & $\Box!A \lif \Box (!B\lif !A)$ & \MP, 2, 3
   \end{derivation}
 \end{proof}
@@ -35,8 +36,9 @@
 \end{prop}
 
 \begin{proof}
+ही निष्पत्ती थोडी अधिक लांब आहे:
 \begin{derivation}
-  1. & $(!A \land !B) \lif !A$ & \Taut \\
+  1. & $(!A \land !B) \lif !A$ & \Taut \\*
   2. & $\Box((!A \land !B) \lif !A)$ & \Nec \\
   3. & $\Box((!A \land !B) \lif !A) \lif (\Box(!A \land !B) \lif \Box!A)$
   & \Ax{K} \\
@@ -46,11 +48,11 @@
   7. & $\Box((!A \land !B) \lif !B) \lif (\Box(!A \land !B) \lif \Box!B)$
   & \Ax{K} \\
   8. & $\Box(!A \land !B) \lif \Box!B$ & \MP, 6, 7 \\
-  9. & $(\Box(!A \land !B) \lif \Box!A) \lif{}$ \\
-  & \qquad $((\Box(!A \land !B) \lif \Box!B) \lif{}$ \\
+  9. & $(\Box(!A \land !B) \lif \Box!A) \lif{}$ \\*
+  & \qquad $((\Box(!A \land !B) \lif \Box!B) \lif{}$ \\*
   & \qquad $(\Box(!A \land !B) \lif (\Box !A \land \Box!B)))$ & \Taut\\
-  10. &  $(\Box(!A \land !B) \lif \Box!B) \lif{}$ \\
-  & \qquad $(\Box(!A \land !B) \lif (\Box !A \land \Box!B))$ & \MP, 4, 9\\
+  10. &  $(\Box(!A \land !B) \lif \Box!B) \lif{}$ \\*
+  & \qquad $(\Box(!A \land !B) \lif (\Box !A \land \Box!B))$ & \MP, 4, 9\\*
   11. & $\Box(!A \land !B) \lif (\Box !A \land \Box!B)$ & \MP, 8, 10.
 \end{derivation}
 लक्षात घ्या की ओळ~$9$ वरील !!{formula} पुढील सर्वतः सत्य सूत्राचा दृष्टांत आहे:
@@ -64,20 +66,21 @@
 \end{prop}
 
 \begin{proof}
+  एक निष्पत्ती पुढीलप्रमाणे आहे:
   \begin{derivation}
-    1. & $!A \lif (!B \lif (!A \land !B))$ & \Taut \\
+    1. & $!A \lif (!B \lif (!A \land !B))$ & \Taut \\*
     2. & $\Box(!A \lif (!B \lif (!A \land !B)))$ & \Nec, 1 \\
     3. & $\Box(!A \lif (!B \lif (!A \land !B))) \lif (\Box!A \lif \Box(!B \lif (!A \land !B)))$ & \Ax{K}\\
     4. & $\Box!A \lif \Box(!B \lif (!A \land !B))$ & \MP, 2, 3\\
     5. & $\Box(!B \lif (!A \land !B)) \lif (\Box!B \lif \Box(!A \land !B))$ & \Ax{K} \\
-    6. & $(\Box!A \lif \Box(!B \lif (!A \land !B))) \lif {}$ \\
-    & \qquad $((\Box(!B \lif (!A \land !B)) \lif (\Box!B \lif \Box(!A \land !B))) \lif {}$\\
+    6. & $(\Box!A \lif \Box(!B \lif (!A \land !B))) \lif {}$ \\*
+    & \qquad $((\Box(!B \lif (!A \land !B)) \lif (\Box!B \lif \Box(!A \land !B))) \lif {}$\\*
     & \qquad $(\Box!A \lif (\Box !B \lif \Box(!A \land !B))))$ & \Taut\\
-    7. & $(\Box(!B \lif (!A \land !B)) \lif (\Box!B \lif \Box(!A \land !B))) \lif {}$\\
+    7. & $(\Box(!B \lif (!A \land !B)) \lif (\Box!B \lif \Box(!A \land !B))) \lif {}$\\*
     & \qquad $(\Box!A \lif (\Box !B \lif \Box(!A \land !B)))$ & \MP, 4, 6\\
     8. & $\Box!A \lif (\Box !B \lif \Box(!A \land !B))$ & \MP, 5, 7\\
-    9. & $(\Box!A \lif (\Box !B \lif \Box(!A \land !B))) \lif {}$\\
-    & \qquad $((\Box!A \land \Box!B) \lif \Box(!A \land !B))$ & \Taut\\
+    9. & $(\Box!A \lif (\Box !B \lif \Box(!A \land !B))) \lif {}$\\*
+    & \qquad $((\Box!A \land \Box!B) \lif \Box(!A \land !B))$ & \Taut\\*
     10. & $(\Box!A \land \Box!B) \lif \Box(!A \land !B)$ & \MP, 8, 9
   \end{derivation}
   ओळी $6$ आणि $9$ वरील !!{formula}s अनुक्रमे पुढील
@@ -94,10 +97,11 @@
 \end{prop}
 
 \begin{proof}
+  पुन्हा, एक निष्पत्ती पुढे दिली आहे:
   \iftag{prvBox}{\iftag{prvDiamond}{% Box and Diamond are primitive
   \begin{derivation}
-    1. & $\Diamond \lnot p \liff \lnot\Box\lnot\lnot p$ & \Dual\\
-    2. & $(\Diamond \lnot p \liff \lnot\Box\lnot\lnot p) \lif {}$ \\
+    1. & $\Diamond \lnot p \liff \lnot\Box\lnot\lnot p$ & \Dual\\*
+    2. & $(\Diamond \lnot p \liff \lnot\Box\lnot\lnot p) \lif {}$ \\*
     & \qquad $(\lnot \Box \lnot\lnot p \lif \Diamond \lnot p)$& \Taut\\
     3. & $\lnot \Box \lnot\lnot p \lif \Diamond \lnot p$ & \MP, 1, 2\\
     4. & $\lnot\lnot p \lif p$ & \Taut\\
@@ -106,9 +110,11 @@
     7. & $(\Box \lnot\lnot p \lif \Box p)$ & \MP, 5, 6\\
     8. & $(\Box \lnot\lnot p \lif \Box p) \lif (\lnot \Box p \lif \lnot\Box\lnot\lnot p)$ & \Taut\\
     9. & $\lnot \Box p \lif \lnot\Box\lnot\lnot p$ & \MP, 7, 8\\
-    10. & $(\lnot \Box p \lif \lnot\Box\lnot\lnot p) \lif {}$ \\
+    10. & $(\lnot \Box p \lif \lnot\Box\lnot\lnot p) \lif {}$ \\*
     & \qquad $((\lnot \Box \lnot\lnot p \lif \Diamond \lnot p) \lif (\lnot \Box p \lif \Diamond\lnot p))$ & \Taut\\
-    11. & $(\lnot \Box \lnot\lnot p \lif \Diamond \lnot p) \lif (\lnot \Box p \lif \Diamond\lnot p)$ & \MP, 9, 10\\
+11. &
+$(\lnot \Box \lnot\lnot p \lif \Diamond \lnot p) \lif (\lnot \Box p \lif \Diamond\lnot p)$
+& \MP, 9, 10\\*
     12. & $\lnot\Box p \lif \Diamond \lnot p$ & \MP, 3, 11\\
   \end{derivation}
   ओळी $8$ आणि $10$ वरील !!{formula}s अनुक्रमे पुढील
@@ -119,12 +125,12 @@
   \end{align*}
   }{% Diamond is defined
   \begin{derivation}
-    1. & $\lnot\lnot p \lif p$ & \Taut\\
+    1. & $\lnot\lnot p \lif p$ & \Taut\\*
     2. & $\Box(\lnot\lnot p \lif p)$ & \Nec, 1\\
     3. & $\Box(\lnot\lnot p \lif p) \lif (\Box \lnot\lnot p \lif \Box p)$ & \Ax{K}\\
     4. & $(\Box \lnot\lnot p \lif \Box p)$ & \MP, 2, 3\\
     5. & $(\Box \lnot\lnot p \lif \Box p) \lif (\lnot \Box p \lif \lnot\Box\lnot\lnot p)$ & \Taut\\
-    6. & $\lnot \Box p \lif \lnot\Box\lnot\lnot p$ & \MP, 4, 5\\
+    6. & $\lnot \Box p \lif \lnot\Box\lnot\lnot p$ & \MP, 4, 5\\*
     & $\lnot\Box p \lif \Diamond \lnot p$
   \end{derivation}
   अंतिम ओळ $\lnot \Box p \lif \Diamond\lnot p$ अशी आहे, कारण
@@ -135,11 +141,11 @@
   \]
   }}{% Box is defined
   \begin{derivation}
-    1. & $\Diamond  p \liff \lnot\Box\lnot p$ & \Dual\\
+    1. & $\Diamond  p \liff \lnot\Box\lnot p$ & \Dual\\*
     2. & $(\Diamond p \liff \lnot\Box\lnot p) \lif
     (\Diamond p \lif \lnot \Box \lnot p)$& \Taut\\
     3. & $\Diamond p \lif \lnot \Box \lnot p$ & \MP, 1, 2\\
-    4. & $(\Diamond p \lif \lnot \Box \lnot p) \lif (\Box\lnot p \lif \lnot\Diamond p)$ & \Taut\\
+    4. & $(\Diamond p \lif \lnot \Box \lnot p) \lif (\Box\lnot p \lif \lnot\Diamond p)$ & \Taut\\*
     5. & $\Box\lnot p \lif \lnot\Diamond p$ & \MP, 3, 4
   \end{derivation}
   ओळ~$4$ वरील !!{formula} पुढील सर्वतः सत्य सूत्राचा

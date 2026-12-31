@@ -65,8 +65,8 @@ $\Gamma \Proves !B$.}{}
 \item $\Gamma_0 \cup \{!A\} \Proves \lfalse$ असे गृहीत धरा.
 
 \begin{derivation}
-1. & $\Gamma_0 \cup \{!A\} \Proves \lfalse$ & गृहीत \\
-2. & $\Gamma_1 \Proves !A$ & गृहीत\\
+1. & $\Gamma_0 \cup \{!A\} \Proves \lfalse$ & गृहीत \\*
+2. & $\Gamma_1 \Proves !A$ & गृहीत\\*
 3. & $\Gamma_0 \cup \Gamma_1 \Proves \lfalse$ & कट नियम \\
 \end{derivation}
 
@@ -76,9 +76,9 @@ $\Gamma_0 \cup \Gamma_1 \subseteq \Gamma$; म्हणून $\Gamma \Proves \l
 \item $\Gamma_0 \cup\{\lnot !A\} \Proves \lfalse$ असे गृहीत धरा.
 
 \begin{derivation}
-1. & $\Gamma_0 \cup\{\lnot !A\} \Proves \lfalse$ & गृहीत \\
+1. & $\Gamma_0 \cup\{\lnot !A\} \Proves \lfalse$ & गृहीत \\*
 2. & $\Gamma_0 \Proves \lnot !A \lif \lfalse$ & निगमन प्रमेय\\
-3. & $\Gamma_0 \Proves (\lnot !A \lif \lfalse) \lif !A$ & Ax0\\
+3. & $\Gamma_0 \Proves (\lnot !A \lif \lfalse) \lif !A$ & Ax0\\*
 4. & $\Gamma_0 \Proves !A$ & MP 2, 3 \\
 \end{derivation}
 %
@@ -88,11 +88,11 @@ $\Gamma_1 \cup \{\lnot !A \} \Proves \lfalse$ असे गृहीत धर�
 %
 
 \begin{derivation}
-1. & $\Gamma_0 \cup\{!A\} \Proves \lfalse$ & गृहीत \\
+1. & $\Gamma_0 \cup\{!A\} \Proves \lfalse$ & गृहीत \\*
 2. & $\Gamma_0 \Proves !A \lif \lfalse$ & निगमन प्रमेय \\
 3. & $\Gamma_1 \cup \{\lnot !A \} \Proves \lfalse$ & गृहीत\\
 4. & $\Gamma_0 \Proves (!A \lif \lfalse) \lif \lnot !A$ & Ax0\\
-5. & $\Gamma_0 \Proves \lnot !A$ & MP 2, 4\\
+5. & $\Gamma_0 \Proves \lnot !A$ & MP 2, 4\\*
 6. & $\Gamma_0 \cup \Gamma_1 \Proves \lfalse$ & कट नियम 3, 5 \\
 \end{derivation}
 
@@ -108,8 +108,8 @@ $\Gamma_0 \cup \Gamma_1 \subseteq \Gamma$. म्हणून $\Gamma \Proves \l
 $\Gamma_0 \Proves !A$ असे गृहीत धरा.
 
 \begin{derivation}
-1. & $\Gamma_0 \Proves !A$ & गृहीत \\
-2. & $\Gamma_0 \Proves !A \lif (!A \lor !B)$ & Ax0\\
+1. & $\Gamma_0 \Proves !A$ & गृहीत \\*
+2. & $\Gamma_0 \Proves !A \lif (!A \lor !B)$ & Ax0\\*
 3. & $\Gamma_0 \Proves !A \lor !B$ & MP 1, 2 \\
 \end{derivation}
 
@@ -121,8 +121,8 @@ $\Gamma_0 \Proves !A$ असे गृहीत धरा.
 $\Gamma_0 \Proves !A \land !B$ असे गृहीत धरा
 
 \begin{derivation}
-1. & $\Gamma_0 \Proves !A \land !B$ & गृहीत \\
-2. & $\Gamma_0 \Proves (!A\land !B) \lif !A $ & Ax0\\
+1. & $\Gamma_0 \Proves !A \land !B$ & गृहीत \\*
+2. & $\Gamma_0 \Proves (!A\land !B) \lif !A $ & Ax0\\*
 3. & $\Gamma_0 \Proves !A \lor !B$ & MP 1, 2 \\
 \end{derivation}
 %
@@ -137,8 +137,8 @@ $\Gamma \Proves !B$ हे दाखवते.}}
 \tagitem{defIf}{}{ \iftag{probIf}{सराव.}{ $\Gamma_0 \Proves !A$ आणि $\Gamma_0 \Proves !A \lif !B $ ही दोन्ही गृहीत धरा.
 
 \begin{derivation}
-1. & $\Gamma_0 \Proves !A$ & गृहीत \\
-2. & $\Gamma_0 \Proves !A \lif !B $ & गृहीत\\
+1. & $\Gamma_0 \Proves !A$ & गृहीत \\*
+2. & $\Gamma_0 \Proves !A \lif !B $ & गृहीत\\*
 3. & $\Gamma_0 \Proves !B$ & MP 1, 2\\
 \end{derivation}
 
@@ -150,16 +150,16 @@ $\Gamma \Proves !B$ हे दाखवते.}}
 \tagitem{defIf}{}{\iftag{probIf}{सराव.}{प्रथम $\Gamma \Proves \lnot !A$ असे माना.
 
 \begin{derivation}
-1. & $\Gamma_0 \Proves \lnot !A$ & गृहीत \\
-2. & $\Gamma_0 \Proves \lnot !A \lif (!A \lif !B) $ & Ax0\\
+1. & $\Gamma_0 \Proves \lnot !A$ & गृहीत \\*
+2. & $\Gamma_0 \Proves \lnot !A \lif (!A \lif !B) $ & Ax0\\*
 3. & $\Gamma_0 \Proves !A \lif !B$ & MP 1,
 2\\ \end{derivation}
 
 $\Gamma \Proves !B$ यासाठीही सिद्धता याचप्रमाणे आहे:
 
 \begin{derivation}
-1. & $\Gamma_0 \Proves !B$ & गृहीत \\
-2. & $\Gamma_0 \Proves !B \lif (!A \lif !B) $ & Ax0\\
+1. & $\Gamma_0 \Proves !B$ & गृहीत \\*
+2. & $\Gamma_0 \Proves !B \lif (!A \lif !B) $ & Ax0\\*
 3. & $\Gamma_0 \Proves !A \lif !B$ & MP 1, 2\\
 \end{derivation}}}
 
@@ -310,8 +310,8 @@ $\Gamma \Proves \lforall[x][\Subst{!A}{x}{c}]$.
 \tagitem{prvAll} {असे गृहीत धरा की  $\Gamma_0 \Proves \lforall[x][!A(x)]$.
 
 \begin{derivation}
-1. & $\Gamma_0 \Proves \lforall[x][!A(x)]$ & गृहीत \\
-2. & $\Gamma_0 \Proves \lforall[x][!A(x)] \lif \Subst{!A}{t}{x}$ & Ax1 \\
+1. & $\Gamma_0 \Proves \lforall[x][!A(x)]$ & गृहीत \\*
+2. & $\Gamma_0 \Proves \lforall[x][!A(x)] \lif \Subst{!A}{t}{x}$ & Ax1 \\*
 3. & $\Gamma_0 \Proves \Subst{!A}{t}{x}$ & MP 1, 2 \\
 \end{derivation}}{}
 
