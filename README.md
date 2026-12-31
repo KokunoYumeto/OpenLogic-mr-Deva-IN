@@ -58,6 +58,7 @@ latexmk -r ../../../latexmkrc completeness
 - इंग्रजी मजकुराच्या `ebb82a3a0` आवृत्तीपर्यंतच्या (23 डिसेंबर 2026) बदलांचे भाषांतर: Claude Opus 5.6 (Anthropic, effort high)
 - इंग्रजी मजकुराच्या `1e06e2971` आवृत्तीतील (23 डिसेंबर 2026) बदलांचे भाषांतर: Claude Opus 5.6 (Anthropic, effort max)
 - इंग्रजी मजकुराच्या `b7816c380` आवृत्तीतील (27 डिसेंबर 2026) बदलांचे भाषांतर: Claude Opus 5.6 (Anthropic, effort high); इंग्रजीशी ताडून वाचन: Claude Opus 5.6 (Anthropic, effort medium)
+- इंग्रजी मजकुराच्या `f7981a64b` आवृत्तीतील (29 डिसेंबर 2026) बदलांचे भाषांतर: GPT-6.2 Sol (OpenAI, reasoning effort max); भाषांतरात समाविष्ट करणे व तपासणे: GPT-6.3 Astra (OpenAI, reasoning effort max); इंग्रजीशी ताडून वाचन: Claude Opus 5.6 (Anthropic, effort max)
 - संदर्भसूचीतील कृतींच्या प्रकाशित मराठी भाषांतरांच्या नोंदी (22 डिसेंबर 2026): शोध: Claude Opus 5.6 (Anthropic, effort high); निवड आणि नोंदी: Claude Opus 5.6 (Anthropic, effort max)
 - *Sets, Logic, Computation* चे स्वतःचे मजकूर: OpenAI Codex (GPT-6.1 Sol आणि GPT-6 Astra, reasoning effort ultra; GPT-6.3 Astra, reasoning effort max), सध्याच्या इंग्रजी मजकुराशी तुलना: Claude Opus 5.6 (Anthropic, effort high); इतर सहा पाठ्यपुस्तकांचे स्वतःचे मजकूर: Claude Opus 5.6 (Anthropic, effort max), अंशतः Gemini 4 Neon च्या (Google, effort extra high) मसुद्यावरून; त्यांपैकी *Intermediate Logic* चे मजकूर OpenAI Codex च्या (GPT-6.1 Sol, reasoning effort ultra) भाषांतरावरून
 - सध्याची मांडणी, संकलन आणि तपासणी: Claude Opus 5.6 (Anthropic, effort max)
