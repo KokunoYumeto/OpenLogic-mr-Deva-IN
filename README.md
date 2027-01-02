@@ -41,6 +41,12 @@ latexmk -r ../../../latexmkrc completeness
 
 *In English:* the third column of `TERMS.tsv` names the official list that has the term, where there is one: the mathematics glossary of the Directorate of Languages of Maharashtra and the terms of the Marathi encyclopedia, both on marathibhasha.org.
 
+## परिभाषा कोश
+
+या भाषांतरातील पारिभाषिक संज्ञा एका परिभाषा कोशात (*glossary*) एकत्र केल्या आहेत; तो कोणीही इतर भाषांतरांसाठी वापरू शकतो: [TERMS.tsv](TERMS.tsv).
+
+आमचे सर्व परिभाषा कोश: [एखादा शब्द शोधा](https://kokunoyumeto.github.io/mathematical-glossaries/) · [मराठी शब्दांच्या सर्व याद्या](https://github.com/KokunoYumeto/mathematical-glossaries/blob/main/languages/marathi.md) · [संपूर्ण संग्रह](https://github.com/KokunoYumeto/mathematical-glossaries)
+
 ## श्रेय आणि परवाना
 
 मूळ मजकूर [Open Logic Project](https://openlogicproject.org/) आणि त्याच्या योगदानकर्त्यांचा आहे. प्रत्येक भागाचा स्रोत `content/` मधील फायलींत दिला आहे.
